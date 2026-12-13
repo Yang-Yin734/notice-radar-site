@@ -3,8 +3,8 @@
  "name": "电子科技大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-13T08:03:07.339Z",
- "total": 204,
+ "generatedAt": "2026-12-13T08:08:05.623Z",
+ "total": 251,
  "bySource": [
   {
    "sourceId": "mgmt-tzgg",
@@ -22,9 +22,19 @@
    "count": 32
   },
   {
+   "sourceId": "iffs-tzgg",
+   "sourceName": "基础与前沿研究院·通知公告",
+   "count": 11
+  },
+  {
    "sourceId": "jwc-important",
    "sourceName": "教务处·重要公告",
    "count": 21
+  },
+  {
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "count": 18
   },
   {
    "sourceId": "ese-tzgg",
@@ -52,6 +62,11 @@
    "count": 10
   },
   {
+   "sourceId": "iaa-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "count": 9
+  },
+  {
    "sourceId": "icse-tzgg",
    "sourceName": "集成电路科学与工程学院·通知公告",
    "count": 5
@@ -72,6 +87,11 @@
    "count": 2
   },
   {
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "count": 2
+  },
+  {
    "sourceId": "sose-tzgg",
    "sourceName": "光电科学与工程学院·通知公告",
    "count": 2
@@ -82,8 +102,18 @@
    "count": 24
   },
   {
+   "sourceId": "gla-tzgg",
+   "sourceName": "格拉斯哥学院·通知公告",
+   "count": 6
+  },
+  {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "sise-tzgg",
+   "sourceName": "信息与软件工程学院·通知公告",
    "count": 1
   },
   {
@@ -131,6 +161,14 @@
    "count": 41
   },
   {
+   "id": "英才实验学院",
+   "name": "英才实验学院",
+   "sources": [
+    "英才实验学院·通知公告"
+   ],
+   "count": 18
+  },
+  {
    "id": "生命科学与技术学院",
    "name": "生命科学与技术学院",
    "sources": [
@@ -147,6 +185,14 @@
    "count": 12
   },
   {
+   "id": "基础与前沿研究院",
+   "name": "基础与前沿研究院",
+   "sources": [
+    "基础与前沿研究院·通知公告"
+   ],
+   "count": 11
+  },
+  {
    "id": "材料与能源学院",
    "name": "材料与能源学院",
    "sources": [
@@ -155,12 +201,28 @@
    "count": 10
   },
   {
+   "id": "航空航天学院",
+   "name": "航空航天学院",
+   "sources": [
+    "航空航天学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
    "id": "电子科学与工程学院",
    "name": "电子科学与工程学院",
    "sources": [
     "电子科学与工程学院·通知公告"
    ],
    "count": 7
+  },
+  {
+   "id": "格拉斯哥学院",
+   "name": "格拉斯哥学院",
+   "sources": [
+    "格拉斯哥学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "经济与管理学院",
@@ -219,6 +281,14 @@
    "count": 2
   },
   {
+   "id": "医学院",
+   "name": "医学院",
+   "sources": [
+    "医学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
    "id": "资源与环境学院",
    "name": "资源与环境学院",
    "sources": [
@@ -231,6 +301,14 @@
    "name": "马克思主义学院",
    "sources": [
     "马克思主义学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "信息与软件工程学院",
+   "name": "信息与软件工程学院",
+   "sources": [
+    "信息与软件工程学院·通知公告"
    ],
    "count": 1
   },
@@ -300,40 +378,40 @@
  "sourceChecks": {
   "jwc-important": {
    "name": "教务处·重要公告",
-   "checkedAt": "2026-12-13T07:59:40.599Z",
-   "lastSuccessAt": "2026-12-13T07:59:40.599Z",
+   "checkedAt": "2026-12-13T08:05:03.980Z",
+   "lastSuccessAt": "2026-12-13T08:05:03.980Z",
    "outcome": "ok",
    "status": 200,
    "items": 30
   },
   "jwc-student": {
    "name": "教务处·学生事务公告",
-   "checkedAt": "2026-12-13T07:59:40.599Z",
-   "lastSuccessAt": "2026-12-13T07:59:40.599Z",
+   "checkedAt": "2026-12-13T08:05:03.980Z",
+   "lastSuccessAt": "2026-12-13T08:05:03.980Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "news-notice": {
    "name": "新闻网·公告",
-   "checkedAt": "2026-12-13T07:59:40.599Z",
-   "lastSuccessAt": "2026-12-13T07:59:40.599Z",
+   "checkedAt": "2026-12-13T08:05:03.980Z",
+   "lastSuccessAt": "2026-12-13T08:05:03.980Z",
    "outcome": "ok",
    "status": 200,
    "items": 4
   },
   "news-academic": {
    "name": "新闻网·学术",
-   "checkedAt": "2026-12-13T07:59:40.599Z",
-   "lastSuccessAt": "2026-12-13T07:59:40.599Z",
+   "checkedAt": "2026-12-13T08:05:03.980Z",
+   "lastSuccessAt": "2026-12-13T08:05:03.980Z",
    "outcome": "ok",
    "status": 200,
    "items": 4
   },
   "gr-notice": {
    "name": "研究生院·通知",
-   "checkedAt": "2026-12-13T07:59:40.599Z",
-   "lastSuccessAt": "2026-12-13T07:59:40.599Z",
+   "checkedAt": "2026-12-13T08:05:03.980Z",
+   "lastSuccessAt": "2026-12-13T08:05:03.980Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
@@ -465,6 +543,54 @@
    "outcome": "ok",
    "status": 200,
    "items": 12
+  },
+  "gla-tzgg": {
+   "name": "格拉斯哥学院·通知公告",
+   "checkedAt": "2026-12-13T08:03:31.017Z",
+   "lastSuccessAt": "2026-12-13T08:03:31.017Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
+  },
+  "yingcai-tzgg": {
+   "name": "英才实验学院·通知公告",
+   "checkedAt": "2026-12-13T08:03:31.017Z",
+   "lastSuccessAt": "2026-12-13T08:03:31.017Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "iaa-tzgg": {
+   "name": "航空航天学院·通知公告",
+   "checkedAt": "2026-12-13T08:03:31.017Z",
+   "lastSuccessAt": "2026-12-13T08:03:31.017Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "med-tzgg": {
+   "name": "医学院·通知公告",
+   "checkedAt": "2026-12-13T08:03:31.017Z",
+   "lastSuccessAt": "2026-12-13T08:03:31.017Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "iffs-tzgg": {
+   "name": "基础与前沿研究院·通知公告",
+   "checkedAt": "2026-12-13T08:03:31.017Z",
+   "lastSuccessAt": "2026-12-13T08:03:31.017Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
+  },
+  "sise-tzgg": {
+   "name": "信息与软件工程学院·通知公告",
+   "checkedAt": "2026-12-13T08:03:31.017Z",
+   "lastSuccessAt": "2026-12-13T08:03:31.017Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
  "items": [
@@ -531,6 +657,51 @@
    "unit": "新闻网"
   },
   {
+   "id": "9b2cde5244fceca7",
+   "sourceId": "iffs-tzgg",
+   "sourceName": "基础与前沿研究院·通知公告",
+   "school": "uestc",
+   "title": "【活动加分】——消防演练加分名单",
+   "url": "https://www.iffs.uestc.edu.cn/info/1097/8382.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "基础与前沿研究院"
+  },
+  {
+   "id": "cea9a7ffb1e386cd",
+   "sourceId": "iffs-tzgg",
+   "sourceName": "基础与前沿研究院·通知公告",
+   "school": "uestc",
+   "title": "【活动加分】——实验室安全教育加分名单",
+   "url": "https://www.iffs.uestc.edu.cn/info/1097/8381.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "基础与前沿研究院"
+  },
+  {
+   "id": "f05e308d02c8bdb7",
+   "sourceId": "iffs-tzgg",
+   "sourceName": "基础与前沿研究院·通知公告",
+   "school": "uestc",
+   "title": "【活动加分】——心理健康教育加分名单",
+   "url": "https://www.iffs.uestc.edu.cn/info/1097/8378.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "基础与前沿研究院"
+  },
+  {
    "id": "913a59316b88d4a1",
    "sourceId": "jwc-important",
    "sourceName": "教务处·重要公告",
@@ -546,6 +717,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-10T07:55:21.641Z",
    "unit": "教务处"
+  },
+  {
+   "id": "fed386b14a4c91fd",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学管理】关于英才实验学院206-2027-1学期期末及重新学习考试安排的通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7206.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
   },
   {
    "id": "ee489f480bd12543",
@@ -629,6 +815,66 @@
    "unit": "教务处"
   },
   {
+   "id": "56b51dc08dc541db",
+   "sourceId": "iffs-tzgg",
+   "sourceName": "基础与前沿研究院·通知公告",
+   "school": "uestc",
+   "title": "【活动加分】——留学项目介绍、竞赛项目介绍加分名单",
+   "url": "https://www.iffs.uestc.edu.cn/info/1097/8368.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "基础与前沿研究院"
+  },
+  {
+   "id": "9503995da8e531f6",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学安排】英才学院关于2025级学生提交科研训练计划的通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7205.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
+  },
+  {
+   "id": "98fd0ef214499045",
+   "sourceId": "iffs-tzgg",
+   "sourceName": "基础与前沿研究院·通知公告",
+   "school": "uestc",
+   "title": "【活动加分】——信息检索讲座加分名单",
+   "url": "https://www.iffs.uestc.edu.cn/info/1097/8370.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "基础与前沿研究院"
+  },
+  {
+   "id": "f16177fcdedee916",
+   "sourceId": "iffs-tzgg",
+   "sourceName": "基础与前沿研究院·通知公告",
+   "school": "uestc",
+   "title": "【活动加分】——职业生涯规划讲座加分名单",
+   "url": "https://www.iffs.uestc.edu.cn/info/1097/8369.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "基础与前沿研究院"
+  },
+  {
    "id": "eacf9b8a60ff48f2",
    "sourceId": "materials-tzgg",
    "sourceName": "材料与能源学院·通知公告",
@@ -642,6 +888,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T08:02:51.583Z",
    "unit": "材料与能源学院"
+  },
+  {
+   "id": "f1382c02408b2096",
+   "sourceId": "iffs-tzgg",
+   "sourceName": "基础与前沿研究院·通知公告",
+   "school": "uestc",
+   "title": "【活动加分】——安全教育专题培训加分名单",
+   "url": "https://www.iffs.uestc.edu.cn/info/1097/8365.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "基础与前沿研究院"
   },
   {
    "id": "e1dbfd1cec82f519",
@@ -721,6 +982,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-06T23:05:33.577Z",
    "unit": "新闻网"
+  },
+  {
+   "id": "34ba64adf5f49a46",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学管理】2026-2027-1学期“信号与系统”课程期末及重新学习考试通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7193.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
+  },
+  {
+   "id": "9d827a1e2230bad5",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学管理】2026-2027-1学期 “随机数学（含概率论、数理统计、随机过程）” 期末及重新学习考试通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7192.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
+  },
+  {
+   "id": "af76d5994316c4b7",
+   "sourceId": "iaa-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "uestc",
+   "title": "关于启动航空航天学院2027年研究生奖学金评定实施细则修订工作的通知",
+   "url": "https://www.iaa.uestc.edu.cn/info/1145/7241.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "航空航天学院"
   },
   {
    "id": "04be6e8458149d98",
@@ -920,6 +1226,21 @@
    "unit": "数学科学学院"
   },
   {
+   "id": "33db13c820446b07",
+   "sourceId": "iffs-tzgg",
+   "sourceName": "基础与前沿研究院·通知公告",
+   "school": "uestc",
+   "title": "关于征集2027年研究生奖学金评定实施细则修订意见的通知",
+   "url": "https://www.iffs.uestc.edu.cn/info/1097/8332.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "基础与前沿研究院"
+  },
+  {
    "id": "2a2d431e6f8e3050",
    "sourceId": "icse-tzgg",
    "sourceName": "集成电路科学与工程学院·通知公告",
@@ -965,6 +1286,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-01T14:16:40.788Z",
    "unit": "数学科学学院"
+  },
+  {
+   "id": "b75c82630358a824",
+   "sourceId": "iaa-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "uestc",
+   "title": "航空航天学院2025-2026学年第二学期优秀研究生助教推荐名单的公示",
+   "url": "https://www.iaa.uestc.edu.cn/info/1145/7211.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "航空航天学院"
   },
   {
    "id": "cfa5362043511bce",
@@ -1134,6 +1470,36 @@
    "unit": "教务处"
   },
   {
+   "id": "0c60bb9cbeba8401",
+   "sourceId": "iaa-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "uestc",
+   "title": "航空航天学院2026年秋季批次（硕博连读）博士生拟录取名单",
+   "url": "https://www.iaa.uestc.edu.cn/info/1143/7202.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "航空航天学院"
+  },
+  {
+   "id": "4d5617eed40ebdf6",
+   "sourceId": "iaa-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "uestc",
+   "title": "2027年航空航天学院博士研究生招生复试成绩（硕博连读）",
+   "url": "https://www.iaa.uestc.edu.cn/info/1143/7201.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "航空航天学院"
+  },
+  {
    "id": "17232e286131e706",
    "sourceId": "smee-tzgg",
    "sourceName": "机械与电气工程学院·通知公告",
@@ -1177,6 +1543,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:58:06.944Z",
    "unit": "信息与通信工程学院"
+  },
+  {
+   "id": "fc3ae61d104bf1d9",
+   "sourceId": "iaa-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "uestc",
+   "title": "2026年航空航天学院“优秀班级”拟推荐名单公示",
+   "url": "https://www.iaa.uestc.edu.cn/info/1145/7198.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "航空航天学院"
   },
   {
    "id": "3fb3c305365814cf",
@@ -1243,6 +1624,51 @@
    "unit": "新闻网"
   },
   {
+   "id": "43da138db42ba16a",
+   "sourceId": "iaa-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "uestc",
+   "title": "航空航天学院关于2026年度研究生专项奖学金推荐名单公示",
+   "url": "https://www.iaa.uestc.edu.cn/info/1145/7195.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "航空航天学院"
+  },
+  {
+   "id": "a7da17dd02d204c8",
+   "sourceId": "iaa-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "uestc",
+   "title": "航空航天学院关于2027届研究生省级、校级优秀毕业生推荐名单的公示",
+   "url": "https://www.iaa.uestc.edu.cn/info/1145/7194.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "航空航天学院"
+  },
+  {
+   "id": "dc7b40eede92ac35",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "第三届电子科技大学“英才杯”电子设计竞赛获奖名单公示",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7155.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
+  },
+  {
    "id": "a8e6443791bc8d07",
    "sourceId": "sre-tzgg",
    "sourceName": "资源与环境学院·通知公告",
@@ -1271,6 +1697,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-21T05:38:49.613Z",
    "unit": "数学科学学院"
+  },
+  {
+   "id": "cb1028dc6955d666",
+   "sourceId": "iaa-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "uestc",
+   "title": "关于开展2026年度国防科技奖学金评选的通知",
+   "url": "https://www.iaa.uestc.edu.cn/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1145&wbnewsid=7193",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "航空航天学院"
   },
   {
    "id": "1ef00d8f1a73cf42",
@@ -1414,6 +1855,36 @@
    "unit": "数学科学学院"
   },
   {
+   "id": "0b02650dcad57e4c",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "uestc",
+   "title": "2027年寒假新加坡南洋理工大学生物医学与智慧医疗访学项目报名通知",
+   "url": "https://www.med.uestc.edu.cn/info/1047/5273.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "a2fbd4701241065c",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "uestc",
+   "title": "2027年寒假英国剑桥大学卓越计划-生物医学与生命科学访学项目报名通知",
+   "url": "https://www.med.uestc.edu.cn/info/1047/5274.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "医学院"
+  },
+  {
    "id": "3f05e65ba8e0a3b5",
    "sourceId": "materials-tzgg",
    "sourceName": "材料与能源学院·通知公告",
@@ -1544,6 +2015,21 @@
    "unit": "教务处"
   },
   {
+   "id": "11b146303cf20612",
+   "sourceId": "iffs-tzgg",
+   "sourceName": "基础与前沿研究院·通知公告",
+   "school": "uestc",
+   "title": "基础院关于开展2026年度国防科技奖学金评选的通知",
+   "url": "https://www.iffs.uestc.edu.cn/info/1097/8284.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "基础与前沿研究院"
+  },
+  {
    "id": "05a7532e8c87ece2",
    "sourceId": "math-xsgz",
    "sourceName": "数学科学学院·学生工作",
@@ -1574,6 +2060,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-09T08:57:31.556Z",
    "unit": "教务处"
+  },
+  {
+   "id": "4445ed4194009b1a",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学管理】英才实验学院数理基础科学专业2023级毕业设计初期检查通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7121.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
   },
   {
    "id": "0afba272457c91cd",
@@ -1970,6 +2471,21 @@
    "unit": "新闻网"
   },
   {
+   "id": "5dd2bbd4463f93dc",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【寒假项目】2027年德国慕尼黑工业大学未来技术项目报名通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7091.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
+  },
+  {
    "id": "75b340d8e5573b55",
    "sourceId": "news-notice",
    "sourceName": "新闻网·公告",
@@ -2100,6 +2616,21 @@
    "unit": "数学科学学院"
   },
   {
+   "id": "6ed94e825a6d2373",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学事务】英才实验学院大创项目结题结果通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7086.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
+  },
+  {
    "id": "731f01442f18a185",
    "sourceId": "mgmt-tzgg",
    "sourceName": "经济与管理学院·通知公告",
@@ -2145,6 +2676,21 @@
    "unit": "新闻网"
   },
   {
+   "id": "17a5039461431ba4",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学事务】英才实验学院2026-2027-1学期期中考试安排",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7084.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
+  },
+  {
    "id": "5871e06cfd654b0b",
    "sourceId": "news-notice",
    "sourceName": "新闻网·公告",
@@ -2173,6 +2719,21 @@
    ],
    "firstSeenAt": "2026-10-15T03:21:28.303Z",
    "unit": "新闻网"
+  },
+  {
+   "id": "e19f723afa9a3ba6",
+   "sourceId": "iaa-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "uestc",
+   "title": "航空航天学院接收2027年优秀应届本科毕业生免试攻读研究生拟录取名单公示",
+   "url": "https://www.iaa.uestc.edu.cn/info/1143/7119.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "航空航天学院"
   },
   {
    "id": "fc92c9d48bf91068",
@@ -2364,6 +2925,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T08:02:14.104Z",
    "unit": "光电科学与工程学院"
+  },
+  {
+   "id": "7ddcc43b39c78579",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学事务】英才实验学院一年级（2025级）新生课外创新实践项目结题答辩结果通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7082.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
+  },
+  {
+   "id": "8b9272cda5c818f2",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学管理】英才实验学院关于开展2023级本科毕业设计（论文）工作的通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7083.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
   },
   {
    "id": "286698afdbbfeb84",
@@ -2565,6 +3156,21 @@
    "unit": "教务处"
   },
   {
+   "id": "dafcb16a16c006a0",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学事务】2026年“大学生创新创业训练计划”项目结题验收工作的通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7053.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
+  },
+  {
    "id": "9e0bc0f96664572b",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与技术学院·通知公告",
@@ -2578,6 +3184,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T08:02:14.104Z",
    "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "403b3113846a4942",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "关于举办第三届电子科技大学“英才杯”电子设计竞赛的通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7051.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
   },
   {
    "id": "93a90550ebebe3bb",
@@ -2595,6 +3216,36 @@
    "unit": "教务处"
   },
   {
+   "id": "3bde6e0d7cfea732",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学事务】英才实验学院一年级（2025级）新生课外创新实践项目结题答辩",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7041.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
+  },
+  {
+   "id": "24d532bcf323eb0e",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "英才实验学院2027届毕业生推免综合测评成果加分及拟推荐名单公示",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7052.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
+  },
+  {
    "id": "af19e62bb02f691c",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与技术学院·通知公告",
@@ -2608,6 +3259,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T08:02:14.104Z",
    "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "f216f9fb0eb49700",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学事务】关于2026-2027-1学期创新与拓展项目学分认定的通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7032.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
   },
   {
    "id": "c52fd4f6c243e1c6",
@@ -2691,6 +3357,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-10-31T06:11:26.211Z",
    "unit": "教务处"
+  },
+  {
+   "id": "845198a956ab0014",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学管理】英才实验学院2025-2026-2学期开学缓补考及免修考试安排",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7011.htm",
+   "date": "2026-08-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
+  },
+  {
+   "id": "91d519f136a9a8bd",
+   "sourceId": "gla-tzgg",
+   "sourceName": "格拉斯哥学院·通知公告",
+   "school": "uestc",
+   "title": "2026年新生骨干训练营格拉斯哥学院推荐名单公示",
+   "url": "https://www.gla.uestc.edu.cn/info/1089/18881.htm",
+   "date": "2026-08-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "格拉斯哥学院"
+  },
+  {
+   "id": "b1ddb4ef1ec183a3",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "关于英才实验学院2026年电子设计竞赛期间实验室开放相关通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7085.htm",
+   "date": "2026-07-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "英才实验学院"
   },
   {
    "id": "5c97fb7c21e12ef0",
@@ -3210,6 +3921,21 @@
    "unit": "数学科学学院"
   },
   {
+   "id": "8a17364ba7266db9",
+   "sourceId": "iffs-tzgg",
+   "sourceName": "基础与前沿研究院·通知公告",
+   "school": "uestc",
+   "title": "2026年博士研究生预答辩通知及答辩流程安排",
+   "url": "https://www.iffs.uestc.edu.cn/info/1097/7173.htm",
+   "date": "2025-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "基础与前沿研究院"
+  },
+  {
    "id": "798e12708142421d",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与技术学院·通知公告",
@@ -3240,6 +3966,21 @@
    "unit": "生命科学与技术学院"
   },
   {
+   "id": "23139cd747a5e45c",
+   "sourceId": "gla-tzgg",
+   "sourceName": "格拉斯哥学院·通知公告",
+   "school": "uestc",
+   "title": "格拉斯哥学院拟推荐2026届省、校优秀毕业生名单公示",
+   "url": "https://www.gla.uestc.edu.cn/info/1089/17553.htm",
+   "date": "2025-10-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "格拉斯哥学院"
+  },
+  {
    "id": "2baef2e1852b3c45",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与技术学院·通知公告",
@@ -3253,6 +3994,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T08:02:14.104Z",
    "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "4f7b03d3db9b2fb8",
+   "sourceId": "iffs-tzgg",
+   "sourceName": "基础与前沿研究院·通知公告",
+   "school": "uestc",
+   "title": "电子科技大学基础与前沿研究院关于学位论文形式规范检测的通知",
+   "url": "https://www.iffs.uestc.edu.cn/info/1097/3994.htm",
+   "date": "2025-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "基础与前沿研究院"
   },
   {
    "id": "8743a7b52366d459",
@@ -3321,6 +4077,81 @@
    "alsoIn": [],
    "firstSeenAt": "2026-09-28T12:00:56.521Z",
    "unit": "教务处"
+  },
+  {
+   "id": "b04337440a49c9e1",
+   "sourceId": "gla-tzgg",
+   "sourceName": "格拉斯哥学院·通知公告",
+   "school": "uestc",
+   "title": "关于格拉斯哥学院招募第31届世界大学生夏季运动会赛会志愿者的通知",
+   "url": "https://www.gla.uestc.edu.cn/info/1089/12005.htm",
+   "date": "2023-03-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "格拉斯哥学院"
+  },
+  {
+   "id": "0bb61f7c95a03e47",
+   "sourceId": "gla-tzgg",
+   "sourceName": "格拉斯哥学院·通知公告",
+   "school": "uestc",
+   "title": "2021年度格拉斯哥学院“格院杰出学生”名单公示",
+   "url": "https://www.gla.uestc.edu.cn/info/1089/10251.htm",
+   "date": "2021-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "格拉斯哥学院"
+  },
+  {
+   "id": "9ce5e6e561d1b95b",
+   "sourceId": "gla-tzgg",
+   "sourceName": "格拉斯哥学院·通知公告",
+   "school": "uestc",
+   "title": "格拉斯哥学院2021年度 “格院杰出学生”候选人名单公示",
+   "url": "https://www.gla.uestc.edu.cn/info/1089/10239.htm",
+   "date": "2021-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "格拉斯哥学院"
+  },
+  {
+   "id": "f54a464e34c1306c",
+   "sourceId": "gla-tzgg",
+   "sourceName": "格拉斯哥学院·通知公告",
+   "school": "uestc",
+   "title": "格拉斯哥学院2022届“电子科技大学优秀毕业生”和“四川省优秀毕业生”学院推荐名单公示",
+   "url": "https://www.gla.uestc.edu.cn/info/1089/10170.htm",
+   "date": "2021-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "格拉斯哥学院"
+  },
+  {
+   "id": "4a027ca1bda3c81a",
+   "sourceId": "sise-tzgg",
+   "sourceName": "信息与软件工程学院·通知公告",
+   "school": "uestc",
+   "title": "关于报送第十三批四川省学术和技术带头人及后备人选候选人的公示",
+   "url": "https://sise.uestc.edu.cn/info/1021/1313.htm",
+   "date": "2020-01-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T08:03:31.020Z",
+   "unit": "信息与软件工程学院"
   },
   {
    "id": "617cbd2eb52b1a1e",
