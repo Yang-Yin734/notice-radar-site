@@ -3,9 +3,14 @@
  "name": "龙岩学院",
  "province": "福建省",
  "city": "龙岩市",
- "generatedAt": "2026-12-15T08:39:08.093Z",
- "total": 68,
+ "generatedAt": "2026-12-15T10:34:06.352Z",
+ "total": 69,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "sports-tzgg",
    "sourceName": "体育与健康学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "life-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "化学与材料学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "经济与管理学院",
@@ -103,6 +103,22 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "3f9d32791d386a65",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4135011312",
+   "title": "化学与材料学院团委关于2026年下半年新发展团员名单的公示",
+   "url": "https://hxyclxy.lyun.edu.cn/info/1083/31079.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-19",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:24:28.891Z",
+   "unit": "化学与材料学院"
+  },
   {
    "id": "18edcf8fbaee6957",
    "sourceId": "sports-tzgg",

@@ -3,9 +3,14 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-15T08:40:42.753Z",
- "total": 68,
+ "generatedAt": "2026-12-15T10:35:38.764Z",
+ "total": 69,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "seie-xygg",
    "sourceName": "电子与信息工程学院·学院公告",
@@ -32,11 +37,6 @@
    "count": 8
   },
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 12
-  },
-  {
    "sourceId": "sme-tzgg",
    "sourceName": "机电工程学院·通知公告",
    "count": 9
@@ -52,18 +52,18 @@
    "count": 16
   },
   {
-   "id": "电子与信息工程学院",
-   "name": "电子与信息工程学院",
-   "sources": [
-    "电子与信息工程学院·学院公告"
-   ],
-   "count": 12
-  },
-  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "电子与信息工程学院",
+   "name": "电子与信息工程学院",
+   "sources": [
+    "电子与信息工程学院·学院公告"
    ],
    "count": 12
   },
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "1d69b0c9283ea39d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hit",
+   "title": "校级本科教育教学改革研究项目结题验收结果公示",
+   "url": "https://hituc.hit.edu.cn/2026/1215/c17860a409388/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:31:17.581Z",
+   "unit": "教务处"
+  },
   {
    "id": "1956bc651287c8aa",
    "sourceId": "seie-xygg",

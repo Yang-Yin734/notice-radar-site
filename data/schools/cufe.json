@@ -3,12 +3,22 @@
  "name": "中央财经大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-15T05:25:20.805Z",
- "total": 46,
+ "generatedAt": "2026-12-15T10:35:32.155Z",
+ "total": 58,
  "bySource": [
+  {
+   "sourceId": "sg-tzgg",
+   "sourceName": "政府管理学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "bjc-tzgg",
+   "sourceName": "北京学院·通知公告",
    "count": 10
   },
   {
@@ -19,11 +29,6 @@
   {
    "sourceId": "spft-tzgg",
    "sourceName": "财政税务学院·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "sg-tzgg",
-   "sourceName": "政府管理学院·通知公告",
    "count": 5
   },
   {
@@ -50,6 +55,14 @@
    "count": 12
   },
   {
+   "id": "北京学院",
+   "name": "北京学院",
+   "sources": [
+    "北京学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
@@ -58,18 +71,18 @@
    "count": 10
   },
   {
-   "id": "财政税务学院",
-   "name": "财政税务学院",
-   "sources": [
-    "财政税务学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "政府管理学院",
    "name": "政府管理学院",
    "sources": [
     "政府管理学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "财政税务学院",
+   "name": "财政税务学院",
+   "sources": [
+    "财政税务学院·通知公告"
    ],
    "count": 5
   }
@@ -93,6 +106,36 @@
   }
  },
  "items": [
+  {
+   "id": "09ff957c1f9e4caa",
+   "sourceId": "sg-tzgg",
+   "sourceName": "政府管理学院·通知公告",
+   "school": "cufe",
+   "title": "通知公告 | 中央财经大学第二十五届“挑战杯”学生课外学术论文竞赛政府管理学院拟推荐结果公示",
+   "url": "http://sg.cufe.edu.cn/info/1328/12345.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "unit": "政府管理学院"
+  },
+  {
+   "id": "8d2dfa365d45eb51",
+   "sourceId": "sg-tzgg",
+   "sourceName": "政府管理学院·通知公告",
+   "school": "cufe",
+   "title": "通知公告｜关于政府管理学院“财经报国·青年有为”2026年“返家乡”寒假社会实践拟推荐结果的公示",
+   "url": "http://sg.cufe.edu.cn/info/1328/12344.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "unit": "政府管理学院"
+  },
   {
    "id": "14da4168fe50e518",
    "sourceId": "jwc-tzgg",
@@ -140,6 +183,21 @@
    "unit": "教务处"
   },
   {
+   "id": "1b7c23edffb71553",
+   "sourceId": "bjc-tzgg",
+   "sourceName": "北京学院·通知公告",
+   "school": "cufe",
+   "title": "关于颁发2025-2026学年中央财经大学“双培计划”奖学金的通知",
+   "url": "https://bjc.cufe.edu.cn/info/1022/3153.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "unit": "北京学院"
+  },
+  {
    "id": "044ca84c5af55ff8",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -153,6 +211,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-19T09:17:14.616Z",
    "unit": "教务处"
+  },
+  {
+   "id": "48dc0a9c338cd049",
+   "sourceId": "bjc-tzgg",
+   "sourceName": "北京学院·通知公告",
+   "school": "cufe",
+   "title": "关于2025-2026学年北京学院“双培计划”项目奖学金拟获奖名单的公示",
+   "url": "https://bjc.cufe.edu.cn/info/1022/3151.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "unit": "北京学院"
   },
   {
    "id": "4a3f722df47ab730",
@@ -397,6 +470,21 @@
    "unit": "财政税务学院"
   },
   {
+   "id": "9711eb4a894f0582",
+   "sourceId": "bjc-tzgg",
+   "sourceName": "北京学院·通知公告",
+   "school": "cufe",
+   "title": "关于评选2025-2026学年中央财经大学“双培计划”奖学金的通知",
+   "url": "https://bjc.cufe.edu.cn/info/1022/3133.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "unit": "北京学院"
+  },
+  {
    "id": "1ae9430492dac23c",
    "sourceId": "sind-tzgg",
    "sourceName": "创新发展学院·通知公告",
@@ -593,6 +681,66 @@
    "unit": "政府管理学院"
   },
   {
+   "id": "ad63fb0f73527393",
+   "sourceId": "bjc-tzgg",
+   "sourceName": "北京学院·通知公告",
+   "school": "cufe",
+   "title": "关于2026届少数民族预科学生本科专业分流结果的公示",
+   "url": "https://bjc.cufe.edu.cn/info/1022/3115.htm",
+   "date": "2026-07-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "unit": "北京学院"
+  },
+  {
+   "id": "c85af054d9716d4b",
+   "sourceId": "bjc-tzgg",
+   "sourceName": "北京学院·通知公告",
+   "school": "cufe",
+   "title": "关于2023级优秀双培生评选结果的公示",
+   "url": "https://bjc.cufe.edu.cn/info/1022/3111.htm",
+   "date": "2026-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "unit": "北京学院"
+  },
+  {
+   "id": "1a99a61969297810",
+   "sourceId": "bjc-tzgg",
+   "sourceName": "北京学院·通知公告",
+   "school": "cufe",
+   "title": "关于颁发2024-2025学年中央财经大学“双培计划”奖学金的通知",
+   "url": "https://bjc.cufe.edu.cn/info/1022/3074.htm",
+   "date": "2025-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "unit": "北京学院"
+  },
+  {
+   "id": "a62a37132b354874",
+   "sourceId": "bjc-tzgg",
+   "sourceName": "北京学院·通知公告",
+   "school": "cufe",
+   "title": "关于2024-2025学年北京学院“双培计划”项目奖学金拟获奖名单的公示",
+   "url": "https://bjc.cufe.edu.cn/info/1022/3073.htm",
+   "date": "2025-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "unit": "北京学院"
+  },
+  {
    "id": "3f11b25a3ee2b6a5",
    "sourceId": "sg-tzgg",
    "sourceName": "政府管理学院·通知公告",
@@ -606,6 +754,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:10.501Z",
    "unit": "政府管理学院"
+  },
+  {
+   "id": "06b9e8e1c3645c4b",
+   "sourceId": "bjc-tzgg",
+   "sourceName": "北京学院·通知公告",
+   "school": "cufe",
+   "title": "关于发布《中央财经大学“双培计划”奖学金管理办法（修订）》等办法的通知",
+   "url": "https://bjc.cufe.edu.cn/info/1022/3043.htm",
+   "date": "2025-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "unit": "北京学院"
+  },
+  {
+   "id": "93e8ff34963c2e72",
+   "sourceId": "bjc-tzgg",
+   "sourceName": "北京学院·通知公告",
+   "school": "cufe",
+   "title": "关于评选2024-2025学年中央财经大学“双培计划”奖学金的通知",
+   "url": "https://bjc.cufe.edu.cn/info/1022/3044.htm",
+   "date": "2025-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "unit": "北京学院"
+  },
+  {
+   "id": "f3d32212a4a36cf1",
+   "sourceId": "bjc-tzgg",
+   "sourceName": "北京学院·通知公告",
+   "school": "cufe",
+   "title": "关于2025届少数民族预科学生本科专业分流结果的公示",
+   "url": "https://bjc.cufe.edu.cn/info/1022/3032.htm",
+   "date": "2025-07-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "unit": "北京学院"
   },
   {
    "id": "23d4f798e7c61c28",

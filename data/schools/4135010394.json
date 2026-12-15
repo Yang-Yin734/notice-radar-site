@@ -3,13 +3,18 @@
  "name": "福建师范大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-15T05:23:51.086Z",
- "total": 38,
+ "generatedAt": "2026-12-15T10:34:04.784Z",
+ "total": 42,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 4
   },
   {
    "sourceId": "info-tzgg",
@@ -79,6 +84,14 @@
    "count": 5
   },
   {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
@@ -135,6 +148,68 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:19:40.053Z",
    "unit": "教务"
+  },
+  {
+   "id": "800d86f437d4355c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "关于举办（2026）福建师范大学企业竞争模拟竞赛的通知",
+   "url": "https://jjxy.fjnu.edu.cn/eb/39/c3814a453433/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:24:15.722Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "9b9ee0bde1c29a64",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "关于开展经济学院2026年本科生国家奖学金和国家励志奖学金评审工作的通知",
+   "url": "https://jjxy.fjnu.edu.cn/e3/40/c3814a451392/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-16",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:24:15.722Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "a531b9ec2e3827ba",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "关于公布2026年福建师范大学企业竞争模拟大赛获奖名单的通知",
+   "url": "https://jjxy.fjnu.edu.cn/f4/35/c3814a455733/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:24:15.722Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "fae7e463685d0092",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "关于开展经济学院2026年研究生国家奖学金评审工作的通知",
+   "url": "https://jjxy.fjnu.edu.cn/e3/5b/c3814a451419/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-15",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:24:15.722Z",
+   "unit": "经济学院"
   },
   {
    "id": "08ad0a6e803774a7",

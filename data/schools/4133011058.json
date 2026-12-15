@@ -3,8 +3,8 @@
  "name": "宁波工程学院",
  "province": "浙江省",
  "city": "宁波市",
- "generatedAt": "2026-12-15T05:23:40.371Z",
- "total": 44,
+ "generatedAt": "2026-12-15T10:33:54.360Z",
+ "total": 52,
  "bySource": [
   {
    "sourceId": "ee-tzgg",
@@ -20,6 +20,11 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 8
   }
  ],
  "units": [
@@ -46,6 +51,14 @@
     "教务·通知公告"
    ],
    "count": 9
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 8
   }
  ],
  "sourceCatalog": [],
@@ -215,6 +228,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:04:06.660Z",
    "unit": "网络空间安全学院"
+  },
+  {
+   "id": "8cbfe996a514360a",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133011058",
+   "title": "2026年“双师双能型”教师资格认定（第一批）拟通过人员名单公示",
+   "url": "https://marxism.nbut.edu.cn/info/1063/1868.htm",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:23:31.545Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "7c857fd4984308cc",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133011058",
+   "title": "宁工教务〔2026〕1号关于公布宁波工程学院第六届教师教学创新大赛获奖名单的通知",
+   "url": "https://marxism.nbut.edu.cn/info/1063/1869.htm",
+   "date": "2026-03-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:23:31.545Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "71b5d72d781bea85",
@@ -490,6 +533,21 @@
    "unit": "网络空间安全学院"
   },
   {
+   "id": "9fe17de739489f49",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133011058",
+   "title": "关于组织开展2025年“挑战杯\"大学生课外学术科技作品竞赛红色专项校赛暨省赛选拔赛的补充通知",
+   "url": "https://marxism.nbut.edu.cn/info/1063/1669.htm",
+   "date": "2025-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:23:31.545Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "a39a5bc5cfd09771",
    "sourceId": "ee-tzgg",
    "sourceName": "电子与信息工程学院·通知公告",
@@ -519,6 +577,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:04:17.834Z",
    "unit": "教务"
+  },
+  {
+   "id": "6c53f61c6569d341",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133011058",
+   "title": "宁波市重点文化研究基地“宁波市红色文化研究中心”第二批课题评审结果公示",
+   "url": "https://marxism.nbut.edu.cn/info/1063/1650.htm",
+   "date": "2025-02-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:23:31.545Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "8746cc55fb8f9f0a",
@@ -714,6 +787,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:04:06.660Z",
    "unit": "网络空间安全学院"
+  },
+  {
+   "id": "822910c8d8caa516",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133011058",
+   "title": "宁波市第一批重点文化研究基地“宁波市红色文化研究中心”课题评审公示",
+   "url": "https://marxism.nbut.edu.cn/info/1063/1520.htm",
+   "date": "2024-01-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:23:31.545Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "83fe8c12c9def4c2",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133011058",
+   "title": "宁波市重点文化研究基地名单",
+   "url": "https://marxism.nbut.edu.cn/info/1063/1490.htm",
+   "date": "2023-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:23:31.545Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "5a347ba3dc9586c0",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133011058",
+   "title": "宁波市第六轮哲学社会科学研究基地名单",
+   "url": "https://marxism.nbut.edu.cn/info/1063/1483.htm",
+   "date": "2023-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:23:31.545Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "0c1246e628cc028a",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133011058",
+   "title": "2023年宁波工程学院青年教师教学竞赛获奖名单公示",
+   "url": "https://marxism.nbut.edu.cn/info/1063/1420.htm",
+   "date": "2023-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:23:31.545Z",
+   "unit": "马克思主义学院"
   }
  ]
 }

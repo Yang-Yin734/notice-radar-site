@@ -3,13 +3,18 @@
  "name": "湖南工学院",
  "province": "湖南省",
  "city": "衡阳市",
- "generatedAt": "2026-12-15T08:39:47.777Z",
- "total": 49,
+ "generatedAt": "2026-12-15T10:34:44.813Z",
+ "total": 51,
  "bySource": [
   {
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
-   "count": 9
+   "count": 10
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言与文化学院·通知公告",
+   "count": 14
   },
   {
    "sourceId": "jwc-tzgg",
@@ -20,11 +25,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与工程学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "语言与文化学院·通知公告",
-   "count": 13
   },
   {
    "sourceId": "math-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "语言与文化学院·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "理学院",
@@ -50,18 +50,18 @@
    "count": 10
   },
   {
-   "id": "计算机科学与工程学院",
-   "name": "计算机科学与工程学院",
-   "sources": [
-    "计算机科学与工程学院·通知公告"
-   ],
-   "count": 9
-  },
-  {
    "id": "商学院",
    "name": "商学院",
    "sources": [
     "商学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "计算机科学与工程学院",
+   "name": "计算机科学与工程学院",
+   "sources": [
+    "计算机科学与工程学院·通知公告"
    ],
    "count": 9
   },
@@ -93,6 +93,36 @@
   }
  },
  "items": [
+  {
+   "id": "9a13a83518cf5288",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4143011528",
+   "title": "商学院ACCA第十届专业词汇大赛暨“键指如飞，指尖争霸”盲打大赛获奖人员的公示",
+   "url": "https://www.hnit.edu.cn/jgxy/info/1116/15524.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:27:13.410Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "e300548bf6dbb357",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言与文化学院·通知公告",
+   "school": "4143011528",
+   "title": "语言与文化学院2026-2027-1学期期末考试安排通知",
+   "url": "https://www.hnit.edu.cn/wgyxy/info/1028/7428.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:27:13.410Z",
+   "unit": "语言与文化学院"
+  },
   {
    "id": "627b894df7de05a6",
    "sourceId": "sem-tzgg",

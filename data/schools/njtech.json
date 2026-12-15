@@ -3,9 +3,14 @@
  "name": "南京工业大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-15T05:25:33.408Z",
- "total": 42,
+ "generatedAt": "2026-12-15T10:35:44.311Z",
+ "total": 43,
  "bySource": [
+  {
+   "sourceId": "2011college-tzgg",
+   "sourceName": "2011学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·公告通知",
@@ -20,11 +25,6 @@
    "sourceId": "pharm-tzgg",
    "sourceName": "药学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "2011college-tzgg",
-   "sourceName": "2011学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "english-tzgg",
@@ -58,20 +58,20 @@
    "count": 8
   },
   {
+   "id": "2011学院",
+   "name": "2011学院",
+   "sources": [
+    "2011学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "药学院",
    "name": "药学院",
    "sources": [
     "药学院·通知公告"
    ],
    "count": 6
-  },
-  {
-   "id": "2011学院",
-   "name": "2011学院",
-   "sources": [
-    "2011学院·通知公告"
-   ],
-   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -93,6 +93,21 @@
   }
  },
  "items": [
+  {
+   "id": "d431b7fe4970dadb",
+   "sourceId": "2011college-tzgg",
+   "sourceName": "2011学院·通知公告",
+   "school": "njtech",
+   "title": "2011学院（创新创业学院）赴江苏省高校毕业生就业研究中心调研",
+   "url": "https://2011college.njtech.edu.cn/info/1046/3447.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:31:27.931Z",
+   "unit": "2011学院"
+  },
   {
    "id": "42d5db6ff1b570b1",
    "sourceId": "jwc-tzgg",

@@ -3,9 +3,14 @@
  "name": "中国地质大学（武汉）",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T05:25:21.033Z",
- "total": 32,
+ "generatedAt": "2026-12-15T10:35:32.421Z",
+ "total": 44,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -33,6 +38,14 @@
   }
  ],
  "units": [
+  {
+   "id": "计算机与智能学院",
+   "name": "计算机与智能学院",
+   "sources": [
+    "计算机与智能学院·通知公告"
+   ],
+   "count": 12
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -72,12 +85,6 @@
     "材料与化学学院·通知公告"
    ],
    "count": 2
-  },
-  {
-   "id": "计算机与智能学院",
-   "name": "计算机与智能学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -170,6 +177,21 @@
  },
  "items": [
   {
+   "id": "77b17d5ba6085b56",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院关于2025—2026学年本科生先进集体与优秀个人评选拟推荐名单的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/13531.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:30:29.324Z",
+   "unit": "计算机与智能学院"
+  },
+  {
    "id": "a9d7e2af71ac33e1",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -248,6 +270,51 @@
    "unit": "教务处"
   },
   {
+   "id": "cc1457d0b528e06a",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院2025—2026学年奖学金拟推荐人选补充公示",
+   "url": "https://cs.cug.edu.cn/info/1073/13111.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:29.324Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "546608dfb3e6bd45",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院2025—2026学年社会类奖学金拟推荐人选公示",
+   "url": "https://cs.cug.edu.cn/info/1073/13061.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:29.324Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "de2e9c04b2aec78c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院2025—2026学年校设奖学金拟推荐人选公示",
+   "url": "https://cs.cug.edu.cn/info/1073/13071.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:29.324Z",
+   "unit": "计算机与智能学院"
+  },
+  {
    "id": "2f8ccb017ea9766e",
    "sourceId": "math-tzgg",
    "sourceName": "数学与物理学院·通知公告",
@@ -279,6 +346,66 @@
    "unit": "机械与电子信息学院"
   },
   {
+   "id": "71b0e7bb7c3b7cc7",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院关于“百琦奖学金”拟推荐人选的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12991.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:29.324Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "66b2caa7d6057d01",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院关于2026年同心奖学金拟推荐人选的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12981.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:29.324Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "cea2766e0bd8488c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院关于2026-2027学年中海油助学金拟推荐人选的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12901.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:29.324Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "39272412ede6f6da",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院关于第九届感恩中国近现代科学家奖助学金拟推荐人选的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12871.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:29.324Z",
+   "unit": "计算机与智能学院"
+  },
+  {
    "id": "cfbc462fcab8edbf",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -307,6 +434,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:32:34.740Z",
    "unit": "教务处"
+  },
+  {
+   "id": "a73ad6886ee1775a",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机学院关于2025-2026学年度国家奖学金、国家励志奖学金评审结果的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12801.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:29.324Z",
+   "unit": "计算机与智能学院"
   },
   {
    "id": "3ae99bb20188dcd5",
@@ -566,6 +708,36 @@
    "unit": "机械与电子信息学院"
   },
   {
+   "id": "9e9924daf93c3245",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "2025年度“信息拔尖人才”奖学金拟推荐名单公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12051.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:29.324Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "d1d01bcd1b49a28c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机学院关于2025-2026学年“金山社会实践助学金”拟推荐人选的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12061.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:29.324Z",
+   "unit": "计算机与智能学院"
+  },
+  {
    "id": "bda681a67eed10f4",
    "sourceId": "ee-tzgg",
    "sourceName": "机械与电子信息学院·通知公告",
@@ -580,6 +752,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:48.772Z",
    "unit": "机械与电子信息学院"
+  },
+  {
+   "id": "df6c85d18c218c30",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机学院关于2025-2026学年“金山社会实践助学金” 入围名单公示",
+   "url": "https://cs.cug.edu.cn/info/1073/11881.htm",
+   "date": "2026-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:30:29.324Z",
+   "unit": "计算机与智能学院"
   },
   {
    "id": "58261d5afc1821a9",

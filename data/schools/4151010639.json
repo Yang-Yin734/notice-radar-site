@@ -3,9 +3,14 @@
  "name": "绵阳师范学院",
  "province": "四川省",
  "city": "绵阳市",
- "generatedAt": "2026-12-15T05:24:55.270Z",
- "total": 41,
+ "generatedAt": "2026-12-15T10:35:07.213Z",
+ "total": 42,
  "bySource": [
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 14
+  },
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
@@ -22,11 +27,6 @@
    "count": 9
   },
   {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "count": 13
-  },
-  {
    "sourceId": "cxxy-tzgg",
    "sourceName": "创新创业学院·通知公告",
    "count": 5
@@ -39,7 +39,7 @@
    "sources": [
     "文学院·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "管理学院",
@@ -77,6 +77,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "dcc326fbf8ac654d",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4151010639",
+   "title": "文学院2026-2027-1学期学生转专业面试考核通知（第二轮）",
+   "url": "https://wxy.mtc.edu.cn/info/1044/6514.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:28:35.629Z",
+   "unit": "文学院"
+  },
   {
    "id": "a92f066587985e28",
    "sourceId": "life-tzgg",

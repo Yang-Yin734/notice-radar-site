@@ -3,9 +3,14 @@
  "name": "长沙工业学院",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-15T08:39:49.089Z",
- "total": 24,
+ "generatedAt": "2026-12-15T10:34:46.115Z",
+ "total": 25,
  "bySource": [
+  {
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "网络空间安全学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "art-tzgg",
    "sourceName": "艺术与设计学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "software-tzgg",
    "sourceName": "软件工程学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "comm-eng-tzgg",
-   "sourceName": "网络空间安全学院·通知公告",
-   "count": 2
   }
  ],
  "units": [
@@ -84,12 +84,27 @@
    "sources": [
     "网络空间安全学院·通知公告"
    ],
-   "count": 2
+   "count": 3
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "ebef93c22baddadd",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "网络空间安全学院·通知公告",
+   "school": "4143012652",
+   "title": "网络空间安全学院2026-2027学年在校学生转专业工作方案 2026-12-15",
+   "url": "https://wlkjaq.ccsut.edu.cn/html/494/20261215/146.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:27:16.755Z",
+   "unit": "网络空间安全学院"
+  },
   {
    "id": "0d572ff964e5be26",
    "sourceId": "art-tzgg",

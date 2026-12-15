@@ -3,9 +3,14 @@
  "name": "新疆大学",
  "province": "新疆维吾尔自治区",
  "city": "乌鲁木齐市",
- "generatedAt": "2026-12-15T05:25:46.396Z",
- "total": 81,
+ "generatedAt": "2026-12-15T10:35:56.716Z",
+ "total": 83,
  "bySource": [
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "count": 10
+  },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理科学与技术学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "civil-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "jwc-tzgg",
@@ -76,20 +76,20 @@
    "count": 12
   },
   {
+   "id": "建筑工程学院",
+   "name": "建筑工程学院",
+   "sources": [
+    "建筑工程学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "电气工程学院",
    "name": "电气工程学院",
    "sources": [
     "电气工程学院·通知公告"
    ],
    "count": 9
-  },
-  {
-   "id": "建筑工程学院",
-   "name": "建筑工程学院",
-   "sources": [
-    "建筑工程学院·通知公告"
-   ],
-   "count": 8
   },
   {
    "id": "地理与遥感科学学院",
@@ -103,6 +103,38 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "0b9451f814354fb1",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "xjau",
+   "title": "新疆大学2027年资源与环境（测绘工程方向）专业学位博士研究生“申请—考核”招生复试录取实施细则",
+   "url": "https://jzgcxy.xju.edu.cn/info/1015/3160.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-04-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:32:18.471Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "6381baad673d5d9a",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "xjau",
+   "title": "新疆大学2027年土木工程学术学位博士研究生“申请—考核”招生复试录取实施细则",
+   "url": "https://jzgcxy.xju.edu.cn/info/1015/3158.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-04-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:32:18.471Z",
+   "unit": "建筑工程学院"
+  },
   {
    "id": "a1539e40c91a442d",
    "sourceId": "physics-tzgg",

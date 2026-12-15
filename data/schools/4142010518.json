@@ -3,8 +3,8 @@
  "name": "汉江师范学院",
  "province": "湖北省",
  "city": "十堰市",
- "generatedAt": "2026-12-15T05:24:21.851Z",
- "total": 55,
+ "generatedAt": "2026-12-15T10:34:34.921Z",
+ "total": 57,
  "bySource": [
   {
    "sourceId": "sports-tzgg",
@@ -24,7 +24,7 @@
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 13
+   "count": 15
   },
   {
    "sourceId": "chem-tzgg",
@@ -44,20 +44,20 @@
  ],
  "units": [
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 15
+  },
+  {
    "id": "体育学院",
    "name": "体育学院",
    "sources": [
     "体育学院·通知公告"
    ],
    "count": 15
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 13
   },
   {
    "id": "教育学院",
@@ -507,6 +507,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:02.538Z",
    "unit": "艺术学院"
+  },
+  {
+   "id": "09590afcd801ece9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【学籍学位】汉江师范学院关于授予学士学位学生名单的公示",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6471.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:26:34.507Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b717b40df4e46fba",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【学籍学历】关于2026级专科生转专业考核成绩的公示",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6480.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:26:34.507Z",
+   "unit": "教务"
   },
   {
    "id": "238318ceaa6f3d66",

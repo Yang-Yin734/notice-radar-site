@@ -3,13 +3,18 @@
  "name": "杭州电子科技大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-15T06:35:36.741Z",
- "total": 54,
+ "generatedAt": "2026-12-15T10:35:37.433Z",
+ "total": 55,
  "bySource": [
   {
    "sourceId": "acc-tzgg",
    "sourceName": "会计学院·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 11
   },
   {
    "sourceId": "jwc-tzgg",
@@ -35,11 +40,6 @@
    "sourceId": "forstu-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "mgmt-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 10
   }
  ],
  "units": [
@@ -49,7 +49,7 @@
    "sources": [
     "管理学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "机械工程学院",
@@ -133,6 +133,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:12:04.469Z",
    "unit": "会计学院"
+  },
+  {
+   "id": "4aaf100886d26556",
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hdu",
+   "title": "管理学院教职工李国冰校外兼职情况公示",
+   "url": "https://mgmt.hdu.edu.cn/2026/1215/c12261a303787/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:30:54.035Z",
+   "unit": "管理学院"
   },
   {
    "id": "b77b5629c8e8e387",

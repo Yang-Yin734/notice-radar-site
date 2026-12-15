@@ -3,8 +3,8 @@
  "name": "湖南师范大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-15T05:25:29.224Z",
- "total": 42,
+ "generatedAt": "2026-12-15T10:35:40.374Z",
+ "total": 43,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -25,6 +25,11 @@
    "sourceId": "fxy-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "msxy-tzgg",
+   "sourceName": "美术学院·通知公告",
+   "count": 1
   },
   {
    "sourceId": "med-tzgg",
@@ -72,6 +77,14 @@
     "医学部·通知公告"
    ],
    "count": 3
+  },
+  {
+   "id": "美术学院",
+   "name": "美术学院",
+   "sources": [
+    "美术学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -167,6 +180,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:36:26.965Z",
    "unit": "教务处"
+  },
+  {
+   "id": "0e8a474c91ed69ee",
+   "sourceId": "msxy-tzgg",
+   "sourceName": "美术学院·通知公告",
+   "school": "hunnu",
+   "title": "2026年新锐设计竞赛·华灿奖湖南师范大学校赛评审圆满完成",
+   "url": "https://msxy.hunnu.edu.cn/info/10515/92350.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:30:51.125Z",
+   "unit": "美术学院"
   },
   {
    "id": "9f205e57039c53ca",

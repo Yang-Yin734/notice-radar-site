@@ -3,13 +3,13 @@
  "name": "沈阳工业大学",
  "province": "辽宁省",
  "city": "沈阳市",
- "generatedAt": "2026-12-15T05:23:14.570Z",
- "total": 27,
+ "generatedAt": "2026-12-15T10:33:28.727Z",
+ "total": 28,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 2
+   "count": 3
   },
   {
    "sourceId": "sem-tzgg",
@@ -76,6 +76,14 @@
    "count": 4
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "经济学院",
    "name": "经济学院",
    "sources": [
@@ -90,19 +98,26 @@
     "环境与化学工程学院·通知公告"
    ],
    "count": 2
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 2
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "d224c7f07c90a69d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010142",
+   "title": "关于开展2027届辽宁省普通学校优秀毕业生和沈阳工业大学优秀毕业生表扬活动的通知",
+   "url": "https://www.sut.edu.cn/nwfw.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:21:49.697Z",
+   "unit": "教务"
+  },
   {
    "id": "e8b4673d42427f65",
    "sourceId": "jwc-tzgg",

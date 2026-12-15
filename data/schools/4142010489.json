@@ -3,13 +3,18 @@
  "name": "长江大学",
  "province": "湖北省",
  "city": "荆州市",
- "generatedAt": "2026-12-15T08:39:35.741Z",
- "total": 61,
+ "generatedAt": "2026-12-15T10:34:32.901Z",
+ "total": 63,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境学院·通知公告",
-   "count": 10
+   "count": 11
   },
   {
    "sourceId": "chem-tzgg",
@@ -25,11 +30,6 @@
    "sourceId": "physics-tzgg",
    "sourceName": "物理与光电工程学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "jwc-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "资源与环境学院",
@@ -73,7 +73,7 @@
    "sources": [
     "资源与环境学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "机械工程学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "c450834e9c16b406",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010489",
+   "title": "法学院关于2026年研究生学业奖学金评定等级的公示（第二批）",
+   "url": "https://fxx.yangtzeu.edu.cn/info/1013/4816.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:26:24.237Z",
+   "unit": "法学院"
+  },
   {
    "id": "268cea72891814d0",
    "sourceId": "env-tzgg",
@@ -147,6 +162,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "化学与环境工程学院"
+  },
+  {
+   "id": "ee1ef0b1cf740b27",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4142010489",
+   "title": "关于认定张未雪等8名同志为入党积极分子身份的公示 2026-12-08",
+   "url": "https://dqhx.yangtzeu.edu.cn/info/1072/5147.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:26:24.237Z",
+   "unit": "资源与环境学院"
   },
   {
    "id": "b3a4443258719fff",
