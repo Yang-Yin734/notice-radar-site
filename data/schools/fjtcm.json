@@ -3,13 +3,13 @@
  "name": "福建中医药大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-15T05:25:22.692Z",
- "total": 54,
+ "generatedAt": "2026-12-15T08:40:37.988Z",
+ "total": 55,
  "bySource": [
   {
    "sourceId": "sem-tzgg",
    "sourceName": "人文与管理学院·通知公告",
-   "count": 12
+   "count": 13
   },
   {
    "sourceId": "acupuncture-tzgg",
@@ -34,18 +34,18 @@
  ],
  "units": [
   {
-   "id": "护理学院",
-   "name": "护理学院",
-   "sources": [
-    "护理学院·通知公告"
-   ],
-   "count": 12
-  },
-  {
    "id": "人文与管理学院",
    "name": "人文与管理学院",
    "sources": [
     "人文与管理学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "护理学院",
+   "name": "护理学院",
+   "sources": [
+    "护理学院·通知公告"
    ],
    "count": 12
   },
@@ -77,6 +77,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "d71e8d867d382011",
+   "sourceId": "sem-tzgg",
+   "sourceName": "人文与管理学院·通知公告",
+   "school": "fjtcm",
+   "title": "人文与管理学院关于2027年福建省选调生拟推荐考试人选的公示",
+   "url": "https://gl.fjtcm.edu.cn/2026/1215/c226a118272/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:31:16.735Z",
+   "unit": "人文与管理学院"
+  },
   {
    "id": "84569009f5270c2a",
    "sourceId": "sem-tzgg",

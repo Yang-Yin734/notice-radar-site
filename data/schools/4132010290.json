@@ -3,8 +3,8 @@
  "name": "中国矿业大学",
  "province": "江苏省",
  "city": "徐州市",
- "generatedAt": "2026-12-15T05:23:32.141Z",
- "total": 21,
+ "generatedAt": "2026-12-15T08:38:47.379Z",
+ "total": 22,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "cace-bks-tzgg",
    "sourceName": "力学与土木工程学院·本科生通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "safe-xgdt",
+   "sourceName": "安全工程学院·学工动态",
+   "count": 1
   },
   {
    "sourceId": "math-tzgg",
@@ -66,18 +71,20 @@
    "count": 3
   },
   {
+   "id": "安全工程学院",
+   "name": "安全工程学院",
+   "sources": [
+    "安全工程学院·学工动态"
+   ],
+   "count": 1
+  },
+  {
    "id": "电气工程学院",
    "name": "电气工程学院",
    "sources": [
     "电气工程学院·教学管理通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "安全工程学院",
-   "name": "安全工程学院",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "经济管理学院",
@@ -218,6 +225,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:03:40.786Z",
    "unit": "力学与土木工程学院"
+  },
+  {
+   "id": "e98e67964082b2ce",
+   "sourceId": "safe-xgdt",
+   "sourceName": "安全工程学院·学工动态",
+   "school": "4132010290",
+   "title": "“学风建设”——学院开展2026级大学英语四级模拟考试",
+   "url": "https://safe.cumt.edu.cn/info/1058/13033.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:22:54.793Z",
+   "unit": "安全工程学院"
   },
   {
    "id": "b9f9d05fe863a297",

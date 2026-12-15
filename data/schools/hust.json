@@ -3,18 +3,18 @@
  "name": "华中科技大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T05:25:29.469Z",
- "total": 82,
+ "generatedAt": "2026-12-15T08:40:44.678Z",
+ "total": 83,
  "bySource": [
+  {
+   "sourceId": "ugs-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "count": 30
+  },
   {
    "sourceId": "life-bkjy-tzgg",
    "sourceName": "生命科学与技术学院·本科教育通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "ugs-tzgg",
-   "sourceName": "本科生院·通知公告",
-   "count": 29
   },
   {
    "sourceId": "aia-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "本科生院·通知公告"
    ],
-   "count": 29
+   "count": 30
   },
   {
    "id": "生命科学与技术学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "7d307c801d4f0b33",
+   "sourceId": "ugs-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "hust",
+   "title": "关于公布2026年华中科技大学本科特优生候选人名单的通知",
+   "url": "https://ugs.hust.edu.cn/info/1142/7761.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:31:56.573Z",
+   "unit": "本科生院"
+  },
   {
    "id": "c3a7b374264ff749",
    "sourceId": "life-bkjy-tzgg",

@@ -3,9 +3,14 @@
  "name": "江西农业大学",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-15T05:23:56.998Z",
- "total": 55,
+ "generatedAt": "2026-12-15T08:39:12.342Z",
+ "total": 56,
  "bySource": [
+  {
+   "sourceId": "food-tzgg",
+   "sourceName": "食品科学与工程学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机与信息工程学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "人文与公共管理学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "food-tzgg",
-   "sourceName": "食品科学与工程学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "foreign-tzgg",
@@ -52,18 +52,18 @@
    "count": 12
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 11
-  },
-  {
    "id": "食品科学与工程学院",
    "name": "食品科学与工程学院",
    "sources": [
     "食品科学与工程学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
    ],
    "count": 11
   },
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "9194091f95bf091b",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品科学与工程学院·通知公告",
+   "school": "4136010410",
+   "title": "关于食品科学与工程学院2026年推荐免试攻读硕士研究生推荐情况名单的公示",
+   "url": "https://shipin.jxau.edu.cn/info/1045/12581.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:24:34.499Z",
+   "unit": "食品科学与工程学院"
+  },
   {
    "id": "01dc745302da448b",
    "sourceId": "cs-tzgg",

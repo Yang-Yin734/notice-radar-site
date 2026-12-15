@@ -3,13 +3,18 @@
  "name": "北京科技大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-15T05:25:44.580Z",
- "total": 70,
+ "generatedAt": "2026-12-15T08:40:59.688Z",
+ "total": 72,
  "bySource": [
   {
    "sourceId": "auto-tzgg",
    "sourceName": "自动化学院·通知公告",
-   "count": 11
+   "count": 12
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生物工程学院·通知公告",
+   "count": 4
   },
   {
    "sourceId": "jwc-tztg",
@@ -30,11 +35,6 @@
    "sourceId": "env-tzgg",
    "sourceName": "能源与环境工程学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与生物工程学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "metallurgy-tzgg",
@@ -73,7 +73,7 @@
    "sources": [
     "自动化学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "能源与环境工程学院",
@@ -97,7 +97,7 @@
    "sources": [
     "化学与生物工程学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,36 @@
   }
  },
  "items": [
+  {
+   "id": "93f19b665a2a68ac",
+   "sourceId": "auto-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "ustb",
+   "title": "2027年博士研究生入学考试综合考核（复试）安排",
+   "url": "https://saee.ustb.edu.cn/tzgg/a3d86e799ca941e99d86573ef60bb243.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:32:41.169Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "b3501706505f2f9a",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生物工程学院·通知公告",
+   "school": "ustb",
+   "title": "北京科技大学化学与生物工程学院2027年博士研究生入学考试综合考核（复试）安排",
+   "url": "https://huasheng.ustb.edu.cn/tzgg/fba7a9b4fea94c6aa433a56546ef42c4.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:32:41.169Z",
+   "unit": "化学与生物工程学院"
+  },
   {
    "id": "254f1a75f4259ada",
    "sourceId": "auto-tzgg",

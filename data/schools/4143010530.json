@@ -3,13 +3,18 @@
  "name": "湘潭大学",
  "province": "湖南省",
  "city": "湘潭市",
- "generatedAt": "2026-12-15T05:24:28.890Z",
- "total": 52,
+ "generatedAt": "2026-12-15T08:39:44.907Z",
+ "total": 55,
  "bySource": [
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学学部·通知公告",
-   "count": 4
+   "count": 6
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻学院·通知公告",
+   "count": 9
   },
   {
    "sourceId": "physics-tzgg",
@@ -20,11 +25,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
    "count": 19
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "jwc-tzgg",
@@ -60,7 +60,7 @@
    "sources": [
     "文学与新闻学院·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "数学与计算科学学院",
@@ -76,7 +76,7 @@
    "sources": [
     "法学学部·通知公告"
    ],
-   "count": 4
+   "count": 6
   },
   {
    "id": "教务",
@@ -106,6 +106,51 @@
   }
  },
  "items": [
+  {
+   "id": "25145510df43e206",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学学部·通知公告",
+   "school": "4143010530",
+   "title": "法学学部2027年“申请-考核”制博士研究生资格审核材料成绩公示",
+   "url": "https://law.xtu.edu.cn/info/1091/8283.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:26:48.382Z",
+   "unit": "法学学部"
+  },
+  {
+   "id": "8c25abe69da7d75a",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻学院·通知公告",
+   "school": "4143010530",
+   "title": "文学与新闻学院2026年“伟人之托”研究生奖学金评选结果公示",
+   "url": "https://wxy.xtu.edu.cn/info/1039/13020.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:26:48.382Z",
+   "unit": "文学与新闻学院"
+  },
+  {
+   "id": "acc8808aedbd0797",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学学部·通知公告",
+   "school": "4143010530",
+   "title": "法学学部2027年“硕博连读”、“申请-考核”制博士生招生考试进入综合能力考核相关事项公告",
+   "url": "https://law.xtu.edu.cn/info/1091/8282.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:26:48.382Z",
+   "unit": "法学学部"
+  },
   {
    "id": "2264aacd65ad5dbc",
    "sourceId": "law-tzgg",

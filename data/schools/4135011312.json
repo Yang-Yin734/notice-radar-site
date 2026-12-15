@@ -3,9 +3,14 @@
  "name": "龙岩学院",
  "province": "福建省",
  "city": "龙岩市",
- "generatedAt": "2026-12-15T05:23:52.704Z",
- "total": 61,
+ "generatedAt": "2026-12-15T08:39:08.093Z",
+ "total": 68,
  "bySource": [
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育与健康学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -79,6 +84,14 @@
    "count": 8
   },
   {
+   "id": "体育与健康学院",
+   "name": "体育与健康学院",
+   "sources": [
+    "体育与健康学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
@@ -90,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "18edcf8fbaee6957",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育与健康学院·通知公告",
+   "school": "4135011312",
+   "title": "体育与健康学院关于2025-2026学年院级“三好学生”和“优秀学生干部”推荐名单公示",
+   "url": "https://tyxy.lyun.edu.cn/info/1045/14048.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:24:22.817Z",
+   "unit": "体育与健康学院"
+  },
   {
    "id": "31e08b1eabfc7119",
    "sourceId": "foreign-tzgg",
@@ -134,6 +162,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:04:57.058Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "c00f997b480064db",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育与健康学院·通知公告",
+   "school": "4135011312",
+   "title": "龙岩学院体育与健康学院转专业实施细则",
+   "url": "https://tyxy.lyun.edu.cn/info/1045/13898.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:24:22.817Z",
+   "unit": "体育与健康学院"
   },
   {
    "id": "038af3c7fda4154e",
@@ -302,6 +345,21 @@
    "unit": "传播与设计学院"
   },
   {
+   "id": "39db0dc9fb3d43d3",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育与健康学院·通知公告",
+   "school": "4135011312",
+   "title": "体育与健康学院关于2025-2026学年龙岩学院“三好学生”和“优秀学生干部”推荐名单公示",
+   "url": "https://tyxy.lyun.edu.cn/info/1045/13648.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:24:22.817Z",
+   "unit": "体育与健康学院"
+  },
+  {
    "id": "e3a0371e60b8491b",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
@@ -330,6 +388,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:04:57.058Z",
    "unit": "化学与材料学院"
+  },
+  {
+   "id": "579869a5d3a905a8",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育与健康学院·通知公告",
+   "school": "4135011312",
+   "title": "体育与健康学院关于2025—2026学年优秀学生奖学金初评名单的公示",
+   "url": "https://tyxy.lyun.edu.cn/info/1045/13598.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:24:22.817Z",
+   "unit": "体育与健康学院"
   },
   {
    "id": "f4a59821226c1d59",
@@ -423,6 +496,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:04:57.058Z",
    "unit": "化学与材料学院"
+  },
+  {
+   "id": "84e9733bbb44b577",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育与健康学院·通知公告",
+   "school": "4135011312",
+   "title": "体育与健康学院2025-2026学年国家奖学金名单院级公示",
+   "url": "https://tyxy.lyun.edu.cn/info/1045/13188.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:24:22.817Z",
+   "unit": "体育与健康学院"
+  },
+  {
+   "id": "cc0b6e000af08e34",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育与健康学院·通知公告",
+   "school": "4135011312",
+   "title": "体育与健康学院2025-2026学年国家励志奖学金推荐名单公示",
+   "url": "https://tyxy.lyun.edu.cn/info/1045/13198.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:24:22.817Z",
+   "unit": "体育与健康学院"
   },
   {
    "id": "3bbab7fd33bc96aa",
@@ -712,6 +815,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:04:57.058Z",
    "unit": "生命科学学院"
+  },
+  {
+   "id": "ff6def23e657a71f",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育与健康学院·通知公告",
+   "school": "4135011312",
+   "title": "体育与健康学院关于拟推荐龙岩学院2026届优秀毕业生名单的公示",
+   "url": "https://tyxy.lyun.edu.cn/info/1045/12398.htm",
+   "date": "2026-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:24:22.817Z",
+   "unit": "体育与健康学院"
   },
   {
    "id": "a4c8369a435e49ff",

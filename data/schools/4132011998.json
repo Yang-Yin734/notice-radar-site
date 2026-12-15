@@ -3,9 +3,14 @@
  "name": "徐州工程学院",
  "province": "江苏省",
  "city": "徐州市",
- "generatedAt": "2026-12-15T05:23:35.381Z",
- "total": 52,
+ "generatedAt": "2026-12-15T08:38:50.494Z",
+ "total": 54,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 18
+  },
   {
    "sourceId": "civil-tzgg",
    "sourceName": "土木工程学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "me-tzgg",
    "sourceName": "机电工程学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 16
   }
  ],
  "units": [
@@ -39,7 +39,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 16
+   "count": 18
   },
   {
    "id": "土木工程学院",
@@ -93,6 +93,37 @@
   }
  },
  "items": [
+  {
+   "id": "503951768ad21743",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011998",
+   "title": "关于开展2026-2027学年第一学期期末考试检查工作的通知",
+   "url": "https://jwc.xzit.edu.cn/31/89/c6056a209289/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:23:20.987Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d252a6d3f3557814",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011998",
+   "title": "关于做好2027年1月毕业资格、学位授予资格审核工作的通知",
+   "url": "https://jwc.xzit.edu.cn/31/7d/c6057a209277/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-31",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:23:20.987Z",
+   "unit": "教务"
+  },
   {
    "id": "0a25312b14a4f40c",
    "sourceId": "civil-tzgg",

@@ -3,9 +3,14 @@
  "name": "无锡学院",
  "province": "江苏省",
  "city": "无锡市",
- "generatedAt": "2026-12-15T05:23:37.246Z",
- "total": 65,
+ "generatedAt": "2026-12-15T08:38:52.288Z",
+ "total": 66,
  "bySource": [
+  {
+   "sourceId": "transport-tzgg",
+   "sourceName": "交通与车辆工程学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "engineering-tzgg",
    "sourceName": "物联网工程学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "atmospheric-tzgg",
    "sourceName": "大气与遥感学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "transport-tzgg",
-   "sourceName": "交通与车辆工程学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "env-tzgg",
@@ -97,7 +97,7 @@
    "sources": [
     "交通与车辆工程学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "ca0f7e7081b29f2f",
+   "sourceId": "transport-tzgg",
+   "sourceName": "交通与车辆工程学院·通知公告",
+   "school": "4132013982",
+   "title": "关于开展交通与车辆工程学院2027届本科毕业设计（论文）开题答辩的通知",
+   "url": "https://gdjt.cwxu.edu.cn/info/1321/1796.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:23:10.605Z",
+   "unit": "交通与车辆工程学院"
+  },
   {
    "id": "d733927cd8327b3a",
    "sourceId": "engineering-tzgg",

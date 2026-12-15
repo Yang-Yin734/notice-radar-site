@@ -3,9 +3,14 @@
  "name": "云南师范大学",
  "province": "云南省",
  "city": "昆明市",
- "generatedAt": "2026-12-15T05:25:03.179Z",
- "total": 37,
+ "generatedAt": "2026-12-15T08:40:18.624Z",
+ "total": 38,
  "bySource": [
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "能源与环境科学学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "history-tzgg",
    "sourceName": "历史学院·通知公告",
@@ -72,11 +77,34 @@
     "物理与电子信息学院·通知公告"
    ],
    "count": 3
+  },
+  {
+   "id": "能源与环境科学学院",
+   "name": "能源与环境科学学院",
+   "sources": [
+    "能源与环境科学学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "2257aea0efd110fd",
+   "sourceId": "env-tzgg",
+   "sourceName": "能源与环境科学学院·通知公告",
+   "school": "4153010681",
+   "title": "云南师范大学能源与环境科学学院2027年博士研究生报名资格审核通过名单（第一批次）",
+   "url": "https://solar.ynnu.edu.cn/info/1019/3976.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:29:33.302Z",
+   "unit": "能源与环境科学学院"
+  },
   {
    "id": "1012defc67f6faa0",
    "sourceId": "history-tzgg",

@@ -3,13 +3,13 @@
  "name": "湖南大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-15T05:25:27.747Z",
- "total": 66,
+ "generatedAt": "2026-12-15T08:40:42.997Z",
+ "total": 67,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 16
+   "count": 17
   },
   {
    "sourceId": "clxy-tzgg",
@@ -44,18 +44,18 @@
  ],
  "units": [
   {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [
-    "材料科学与工程学院·通知公告"
-   ],
-   "count": 16
-  },
-  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
+   ],
+   "count": 17
+  },
+  {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [
+    "材料科学与工程学院·通知公告"
    ],
    "count": 16
   },
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "d6bad05c1d28bb90",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hnu",
+   "title": "关于公布2026-2027-1学期期末考试周课程考试安排的通知",
+   "url": "https://jwc.hnu.edu.cn/info/1021/14887.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:31:17.629Z",
+   "unit": "教务处"
+  },
   {
    "id": "bb66903496e273a8",
    "sourceId": "jwc-tzgg",

@@ -3,9 +3,14 @@
  "name": "杭州师范大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-15T05:25:29.708Z",
- "total": 56,
+ "generatedAt": "2026-12-15T08:40:44.903Z",
+ "total": 57,
  "bySource": [
+  {
+   "sourceId": "rwxy-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "sxxy-tzgg",
    "sourceName": "数学学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "wgyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "rwxy-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "msxy-tzgg",
@@ -63,18 +63,18 @@
    "count": 8
   },
   {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·公示公告"
-   ],
-   "count": 6
-  },
-  {
    "id": "人文学院",
    "name": "人文学院",
    "sources": [
     "人文学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·公示公告"
    ],
    "count": 6
   },
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "845fc4fe8c040986",
+   "sourceId": "rwxy-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "hznu",
+   "title": "关于公布校园AI短剧剧本征文大赛获奖名单的...",
+   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3223859&platformID=pc",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:31:33.298Z",
+   "unit": "人文学院"
+  },
   {
    "id": "3d0ecce248887002",
    "sourceId": "sxxy-tzgg",

@@ -3,8 +3,8 @@
  "name": "广东石油化工学院",
  "province": "广东省",
  "city": "茂名市",
- "generatedAt": "2026-12-15T05:24:39.352Z",
- "total": 23,
+ "generatedAt": "2026-12-15T08:39:54.807Z",
+ "total": 24,
  "bySource": [
   {
    "sourceId": "www-tzgg",
@@ -14,7 +14,7 @@
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学工程学院·通知公告",
-   "count": 7
+   "count": 8
   },
   {
    "sourceId": "cs-tzgg",
@@ -23,6 +23,14 @@
   }
  ],
  "units": [
+  {
+   "id": "化学工程学院",
+   "name": "化学工程学院",
+   "sources": [
+    "化学工程学院·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "化学学院",
    "name": "化学学院",
@@ -38,14 +46,6 @@
     "计算机学院·通知公告"
    ],
    "count": 8
-  },
-  {
-   "id": "化学工程学院",
-   "name": "化学工程学院",
-   "sources": [
-    "化学工程学院·通知公告"
-   ],
-   "count": 7
   }
  ],
  "sourceCatalog": [],
@@ -187,6 +187,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:08:29.448Z",
    "unit": "计算机学院"
+  },
+  {
+   "id": "8f5e34a4be99f1f5",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "school": "4144011656",
+   "title": "化工学程学院设备验收公示——气体分离膜",
+   "url": "https://gdupt.edu.cn/hxgc/info/1084/4957.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:27:27.720Z",
+   "unit": "化学工程学院"
   },
   {
    "id": "625dca51c943a98c",

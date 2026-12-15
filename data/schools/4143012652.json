@@ -3,18 +3,23 @@
  "name": "长沙工业学院",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-15T05:24:33.437Z",
- "total": 21,
+ "generatedAt": "2026-12-15T08:39:49.089Z",
+ "total": 24,
  "bySource": [
   {
    "sourceId": "art-tzgg",
    "sourceName": "艺术与设计学院·通知公告",
-   "count": 5
+   "count": 6
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 3
   },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 4
+   "count": 5
   },
   {
    "sourceId": "ee-tzgg",
@@ -30,29 +35,16 @@
    "sourceId": "comm-eng-tzgg",
    "sourceName": "网络空间安全学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "count": 2
   }
  ],
  "units": [
-  {
-   "id": "软件工程学院",
-   "name": "软件工程学院",
-   "sources": [
-    "软件工程学院·通知公告"
-   ],
-   "count": 5
-  },
   {
    "id": "艺术与设计学院",
    "name": "艺术与设计学院",
    "sources": [
     "艺术与设计学院·通知公告"
    ],
-   "count": 5
+   "count": 6
   },
   {
    "id": "教务",
@@ -60,7 +52,15 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 5
+  },
+  {
+   "id": "软件工程学院",
+   "name": "软件工程学院",
+   "sources": [
+    "软件工程学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "电子信息工程学院",
@@ -76,7 +76,7 @@
    "sources": [
     "经济与管理学院·通知公告"
    ],
-   "count": 2
+   "count": 3
   },
   {
    "id": "网络空间安全学院",
@@ -90,6 +90,51 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "0d572ff964e5be26",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4143012652",
+   "title": "艺术与设计学院2026-2027学年在校学生转专业工作方案 2026-12-15",
+   "url": "https://yssj.ccsut.edu.cn/html/605/20261215/342.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:27:20.750Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "bf81336ddcc0fcf1",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4143012652",
+   "title": "经济与管理学院2026-2027学年在校学生转专业工作方案 2026-12-15",
+   "url": "https://jjgl.ccsut.edu.cn/html/354/20261215/373.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:27:20.750Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "22a339305c7ebe21",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012652",
+   "title": "长沙工业学院2026-2027学年在校学生转专业通知 2026-12-15",
+   "url": "https://jwc.ccsut.edu.cn/html/319/20261215/180.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:27:16.917Z",
+   "unit": "教务"
+  },
   {
    "id": "6ac944737e1928f7",
    "sourceId": "art-tzgg",

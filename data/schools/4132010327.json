@@ -3,23 +3,23 @@
  "name": "南京财经大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-15T05:23:33.795Z",
- "total": 83,
+ "generatedAt": "2026-12-15T08:38:48.969Z",
+ "total": 85,
  "bySource": [
   {
    "sourceId": "journalism-tzgg",
    "sourceName": "新闻与文化传播学院·通知公告",
-   "count": 4
+   "count": 5
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 18
   },
   {
    "sourceId": "mse-tzgg",
    "sourceName": "管理科学与工程学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 17
   },
   {
    "sourceId": "marxism-tzgg",
@@ -44,18 +44,18 @@
  ],
  "units": [
   {
-   "id": "工商管理学院",
-   "name": "工商管理学院",
-   "sources": [
-    "工商管理学院·通知公告"
-   ],
-   "count": 17
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 18
+  },
+  {
+   "id": "工商管理学院",
+   "name": "工商管理学院",
+   "sources": [
+    "工商管理学院·通知公告"
    ],
    "count": 17
   },
@@ -97,12 +97,42 @@
    "sources": [
     "新闻与文化传播学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "4dcc3745b7de3379",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "新闻与文化传播学院·通知公告",
+   "school": "4132010327",
+   "title": "2026年下半年中共预备党员转正前公示（本科生支部） 2026/12/15",
+   "url": "https://xwxy.nufe.edu.cn/info/1044/9374.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:06.219Z",
+   "unit": "新闻与文化传播学院"
+  },
+  {
+   "id": "c855982504b81d83",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010327",
+   "title": "2026-2027学年第一学期期末考试安排",
+   "url": "https://jwc.nufe.edu.cn/info/1016/18931.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:22:55.268Z",
+   "unit": "教务"
+  },
   {
    "id": "3c8cf97459c8d5e8",
    "sourceId": "journalism-tzgg",

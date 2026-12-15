@@ -3,9 +3,14 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-15T05:25:27.528Z",
- "total": 67,
+ "generatedAt": "2026-12-15T08:40:42.753Z",
+ "total": 68,
  "bySource": [
+  {
+   "sourceId": "seie-xygg",
+   "sourceName": "电子与信息工程学院·学院公告",
+   "count": 12
+  },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "count": 16
-  },
-  {
-   "sourceId": "seie-xygg",
-   "sourceName": "电子与信息工程学院·学院公告",
-   "count": 11
   },
   {
    "sourceId": "chemeng-tzgg",
@@ -52,20 +52,20 @@
    "count": 16
   },
   {
+   "id": "电子与信息工程学院",
+   "name": "电子与信息工程学院",
+   "sources": [
+    "电子与信息工程学院·学院公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
    ],
    "count": 12
-  },
-  {
-   "id": "电子与信息工程学院",
-   "name": "电子与信息工程学院",
-   "sources": [
-    "电子与信息工程学院·学院公告"
-   ],
-   "count": 11
   },
   {
    "id": "机电工程学院",
@@ -203,6 +203,22 @@
   }
  },
  "items": [
+  {
+   "id": "1956bc651287c8aa",
+   "sourceId": "seie-xygg",
+   "sourceName": "电子与信息工程学院·学院公告",
+   "school": "hit",
+   "title": "电信学院关于“筑基策源”计划青年科学家工作室项目推荐人选及申报材料公示",
+   "url": "https://seie.hit.edu.cn/2026/1215/c9263a409412/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-21",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:31:12.463Z",
+   "unit": "电子与信息工程学院"
+  },
   {
    "id": "042bb61df36e5fd9",
    "sourceId": "physics-tzgg",

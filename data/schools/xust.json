@@ -3,8 +3,8 @@
  "name": "西安科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-15T05:25:47.080Z",
- "total": 44,
+ "generatedAt": "2026-12-15T08:41:02.469Z",
+ "total": 47,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -29,7 +29,7 @@
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "人文与外国语学院·通知公告",
-   "count": 4
+   "count": 7
   }
  ],
  "units": [
@@ -50,20 +50,20 @@
    "count": 9
   },
   {
+   "id": "人文与外国语学院",
+   "name": "人文与外国语学院",
+   "sources": [
+    "人文与外国语学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "通信与信息工程学院",
    "name": "通信与信息工程学院",
    "sources": [
     "通信与信息工程学院·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "人文与外国语学院",
-   "name": "人文与外国语学院",
-   "sources": [
-    "人文与外国语学院·通知公告"
-   ],
-   "count": 4
   },
   {
    "id": "管理学院",
@@ -767,6 +767,21 @@
    "unit": "教务处"
   },
   {
+   "id": "7c506391638397aa",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "xust",
+   "title": "人文与外国语学院2025年翻译研究生招生调剂复试最终结果公示",
+   "url": "http://rwxy.xust.edu.cn/info/1078/4916.htm",
+   "date": "2025-04-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:32:53.674Z",
+   "unit": "人文与外国语学院"
+  },
+  {
    "id": "ca8b9f72d900f49b",
    "sourceId": "civil-tzgg",
    "sourceName": "建筑与土木工程学院·通知公告",
@@ -780,6 +795,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:12:50.597Z",
    "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "1005572543c372a6",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "xust",
+   "title": "人文与外国语学院2025年国际中文教育研究生招生二次调剂复试结果公示",
+   "url": "http://rwxy.xust.edu.cn/info/1078/4904.htm",
+   "date": "2025-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:32:53.674Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "28f3bdb910199938",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "xust",
+   "title": "人文与外国语学院2025年翻译研究生招生调剂复试结果公示",
+   "url": "http://rwxy.xust.edu.cn/info/1078/4902.htm",
+   "date": "2025-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:32:53.674Z",
+   "unit": "人文与外国语学院"
   },
   {
    "id": "c0789030e9d93aa3",

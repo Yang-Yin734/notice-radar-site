@@ -3,9 +3,14 @@
  "name": "湖南工学院",
  "province": "湖南省",
  "city": "衡阳市",
- "generatedAt": "2026-12-15T05:24:32.056Z",
- "total": 48,
+ "generatedAt": "2026-12-15T08:39:47.777Z",
+ "total": 49,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与工程学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "foreign-tzgg",
@@ -58,18 +58,18 @@
    "count": 9
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 8
-  },
-  {
    "id": "商学院",
    "name": "商学院",
    "sources": [
     "商学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
    ],
    "count": 8
   }
@@ -93,6 +93,21 @@
   }
  },
  "items": [
+  {
+   "id": "627b894df7de05a6",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4143011528",
+   "title": "商学院2026-2027-1期末考试安排表",
+   "url": "https://www.hnit.edu.cn/jgxy/info/1116/15523.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:27:02.324Z",
+   "unit": "商学院"
+  },
   {
    "id": "b84466a258005db6",
    "sourceId": "jwc-tzgg",

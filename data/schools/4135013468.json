@@ -3,9 +3,19 @@
  "name": "阳光学院",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-15T05:23:54.058Z",
- "total": 79,
+ "generatedAt": "2026-12-15T08:39:09.448Z",
+ "total": 81,
  "bySource": [
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "智能建造学院·通知公告",
+   "count": 19
+  },
   {
    "sourceId": "art-tzgg",
    "sourceName": "艺术学院·通知公告",
@@ -17,19 +27,9 @@
    "count": 12
   },
   {
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "count": 10
-  },
-  {
    "sourceId": "sem-tzgg",
    "sourceName": "跨境电商学院·通知公告",
    "count": 20
-  },
-  {
-   "sourceId": "civil-tzgg",
-   "sourceName": "智能建造学院·通知公告",
-   "count": 18
   },
   {
    "sourceId": "marxism-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "智能建造学院·通知公告"
    ],
-   "count": 18
+   "count": 19
   },
   {
    "id": "经济管理学院",
@@ -68,18 +68,18 @@
    "count": 12
   },
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 10
-  },
-  {
    "id": "信息工程学院",
    "name": "信息工程学院",
    "sources": [
     "信息工程学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
    ],
    "count": 10
   },
@@ -103,6 +103,36 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "0b68315083f1b082",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4135013468",
+   "title": "信息工程学院2026年“出彩阳光人”拟推荐人选公示",
+   "url": "https://gyhlw.ygu.edu.cn/info/1016/3926.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:24:20.637Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "b99fd446ea377522",
+   "sourceId": "civil-tzgg",
+   "sourceName": "智能建造学院·通知公告",
+   "school": "4135013468",
+   "title": "关于推荐阳光学院“出彩阳光人”候选人名单公示",
+   "url": "https://civil.ygu.edu.cn/info/1145/7221.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:24:20.637Z",
+   "unit": "智能建造学院"
+  },
   {
    "id": "484981ffe1c33121",
    "sourceId": "art-tzgg",

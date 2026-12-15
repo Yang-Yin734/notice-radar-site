@@ -3,18 +3,18 @@
  "name": "武汉生物工程学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T06:34:37.687Z",
- "total": 48,
+ "generatedAt": "2026-12-15T08:39:40.600Z",
+ "total": 49,
  "bySource": [
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "pharm-tzgg",
    "sourceName": "医药学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "sports-tzgg",
-   "sourceName": "体育学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "literature-tzgg",
@@ -63,7 +63,7 @@
    "sources": [
     "体育学院·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "医药学院",
@@ -77,6 +77,22 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "07d2dcc09947fd36",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142012362",
+   "title": "体育学院2026-2027-2学期专业任选课清单",
+   "url": "https://www.whsw.cn/tyxy/info/1014/2310.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-15",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:26:42.625Z",
+   "unit": "体育学院"
+  },
   {
    "id": "bb21ef2f253ff8d7",
    "sourceId": "pharm-tzgg",

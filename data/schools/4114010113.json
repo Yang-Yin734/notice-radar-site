@@ -3,13 +3,13 @@
  "name": "山西农业大学",
  "province": "山西省",
  "city": "晋中市",
- "generatedAt": "2026-12-15T05:23:07.545Z",
- "total": 58,
+ "generatedAt": "2026-12-15T08:38:22.289Z",
+ "total": 59,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 9
+   "count": 10
   },
   {
    "sourceId": "med-tzgg",
@@ -52,6 +52,14 @@
    "count": 13
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "林学院",
    "name": "林学院",
    "sources": [
@@ -64,14 +72,6 @@
    "name": "公共管理学院",
    "sources": [
     "公共管理学院·通知公告"
-   ],
-   "count": 9
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
    ],
    "count": 9
   },
@@ -722,6 +722,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:02:04.707Z",
    "unit": "创新创业学院"
+  },
+  {
+   "id": "e10e7031c253df12",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010113",
+   "title": "关于加强2026-2027学年第一学期期末考试管理工作的通知",
+   "url": "https://jwc.sxau.edu.cn/info/1006/9712.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:21:11.171Z",
+   "unit": "教务"
   },
   {
    "id": "4114010113:8f415727de7b982b",

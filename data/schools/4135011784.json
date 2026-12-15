@@ -3,13 +3,18 @@
  "name": "仰恩大学",
  "province": "福建省",
  "city": "泉州市",
- "generatedAt": "2026-12-15T05:23:53.173Z",
- "total": 22,
+ "generatedAt": "2026-12-15T08:39:08.554Z",
+ "total": 31,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 9
   },
   {
    "sourceId": "econ-tzgg",
@@ -30,6 +35,14 @@
     "人文学院·通知公告"
    ],
    "count": 13
+  },
+  {
+   "id": "会计学院",
+   "name": "会计学院",
+   "sources": [
+    "会计学院·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "教务",
@@ -83,6 +96,83 @@
    "unit": "教务"
   },
   {
+   "id": "45e84e1f9db0d509",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4135011784",
+   "title": "仰恩大学会计学院2026年会计学专业第二学位招生工作方案",
+   "url": "https://kjxy.yeu.edu.cn/2026/0715/c237a57589/page.htm",
+   "date": "2026-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "34b73697ea199c72",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4135011784",
+   "title": "2026年西部计划报名指南",
+   "url": "https://kjxy.yeu.edu.cn/2026/0327/c237a55223/page.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-10",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "f5ee865535a91a86",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4135011784",
+   "title": "福建省会计专业技术资格考试领导小组办公室关于2026年度全国会计专业技术资格考试福建考区考务日程安排及有关事项的通知",
+   "url": "https://kjxy.yeu.edu.cn/2026/0105/c237a54370/page.htm",
+   "date": "2026-01-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-31",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "942c92571f1abbf8",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4135011784",
+   "title": "福建省2025年高校毕业生“三支一扶” 计划实施方案",
+   "url": "https://kjxy.yeu.edu.cn/2025/0417/c237a48746/page.htm",
+   "date": "2025-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "b228d9615b920580",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4135011784",
+   "title": "福建省2024年高校毕业生“三支一扶” 计划实施方案",
+   "url": "https://kjxy.yeu.edu.cn/2025/0417/c237a48745/page.htm",
+   "date": "2025-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "unit": "会计学院"
+  },
+  {
    "id": "fd6f82fbe507ab8f",
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -99,6 +189,36 @@
    "unit": "经济学院"
   },
   {
+   "id": "ff56a09757fdd062",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4135011784",
+   "title": "2025年度初级会计师考试有关事项通知",
+   "url": "https://kjxy.yeu.edu.cn/2025/0107/c237a47259/page.htm",
+   "date": "2025-01-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "52d5616075abe963",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4135011784",
+   "title": "2024年度全国初级会计师考试通知",
+   "url": "https://kjxy.yeu.edu.cn/2024/0108/c237a42247/page.htm",
+   "date": "2024-01-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "unit": "会计学院"
+  },
+  {
    "id": "8cbe5206a1e38dcc",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -112,6 +232,22 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:05:12.896Z",
    "unit": "教务"
+  },
+  {
+   "id": "7e14833d12fdebfb",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4135011784",
+   "title": "关于2023年度全国会计专业技术资格考试考务日程安排及有关事项的通知",
+   "url": "https://kjxy.yeu.edu.cn/2023/0217/c237a36955/page.htm",
+   "date": "2023-02-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2023-12-31",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "unit": "会计学院"
   },
   {
    "id": "d19377db040d4c99",
@@ -157,6 +293,22 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:05:12.896Z",
    "unit": "教务"
+  },
+  {
+   "id": "6fe705799c380114",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4135011784",
+   "title": "关于2022年度全国会计专业技术资格考试考务日程安排及有关事项的通知",
+   "url": "https://kjxy.yeu.edu.cn/2021/1210/c237a4014/page.htm",
+   "date": "2021-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2022-12-31",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "unit": "会计学院"
   },
   {
    "id": "41d76a377811947a",

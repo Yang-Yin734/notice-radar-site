@@ -3,13 +3,18 @@
  "name": "湖北第二师范学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T05:24:28.660Z",
- "total": 29,
+ "generatedAt": "2026-12-15T08:39:44.692Z",
+ "total": 31,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "光电信息工程学院·通知公告",
+   "count": 2
   },
   {
    "sourceId": "marxism-tzgg",
@@ -53,6 +58,14 @@
    "count": 3
   },
   {
+   "id": "光电信息工程学院",
+   "name": "光电信息工程学院",
+   "sources": [
+    "光电信息工程学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
    "id": "新闻与传播学院",
    "name": "新闻与传播学院",
    "sources": [
@@ -74,11 +87,28 @@
    "date": "2026-12-10",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "光电信息工程学院·通知公告"
+   ],
    "deadline": "2026-12-16",
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:07:48.700Z",
    "unit": "教务"
+  },
+  {
+   "id": "4d470886480a060c",
+   "sourceId": "info-tzgg",
+   "sourceName": "光电信息工程学院·通知公告",
+   "school": "4142014099",
+   "title": "光电信息工程学院2026－2027秋季学期 “我最喜爱的任课老师”评选结果公示",
+   "url": "https://wjy.hue.edu.cn/2026/1208/c20639a208334/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:27:01.984Z",
+   "unit": "光电信息工程学院"
   },
   {
    "id": "0ab5fb3fba23c6c6",
@@ -90,7 +120,9 @@
    "date": "2026-12-08",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "光电信息工程学院·通知公告"
+   ],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:48.700Z",
    "unit": "教务"
@@ -109,6 +141,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:08:42.945Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "490001b7618cc700",
+   "sourceId": "info-tzgg",
+   "sourceName": "光电信息工程学院·通知公告",
+   "school": "4142014099",
+   "title": "关于2026年下半年教学研究项目结题的公示",
+   "url": "https://jwc.hue.edu.cn/2026/1124/c9502a207380/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:27:01.984Z",
+   "unit": "光电信息工程学院"
   },
   {
    "id": "acebaf6f63f12103",

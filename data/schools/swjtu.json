@@ -3,18 +3,18 @@
  "name": "西南交通大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-15T05:25:40.792Z",
- "total": 29,
+ "generatedAt": "2026-12-15T08:40:55.995Z",
+ "total": 30,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 14
   },
   {
    "sourceId": "physics-tzgg",
@@ -29,7 +29,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "物理科学与技术学院",
@@ -155,6 +155,21 @@
   }
  },
  "items": [
+  {
+   "id": "954ba94049556024",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "swjtu",
+   "title": "缓考申请流程",
+   "url": "https://bksy.swjtu.edu.cn/info/1161/96261.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:33:00.398Z",
+   "unit": "教务处"
+  },
   {
    "id": "ee580e665247c17a",
    "sourceId": "math-tzgg",

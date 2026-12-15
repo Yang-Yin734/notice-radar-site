@@ -3,9 +3,14 @@
  "name": "南京大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-15T05:25:33.621Z",
- "total": 44,
+ "generatedAt": "2026-12-15T08:40:48.496Z",
+ "total": 45,
  "bySource": [
+  {
+   "sourceId": "nubs-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jw-ggtz",
    "sourceName": "本科生院·公告通知",
@@ -20,11 +25,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "nubs-tzgg",
-   "sourceName": "商学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "cs-yngg",
@@ -68,7 +68,7 @@
    "sources": [
     "商学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "法学院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "28468e7bf7486793",
+   "sourceId": "nubs-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "nju",
+   "title": "南京大学商学院关于2026年度第二批次至诚学者聘期考核材料的公示",
+   "url": "https://nubs.nju.edu.cn/00/fd/c8896a852221/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:31:52.659Z",
+   "unit": "商学院"
+  },
   {
    "id": "2da2fbc317141564",
    "sourceId": "jw-ggtz",
