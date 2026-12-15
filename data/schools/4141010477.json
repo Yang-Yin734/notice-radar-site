@@ -3,18 +3,18 @@
  "name": "信阳师范大学",
  "province": "河南省",
  "city": "信阳市",
- "generatedAt": "2026-12-15T06:34:25.665Z",
- "total": 92,
+ "generatedAt": "2026-12-15T16:34:30.059Z",
+ "total": 93,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理电子工程学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "历史文化学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "geo-tzgg",
@@ -89,7 +89,7 @@
    "sources": [
     "历史文化学院·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "教务",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "0065b2ce634e66fb",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4141010477",
+   "title": "历史文化学院第二十届“挑战杯”全国大学生课外学术作品竞赛拟推荐名单公示",
+   "url": "http://lsxy.xynu.edu.cn/info/1042/12769.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T16:25:58.993Z",
+   "unit": "历史文化学院"
+  },
   {
    "id": "d66432272b1f4498",
    "sourceId": "physics-tzgg",
