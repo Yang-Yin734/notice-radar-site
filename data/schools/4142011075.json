@@ -3,8 +3,8 @@
  "name": "三峡大学",
  "province": "湖北省",
  "city": "宜昌市",
- "generatedAt": "2026-12-15T10:34:36.463Z",
- "total": 85,
+ "generatedAt": "2026-12-15T12:39:36.898Z",
+ "total": 96,
  "bySource": [
   {
    "sourceId": "art-tzgg",
@@ -20,6 +20,11 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 27
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 11
   },
   {
    "sourceId": "math-tzgg",
@@ -69,6 +74,14 @@
     "艺术学院·通知公告"
    ],
    "count": 14
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 11
   },
   {
    "id": "马克思主义学院",
@@ -209,6 +222,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:08:17.031Z",
    "unit": "教务"
+  },
+  {
+   "id": "7f0110ac67300031",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142011075",
+   "title": "2026年“田家炳”杯师范生教学技能竞赛校外专家实践指导费公示表",
+   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19589.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:03.651Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "cb3f7170dbd75234",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142011075",
+   "title": "三峡大学外国语学院2026级本科生转专业工作实施方案",
+   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19569.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:03.651Z",
+   "unit": "外国语学院"
   },
   {
    "id": "2a1df099da934871",
@@ -452,6 +495,36 @@
    "unit": "教务"
   },
   {
+   "id": "ca644bb8a03998e7",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142011075",
+   "title": "2026届硕士毕业生学位授予科研（实践）成果公示（第二批）",
+   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19489.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T12:28:03.651Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "d2c07d23d06c4eb0",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142011075",
+   "title": "教育实习中期巡视执行情况及经费使用公示表",
+   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19329.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:03.651Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "46a167ef305fd7d9",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -480,6 +553,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:15.237Z",
    "unit": "电气工程学院"
+  },
+  {
+   "id": "0c49b13b1a5af259",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142011075",
+   "title": "三峡大学外国语学院法语、日语专业实习经费公示表",
+   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19239.htm",
+   "date": "2026-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:03.651Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "5064bf307232d8c3",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142011075",
+   "title": "三峡大学外国语学院英语专业实习经费公示表",
+   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19229.htm",
+   "date": "2026-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:03.651Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "a13105d8a9e4e235",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142011075",
+   "title": "实习执行情况及经费使用公示表",
+   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19289.htm",
+   "date": "2026-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:03.651Z",
+   "unit": "外国语学院"
   },
   {
    "id": "faf627b0d48cb946",
@@ -617,6 +735,21 @@
    "unit": "艺术学院"
   },
   {
+   "id": "6ef987b0acaacd44",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142011075",
+   "title": "2023级教育实习经费公示表",
+   "url": "https://wgyxy.ctgu.edu.cn/info/1048/18719.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:03.651Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "1e8275b14abcc16a",
    "sourceId": "art-tzgg",
    "sourceName": "艺术学院·通知公告",
@@ -645,6 +778,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:07:15.237Z",
    "unit": "数理学院数学科学学院"
+  },
+  {
+   "id": "c4f210753609269f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142011075",
+   "title": "三峡大学外国语学院接收2027级推免生复试录取工作实施细则",
+   "url": "https://wgyxy.ctgu.edu.cn/info/1048/18699.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T12:28:03.651Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "2ecc4fa393d708ef",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142011075",
+   "title": "出版教材公示",
+   "url": "https://wgyxy.ctgu.edu.cn/info/1048/18649.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:03.651Z",
+   "unit": "外国语学院"
   },
   {
    "id": "1680e71c52a0ab39",
@@ -1247,6 +1410,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:15.237Z",
    "unit": "电气工程学院"
+  },
+  {
+   "id": "a46e178d3e84e4f7",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142011075",
+   "title": "考试专栏",
+   "url": "https://wgyxy.ctgu.edu.cn/xwgg/kszl.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T12:28:03.651Z",
+   "unit": "外国语学院"
   },
   {
    "id": "64c820432ebf73e3",

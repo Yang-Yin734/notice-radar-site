@@ -3,18 +3,18 @@
  "name": "中国科学技术大学",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-15T05:25:44.808Z",
- "total": 50,
+ "generatedAt": "2026-12-15T12:40:55.745Z",
+ "total": 52,
  "bySource": [
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
-   "count": 13
+   "count": 14
   },
   {
    "sourceId": "scms-tzgg",
    "sourceName": "化学与材料科学学院·通知公告",
-   "count": 12
+   "count": 13
   },
   {
    "sourceId": "som-tzgg",
@@ -44,20 +44,12 @@
  ],
  "units": [
   {
-   "id": "计算机科学与技术学院",
-   "name": "计算机科学与技术学院",
-   "sources": [
-    "计算机科学与技术学院·通知公告"
-   ],
-   "count": 13
-  },
-  {
    "id": "数学科学学院",
    "name": "数学科学学院",
    "sources": [
     "数学科学学院·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "化学与材料科学学院",
@@ -65,7 +57,15 @@
    "sources": [
     "化学与材料科学学院·通知公告"
    ],
-   "count": 12
+   "count": 13
+  },
+  {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·通知公告"
+   ],
+   "count": 13
   },
   {
    "id": "信息科学技术学院",
@@ -203,6 +203,36 @@
   }
  },
  "items": [
+  {
+   "id": "88383cc262c63556",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "ustc",
+   "title": "2025-2026学年中国科学技术大学比亚迪辅导员奖教金初评结果公示",
+   "url": "https://math.ustc.edu.cn/2026/1215/c18650a762741/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:34:15.543Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "e36cdbc3bf4eac7a",
+   "sourceId": "scms-tzgg",
+   "sourceName": "化学与材料科学学院·通知公告",
+   "school": "ustc",
+   "title": "2025-2026学年华为奖教金、比亚迪辅导员奖教金、校优秀学生工作干部、校优秀班主任学院候选人公示",
+   "url": "https://scms.ustc.edu.cn/2026/1215/c2402a762740/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:34:15.543Z",
+   "unit": "化学与材料科学学院"
+  },
   {
    "id": "0e3411da968709ce",
    "sourceId": "math-tzgg",

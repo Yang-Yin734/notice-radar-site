@@ -3,9 +3,14 @@
  "name": "湘潭大学",
  "province": "湖南省",
  "city": "湘潭市",
- "generatedAt": "2026-12-15T08:39:44.907Z",
- "total": 55,
+ "generatedAt": "2026-12-15T12:39:42.326Z",
+ "total": 67,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学学部·通知公告",
@@ -17,14 +22,14 @@
    "count": 9
   },
   {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与光电工程学院·通知公告",
-   "count": 11
-  },
-  {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
    "count": 19
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 11
   },
   {
    "sourceId": "jwc-tzgg",
@@ -51,6 +56,14 @@
    "name": "物理与光电工程学院",
    "sources": [
     "物理与光电工程学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
    ],
    "count": 11
   },
@@ -106,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "9956f23039ef4b90",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4143010530",
+   "title": "物理与光电工程学院2027年“申请-考核”制、“硕博连读”博士生招生考试进入综合能力考核相关事项公告",
+   "url": "https://wlxy.xtu.edu.cn/info/1089/4169.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T12:28:16.748Z",
+   "unit": "物理与光电工程学院"
+  },
   {
    "id": "25145510df43e206",
    "sourceId": "law-tzgg",
@@ -301,6 +329,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:07:29.890Z",
    "unit": "化学学院"
+  },
+  {
+   "id": "5541b09c2f5a4428",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4143010530",
+   "title": "2027届毕业论文相关格式模板及表格",
+   "url": "https://wgyxy.xtu.edu.cn/info/1025/13863.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:16.748Z",
+   "unit": "外国语学院"
   },
   {
    "id": "2366ec08a09a9e29",
@@ -669,6 +712,36 @@
    "unit": "文学与新闻学院"
   },
   {
+   "id": "578b66abf20925da",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4143010530",
+   "title": "湘潭大学外国语学院推荐优秀应届本科毕业生免试攻读研究生实施细则（暂行）",
+   "url": "https://wgyxy.xtu.edu.cn/info/1025/13758.htm",
+   "date": "2026-07-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:16.748Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "3fa01c395a3c94ef",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4143010530",
+   "title": "湘潭大学外国语学院2026-2027-1学期本科学生转专业工作通知",
+   "url": "https://wgyxy.xtu.edu.cn/info/1025/13762.htm",
+   "date": "2026-07-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:16.748Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "a7b14bd2157e5139",
    "sourceId": "literature-tzgg",
    "sourceName": "文学与新闻学院·通知公告",
@@ -714,6 +787,81 @@
    "unit": "教务"
   },
   {
+   "id": "da1f5e443a457241",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4143010530",
+   "title": "湘潭大学2026届英语专业本科毕业论文答辩安排",
+   "url": "https://wgyxy.xtu.edu.cn/info/1025/13487.htm",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T12:28:16.748Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "7e4988ac25b335ec",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4143010530",
+   "title": "2026年湘潭大学日语系2022级本科毕业论文答辩安排",
+   "url": "https://wgyxy.xtu.edu.cn/info/1025/13391.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T12:28:16.748Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "dfd1752d41198b05",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4143010530",
+   "title": "湘潭大学法语专业2026届本科毕业论文答辩安排",
+   "url": "https://wgyxy.xtu.edu.cn/info/1025/13392.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T12:28:16.748Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0570ab772e8294d5",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4143010530",
+   "title": "湘潭大学2026届德语专业本科毕业论文答辩安排",
+   "url": "https://wgyxy.xtu.edu.cn/info/1025/13386.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T12:28:16.748Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0d236b71ec9a0383",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4143010530",
+   "title": "湘潭大学2026届西班牙语系本科毕业论文答辩安排",
+   "url": "https://wgyxy.xtu.edu.cn/info/1025/13385.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T12:28:16.748Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "2d96e85e5d81c16a",
    "sourceId": "physics-tzgg",
    "sourceName": "物理与光电工程学院·通知公告",
@@ -728,6 +876,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:07:29.890Z",
    "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "6af1e5161313a8c8",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4143010530",
+   "title": "外国语学院2025-2026-2学期转专业拟同意接收学生名单公示",
+   "url": "https://wgyxy.xtu.edu.cn/info/1025/13224.htm",
+   "date": "2026-03-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:16.748Z",
+   "unit": "外国语学院"
   },
   {
    "id": "2f4d326cab1d8492",
@@ -758,6 +921,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:07:29.890Z",
    "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "0333ba44137abc5b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4143010530",
+   "title": "湘潭大学外国语学院2025-2026-2学期本科学生转专业工作通知",
+   "url": "https://wgyxy.xtu.edu.cn/info/1025/13225.htm",
+   "date": "2026-01-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:16.748Z",
+   "unit": "外国语学院"
   },
   {
    "id": "3b4e9baa92a35d65",
@@ -819,6 +997,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:07:29.890Z",
    "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "4143010530:f640d8e8d7abbb37",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4143010530",
+   "title": "培养方案",
+   "url": "https://wgyxy.xtu.edu.cn/bkjy/pyfa.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:16.748Z",
+   "unit": "外国语学院"
   },
   {
    "id": "0a3a6b1308a58e21",

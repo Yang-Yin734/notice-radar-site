@@ -3,9 +3,14 @@
  "name": "长沙工业学院",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-15T10:34:46.115Z",
- "total": 25,
+ "generatedAt": "2026-12-15T12:39:46.488Z",
+ "total": 26,
  "bySource": [
+  {
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "comm-eng-tzgg",
    "sourceName": "网络空间安全学院·通知公告",
@@ -30,14 +35,17 @@
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息工程学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "software-tzgg",
-   "sourceName": "软件工程学院·通知公告",
-   "count": 5
   }
  ],
  "units": [
+  {
+   "id": "软件工程学院",
+   "name": "软件工程学院",
+   "sources": [
+    "软件工程学院·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "艺术与设计学院",
    "name": "艺术与设计学院",
@@ -51,14 +59,6 @@
    "name": "教务",
    "sources": [
     "教务·通知公告"
-   ],
-   "count": 5
-  },
-  {
-   "id": "软件工程学院",
-   "name": "软件工程学院",
-   "sources": [
-    "软件工程学院·通知公告"
    ],
    "count": 5
   },
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "65687498122b7745",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4143012652",
+   "title": "软件工程学院2026-2027学年在校学生转专业工作方案 2026-12-15",
+   "url": "https://rjgc.ccsut.edu.cn/html/427/20261215/448.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:50.927Z",
+   "unit": "软件工程学院"
+  },
   {
    "id": "ebef93c22baddadd",
    "sourceId": "comm-eng-tzgg",

@@ -3,8 +3,8 @@
  "name": "郑州财经学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-15T10:34:29.683Z",
- "total": 73,
+ "generatedAt": "2026-12-15T12:39:30.082Z",
+ "total": 76,
  "bySource": [
   {
    "sourceId": "education-tzgg",
@@ -19,7 +19,12 @@
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
-   "count": 14
+   "count": 16
+  },
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能工程学院·通知公告",
+   "count": 19
   },
   {
    "sourceId": "marxism-tzgg",
@@ -30,11 +35,6 @@
    "sourceId": "data-tzgg",
    "sourceName": "统计与大数据学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "engineering-tzgg",
-   "sourceName": "智能工程学院·通知公告",
-   "count": 18
   },
   {
    "sourceId": "finance-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "智能工程学院·通知公告"
    ],
-   "count": 18
+   "count": 19
   },
   {
    "id": "外国语学院",
@@ -57,7 +57,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 14
+   "count": 16
   },
   {
    "id": "统计与大数据学院",
@@ -150,6 +150,22 @@
    "unit": "教务"
   },
   {
+   "id": "4ecf3d7354fec6f0",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141013497",
+   "title": "2027年全国高等学校英语专业四、八级考试（TEM）报名通知",
+   "url": "http://sfl.zzife.edu.cn/2026_11/25_16/content-83027.html",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T12:27:12.656Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "a025f782c168f6c7",
    "sourceId": "education-tzgg",
    "sourceName": "文化与传媒学院·通知公告",
@@ -163,6 +179,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T10:26:02.368Z",
    "unit": "文化与传媒学院"
+  },
+  {
+   "id": "b4cd5a13314a25bf",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能工程学院·通知公告",
+   "school": "4141013497",
+   "title": "智能工程学院关于开展2026年普通本、专科学生转专业工作的通知",
+   "url": "http://jdgc.zzife.edu.cn/2026_11/20_19/content-83009.html",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:27:12.656Z",
+   "unit": "智能工程学院"
+  },
+  {
+   "id": "1a34d0680c0bdc4f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141013497",
+   "title": "外国语学院关于开展2026年普通本科学生转专业工作的通知",
+   "url": "http://sfl.zzife.edu.cn/2026_11/19_17/content-83003.html",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:27:12.656Z",
+   "unit": "外国语学院"
   },
   {
    "id": "faa78d9653e54b78",

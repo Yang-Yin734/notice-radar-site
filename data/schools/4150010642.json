@@ -3,13 +3,13 @@
  "name": "重庆文理学院",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-15T10:35:02.642Z",
- "total": 17,
+ "generatedAt": "2026-12-15T12:40:02.879Z",
+ "total": 18,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 3
+   "count": 4
   },
   {
    "sourceId": "engineering-tzgg",
@@ -45,18 +45,18 @@
    "count": 5
   },
   {
-   "id": "工程训练中心创新创业学院",
-   "name": "工程训练中心创新创业学院",
-   "sources": [
-    "工程训练中心创新创业学院·通知公告"
-   ],
-   "count": 3
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "工程训练中心创新创业学院",
+   "name": "工程训练中心创新创业学院",
+   "sources": [
+    "工程训练中心创新创业学院·通知公告"
    ],
    "count": 3
   }
@@ -64,6 +64,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "e609a9386c1ee045",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010642",
+   "title": "关于公布2026级全日制本科学生转专业计划接收人数及考核方案的通知 2026-12-15",
+   "url": "http://ehall.cqwu.edu.cn/publicapp/sys/tzggxt/noticeDetail.do?noticeId=439252#/noticeDetail",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:30:00.093Z",
+   "unit": "教务"
+  },
   {
    "id": "ab3ff6fea6718ecb",
    "sourceId": "jwc-tzgg",
