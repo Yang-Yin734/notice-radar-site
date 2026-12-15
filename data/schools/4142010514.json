@@ -3,8 +3,8 @@
  "name": "黄冈师范学院",
  "province": "湖北省",
  "city": "黄冈市",
- "generatedAt": "2026-12-15T10:34:34.489Z",
- "total": 15,
+ "generatedAt": "2026-12-15T20:39:38.944Z",
+ "total": 20,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -25,6 +25,11 @@
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 1
+  },
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "李时珍中医药学院·通知公告",
+   "count": 5
   }
  ],
  "units": [
@@ -35,6 +40,14 @@
     "马克思主义学院·通知公告"
    ],
    "count": 7
+  },
+  {
+   "id": "李时珍中医药学院",
+   "name": "李时珍中医药学院",
+   "sources": [
+    "李时珍中医药学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "教务",
@@ -185,6 +198,21 @@
    "unit": "外国语学院"
   },
   {
+   "id": "1789aa6afc885982",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "李时珍中医药学院·通知公告",
+   "school": "4142010514",
+   "title": "黄冈师范学院李时珍中医药学院优秀毕业论文（设计）推荐结果公示",
+   "url": "https://lszzyy.hgnu.edu.cn/2026/0529/c4965a126060/page.htm",
+   "date": "2026-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T20:27:47.972Z",
+   "unit": "李时珍中医药学院"
+  },
+  {
    "id": "90b20965cccef601",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -275,6 +303,22 @@
    "unit": "马克思主义学院"
   },
   {
+   "id": "b6aa8e6f70dfa9e3",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "李时珍中医药学院·通知公告",
+   "school": "4142010514",
+   "title": "李时珍中医药学院2025年度申报专业技术职务资格审查结果公示",
+   "url": "https://lszzyy.hgnu.edu.cn/2025/1015/c4965a118947/page.htm",
+   "date": "2025-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-10-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T20:27:47.972Z",
+   "unit": "李时珍中医药学院"
+  },
+  {
    "id": "de4841fd2b8a666e",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -288,6 +332,51 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:07:03.869Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "08213dbcbc86ce52",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "李时珍中医药学院·通知公告",
+   "school": "4142010514",
+   "title": "2024年黄冈师范学院李时珍中医药学院转专业工作方案",
+   "url": "https://lszzyy.hgnu.edu.cn/2024/1227/c4965a110679/page.htm",
+   "date": "2024-12-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T20:27:47.972Z",
+   "unit": "李时珍中医药学院"
+  },
+  {
+   "id": "48b87f7dac3afd1a",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "李时珍中医药学院·通知公告",
+   "school": "4142010514",
+   "title": "李时珍中医药学院丹参育种种植基地建设项目评标结果公示",
+   "url": "https://lszzyy.hgnu.edu.cn/2024/0624/c4965a103353/page.htm",
+   "date": "2024-06-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T20:27:47.972Z",
+   "unit": "李时珍中医药学院"
+  },
+  {
+   "id": "28dbc37ca39a79c6",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "李时珍中医药学院·通知公告",
+   "school": "4142010514",
+   "title": "2023年黄冈师范学院李时珍中医药学院转专业工作方案",
+   "url": "https://lszzyy.hgnu.edu.cn/2024/0102/c4965a98427/page.htm",
+   "date": "2024-01-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T20:27:47.972Z",
+   "unit": "李时珍中医药学院"
   }
  ]
 }
