@@ -3,18 +3,18 @@
  "name": "三峡大学",
  "province": "湖北省",
  "city": "宜昌市",
- "generatedAt": "2026-12-15T12:39:36.898Z",
+ "generatedAt": "2026-12-15T15:09:41.200Z",
  "total": 96,
  "bySource": [
-  {
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "count": 14
-  },
   {
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "count": 20
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "count": 14
   },
   {
    "sourceId": "jwc-tzgg",
@@ -103,21 +103,6 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
-  {
-   "id": "dd141e47a6dabb09",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "艺术学院关于发布2026年“挑战杯”大学生创业计划竞赛院内选拔赛的通知",
-   "url": "https://ysxy.ctgu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1108&wbnewsid=10150",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
-  },
   {
    "id": "c905637000d34f6b",
    "sourceId": "electrical-tzgg",
@@ -1531,6 +1516,22 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:07:15.237Z",
    "unit": "生物与制药学院"
+  },
+  {
+   "id": "dd141e47a6dabb09",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4142011075",
+   "title": "艺术学院关于发布2026年“挑战杯”大学生创业计划竞赛院内选拔赛的通知",
+   "url": "https://ysxy.ctgu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1108&wbnewsid=10150",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:15.237Z",
+   "unit": "艺术学院",
+   "dateSuspect": "2026-12-16"
   },
   {
    "id": "fb953e0967ba6a24",
