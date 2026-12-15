@@ -3,8 +3,8 @@
  "name": "郑州财经学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-15T05:24:16.216Z",
- "total": 65,
+ "generatedAt": "2026-12-15T06:34:29.670Z",
+ "total": 71,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -25,6 +25,11 @@
    "sourceId": "data-tzgg",
    "sourceName": "统计与大数据学院·通知公告",
    "count": 13
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "文化与传媒学院·通知公告",
+   "count": 6
   },
   {
    "sourceId": "engineering-tzgg",
@@ -83,6 +88,14 @@
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "文化与传媒学院",
+   "name": "文化与传媒学院",
+   "sources": [
+    "文化与传媒学院·通知公告"
    ],
    "count": 6
   }
@@ -227,6 +240,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:37.191Z",
    "unit": "统计与大数据学院"
+  },
+  {
+   "id": "62f4d7869ed06183",
+   "sourceId": "education-tzgg",
+   "sourceName": "文化与传媒学院·通知公告",
+   "school": "4141013497",
+   "title": "文化与传媒学院关于开展2025级普通本科学生转专业工作的安排",
+   "url": "http://media.zzife.edu.cn/2026_05/14_20/content-82512.html",
+   "date": "2026-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:19.449Z",
+   "unit": "文化与传媒学院"
   },
   {
    "id": "629e11abe8837a51",
@@ -576,6 +604,22 @@
    "unit": "外国语学院"
   },
   {
+   "id": "b8a548fead9a3c12",
+   "sourceId": "education-tzgg",
+   "sourceName": "文化与传媒学院·通知公告",
+   "school": "4141013497",
+   "title": "郑州财经学院2022年度职称评审文化与学院推荐申报人员公示",
+   "url": "http://media.zzife.edu.cn/2022_12/14_16/content-67552.html",
+   "date": "2022-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2022-12-16",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:19.449Z",
+   "unit": "文化与传媒学院"
+  },
+  {
    "id": "8b46492deb94c918",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -589,6 +633,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:37.191Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "f484b9600f3271b5",
+   "sourceId": "education-tzgg",
+   "sourceName": "文化与传媒学院·通知公告",
+   "school": "4141013497",
+   "title": "文化与传媒学院关于开展“挑战杯”大学生课外学术科技作品竞赛的通知",
+   "url": "http://media.zzife.edu.cn/2022_11/10_21/content-72342.html",
+   "date": "2022-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:19.449Z",
+   "unit": "文化与传媒学院"
   },
   {
    "id": "024ea9ce420477fe",
@@ -875,6 +934,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:37.191Z",
    "unit": "智能工程学院"
+  },
+  {
+   "id": "d9efe9d302789e8b",
+   "sourceId": "education-tzgg",
+   "sourceName": "文化与传媒学院·通知公告",
+   "school": "4141013497",
+   "title": "郑州财经学院期末考试板书设计要求",
+   "url": "http://media.zzife.edu.cn/2021_06/27_10/content-53145.html",
+   "date": "2021-06-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:26:19.449Z",
+   "unit": "文化与传媒学院"
+  },
+  {
+   "id": "ff9cf84cbae37875",
+   "sourceId": "education-tzgg",
+   "sourceName": "文化与传媒学院·通知公告",
+   "school": "4141013497",
+   "title": "文化与传媒学院期末考试安排",
+   "url": "http://media.zzife.edu.cn/2021_06/27_10/content-53142.html",
+   "date": "2021-06-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:26:19.449Z",
+   "unit": "文化与传媒学院"
+  },
+  {
+   "id": "c1d60c0f8eac85d7",
+   "sourceId": "education-tzgg",
+   "sourceName": "文化与传媒学院·通知公告",
+   "school": "4141013497",
+   "title": "关于组织参加2021年度全省教育系统教学技能竞赛活动的通知",
+   "url": "http://media.zzife.edu.cn/2021_06/26_10/content-53144.html",
+   "date": "2021-06-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:19.449Z",
+   "unit": "文化与传媒学院"
   },
   {
    "id": "70d1f77edb8318b8",

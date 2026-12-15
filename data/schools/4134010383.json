@@ -3,13 +3,18 @@
  "name": "铜陵学院",
  "province": "安徽省",
  "city": "铜陵市",
- "generatedAt": "2026-12-15T05:23:47.547Z",
- "total": 14,
+ "generatedAt": "2026-12-15T06:34:00.778Z",
+ "total": 18,
  "bySource": [
   {
    "sourceId": "ai-tzgg",
    "sourceName": "人工智能学院·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 4
   },
   {
    "sourceId": "data-tzgg",
@@ -40,6 +45,14 @@
    "count": 5
   },
   {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [
+    "材料科学与工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "会计学院",
    "name": "会计学院",
    "sources": [
@@ -66,6 +79,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:04:34.885Z",
    "unit": "人工智能学院"
+  },
+  {
+   "id": "89eae561ad00131c",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4134010383",
+   "title": "公示",
+   "url": "https://mse.tlu.edu.cn/2026/1210/c4413a136790/page.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:24:15.798Z",
+   "unit": "材料科学与工程学院"
   },
   {
    "id": "42afef7ca59aa5cb",
@@ -173,6 +201,22 @@
    "unit": "大数据与统计学院"
   },
   {
+   "id": "ca4c6a645a51c3a1",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4134010383",
+   "title": "材料科学与工程学院2027届本科毕业论文（设计）工作计划及相关要求",
+   "url": "https://mse.tlu.edu.cn/2026/1117/c4413a135595/page.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-23",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:24:15.798Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
    "id": "0648cfb21e009816",
    "sourceId": "data-tzgg",
    "sourceName": "大数据与统计学院·通知公告",
@@ -186,6 +230,22 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:04:34.885Z",
    "unit": "大数据与统计学院"
+  },
+  {
+   "id": "83bd880b7fad7e30",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4134010383",
+   "title": "材料科学与工程学院2026年“材料拔尖创新班”选拔报名通知",
+   "url": "https://mse.tlu.edu.cn/2026/1106/c4413a135155/page.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-30",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:24:15.798Z",
+   "unit": "材料科学与工程学院"
   },
   {
    "id": "b836f9d83d26eded",
@@ -231,6 +291,22 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:04:34.885Z",
    "unit": "大数据与统计学院"
+  },
+  {
+   "id": "eb17fb7ec71c19c1",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4134010383",
+   "title": "材料科学与工程学院关于做好2026届毕业论文(设计)工作的通知",
+   "url": "https://mse.tlu.edu.cn/2026/0325/c4413a126507/page.htm",
+   "date": "2026-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-30",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:24:15.798Z",
+   "unit": "材料科学与工程学院"
   },
   {
    "id": "53c4b6aa20c9b9df",

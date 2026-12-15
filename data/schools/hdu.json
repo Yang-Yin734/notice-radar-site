@@ -3,8 +3,8 @@
  "name": "杭州电子科技大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-15T05:25:26.161Z",
- "total": 53,
+ "generatedAt": "2026-12-15T06:35:36.741Z",
+ "total": 54,
  "bySource": [
   {
    "sourceId": "acc-tzgg",
@@ -25,6 +25,11 @@
    "sourceId": "honor-tzgg",
    "sourceName": "卓越学院·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "eco-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 1
   },
   {
    "sourceId": "forstu-tzgg",
@@ -85,6 +90,14 @@
     "外国语学院·通知公告"
    ],
    "count": 7
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -437,6 +450,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:12:04.469Z",
    "unit": "机械工程学院"
+  },
+  {
+   "id": "a0e059094501a8ae",
+   "sourceId": "eco-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "hdu",
+   "title": "经济学院第四届“学术新人”论文大赛获奖名单公示",
+   "url": "https://eco.hdu.edu.cn/2026/0928/c12427a300976/page.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:10.684Z",
+   "unit": "经济学院"
   },
   {
    "id": "352ea4c9e8dba4ab",

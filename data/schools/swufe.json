@@ -3,9 +3,14 @@
  "name": "西南财经大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-15T05:25:41.499Z",
- "total": 56,
+ "generatedAt": "2026-12-15T06:35:51.079Z",
+ "total": 58,
  "bySource": [
+  {
+   "sourceId": "sib-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "count": 2
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
@@ -72,6 +77,14 @@
     "数学学院·通知公告"
    ],
    "count": 7
+  },
+  {
+   "id": "国际商学院",
+   "name": "国际商学院",
+   "sources": [
+    "国际商学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -93,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "94e1deaf7fe3268a",
+   "sourceId": "sib-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "swufe",
+   "title": "国际商学院2025-2026学年筑梦奖学金候选学生拟...",
+   "url": "https://sib.swufe.edu.cn/info/1159/16404.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:55.051Z",
+   "unit": "国际商学院"
+  },
   {
    "id": "4bb8de9f0d2d09e3",
    "sourceId": "math-tzgg",
@@ -488,6 +516,21 @@
    "deadline": "2026-05-24",
    "unit": "教务处",
    "tier": "urgent"
+  },
+  {
+   "id": "1df61b5f0c9dc815",
+   "sourceId": "sib-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "swufe",
+   "title": "我院师生荣获2025年国家社科基金优秀博士学位...",
+   "url": "https://sib.swufe.edu.cn/info/1160/14554.htm",
+   "date": "2026-01-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:55.051Z",
+   "unit": "国际商学院"
   },
   {
    "id": "02569c49719b06ff",

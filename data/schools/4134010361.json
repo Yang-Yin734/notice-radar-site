@@ -3,8 +3,8 @@
  "name": "安徽理工大学",
  "province": "安徽省",
  "city": "淮南市",
- "generatedAt": "2026-12-15T05:23:45.236Z",
- "total": 77,
+ "generatedAt": "2026-12-15T06:33:58.607Z",
+ "total": 81,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "count": 4
   },
   {
    "sourceId": "physics-tzgg",
@@ -85,6 +90,14 @@
     "教务·通知公告"
    ],
    "count": 8
+  },
+  {
+   "id": "医学院",
+   "name": "医学院",
+   "sources": [
+    "医学院·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [],
@@ -165,6 +178,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:04:33.000Z",
    "unit": "教务"
+  },
+  {
+   "id": "25beda4d35ef13e2",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "4134010361",
+   "title": "2026年度工业粉尘深度净化与职业健康安全安徽省高校重点实验室开放基金立项公示",
+   "url": "https://yxy.aust.edu.cn/info/1013/9017.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:24:05.677Z",
+   "unit": "医学院"
   },
   {
    "id": "0cf4da8c2741f592",
@@ -349,6 +377,21 @@
    "unit": "力学与光电物理学院"
   },
   {
+   "id": "0757912ddccb143f",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "4134010361",
+   "title": "医学院2026级新生辅导员助理拟录用名单公示",
+   "url": "https://yxy.aust.edu.cn/info/1013/8873.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:24:05.677Z",
+   "unit": "医学院"
+  },
+  {
    "id": "6d07610972d43e32",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -362,6 +405,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:04:26.197Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "6c3c87809a9875ac",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "4134010361",
+   "title": "【基础团建】关于做好2026届毕业生团组织关系转接的通知",
+   "url": "https://yxy.aust.edu.cn/info/1013/8704.htm",
+   "date": "2026-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:24:05.677Z",
+   "unit": "医学院"
   },
   {
    "id": "b2cac9ec1d21a82a",
@@ -722,6 +780,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:04:26.197Z",
    "unit": "力学与光电物理学院"
+  },
+  {
+   "id": "b10bff95470fa463",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "4134010361",
+   "title": "培养方案",
+   "url": "https://yxy.aust.edu.cn/jyjx/pyfa.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:24:05.677Z",
+   "unit": "医学院"
   },
   {
    "id": "0198e43a09757ec5",

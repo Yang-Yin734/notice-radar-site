@@ -3,8 +3,8 @@
  "name": "西安航空学院",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-15T05:25:45.726Z",
- "total": 28,
+ "generatedAt": "2026-12-15T06:35:55.210Z",
+ "total": 31,
  "bySource": [
   {
    "sourceId": "xhwtc-tzgg",
@@ -20,6 +20,11 @@
    "sourceId": "aero-tzgg",
    "sourceName": "航空服务与定向培养学院·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "mhxy-tzgg",
+   "sourceName": "民用航空学院·通知公告",
+   "count": 3
   },
   {
    "sourceId": "cs-tzgg",
@@ -56,6 +61,14 @@
     "计算机与人工智能学院·通知公告"
    ],
    "count": 5
+  },
+  {
+   "id": "民用航空学院",
+   "name": "民用航空学院",
+   "sources": [
+    "民用航空学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "航空服务与定向培养学院",
@@ -199,6 +212,21 @@
    "unit": "航空服务与定向培养学院"
   },
   {
+   "id": "f0293971886bf7e5",
+   "sourceId": "mhxy-tzgg",
+   "sourceName": "民用航空学院·通知公告",
+   "school": "xaau",
+   "title": "关于公布我校2026年大学生创新创业竞赛项目立项结果的通知",
+   "url": "https://mhxy.xaau.edu.cn/info/1112/4046.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:32:49.405Z",
+   "unit": "民用航空学院"
+  },
+  {
    "id": "ed57702a7a9201ae",
    "sourceId": "aero-tzgg",
    "sourceName": "航空服务与定向培养学院·通知公告",
@@ -212,6 +240,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:13:12.449Z",
    "unit": "航空服务与定向培养学院"
+  },
+  {
+   "id": "a39a2decacb68182",
+   "sourceId": "mhxy-tzgg",
+   "sourceName": "民用航空学院·通知公告",
+   "school": "xaau",
+   "title": "西航教通字〔2025〕108号关于发布2025-2026-1学期考试工作安排的通知",
+   "url": "https://mhxy.xaau.edu.cn/info/1112/3701.htm",
+   "date": "2025-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:49.405Z",
+   "unit": "民用航空学院"
+  },
+  {
+   "id": "a9f1096f4d64c00a",
+   "sourceId": "mhxy-tzgg",
+   "sourceName": "民用航空学院·通知公告",
+   "school": "xaau",
+   "title": "OA—关于做好2026届本科毕业设计（论文）工作的通知",
+   "url": "https://mhxy.xaau.edu.cn/info/1112/3700.htm",
+   "date": "2025-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:32:49.405Z",
+   "unit": "民用航空学院"
   },
   {
    "id": "20c879822271f763",

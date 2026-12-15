@@ -3,8 +3,8 @@
  "name": "中山大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-15T05:25:42.199Z",
- "total": 69,
+ "generatedAt": "2026-12-15T06:35:51.720Z",
+ "total": 83,
  "bySource": [
   {
    "sourceId": "phys-bks-tzgg",
@@ -25,6 +25,11 @@
    "sourceId": "mse-tzgg",
    "sourceName": "材料科学与工程学院·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "count": 14
   },
   {
    "sourceId": "gp-yjs-tzgg",
@@ -63,6 +68,14 @@
     "社会学与人类学学院·通知公告"
    ],
    "count": 15
+  },
+  {
+   "id": "电子与信息工程学院",
+   "name": "电子与信息工程学院",
+   "sources": [
+    "电子与信息工程学院·学生通知"
+   ],
+   "count": 14
   },
   {
    "id": "物理学院",
@@ -111,12 +124,6 @@
     "数学学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "电子与信息工程学院",
-   "name": "电子与信息工程学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -327,6 +334,21 @@
    "unit": "材料科学与工程学院"
   },
   {
+   "id": "df89caa519b409a1",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "学院关于2025-2026学年曹恒胜奖学金电子信息创新班专项推荐名单的通知",
+   "url": "http://seit.sysu.edu.cn/article/3125",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
    "id": "3259185e5fc6df5f",
    "sourceId": "mse-tzgg",
    "sourceName": "材料科学与工程学院·通知公告",
@@ -355,6 +377,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:12:24.695Z",
    "unit": "社会学与人类学学院"
+  },
+  {
+   "id": "d5b4fa7c92e86b06",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "学院关于公示2026学年研究生奖助金推荐名单的通知（第二批）",
+   "url": "http://seit.sysu.edu.cn/article/3117",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
   },
   {
    "id": "5cda7f98947af174",
@@ -447,6 +484,21 @@
    "unit": "物理学院"
   },
   {
+   "id": "815f566a97c91fe1",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "学院关于公示2025-2026学年本科生专项奖学金推荐名单的通知",
+   "url": "http://seit.sysu.edu.cn/article/3108",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
    "id": "5cc25ec9f0ba1b87",
    "sourceId": "mse-tzgg",
    "sourceName": "材料科学与工程学院·通知公告",
@@ -460,6 +512,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:22:36.750Z",
    "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "20f7699a63652c13",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "学院关于推荐参评中山大学2026年大学生年度人物的公示",
+   "url": "http://seit.sysu.edu.cn/article/3105",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
   },
   {
    "id": "6dbc1adfa3c3a192",
@@ -507,6 +574,36 @@
    "unit": "社会学与人类学学院"
   },
   {
+   "id": "03bd9036c7bb0461",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "关于公示2026学年学院研究生奖助金推荐名单的通知",
+   "url": "http://seit.sysu.edu.cn/article/3103",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "26d144bae6bdd989",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "学院关于公示2025-2026学年本科生国家励志奖学金补充推荐名单的通知",
+   "url": "http://seit.sysu.edu.cn/article/3101",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
    "id": "a4a6afc315c61ac3",
    "sourceId": "ssa-tzgg",
    "sourceName": "社会学与人类学学院·通知公告",
@@ -535,6 +632,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:22:36.750Z",
    "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "613b845eae0c6857",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "学院关于公示2025-2026学年本科生国家奖学金、国家励志奖学金、中山大学优秀学生奖学金、中山大学励志奖学金推荐名单的通知",
+   "url": "http://seit.sysu.edu.cn/article/3100",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
   },
   {
    "id": "da0d6cabb0587c35",
@@ -580,6 +692,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:12:24.695Z",
    "unit": "地理科学与规划学院"
+  },
+  {
+   "id": "75be7383194ad4ec",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "学院关于公示2026学年研究生国家奖学金推荐名单的通知",
+   "url": "http://seit.sysu.edu.cn/article/3099",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
   },
   {
    "id": "5087f2ece0ca2a76",
@@ -686,6 +813,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:12:24.695Z",
    "unit": "社会学与人类学学院"
+  },
+  {
+   "id": "fa830f2ea675a115",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "学院2025-2026学年度本科生奖学金评选工作的通知",
+   "url": "http://seit.sysu.edu.cn/article/3095",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
   },
   {
    "id": "fdbbe0c38971b1ed",
@@ -806,6 +948,36 @@
    "unit": "地理科学与规划学院"
   },
   {
+   "id": "8c86662da05f5d75",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "学院关于2026学年研究生获推荐林斌刘向东奖学金的名单公示",
+   "url": "http://seit.sysu.edu.cn/article/3087",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "a6212da4eb739dcf",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "学院关于获推荐参评2025-2026学年李学柔基金奖学金、林斌刘向东奖学金名单（本科生）公示",
+   "url": "http://seit.sysu.edu.cn/article/3085",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
    "id": "59091890e017627d",
    "sourceId": "ssa-tzgg",
    "sourceName": "社会学与人类学学院·通知公告",
@@ -849,6 +1021,37 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:12:24.695Z",
    "unit": "物理学院"
+  },
+  {
+   "id": "1d89fac74a193dba",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "关于2025-2026学年优秀学生干部初审名单的公示",
+   "url": "http://seit.sysu.edu.cn/article/3081",
+   "date": "2026-08-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "9cdd7085d71f3e9c",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "学院关于开展2026学年研究生国奖等各项奖学金评审工作的通知",
+   "url": "http://seit.sysu.edu.cn/article/3080",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-09",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
   },
   {
    "id": "0e7f1fd025c4865c",
@@ -1001,6 +1204,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:12:24.695Z",
    "unit": "地理科学与规划学院"
+  },
+  {
+   "id": "1e84526ef4a6c75b",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "学院关于2026届毕业生离校工作的通知",
+   "url": "http://seit.sysu.edu.cn/article/3039",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:47.174Z",
+   "unit": "电子与信息工程学院"
   },
   {
    "id": "8feabe022d74e925",

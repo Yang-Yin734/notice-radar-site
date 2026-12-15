@@ -3,8 +3,8 @@
  "name": "武汉轻工大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T05:24:20.437Z",
- "total": 57,
+ "generatedAt": "2026-12-15T06:34:33.641Z",
+ "total": 58,
  "bySource": [
   {
    "sourceId": "foreign-tzgg",
@@ -25,6 +25,11 @@
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "数学与计算机学院·通知公告",
+   "count": 1
   },
   {
    "sourceId": "econ-tzgg",
@@ -72,6 +77,14 @@
     "马克思主义学院·通知公告"
    ],
    "count": 5
+  },
+  {
+   "id": "数学与计算机学院",
+   "name": "数学与计算机学院",
+   "sources": [
+    "数学与计算机学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [],
@@ -694,6 +707,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:58.354Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "d867cf84d47841d2",
+   "sourceId": "cs-tzgg",
+   "sourceName": "数学与计算机学院·通知公告",
+   "school": "4142010496",
+   "title": " 成绩申报",
+   "url": "http://211.85.194.8/",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:16.747Z",
+   "unit": "数学与计算机学院"
   },
   {
    "id": "0776ecb95503d29c",

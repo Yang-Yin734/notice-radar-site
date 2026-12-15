@@ -3,9 +3,14 @@
  "name": "郑州升达经贸管理学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-15T05:24:18.743Z",
- "total": 32,
+ "generatedAt": "2026-12-15T06:34:32.077Z",
+ "total": 37,
  "bySource": [
+  {
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "finance-tzgg",
    "sourceName": "金融贸易学院·通知公告",
@@ -53,6 +58,14 @@
    "count": 5
   },
   {
+   "id": "建筑工程学院",
+   "name": "建筑工程学院",
+   "sources": [
+    "建筑工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "金融贸易学院",
    "name": "金融贸易学院",
    "sources": [
@@ -64,6 +77,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "a8de17bdd00a8832",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4141014333",
+   "title": "2026-11-12建筑工程学院2026年度中高级职称初审结果公示",
+   "url": "https://jgxy.shengda.edu.cn/info/1185/5860.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:32.891Z",
+   "unit": "建筑工程学院"
+  },
   {
    "id": "4c941e8a29279cd0",
    "sourceId": "finance-tzgg",
@@ -126,6 +154,66 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:05.427Z",
    "unit": "金融贸易学院"
+  },
+  {
+   "id": "34b9477557295692",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4141014333",
+   "title": "2025-11-13建筑工程学院2025年度中高级职称初审结果公示",
+   "url": "https://jgxy.shengda.edu.cn/info/1185/5475.htm",
+   "date": "2025-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:32.891Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "d5bdeebadbeb1078",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4141014333",
+   "title": "2024-11-15建筑工程学院2024年中高级职称初审结果公示",
+   "url": "https://jgxy.shengda.edu.cn/info/1185/5131.htm",
+   "date": "2024-11-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:32.891Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "456787ba6f0a4aca",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4141014333",
+   "title": "2023-11-21建筑工程学院2023年中高级职称初审结果公示",
+   "url": "https://jgxy.shengda.edu.cn/info/1185/4699.htm",
+   "date": "2023-11-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:32.891Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "cc6e0547fd68b4c8",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4141014333",
+   "title": "2022-12-13建筑工程学院2022年中高级职称初审结果公示",
+   "url": "https://jgxy.shengda.edu.cn/info/1185/3996.htm",
+   "date": "2022-12-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:32.891Z",
+   "unit": "建筑工程学院"
   },
   {
    "id": "15e44e57335b9f8b",

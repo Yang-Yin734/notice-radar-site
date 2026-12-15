@@ -3,8 +3,8 @@
  "name": "江南大学",
  "province": "江苏省",
  "city": "无锡市",
- "generatedAt": "2026-12-15T05:25:30.187Z",
- "total": 31,
+ "generatedAt": "2026-12-15T06:35:40.459Z",
+ "total": 35,
  "bySource": [
   {
    "sourceId": "renwen-tzgg",
@@ -20,6 +20,11 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能与计算机学院·通知公告",
+   "count": 4
   },
   {
    "sourceId": "see-tzgg",
@@ -58,6 +63,14 @@
    "count": 7
   },
   {
+   "id": "人工智能与计算机学院",
+   "name": "人工智能与计算机学院",
+   "sources": [
+    "人工智能与计算机学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "人文学院",
    "name": "人文学院",
    "sources": [
@@ -72,12 +85,6 @@
     "食品学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "人工智能与计算机学院",
-   "name": "人工智能与计算机学院",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "商学院",
@@ -276,6 +283,22 @@
    "firstSeenAt": "2026-10-04T06:15:51.343Z",
    "unit": "教务处",
    "tier": "digest"
+  },
+  {
+   "id": "251a469ea7ffc00a",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能与计算机学院·通知公告",
+   "school": "jiangnan",
+   "title": "江南大学2027年工程硕博士培养改革专项推免研究生招生报名通知",
+   "url": "https://ai.jiangnan.edu.cn/info/1037/2532.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-11",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:45.508Z",
+   "unit": "人工智能与计算机学院"
   },
   {
    "id": "0bc949a0e19edb98",
@@ -486,6 +509,36 @@
    "unit": "生物工程学院"
   },
   {
+   "id": "3c45391080e16105",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能与计算机学院·通知公告",
+   "school": "jiangnan",
+   "title": "人工智能与计算机学院2026-2027-1学期本科生课程教材选用公示",
+   "url": "https://ai.jiangnan.edu.cn/info/1037/2424.htm",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:45.508Z",
+   "unit": "人工智能与计算机学院"
+  },
+  {
+   "id": "3cf637f5309a5660",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能与计算机学院·通知公告",
+   "school": "jiangnan",
+   "title": "人工智能与计算机学院2026年博士研究生拟录取名单公示 （第五批）",
+   "url": "https://ai.jiangnan.edu.cn/info/1037/2423.htm",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:45.508Z",
+   "unit": "人工智能与计算机学院"
+  },
+  {
    "id": "67a8857073346304",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -497,6 +550,21 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-04T06:15:51.343Z",
    "unit": "教务处"
+  },
+  {
+   "id": "9b912e066bdfdf49",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能与计算机学院·通知公告",
+   "school": "jiangnan",
+   "title": "人工智能与计算机学院2026年博士研究生拟录取名单公示 （第四批）",
+   "url": "https://ai.jiangnan.edu.cn/info/1037/2425.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:45.508Z",
+   "unit": "人工智能与计算机学院"
   },
   {
    "id": "a723cd0b828944f0",

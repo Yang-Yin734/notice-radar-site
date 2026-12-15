@@ -3,13 +3,18 @@
  "name": "南华大学",
  "province": "湖南省",
  "city": "衡阳市",
- "generatedAt": "2026-12-15T05:24:31.375Z",
- "total": 42,
+ "generatedAt": "2026-12-15T06:34:44.034Z",
+ "total": 45,
  "bySource": [
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "语言文学学院·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "csxy-tzgg",
+   "sourceName": "船山学院·通知公告",
+   "count": 3
   },
   {
    "sourceId": "jwc-tzgg",
@@ -77,6 +82,14 @@
     "数理学院·通知公告"
    ],
    "count": 4
+  },
+  {
+   "id": "船山学院",
+   "name": "船山学院",
+   "sources": [
+    "船山学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "马克思主义学院",
@@ -167,6 +180,36 @@
    "unit": "语言文学学院"
   },
   {
+   "id": "9336b05690a93eff",
+   "sourceId": "csxy-tzgg",
+   "sourceName": "船山学院·通知公告",
+   "school": "4143010555",
+   "title": "关于南华大学船山学院2024年度大学生创新创业训练计划项目评审结果的公示",
+   "url": "https://csxy.usc.edu.cn/info/1012/5656.htm",
+   "date": "2026-06-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:18.326Z",
+   "unit": "船山学院"
+  },
+  {
+   "id": "a0a1d5afcb64959f",
+   "sourceId": "csxy-tzgg",
+   "sourceName": "船山学院·通知公告",
+   "school": "4143010555",
+   "title": "关于南华大学船山学院2025年度大学生创新创业训练计划项目评审结果的公示",
+   "url": "https://csxy.usc.edu.cn/info/1012/5779.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:18.326Z",
+   "unit": "船山学院"
+  },
+  {
    "id": "a68f615b703206fe",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -195,6 +238,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:38:08.404Z",
    "unit": "教务"
+  },
+  {
+   "id": "257cd6948520ad9a",
+   "sourceId": "csxy-tzgg",
+   "sourceName": "船山学院·通知公告",
+   "school": "4143010555",
+   "title": "南华大学船山学院2025年湖南省教学改革研究拟推荐项目与校级教学改革研究拟立项项目公示",
+   "url": "https://csxy.usc.edu.cn/info/1012/5761.htm",
+   "date": "2026-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:18.326Z",
+   "unit": "船山学院"
   },
   {
    "id": "5138e17bc02d7500",

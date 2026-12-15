@@ -3,8 +3,8 @@
  "name": "上海理工大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-15T05:25:44.365Z",
- "total": 35,
+ "generatedAt": "2026-12-15T06:35:53.753Z",
+ "total": 40,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "cs-tzgg",
    "sourceName": "光电信息与计算机工程学院·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 5
   },
   {
    "sourceId": "env-tzgg",
@@ -58,6 +63,14 @@
    "count": 10
   },
   {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "光电信息与计算机工程学院",
    "name": "光电信息与计算机工程学院",
    "sources": [
@@ -72,12 +85,6 @@
     "机械工程学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -276,6 +283,36 @@
    "unit": "光电信息与计算机工程学院"
   },
   {
+   "id": "8876cf771e400b04",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "usst",
+   "title": "马克思主义学院关于2027年研究生学位论文答辩及学位授予相关事项的通知",
+   "url": "http://mksxy.usst.edu.cn/2026/1119/c2750a375176/page.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:58.503Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "d62f2dfcf665a8e8",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "usst",
+   "title": "上海理工大学马克思主义学院关于开展2025级硕士研究生学位论文开题工作的通知",
+   "url": "http://mksxy.usst.edu.cn/2026/1119/c2750a375175/page.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:58.503Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "83a30412ef299169",
    "sourceId": "env-tzgg",
    "sourceName": "环境与建筑学院·通知公告",
@@ -382,6 +419,21 @@
    "unit": "教务处"
   },
   {
+   "id": "10c22bcff118ebf5",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "usst",
+   "title": "马克思主义学院2025-2026学年优秀学生、优秀学生干部评选结果公示",
+   "url": "http://mksxy.usst.edu.cn/2026/1109/c2750a374412/page.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:58.503Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "32f81ea5cc433a38",
    "sourceId": "env-tzgg",
    "sourceName": "环境与建筑学院·通知公告",
@@ -440,6 +492,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:12:33.471Z",
    "unit": "环境与建筑学院"
+  },
+  {
+   "id": "c53f1e103ff6c867",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "usst",
+   "title": "马克思主义学院2026年下半年团内推优名单公示",
+   "url": "http://mksxy.usst.edu.cn/2026/1027/c2750a373096/page.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:58.503Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "a805566db80e57cb",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "usst",
+   "title": "马克思主义学院2026年下半年团内推优名单公示",
+   "url": "http://mksxy.usst.edu.cn/2026/1023/c2750a372871/page.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:58.503Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "5593ed941efd6d3c",

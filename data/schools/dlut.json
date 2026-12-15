@@ -3,9 +3,14 @@
  "name": "大连理工大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-15T05:25:21.694Z",
- "total": 78,
+ "generatedAt": "2026-12-15T06:35:32.536Z",
+ "total": 90,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "count": 19
+  },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
@@ -15,6 +20,11 @@
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
    "count": 18
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "count": 11
   },
   {
    "sourceId": "physics-tzgg",
@@ -30,11 +40,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "count": 18
   }
  ],
  "units": [
@@ -52,7 +57,7 @@
    "sources": [
     "化学学院·通知公告"
    ],
-   "count": 18
+   "count": 19
   },
   {
    "id": "经济管理学院",
@@ -61,6 +66,14 @@
     "经济管理学院·通知公告"
    ],
    "count": 18
+  },
+  {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·通知公告"
+   ],
+   "count": 11
   },
   {
    "id": "机械工程学院",
@@ -85,12 +98,6 @@
     "教务·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "计算机科学与技术学院",
-   "name": "计算机科学与技术学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -197,6 +204,21 @@
  },
  "items": [
   {
+   "id": "a0637e62588afe40",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "dlut",
+   "title": "化学学院2027年博士研究生放弃拟录取资格信息公示",
+   "url": "https://chem.dlut.edu.cn/info/1010/14300.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:30:32.134Z",
+   "unit": "化学学院"
+  },
+  {
    "id": "500c2b53bd997b58",
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
@@ -287,6 +309,21 @@
    "unit": "机械工程学院"
   },
   {
+   "id": "9c0ee938200e82af",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "dlut",
+   "title": "计算机科学与技术学院2027年秋季批次申请考核制博士研究生调剂拟录取公示名单",
+   "url": "https://cs.dlut.edu.cn/info/1256/6880.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:30:32.134Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
    "id": "e2a4ea9aa55e6312",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -347,6 +384,21 @@
    "unit": "机械工程学院"
   },
   {
+   "id": "016018a51ea62be6",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "dlut",
+   "title": "计算机科学与技术学院2027年秋季批次申请考核制博士研究生考核成绩及拟录取公示名单",
+   "url": "https://cs.dlut.edu.cn/info/1256/6860.htm",
+   "date": "2026-12-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:30:32.134Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
    "id": "95dab28680ae2392",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -390,6 +442,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:53.647Z",
    "unit": "经济管理学院"
+  },
+  {
+   "id": "a4b320452ee867e4",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "dlut",
+   "title": "计算机科学与技术学院2027年硕博连读博士研究生拟录取公示名单",
+   "url": "https://cs.dlut.edu.cn/info/1256/6770.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:30:32.134Z",
+   "unit": "计算机科学与技术学院"
   },
   {
    "id": "5fccd07f58a250e8",
@@ -511,6 +578,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:14:41.406Z",
    "unit": "机械工程学院"
+  },
+  {
+   "id": "091e7dd3d771333a",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "dlut",
+   "title": "计算机科学与技术学院2025-2026学年博士生学业奖学金候选人推荐名单公示",
+   "url": "https://cs.dlut.edu.cn/info/1256/6620.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:30:32.134Z",
+   "unit": "计算机科学与技术学院"
   },
   {
    "id": "c4bdb77b37ae5285",
@@ -709,6 +791,22 @@
    "unit": "机械工程学院"
   },
   {
+   "id": "4f3be16b184a14eb",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "dlut",
+   "title": "计算机科学与技术学院2025-2026学年博士研究生学业奖学金评审细则",
+   "url": "https://cs.dlut.edu.cn/info/1256/6590.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-22",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:30:32.134Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
    "id": "a8387b87572c77ea",
    "sourceId": "physics-tzgg",
    "sourceName": "物理学院·通知公告",
@@ -845,6 +943,21 @@
    "unit": "物理学院"
   },
   {
+   "id": "84b0d41de6fc5c94",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "dlut",
+   "title": "关于大连理工大学2025-2026学年优秀学生标兵（研究生）候选人推荐结果的公示",
+   "url": "https://cs.dlut.edu.cn/info/1256/6530.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:30:32.134Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
    "id": "c23d7303cbbd3ed8",
    "sourceId": "physics-tzgg",
    "sourceName": "物理学院·通知公告",
@@ -858,6 +971,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:11:53.647Z",
    "unit": "物理学院"
+  },
+  {
+   "id": "67af0bdefb1a37a9",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "dlut",
+   "title": "计算机科学与技术学院2027年预推免二次考核结果公示",
+   "url": "https://cs.dlut.edu.cn/info/1256/6510.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:30:32.134Z",
+   "unit": "计算机科学与技术学院"
   },
   {
    "id": "234f64a449fc68ec",
@@ -890,6 +1018,21 @@
    "unit": "物理学院"
   },
   {
+   "id": "349c8f2d32ab7e43",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "dlut",
+   "title": "计算机科学与技术学院2027年预推免考核结果公示",
+   "url": "https://cs.dlut.edu.cn/info/1256/6490.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:30:32.134Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
    "id": "713eb89bf6c27d2e",
    "sourceId": "physics-tzgg",
    "sourceName": "物理学院·通知公告",
@@ -918,6 +1061,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:11:53.647Z",
    "unit": "化学学院"
+  },
+  {
+   "id": "be927d738d0890da",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "dlut",
+   "title": "计算机科学与技术学院2027年接收推荐免试攻读硕士（博士）学位研究生章程",
+   "url": "https://cs.dlut.edu.cn/info/1256/6480.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:30:32.134Z",
+   "unit": "计算机科学与技术学院"
   },
   {
    "id": "0d3544131029b0f4",
@@ -995,6 +1153,22 @@
    "unit": "物理学院"
   },
   {
+   "id": "76f83f495ca04bb8",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "dlut",
+   "title": "大连理工大学计算机科学与技术学院2027年接收推荐免试研究生预报名通知",
+   "url": "https://cs.dlut.edu.cn/info/1256/6450.htm",
+   "date": "2026-08-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-07",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:30:32.134Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
    "id": "30d9ae90ef1d4da1",
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
@@ -1023,6 +1197,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:53.647Z",
    "unit": "化学学院"
+  },
+  {
+   "id": "d1e9c823f85e1320",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "dlut",
+   "title": "计算机科学与技术学院学院2026年春季批次申请考核制博士研究生调剂录取公示",
+   "url": "https://cs.dlut.edu.cn/info/1256/6320.htm",
+   "date": "2026-06-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:30:32.134Z",
+   "unit": "计算机科学与技术学院"
   },
   {
    "id": "72d08574a74636a9",

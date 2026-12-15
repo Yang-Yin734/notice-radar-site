@@ -3,8 +3,8 @@
  "name": "合肥师范学院",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-15T05:23:49.960Z",
- "total": 32,
+ "generatedAt": "2026-12-15T06:34:03.166Z",
+ "total": 34,
  "bySource": [
   {
    "sourceId": "chem-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "sports-tzgg",
    "sourceName": "体育科学学院·通知公告",
    "count": 12
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与材料工程学院·通知公告",
+   "count": 2
   },
   {
    "sourceId": "jwc-tzgg",
@@ -46,6 +51,14 @@
     "化学与制药工程学院·通知公告"
    ],
    "count": 5
+  },
+  {
+   "id": "物理与材料工程学院",
+   "name": "物理与材料工程学院",
+   "sources": [
+    "物理与材料工程学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -201,6 +214,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:05:26.436Z",
    "unit": "体育科学学院"
+  },
+  {
+   "id": "521ea3b685bf660b",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与材料工程学院·通知公告",
+   "school": "4134014098",
+   "title": "合肥师范学院物理与材料工程学院2026年硕士研究生招生第二轮调剂进入复试名单",
+   "url": "https://wlycl.hfnu.edu.cn/info/1050/15821.htm",
+   "date": "2026-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:24:53.784Z",
+   "unit": "物理与材料工程学院"
   },
   {
    "id": "6315c2eff473f34d",
@@ -399,6 +427,22 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:05:26.436Z",
    "unit": "化学与制药工程学院"
+  },
+  {
+   "id": "c35468f5f986c859",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与材料工程学院·通知公告",
+   "school": "4134014098",
+   "title": "2025年物理与材料工程学院硕士研究生入学考试复试实施细则",
+   "url": "https://wlycl.hfnu.edu.cn/info/1050/13661.htm",
+   "date": "2025-03-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-03-28",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:24:53.784Z",
+   "unit": "物理与材料工程学院"
   },
   {
    "id": "a9fd6ccb539e5261",

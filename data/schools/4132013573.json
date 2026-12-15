@@ -3,8 +3,8 @@
  "name": "金陵科技学院",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-15T05:23:35.830Z",
- "total": 74,
+ "generatedAt": "2026-12-15T06:33:49.236Z",
+ "total": 84,
  "bySource": [
   {
    "sourceId": "materials-tzgg",
@@ -25,6 +25,11 @@
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "count": 7
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 10
   },
   {
    "sourceId": "foreign-tzgg",
@@ -56,6 +61,14 @@
     "建筑工程学院·通知公告"
    ],
    "count": 16
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 10
   },
   {
    "id": "商学院",
@@ -438,6 +451,21 @@
    "unit": "材料工程学院"
   },
   {
+   "id": "24de0a376669fb6b",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132013573",
+   "title": "干部任前公示",
+   "url": "https://my.jit.edu.cn/info/1008/6942.htm",
+   "date": "2026-04-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "7069d0957f08c901",
    "sourceId": "materials-tzgg",
    "sourceName": "材料工程学院·通知公告",
@@ -693,6 +721,21 @@
    "unit": "材料工程学院"
   },
   {
+   "id": "156b0bb4a0e9244e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132013573",
+   "title": "干部任前公示",
+   "url": "https://my.jit.edu.cn/info/1008/6382.htm",
+   "date": "2025-06-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "0d77a1456f4c328d",
    "sourceId": "arch-tzgg",
    "sourceName": "建筑工程学院·通知公告",
@@ -841,6 +884,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:04:03.162Z",
    "unit": "建筑工程学院"
+  },
+  {
+   "id": "0cdaa70ff4d0186c",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132013573",
+   "title": "马克思主义学院党总支部2024年下半年预备党员转正公示",
+   "url": "https://my.jit.edu.cn/info/1008/6042.htm",
+   "date": "2024-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "917ff0e576842497",
@@ -994,6 +1052,21 @@
    "unit": "材料工程学院"
   },
   {
+   "id": "a91c76a68c8f8b64",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132013573",
+   "title": "马克思主义学院党总支2024年上半年预备党员转正公示",
+   "url": "https://my.jit.edu.cn/info/1008/5352.htm",
+   "date": "2024-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "63e6aa1147da7292",
    "sourceId": "materials-tzgg",
    "sourceName": "材料工程学院·通知公告",
@@ -1084,6 +1157,66 @@
    "unit": "网络安全学院"
   },
   {
+   "id": "3a1305fc28f225f4",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132013573",
+   "title": "马克思主义学院党总支部2023年下半年发展新党员公示",
+   "url": "https://my.jit.edu.cn/info/1008/4862.htm",
+   "date": "2023-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "e7c8bf9a52afb7a5",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132013573",
+   "title": "马克思主义学院党总支部2023年下半年入党发展对象公示",
+   "url": "https://my.jit.edu.cn/info/1008/4422.htm",
+   "date": "2023-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "27b9f9ae58f78aec",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132013573",
+   "title": "马克思主义学院党总支部2023年上半年发展新党员公示",
+   "url": "https://my.jit.edu.cn/info/1008/3372.htm",
+   "date": "2023-05-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "60eec522e7589aeb",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132013573",
+   "title": "马克思主义学院党总支部2023年上半年入党发展对象公示",
+   "url": "https://my.jit.edu.cn/info/1008/3152.htm",
+   "date": "2023-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "f29d4b9d3eda9561",
    "sourceId": "arch-tzgg",
    "sourceName": "建筑工程学院·通知公告",
@@ -1097,6 +1230,38 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:04:03.162Z",
    "unit": "建筑工程学院"
+  },
+  {
+   "id": "27fe7ac6b8168dd5",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132013573",
+   "title": "2021年江苏省微课教学比赛拟推荐申报作品名单及校级微课教学比赛获奖结果公示",
+   "url": "https://my.jit.edu.cn/info/1008/2384.htm",
+   "date": "2021-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2021-10-13",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "e34037633871ddb6",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132013573",
+   "title": "关于2020年考研政治辅导班报名事项的通知",
+   "url": "https://my.jit.edu.cn/info/1008/1873.htm",
+   "date": "2019-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2019-04-25",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "1713876d86e21282",

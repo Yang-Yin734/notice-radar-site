@@ -3,8 +3,8 @@
  "name": "黄淮学院",
  "province": "河南省",
  "city": "驻马店市",
- "generatedAt": "2026-12-15T05:24:13.247Z",
- "total": 80,
+ "generatedAt": "2026-12-15T06:34:26.748Z",
+ "total": 99,
  "bySource": [
   {
    "sourceId": "cs-tzgg",
@@ -27,6 +27,11 @@
    "count": 12
   },
   {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 19
+  },
+  {
    "sourceId": "life-tzgg",
    "sourceName": "生物与食品工程学院·通知公告",
    "count": 18
@@ -40,6 +45,14 @@
     "能源工程学院·通知公告"
    ],
    "count": 21
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 19
   },
   {
    "id": "生物与食品工程学院",
@@ -303,6 +316,21 @@
    "unit": "能源工程学院"
   },
   {
+   "id": "0e9a515a6e687961",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院2026年下半年预备党员公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/28e5397609ee4166bf8ad5e4153a6ad4.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "2b5de58dbf929332",
    "sourceId": "energy-tzgg",
    "sourceName": "能源工程学院·通知公告",
@@ -421,6 +449,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:23.101Z",
    "unit": "能源工程学院"
+  },
+  {
+   "id": "5dd65560bdb27523",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院2026年第二期拟发展对象公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/63862046e27e468789c1fff8ed716d58.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
   },
   {
    "id": "2abe57621f55cd9a",
@@ -543,6 +586,21 @@
    "unit": "生物与食品工程学院"
   },
   {
+   "id": "82614ca65c1ced5c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院2026年第二期入党积极分子拟确定名单公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/29113c8a839c4a73953081ab93c06a35.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "76d60c739b59ca6a",
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -586,6 +644,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:23.101Z",
    "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "e01f5d8a4ba3cb96",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院2026年国家助学金获得者名单公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/d471f6dbfa3049aebc0e132a710430f2.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e6ec82515cc094fb",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院2026年国家励志奖学金获得者名单公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/1020102b8eaa455ea3ecfc11804ee78f.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
   },
   {
    "id": "0fa96673b1da6b5e",
@@ -678,6 +766,21 @@
    "unit": "数学与统计学院"
   },
   {
+   "id": "5955d7e9ca845586",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院2026年国家奖学金拟获得者名单公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/802de695b7244a7594f70cd8ffea168b.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "d94d292a295f7bb0",
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -691,6 +794,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:06:23.101Z",
    "unit": "数学与统计学院"
+  },
+  {
+   "id": "0bf44ae2ccabbbe6",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院2026年困难生认定名单公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/bb7e36cec74a430691eddc229bbafac9.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "cc36a196f38eb815",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院入团积极分子拟确定名单公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/32808686fe914f3eb7778114e1aa6a90.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
   },
   {
    "id": "0dfbd8e07bf00282",
@@ -738,6 +871,22 @@
    "unit": "计算机与人工智能学院"
   },
   {
+   "id": "5c502064168a976c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院关于2026年下半年中英翻译能力等级考试报名的通知",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/70979d17a9c5430cb8a37f6e3374b330.htm",
+   "date": "2026-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-04",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "4cf81271a030e045",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机与人工智能学院·通知公告",
@@ -783,6 +932,21 @@
    "unit": "计算机与人工智能学院"
   },
   {
+   "id": "ebb7c11121eeb55f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院2026第一期团员发展对象公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/f4e83b5fada647d3a1144361aec0d560.htm",
+   "date": "2026-06-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "47a1f6289aa7c93d",
    "sourceId": "life-tzgg",
    "sourceName": "生物与食品工程学院·通知公告",
@@ -826,6 +990,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:23.101Z",
    "unit": "能源工程学院"
+  },
+  {
+   "id": "7d8cb023328ae0ba",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院2026年上半年预备党员公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/f91852690ea343ddb9be7455bca4b28f.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
   },
   {
    "id": "695bf2fd82a27180",
@@ -903,6 +1082,36 @@
    "unit": "数学与统计学院"
   },
   {
+   "id": "8718b8d292a6a375",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "关于外国语学院2026届本科毕业论文和实习答辩安排的通知",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/e33ce1d191304007a79118e766cc6624.htm",
+   "date": "2026-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "aa93aae9badfa917",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院2025-2026学年度评优评先及奖学金评定名单公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/ebb538eb1ffa459dbc8034fbe37ab5a6.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "e50504b13bdb0b99",
    "sourceId": "energy-tzgg",
    "sourceName": "能源工程学院·通知公告",
@@ -916,6 +1125,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:06:23.101Z",
    "unit": "能源工程学院"
+  },
+  {
+   "id": "67fbb40764e609b9",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院2026年第一期拟发展对象公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/014de701329a4bc7a98eb4b91710513a.htm",
+   "date": "2026-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
   },
   {
    "id": "3a353b786e312412",
@@ -946,6 +1170,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:23.101Z",
    "unit": "能源工程学院"
+  },
+  {
+   "id": "6cb2fb73263e1fb8",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院2026年第一期入党积极分子拟确定名单公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/1c0de7024eec4e8eaf6e0d04b35f9018.htm",
+   "date": "2026-03-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
   },
   {
    "id": "13604969c9fac589",
@@ -993,6 +1232,37 @@
    "unit": "能源工程学院"
   },
   {
+   "id": "22d5b443fe36c855",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "关于2026年上半年CATTI国际版报名的通知",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/e0f9f2c82f2841e882ddd582d77d27a6.htm",
+   "date": "2026-03-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-02",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "d6596df2ed1d82f8",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院入团积极分子拟确定名单公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/3331dab020b8457cbdf4c187977ae27c.htm",
+   "date": "2026-03-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "a8d6b747408f35a7",
    "sourceId": "life-tzgg",
    "sourceName": "生物与食品工程学院·通知公告",
@@ -1006,6 +1276,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:23.101Z",
    "unit": "生物与食品工程学院"
+  },
+  {
+   "id": "f758662645b62a78",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院拟接收2025级转专业学生名单公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/fc9dbb3f579348b3833833aef88a1a3e.htm",
+   "date": "2025-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "54126b150a2f0620",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "黄淮学院2024-2025学年星级志愿者公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/d90aa0a73f8e43cb8cf30ce84e57da16.htm",
+   "date": "2025-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:15.498Z",
+   "unit": "外国语学院"
   },
   {
    "id": "06c360e3ed485f49",

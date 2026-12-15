@@ -3,13 +3,18 @@
  "name": "河北地质大学",
  "province": "河北省",
  "city": "石家庄市",
- "generatedAt": "2026-12-15T05:23:00.715Z",
- "total": 24,
+ "generatedAt": "2026-12-15T06:33:14.884Z",
+ "total": 27,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "count": 3
   },
   {
    "sourceId": "geology-tzgg",
@@ -59,6 +64,14 @@
     "语言文化学院·通知公告"
    ],
    "count": 4
+  },
+  {
+   "id": "体育教学部",
+   "name": "体育教学部",
+   "sources": [
+    "体育教学部·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -111,6 +124,51 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T17:20:46.434Z",
    "unit": "教务"
+  },
+  {
+   "id": "552883f6f7940877",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4113010077",
+   "title": "2026年度秋季体质健康测试第二批次免测审核补充通过名单",
+   "url": "https://tyjxb.hgu.edu.cn/info/1053/1383.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:21:07.859Z",
+   "unit": "体育教学部"
+  },
+  {
+   "id": "ae30c93457501045",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4113010077",
+   "title": "2026年度秋季体质健康测试第二批次免测审核通过名单",
+   "url": "https://tyjxb.hgu.edu.cn/info/1053/1384.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:21:07.859Z",
+   "unit": "体育教学部"
+  },
+  {
+   "id": "46a54454268bd0bb",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4113010077",
+   "title": "2026年度秋季体质健康测试第一批次免测审核通过名单",
+   "url": "https://tyjxb.hgu.edu.cn/info/1053/1387.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:21:07.859Z",
+   "unit": "体育教学部"
   },
   {
    "id": "504ff9d1a69849b9",

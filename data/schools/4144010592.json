@@ -3,13 +3,18 @@
  "name": "广东财经大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-15T05:24:37.761Z",
- "total": 27,
+ "generatedAt": "2026-12-15T06:34:50.027Z",
+ "total": 33,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "count": 5
   },
   {
    "sourceId": "data-tzgg",
@@ -20,6 +25,11 @@
    "sourceId": "accounting-tzgg",
    "sourceName": "会计学院·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "count": 1
   },
   {
    "sourceId": "law-tzgg",
@@ -50,6 +60,14 @@
    "count": 8
   },
   {
+   "id": "艺术与设计学院",
+   "name": "艺术与设计学院",
+   "sources": [
+    "艺术与设计学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "统计与数据科学学院",
    "name": "统计与数据科学学院",
    "sources": [
@@ -72,6 +90,14 @@
     "会计学院·通知公告"
    ],
    "count": 2
+  },
+  {
+   "id": "体育学院",
+   "name": "体育学院",
+   "sources": [
+    "体育学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -185,6 +211,21 @@
    "unit": "教务"
   },
   {
+   "id": "0df7dfef5c9d1e19",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4144010592",
+   "title": "艺术与设计学院推荐 2027 届优秀应届本科毕业生免试攻读硕士研究生工作实施细则",
+   "url": "https://art.gdufe.edu.cn/2026/0827/c3974a242209/page.htm",
+   "date": "2026-08-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:28:05.170Z",
+   "unit": "艺术与设计学院"
+  },
+  {
    "id": "3c42f00786cb322c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -245,6 +286,21 @@
    "unit": "统计与数据科学学院"
   },
   {
+   "id": "2b8436fc490f2392",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4144010592",
+   "title": "广东财经大学艺术与设计学院2026年硕士研究生招生考试调剂工作办法",
+   "url": "https://art.gdufe.edu.cn/2026/0331/c3974a236753/page.htm",
+   "date": "2026-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:28:05.170Z",
+   "unit": "艺术与设计学院"
+  },
+  {
    "id": "d6a16da1a4250b4e",
    "sourceId": "data-tzgg",
    "sourceName": "统计与数据科学学院·通知公告",
@@ -258,6 +314,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "统计与数据科学学院"
+  },
+  {
+   "id": "acb9b1c452bf7be2",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4144010592",
+   "title": "艺术与设计学院AI艺术设计微专业25-26学年录取结果公示",
+   "url": "https://art.gdufe.edu.cn/2025/1105/c3974a229856/page.htm",
+   "date": "2025-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:28:05.170Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "573295a9d7f3056e",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4144010592",
+   "title": "艺术与设计学院关于推荐2026届优秀本科毕业生免试攻读硕士研究生名单的公示",
+   "url": "https://art.gdufe.edu.cn/2025/0908/c3974a225083/page.htm",
+   "date": "2025-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:28:05.170Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "acc34c9acfcb5873",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4144010592",
+   "title": "艺术与设计学院推荐2026届优秀应届本科毕业生免试攻读硕士研究生工作实施细则",
+   "url": "https://art.gdufe.edu.cn/2025/0906/c3974a224853/page.htm",
+   "date": "2025-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:28:05.170Z",
+   "unit": "艺术与设计学院"
   },
   {
    "id": "6c28fd26b8724891",
@@ -288,6 +389,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "会计学院"
+  },
+  {
+   "id": "335bc51485a98050",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4144010592",
+   "title": "关于举办广东财经大学2022年体育文化节校园排舞竞赛的通知",
+   "url": "https://tyb.gdufe.edu.cn/2022/0923/c7856a166490/page.htm",
+   "date": "2022-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:28:05.170Z",
+   "unit": "体育学院"
   },
   {
    "id": "09b07795e6ce6945",

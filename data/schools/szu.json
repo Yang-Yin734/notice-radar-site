@@ -3,8 +3,8 @@
  "name": "深圳大学",
  "province": "广东省",
  "city": "深圳市",
- "generatedAt": "2026-12-15T05:25:42.483Z",
- "total": 31,
+ "generatedAt": "2026-12-15T06:35:51.960Z",
+ "total": 38,
  "bySource": [
   {
    "sourceId": "tzgg",
@@ -37,6 +37,11 @@
    "count": 4
   },
   {
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "count": 7
+  },
+  {
    "sourceId": "sfl-jw-tzgg",
    "sourceName": "外国语学院·教务通知",
    "count": 1
@@ -50,6 +55,14 @@
     "数学科学学院·学工通知"
    ],
    "count": 12
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·工作通知"
+   ],
+   "count": 7
   },
   {
    "id": "材料学院",
@@ -539,6 +552,112 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:13:00.992Z",
    "unit": "建筑与城市规划学院"
+  },
+  {
+   "id": "004e5a9324178ccf",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "深圳大学经济学院2025年研究生学业奖学金名单公示",
+   "url": "https://eco.szu.edu.cn/info/1152/3469.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "28756a8779c1bf3b",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "深圳大学经济学院2025年研究生奖学金名单公示",
+   "url": "https://eco.szu.edu.cn/info/1152/2919.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "4b96bc0ea771222e",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "深圳大学经济学院2025年研究生学业奖学金评审细则",
+   "url": "https://eco.szu.edu.cn/info/1152/2849.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-22",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "be8dd448d18d1819",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "2025年“保理英才”奖学金评定结果公示",
+   "url": "https://eco.szu.edu.cn/info/1152/3729.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "d91afc35da3475fa",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "2025-2026学年度经济学院“保理英才”奖学金评定结果公示",
+   "url": "https://eco.szu.edu.cn/info/1063/6359.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "ddba10e71f9f0b56",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "深圳大学经济学院2024-2025学年度“保理英才”奖学金评选工作的通知",
+   "url": "https://eco.szu.edu.cn/info/1152/3659.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "fe726b18dbba5e8b",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "深圳大学经济学院2025-2026学年度“保理英才”奖学金评选工作的通知",
+   "url": "https://eco.szu.edu.cn/info/1063/6309.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
   },
   {
    "id": "11cf92b2a5a2f915",

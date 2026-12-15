@@ -3,13 +3,18 @@
  "name": "重庆科技大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-15T05:24:51.413Z",
- "total": 40,
+ "generatedAt": "2026-12-15T06:35:03.018Z",
+ "total": 43,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料与新能源学院·通知公告",
+   "count": 3
   },
   {
    "sourceId": "econ-tzgg",
@@ -85,6 +90,14 @@
     "化学化工学院·通知公告"
    ],
    "count": 5
+  },
+  {
+   "id": "材料与新能源学院",
+   "name": "材料与新能源学院",
+   "sources": [
+    "材料与新能源学院·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -135,6 +148,22 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:09:57.306Z",
    "unit": "教务"
+  },
+  {
+   "id": "298bebdd5e16f186",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料与新能源学院·通知公告",
+   "school": "4150011551",
+   "title": "材料与新能源学院关于2026-2027学年第一学期本科学生学籍清理结果的公示",
+   "url": "https://cmne.cqust.edu.cn/info/1199/9983.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-01",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:28:20.168Z",
+   "unit": "材料与新能源学院"
   },
   {
    "id": "3cd9a509859167b1",
@@ -242,6 +271,21 @@
    "unit": "化学化工学院"
   },
   {
+   "id": "7ba9b6ac0957e16c",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料与新能源学院·通知公告",
+   "school": "4150011551",
+   "title": "关于拟确定雷祥等11名同志为发展对象的公示",
+   "url": "https://cmne.cqust.edu.cn/info/1199/9785.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:28:20.168Z",
+   "unit": "材料与新能源学院"
+  },
+  {
    "id": "11968895a1363fb3",
    "sourceId": "econ-tzgg",
    "sourceName": "经济与金融学院·通知公告",
@@ -330,6 +374,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:09:13.759Z",
    "unit": "经济与金融学院"
+  },
+  {
+   "id": "4d438193c883a5c1",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料与新能源学院·通知公告",
+   "school": "4150011551",
+   "title": "毕业生党员发展材料核查办理指南",
+   "url": "https://cmne.cqust.edu.cn/info/1199/9694.htm",
+   "date": "2026-08-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:28:20.168Z",
+   "unit": "材料与新能源学院"
   },
   {
    "id": "1dc437b3fa83a7a2",
