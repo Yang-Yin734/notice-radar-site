@@ -3,13 +3,23 @@
  "name": "上海大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-14T04:25:26.634Z",
- "total": 14,
+ "generatedAt": "2026-12-15T05:25:39.160Z",
+ "total": 23,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 14
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "理学院物理系·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -20,6 +30,22 @@
     "教务·通知公告"
    ],
    "count": 14
+  },
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "理学院物理系",
+   "name": "理学院物理系",
+   "sources": [
+    "理学院物理系·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "法学院",
@@ -42,18 +68,6 @@
   {
    "id": "经济学院",
    "name": "经济学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "理学院物理系",
-   "name": "理学院物理系",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
    "sources": [],
    "count": 0
   }
@@ -192,21 +206,6 @@
    "unit": "教务"
   },
   {
-   "id": "6f9c4daca3609c76",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "shu",
-   "title": "2026年12月全国大学英语四、六级考试考前须知及注意事项",
-   "url": "https://bksy.shu.edu.cn/info/1015/323174.htm",
-   "date": "2026-12-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-08T15:56:26.175Z",
-   "unit": "教务"
-  },
-  {
    "id": "2d117f3bb0bd9bcf",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -218,6 +217,21 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
+   "firstSeenAt": "2026-12-08T15:56:26.175Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6f9c4daca3609c76",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "shu",
+   "title": "2026年12月全国大学英语四、六级考试考前须知及注意事项",
+   "url": "https://bksy.shu.edu.cn/info/1015/323174.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
    "firstSeenAt": "2026-12-08T15:56:26.175Z",
    "unit": "教务"
   },
@@ -238,12 +252,12 @@
    "unit": "教务"
   },
   {
-   "id": "ebfe5908de313212",
+   "id": "2d8b60695858ab26",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "shu",
-   "title": "关于公布第一批上海大学校级本科教学团队验收结果的通知",
-   "url": "https://bksy.shu.edu.cn/info/1015/323054.htm",
+   "title": "关于举办2026年上海大学大学生物理竞赛的通知",
+   "url": "https://bksy.shu.edu.cn/info/1015/323044.htm",
    "date": "2026-12-01",
    "tag": null,
    "category": null,
@@ -253,12 +267,12 @@
    "unit": "教务"
   },
   {
-   "id": "2d8b60695858ab26",
+   "id": "ebfe5908de313212",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "shu",
-   "title": "关于举办2026年上海大学大学生物理竞赛的通知",
-   "url": "https://bksy.shu.edu.cn/info/1015/323044.htm",
+   "title": "关于公布第一批上海大学校级本科教学团队验收结果的通知",
+   "url": "https://bksy.shu.edu.cn/info/1015/323054.htm",
    "date": "2026-12-01",
    "tag": null,
    "category": null,
@@ -311,6 +325,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-10T23:17:45.568Z",
    "unit": "教务"
+  },
+  {
+   "id": "87c24a396b9c70a5",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "shu",
+   "title": "【第113次学位分会】生物与医药学科第113次学位评定分委员会会议通知",
+   "url": "https://bio.shu.edu.cn/info/1145/74818.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:03.073Z",
+   "unit": "生命科学学院"
   },
   {
    "id": "b044ca3f9278839e",
@@ -372,6 +401,127 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T19:00:20.227Z",
    "unit": "教务"
+  },
+  {
+   "id": "bc72dfb7c1c683fc",
+   "sourceId": "physics-tzgg",
+   "sourceName": "理学院物理系·通知公告",
+   "school": "shu",
+   "title": "物理学科关于继续接收推荐免试研究生报名的通知",
+   "url": "https://physics.shu.edu.cn/info/1063/9854.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:03.073Z",
+   "unit": "理学院物理系"
+  },
+  {
+   "id": "e0d5998e7753ec07",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "shu",
+   "title": "上海大学生命科学学院 2027 年推免研究生（含直博生）招生工作方案",
+   "url": "https://bio.shu.edu.cn/info/1145/74668.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:03.073Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "f0bf2780f934783e",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "shu",
+   "title": "【推免招生信息】上海大学生命科学学院2027年接收推荐免试攻读研究生(含直博生)预报名通知",
+   "url": "https://bio.shu.edu.cn/info/1145/74658.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-20",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:03.073Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "29c3d115f987c870",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "shu",
+   "title": "生命科学学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施办法",
+   "url": "https://bio.shu.edu.cn/info/1145/74638.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:03.073Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "7b620b79e1b859c9",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "shu",
+   "title": "【第112次学位分会】生物与医药学科第112次学位评定分委员会会议通知",
+   "url": "https://bio.shu.edu.cn/info/1145/74518.htm",
+   "date": "2026-07-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:03.073Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "361ea591d2cc329d",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "shu",
+   "title": "【第111次学位分会】生物与医药学科第111次学位评定分委员会会议通知",
+   "url": "https://bio.shu.edu.cn/info/1145/74478.htm",
+   "date": "2026-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:03.073Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "7d1b257a216fb5eb",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "shu",
+   "title": "生命科学学院关于调整部分学科/专业硕士研究生招生考试自命题科目的通知",
+   "url": "https://bio.shu.edu.cn/info/1145/74438.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:03.073Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "4e39f5f280336e85",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "shu",
+   "title": "【110次学位分会】生物与医药学科第110次学位评定分委员会会议通知",
+   "url": "https://bio.shu.edu.cn/info/1145/74338.htm",
+   "date": "2026-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:03.073Z",
+   "unit": "生命科学学院"
   }
  ]
 }

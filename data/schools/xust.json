@@ -3,13 +3,23 @@
  "name": "西安科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-14T04:25:26.634Z",
- "total": 20,
+ "generatedAt": "2026-12-15T05:25:47.080Z",
+ "total": 44,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 15
+   "count": 23
+  },
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "通信与信息工程学院·通知公告",
+   "count": 7
   },
   {
    "sourceId": "sem-tzgg",
@@ -29,7 +39,23 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 15
+   "count": 23
+  },
+  {
+   "id": "建筑与土木工程学院",
+   "name": "建筑与土木工程学院",
+   "sources": [
+    "建筑与土木工程学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "通信与信息工程学院",
+   "name": "通信与信息工程学院",
+   "sources": [
+    "通信与信息工程学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "人文与外国语学院",
@@ -46,18 +72,6 @@
     "管理学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "建筑与土木工程学院",
-   "name": "建筑与土木工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "通信与信息工程学院",
-   "name": "通信与信息工程学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -181,6 +195,36 @@
    "unit": "教务处"
   },
   {
+   "id": "525fe0deee6cc0bc",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xust",
+   "title": "建工学院2027年本科生转专业接收公告",
+   "url": "https://jgxy.xust.edu.cn/1794992451.html",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "088f9fb10fc604e7",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "通信与信息工程学院·通知公告",
+   "school": "xust",
+   "title": "通信与信息工程学院2027年转专业接收条件",
+   "url": "https://txxy.xust.edu.cn/1792114380.html",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "通信与信息工程学院"
+  },
+  {
    "id": "2a840231ff141d07",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
@@ -194,6 +238,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:24:43.210Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "f987fe32c14162a2",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "通信与信息工程学院·通知公告",
+   "school": "xust",
+   "title": "通信与信息工程学院2026年转专业工作安排",
+   "url": "https://txxy.xust.edu.cn/1782957611.html",
+   "date": "2026-07-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "通信与信息工程学院"
   },
   {
    "id": "aeec77badd59ecf1",
@@ -211,6 +270,21 @@
    "unit": "教务处"
   },
   {
+   "id": "bd14bfaeda7264e6",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "通信与信息工程学院·通知公告",
+   "school": "xust",
+   "title": "2026年创新型人才国际合作培养项目推荐人员公示",
+   "url": "https://txxy.xust.edu.cn/1781234825.html",
+   "date": "2026-06-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "通信与信息工程学院"
+  },
+  {
    "id": "34f513a59c300db8",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -224,6 +298,51 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:58:43.717Z",
    "unit": "教务处"
+  },
+  {
+   "id": "620c686097c586d6",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xust",
+   "title": "建筑与土木工程学院2026年博士研究生复试名单",
+   "url": "https://jgxy.xust.edu.cn/1779876577.html",
+   "date": "2026-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "80943e24e9c80f8f",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "通信与信息工程学院·通知公告",
+   "school": "xust",
+   "title": "通信与信息工程学院2026年申请考核、硕博连读、普通招考博士生拟录取名单公示",
+   "url": "https://txxy.xust.edu.cn/1779173095.html",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "通信与信息工程学院"
+  },
+  {
+   "id": "e403e5aaa0ad4cd5",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "通信与信息工程学院·通知公告",
+   "school": "xust",
+   "title": "通信与信息工程学院2026年硕士研究生招生调剂复试拟录取结果公示（二）",
+   "url": "https://txxy.xust.edu.cn/1776236121.html",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "通信与信息工程学院"
   },
   {
    "id": "0128221671727420",
@@ -256,6 +375,52 @@
    "unit": "人文与外国语学院"
   },
   {
+   "id": "82f141ea82dce09c",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "通信与信息工程学院·通知公告",
+   "school": "xust",
+   "title": "通信与信息工程学院2026年硕士研究生招生调剂复试拟录取结果公示（一）",
+   "url": "https://txxy.xust.edu.cn/1775907165.html",
+   "date": "2026-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "通信与信息工程学院"
+  },
+  {
+   "id": "01381f719e7cb433",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xust",
+   "title": "建工学院2026年硕士研究生复试结果公示（调剂）",
+   "url": "https://jgxy.xust.edu.cn/1775816950.html",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "acbf5d9f0b9dcab4",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "通信与信息工程学院·通知公告",
+   "school": "xust",
+   "title": "西安科技大学通信与信息工程学院2026年博士研究生普通招考报名公告",
+   "url": "https://txxy.xust.edu.cn/1775791608.html",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-22",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "通信与信息工程学院"
+  },
+  {
    "id": "22ff5f34761eb3e3",
    "sourceId": "foreign-tzgg",
    "sourceName": "人文与外国语学院·通知公告",
@@ -284,6 +449,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:24:43.210Z",
    "unit": "人文与外国语学院"
+  },
+  {
+   "id": "ed7a9cbc045367c6",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xust",
+   "title": "建工学院2026年硕士研究生复试结果公示（一志愿）",
+   "url": "https://jgxy.xust.edu.cn/1774919240.html",
+   "date": "2026-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "6a978d0364520a35",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xust",
+   "title": "建工学院2026年硕士研究生一志愿复试名单",
+   "url": "https://jgxy.xust.edu.cn/1774255813.html",
+   "date": "2026-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "建筑与土木工程学院"
   },
   {
    "id": "6098ad3b3a332d23",
@@ -362,12 +557,12 @@
    "unit": "教务处"
   },
   {
-   "id": "b68df5a05f66ada4",
+   "id": "b497c7e591468411",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "xust",
-   "title": "关于对我校2024年度校级优秀教材评选结果的公示",
-   "url": "https://jwc.xust.edu.cn/info/1008/6106.htm",
+   "title": "关于对我校2025年度省级本科教学改革研究项目推荐结果的公示",
+   "url": "https://jwc.xust.edu.cn/info/1010/6105.htm",
    "date": "2025-10-17",
    "tag": null,
    "category": null,
@@ -377,12 +572,12 @@
    "unit": "教务处"
   },
   {
-   "id": "b497c7e591468411",
+   "id": "b68df5a05f66ada4",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "xust",
-   "title": "关于对我校2025年度省级本科教学改革研究项目推荐结果的公示",
-   "url": "https://jwc.xust.edu.cn/info/1010/6105.htm",
+   "title": "关于对我校2024年度校级优秀教材评选结果的公示",
+   "url": "https://jwc.xust.edu.cn/info/1008/6106.htm",
    "date": "2025-10-17",
    "tag": null,
    "category": null,
@@ -434,6 +629,186 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:58:43.717Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "00247756d3876b5f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xust",
+   "title": "关于2025-2026学年第一学期课程补修和第二学士学位专业配课的通知",
+   "url": "https://jwc.xust.edu.cn/info/1004/6083.htm",
+   "date": "2025-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:35.524Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "422d2e43f1ec5e53",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xust",
+   "title": "关于2025-2026学年第一学期课程重修安排通知",
+   "url": "https://jwc.xust.edu.cn/info/1004/6080.htm",
+   "date": "2025-08-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:35.524Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "5749f30412619a1e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xust",
+   "title": "2025年本科生校内转专业接收计划",
+   "url": "https://jwc.xust.edu.cn/info/1004/6066.htm",
+   "date": "2025-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:35.524Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "4647575f2f8fee40",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xust",
+   "title": "关于对第十八届校级教学成果奖拟获奖名单的公示",
+   "url": "https://jwc.xust.edu.cn/info/1010/6063.htm",
+   "date": "2025-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:35.524Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "b583d0d7307dc44b",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xust",
+   "title": "建筑与土木工程学院2025年博士研究生”申请-考核制“、硕博连读、普通招考拟录取名单公示",
+   "url": "https://jgxy.xust.edu.cn/1750235421.html",
+   "date": "2025-06-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "c27f7f6284f7bb8d",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xust",
+   "title": "建筑与土木工程学院2025年博士研究生复试名单",
+   "url": "https://jgxy.xust.edu.cn/1750234543.html",
+   "date": "2025-05-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "adab2ad8daa515db",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xust",
+   "title": "2024-2025-2学期期末考试安排（本科生）",
+   "url": "https://jwc.xust.edu.cn/info/1004/6050.htm",
+   "date": "2025-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:35.524Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "b6f6f4e0cc90af4e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xust",
+   "title": "关于开展2025年度本科生转专业工作的通知",
+   "url": "https://jwc.xust.edu.cn/info/1004/6041.htm",
+   "date": "2025-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:35.524Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "55ec38bd48f4fc80",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xust",
+   "title": "2024-2025-2学期高等数学A(2)期中考试安排",
+   "url": "https://jwc.xust.edu.cn/info/1004/6031.htm",
+   "date": "2025-04-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:35.524Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "ca8b9f72d900f49b",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xust",
+   "title": "建工学院2025年硕士研究生复试结果公示（调剂）",
+   "url": "https://jgxy.xust.edu.cn/1744886511.html",
+   "date": "2025-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "c0789030e9d93aa3",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xust",
+   "title": "建工学院2025年硕士研究生复试结果公示（调剂）",
+   "url": "https://jgxy.xust.edu.cn/1744377290.html",
+   "date": "2025-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.597Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "becfc782a6ecc495",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xust",
+   "title": "关于2024-2025学年第二学期网络公选课选课与学习的通知",
+   "url": "https://jwc.xust.edu.cn/info/1004/5976.htm",
+   "date": "2025-03-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:35.524Z",
    "unit": "教务处"
   }
  ]

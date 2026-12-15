@@ -3,8 +3,8 @@
  "name": "南京大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-14T04:25:26.634Z",
- "total": 43,
+ "generatedAt": "2026-12-15T05:25:33.621Z",
+ "total": 44,
  "bySource": [
   {
    "sourceId": "jw-ggtz",
@@ -22,19 +22,19 @@
    "count": 2
   },
   {
-   "sourceId": "cs-yngg",
-   "sourceName": "计算机学院·院内公告",
-   "count": 5
-  },
-  {
    "sourceId": "nubs-tzgg",
    "sourceName": "商学院·通知公告",
    "count": 4
   },
   {
+   "sourceId": "cs-yngg",
+   "sourceName": "计算机学院·院内公告",
+   "count": 5
+  },
+  {
    "sourceId": "jc-tzgg",
    "sourceName": "新闻传播学院·通知公告",
-   "count": 1
+   "count": 2
   }
  ],
  "units": [
@@ -84,7 +84,7 @@
    "sources": [
     "新闻传播学院·通知公告"
    ],
-   "count": 1
+   "count": 2
   },
   {
    "id": "电子科学与工程学院",
@@ -257,21 +257,6 @@
    "unit": "本科生院"
   },
   {
-   "id": "daca1ee8f7b12e81",
-   "sourceId": "jw-ggtz",
-   "sourceName": "本科生院·公告通知",
-   "school": "nju",
-   "title": "全国大学英语四、六级考试考前温馨提示",
-   "url": "https://jw.nju.edu.cn/fd/07/c26263a851207/page.htm",
-   "date": "2026-12-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-08T15:55:56.861Z",
-   "unit": "本科生院"
-  },
-  {
    "id": "68448e9b4fdb0710",
    "sourceId": "jw-ggtz",
    "sourceName": "本科生院·公告通知",
@@ -287,19 +272,18 @@
    "unit": "本科生院"
   },
   {
-   "id": "6473a537758e7780",
+   "id": "daca1ee8f7b12e81",
    "sourceId": "jw-ggtz",
    "sourceName": "本科生院·公告通知",
    "school": "nju",
-   "title": "2026年12月16日、12月18日普通话水平测试网络报名通知",
-   "url": "https://jw.nju.edu.cn/f9/71/c26263a850289/page.htm",
-   "date": "2026-12-01",
+   "title": "全国大学英语四、六级考试考前温馨提示",
+   "url": "https://jw.nju.edu.cn/fd/07/c26263a851207/page.htm",
+   "date": "2026-12-08",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-12-16",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-04T18:43:56.859Z",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-08T15:55:56.861Z",
    "unit": "本科生院"
   },
   {
@@ -313,6 +297,22 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-04T18:43:56.859Z",
+   "unit": "本科生院"
+  },
+  {
+   "id": "6473a537758e7780",
+   "sourceId": "jw-ggtz",
+   "sourceName": "本科生院·公告通知",
+   "school": "nju",
+   "title": "2026年12月16日、12月18日普通话水平测试网络报名通知",
+   "url": "https://jw.nju.edu.cn/f9/71/c26263a850289/page.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-16",
    "tier": "urgent",
    "firstSeenAt": "2026-12-04T18:43:56.859Z",
    "unit": "本科生院"
@@ -346,6 +346,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-27T10:32:05.188Z",
    "unit": "本科生院"
+  },
+  {
+   "id": "1fc5d71fd8d36737",
+   "sourceId": "nubs-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "nju",
+   "title": "南京大学商学院2027年学术学位博士研究生“申请-考核制”招生选拔实施细则",
+   "url": "https://nubs.nju.edu.cn/f7/ac/c8896a849836/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "商学院"
   },
   {
    "id": "2b6734bc7e42a21c",
@@ -384,21 +399,6 @@
    "school": "nju",
    "title": "南京大学商学院2027年会计博士专业学位（DPAcc）研究生“申请-考核制”招生选拔实施细则",
    "url": "https://nubs.nju.edu.cn/f7/ad/c8896a849837/page.htm",
-   "date": "2026-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T16:28:00.178Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "1fc5d71fd8d36737",
-   "sourceId": "nubs-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "nju",
-   "title": "南京大学商学院2027年学术学位博士研究生“申请-考核制”招生选拔实施细则",
-   "url": "https://nubs.nju.edu.cn/f7/ac/c8896a849836/page.htm",
    "date": "2026-11-25",
    "tag": null,
    "category": null,
@@ -749,6 +749,21 @@
    "unit": "医学院"
   },
   {
+   "id": "351dfff388ca3c18",
+   "sourceId": "cs-yngg",
+   "sourceName": "计算机学院·院内公告",
+   "school": "nju",
+   "title": "南京大学计算机学院学术学位博士研究生“申请-考核制”招生选拔实施细则（2026）",
+   "url": "https://cs.nju.edu.cn/38/b0/c1702a800944/page.htm",
+   "date": "2025-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "计算机学院"
+  },
+  {
    "id": "7898c8c7047482bb",
    "sourceId": "cs-yngg",
    "sourceName": "计算机学院·院内公告",
@@ -764,19 +779,19 @@
    "unit": "计算机学院"
   },
   {
-   "id": "351dfff388ca3c18",
-   "sourceId": "cs-yngg",
-   "sourceName": "计算机学院·院内公告",
+   "id": "2348e8e9f321be3f",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
    "school": "nju",
-   "title": "南京大学计算机学院学术学位博士研究生“申请-考核制”招生选拔实施细则（2026）",
-   "url": "https://cs.nju.edu.cn/38/b0/c1702a800944/page.htm",
-   "date": "2025-12-08",
+   "title": "【学工】南京大学医学院2025年度研究生奖学金评选工作通知",
+   "url": "https://med.nju.edu.cn/15/85/c52490a791941/page.htm",
+   "date": "2025-09-30",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T16:28:00.178Z",
-   "unit": "计算机学院"
+   "unit": "医学院"
   },
   {
    "id": "eea024820029d316",
@@ -795,21 +810,6 @@
    "unit": "医学院"
   },
   {
-   "id": "2348e8e9f321be3f",
-   "sourceId": "med-tzgg",
-   "sourceName": "医学院·通知公告",
-   "school": "nju",
-   "title": "【学工】南京大学医学院2025年度研究生奖学金评选工作通知",
-   "url": "https://med.nju.edu.cn/15/85/c52490a791941/page.htm",
-   "date": "2025-09-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T16:28:00.178Z",
-   "unit": "医学院"
-  },
-  {
    "id": "bb7bdac7906696c9",
    "sourceId": "cs-yngg",
    "sourceName": "计算机学院·院内公告",
@@ -823,6 +823,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T16:28:00.178Z",
    "unit": "计算机学院"
+  },
+  {
+   "id": "980935f081fa76f3",
+   "sourceId": "jc-tzgg",
+   "sourceName": "新闻传播学院·通知公告",
+   "school": "nju",
+   "title": "南京大学新闻传播学院第35届中国新闻奖报送作品公示",
+   "url": "https://jc.nju.edu.cn/info/1009/21281.htm",
+   "date": "2025-05-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.025Z",
+   "unit": "新闻传播学院"
   }
  ]
 }

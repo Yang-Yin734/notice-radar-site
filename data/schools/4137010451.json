@@ -1,0 +1,102 @@
+{
+ "school": "4137010451",
+ "name": "鲁东大学",
+ "province": "山东省",
+ "city": "烟台市",
+ "generatedAt": "2026-12-15T05:24:04.173Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 1
+  }
+ ],
+ "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [
+    "商学院·通知公告"
+   ],
+   "count": 1
+  }
+ ],
+ "sourceCatalog": [],
+ "sourceChecks": {},
+ "items": [
+  {
+   "id": "c1870a2412f4f6af",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010451",
+   "title": "鲁大教字〔2026〕143号关于做好2026年下半年全国大学英语四六级考试工作的通知 2026-11-24",
+   "url": "https://jwc.ldu.edu.cn/info/1005/3413.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:31.398Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f6ee7d82f10c6a7d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010451",
+   "title": "鲁大教字〔2026〕142号关于做好2026届毕业生学籍登记表存档工作的通知 2026-11-24",
+   "url": "https://jwc.ldu.edu.cn/info/1005/3412.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:31.398Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d70a63692f9804fa",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010451",
+   "title": "鲁大教字〔2026〕141号关于毕业生线上图像信息采集的通知 2026-11-16",
+   "url": "https://jwc.ldu.edu.cn/info/1005/3400.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:31.398Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e2233627f896e890",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4137010451",
+   "title": "鲁大教字〔2025〕102号关于做好2025级新生学籍信息自查工作的通知",
+   "url": "https://sxy.ldu.edu.cn/info/1014/1008.htm",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:54.760Z",
+   "unit": "商学院"
+  }
+ ]
+}

@@ -3,18 +3,23 @@
  "name": "北京航空航天大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-14T04:25:26.634Z",
- "total": 32,
+ "generatedAt": "2026-12-15T05:25:18.621Z",
+ "total": 45,
  "bySource": [
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
-   "count": 5
+   "count": 6
   },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
-   "count": 1
+   "count": 2
   },
   {
    "sourceId": "law-tzgg",
@@ -30,6 +35,11 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "count": 7
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
@@ -42,12 +52,28 @@
    "count": 14
   },
   {
+   "id": "电子信息工程学院",
+   "name": "电子信息工程学院",
+   "sources": [
+    "电子信息工程学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
    "id": "计算机学院",
    "name": "计算机学院",
    "sources": [
     "计算机学院·通知公告"
    ],
    "count": 7
+  },
+  {
+   "id": "数学科学学院",
+   "name": "数学科学学院",
+   "sources": [
+    "数学科学学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "法学院",
@@ -58,12 +84,12 @@
    "count": 5
   },
   {
-   "id": "数学科学学院",
-   "name": "数学科学学院",
+   "id": "化学学院",
+   "name": "化学学院",
    "sources": [
-    "数学科学学院·通知公告"
+    "化学学院·通知公告"
    ],
-   "count": 5
+   "count": 2
   },
   {
    "id": "经济管理学院",
@@ -71,19 +97,7 @@
    "sources": [
     "经济管理学院·通知公告"
    ],
-   "count": 1
-  },
-  {
-   "id": "电子信息工程学院",
-   "name": "电子信息工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "化学学院",
-   "name": "化学学院",
-   "sources": [],
-   "count": 0
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -190,6 +204,66 @@
  },
  "items": [
   {
+   "id": "b72ec38d1a187a56",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "buaa",
+   "title": "北京航空航天大学电子信息工程学院S参数扩频模块研制项目外协单位遴选专家论证结果公示",
+   "url": "https://ee.buaa.edu.cn/info/1080/14414.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:58.176Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "c499df25a5369475",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "buaa",
+   "title": "北京航空航天大学数学科学学院2027年博士研究生（硕博连读）综合面试结果公示",
+   "url": "http://math.buaa.edu.cn/info/1014/5310.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:58.176Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "f0bd9d5be3650ae6",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "buaa",
+   "title": "2027年硕博连读博士研究生招生材料审核结果公示",
+   "url": "http://sem.buaa.edu.cn/info/1095/23571.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:58.176Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "203490c5e9ddb68c",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "buaa",
+   "title": "北京航空航天大学电子信息工程学院低空目标冲突实时监测技术测试加工项目外协单位遴选比价结果公示",
+   "url": "https://ee.buaa.edu.cn/info/1080/14413.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:58.176Z",
+   "unit": "电子信息工程学院"
+  },
+  {
    "id": "775a2faa68a15740",
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
@@ -205,19 +279,19 @@
    "unit": "数学科学学院"
   },
   {
-   "id": "bfef611cbdc4894b",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
+   "id": "ffc2911b27c97160",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
    "school": "buaa",
-   "title": "经济管理学院关于2025-2026学年少数民族生励志奋进奖学金评选结果公示",
-   "url": "http://sem.buaa.edu.cn/info/1096/23568.htm",
+   "title": "2026年秋季学期电子信息工程学院学生党建创新基金立项项目公示",
+   "url": "https://ee.buaa.edu.cn/info/1078/14412.htm",
    "date": "2026-12-10",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T04:13:28.918Z",
-   "unit": "经济管理学院"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:58.176Z",
+   "unit": "电子信息工程学院"
   },
   {
    "id": "b8eb060ce27109fa",
@@ -235,6 +309,51 @@
    "unit": "法学院"
   },
   {
+   "id": "bfef611cbdc4894b",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "buaa",
+   "title": "经济管理学院关于2025-2026学年少数民族生励志奋进奖学金评选结果公示",
+   "url": "http://sem.buaa.edu.cn/info/1096/23568.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "136adb6c65f8caab",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "buaa",
+   "title": "北京航空航天大学电子信息工程学院“地理匹配算法优化与插件研制”项目外协单位遴选比价结果公示",
+   "url": "https://ee.buaa.edu.cn/info/1080/14407.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:58.176Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "7644197d92b83a8a",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "buaa",
+   "title": "北京航空航天大学电子信息工程学院″半实物仿真支撑平台软件集成与测试”项目外协单位遴选竞价结果公示",
+   "url": "https://ee.buaa.edu.cn/info/1080/14406.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:58.176Z",
+   "unit": "电子信息工程学院"
+  },
+  {
    "id": "55905d44b5835277",
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
@@ -248,6 +367,67 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:13:28.918Z",
    "unit": "数学科学学院"
+  },
+  {
+   "id": "51ed25c0ed23b71e",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "buaa",
+   "title": "北京航空航天大学电子信息工程学院RCS测试场地多径仿真分析项目外协单位遴选比价结果公示",
+   "url": "https://ee.buaa.edu.cn/info/1080/14404.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:58.176Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "98e20abfe8b2b784",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "buaa",
+   "title": "电子信息工程学院2027届春季毕业生振兴国防就业奖学金评审通知",
+   "url": "https://ee.buaa.edu.cn/info/1078/14405.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-11",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:58.176Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "ff4844984e5afa52",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "buaa",
+   "title": "北京航空航天大学电子信息工程学院“资源优化调度软件第三方测试”项目外协单位遴选比价结果公示",
+   "url": "https://ee.buaa.edu.cn/info/1080/14402.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:58.176Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "6dc125684b714f80",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "buaa",
+   "title": "北京航空航天大学电子信息工程学院导航性能测试项目外协单位遴选比价结果公示",
+   "url": "https://ee.buaa.edu.cn/info/1080/14390.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:58.176Z",
+   "unit": "电子信息工程学院"
   },
   {
    "id": "565f715bd6a76768",
@@ -295,21 +475,6 @@
    "unit": "教务处"
   },
   {
-   "id": "b91ee802a065cadd",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学科学学院·通知公告",
-   "school": "buaa",
-   "title": "北京航空航天大学数学科学学院 2025-2026学年学习优秀奖学金推荐结果公示",
-   "url": "http://math.buaa.edu.cn/info/1058/5264.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T04:13:28.918Z",
-   "unit": "数学科学学院"
-  },
-  {
    "id": "6ae0899375dd4f57",
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
@@ -321,6 +486,21 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "b91ee802a065cadd",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "buaa",
+   "title": "北京航空航天大学数学科学学院 2025-2026学年学习优秀奖学金推荐结果公示",
+   "url": "http://math.buaa.edu.cn/info/1058/5264.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:13:28.918Z",
    "unit": "数学科学学院"
   },
@@ -355,6 +535,21 @@
    "unit": "教务处"
   },
   {
+   "id": "051750d662379b5f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "buaa",
+   "title": "2026年北京航空航天大学物理竞赛获奖名单",
+   "url": "https://jiaowu.buaa.edu.cn/info/1016/9235.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-11-09T08:27:49.407Z",
+   "unit": "教务处"
+  },
+  {
    "id": "5c783d0f04198e53",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -366,21 +561,6 @@
    "category": "教务",
    "alsoIn": [],
    "deadline": "2026-11-07",
-   "tier": "digest",
-   "firstSeenAt": "2026-11-09T08:27:49.407Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "051750d662379b5f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "buaa",
-   "title": "2026年北京航空航天大学物理竞赛获奖名单",
-   "url": "https://jiaowu.buaa.edu.cn/info/1016/9235.htm",
-   "date": "2026-11-02",
-   "tag": null,
-   "category": "教务",
-   "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-11-09T08:27:49.407Z",
    "unit": "教务处"
@@ -678,6 +858,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:13:28.918Z",
    "unit": "法学院"
+  },
+  {
+   "id": "dd4ca67145e6d445",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "buaa",
+   "title": "化学学院“实验7号楼通风系统维保”竞价结果公示",
+   "url": "http://sce.buaa.edu.cn/info/1014/1717.htm",
+   "date": "2025-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:58.176Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "0f381203ac3b1ee2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "buaa",
+   "title": "化学学院“实验楼学生工位购置及改造”竞价结果公示",
+   "url": "http://sce.buaa.edu.cn/info/1014/1720.htm",
+   "date": "2025-03-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:58.176Z",
+   "unit": "化学学院"
   }
  ]
 }

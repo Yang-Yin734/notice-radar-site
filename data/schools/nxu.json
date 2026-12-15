@@ -3,21 +3,47 @@
  "name": "宁夏大学",
  "province": "宁夏回族自治区",
  "city": "银川市",
- "generatedAt": "2026-12-14T04:25:26.634Z",
- "total": 7,
+ "generatedAt": "2026-12-15T05:25:35.737Z",
+ "total": 22,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "本科生院·通知公告",
    "count": 7
+  },
+  {
+   "sourceId": "rwxy-tzgg",
+   "sourceName": "宁夏大学文学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "see-tzgg",
+   "sourceName": "宁夏大学生态环境学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
+  {
+   "id": "宁夏大学文学院",
+   "name": "宁夏大学文学院",
+   "sources": [
+    "宁夏大学文学院·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "本科生院",
    "name": "本科生院",
    "sources": [
     "本科生院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "宁夏大学生态环境学院",
+   "name": "宁夏大学生态环境学院",
+   "sources": [
+    "宁夏大学生态环境学院·通知公告"
    ],
    "count": 7
   }
@@ -55,6 +81,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:37:11.551Z",
    "unit": "本科生院"
+  },
+  {
+   "id": "34d10d81ee97c5f6",
+   "sourceId": "rwxy-tzgg",
+   "sourceName": "宁夏大学文学院·通知公告",
+   "school": "nxu",
+   "title": "宁夏大学文学院2027年接收推免生面试成绩公示",
+   "url": "https://rwxy.nxu.edu.cn/info/1059/3542.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学文学院"
+  },
+  {
+   "id": "40397a8743e46f26",
+   "sourceId": "see-tzgg",
+   "sourceName": "宁夏大学生态环境学院·通知公告",
+   "school": "nxu",
+   "title": "2027年生态环境学院硕士研究生推免复试实施细则",
+   "url": "https://see.nxu.edu.cn/info/1016/3781.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学生态环境学院"
+  },
+  {
+   "id": "90c6d4c7d6907c59",
+   "sourceId": "rwxy-tzgg",
+   "sourceName": "宁夏大学文学院·通知公告",
+   "school": "nxu",
+   "title": "宁夏大学文学院2027年接收推免生（含直博生）工作实施细则",
+   "url": "https://rwxy.nxu.edu.cn/info/1059/3541.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学文学院"
   },
   {
    "id": "92bf25f784f17d58",
@@ -145,6 +216,187 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:37:11.551Z",
    "unit": "本科生院"
+  },
+  {
+   "id": "49a7bed112107dcc",
+   "sourceId": "rwxy-tzgg",
+   "sourceName": "宁夏大学文学院·通知公告",
+   "school": "nxu",
+   "title": "宁夏大学文学院2026年硕士研究生招生调剂考生复试成绩公示",
+   "url": "https://rwxy.nxu.edu.cn/info/1059/3501.htm",
+   "date": "2026-04-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学文学院"
+  },
+  {
+   "id": "8d9047a5eefe6f07",
+   "sourceId": "see-tzgg",
+   "sourceName": "宁夏大学生态环境学院·通知公告",
+   "school": "nxu",
+   "title": "宁夏大学生态环境学院2026年硕士研究生调剂复试成绩公示",
+   "url": "https://see.nxu.edu.cn/info/1016/3689.htm",
+   "date": "2026-04-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学生态环境学院"
+  },
+  {
+   "id": "1d596cb3d952d828",
+   "sourceId": "see-tzgg",
+   "sourceName": "宁夏大学生态环境学院·通知公告",
+   "school": "nxu",
+   "title": "宁夏大学生态环境学院2026年硕士研究生招生一志愿复试成绩公示",
+   "url": "https://see.nxu.edu.cn/info/1016/3664.htm",
+   "date": "2026-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学生态环境学院"
+  },
+  {
+   "id": "67aabfaaebff0d43",
+   "sourceId": "rwxy-tzgg",
+   "sourceName": "宁夏大学文学院·通知公告",
+   "school": "nxu",
+   "title": "宁夏大学文学院2026年硕士研究生一志愿考生复试成绩公示",
+   "url": "https://rwxy.nxu.edu.cn/info/1059/3492.htm",
+   "date": "2026-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学文学院"
+  },
+  {
+   "id": "7b4be778bbd575ab",
+   "sourceId": "see-tzgg",
+   "sourceName": "宁夏大学生态环境学院·通知公告",
+   "school": "nxu",
+   "title": "生态学一级学科博士学位点2026年博士研究生申请-考核招生选拔实施细则",
+   "url": "https://see.nxu.edu.cn/info/1016/3613.htm",
+   "date": "2026-03-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学生态环境学院"
+  },
+  {
+   "id": "f5dbe903ffbb330c",
+   "sourceId": "see-tzgg",
+   "sourceName": "宁夏大学生态环境学院·通知公告",
+   "school": "nxu",
+   "title": "生态环境学院博士学位点2026年研究生硕博连读选拔拟推荐名单公示",
+   "url": "https://see.nxu.edu.cn/info/1016/3481.htm",
+   "date": "2026-01-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学生态环境学院"
+  },
+  {
+   "id": "ebe949ebda8c6774",
+   "sourceId": "see-tzgg",
+   "sourceName": "宁夏大学生态环境学院·通知公告",
+   "school": "nxu",
+   "title": "关于生态环境学院生态学博士学位点2026年研究生硕博连读选拔工作的通知",
+   "url": "https://see.nxu.edu.cn/info/1016/3471.htm",
+   "date": "2025-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学生态环境学院"
+  },
+  {
+   "id": "68ed048f54db837d",
+   "sourceId": "rwxy-tzgg",
+   "sourceName": "宁夏大学文学院·通知公告",
+   "school": "nxu",
+   "title": "宁夏大学文学院2026年接收推免生复试成绩公示",
+   "url": "https://rwxy.nxu.edu.cn/info/1059/3384.htm",
+   "date": "2025-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学文学院"
+  },
+  {
+   "id": "d6a8330b87b295f6",
+   "sourceId": "rwxy-tzgg",
+   "sourceName": "宁夏大学文学院·通知公告",
+   "school": "nxu",
+   "title": "宁夏大学文学院2026年接收推免生复试录取工作实施细则",
+   "url": "https://rwxy.nxu.edu.cn/info/1059/3331.htm",
+   "date": "2025-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学文学院"
+  },
+  {
+   "id": "d058e11d63308bff",
+   "sourceId": "see-tzgg",
+   "sourceName": "宁夏大学生态环境学院·通知公告",
+   "school": "nxu",
+   "title": "公示",
+   "url": "https://see.nxu.edu.cn/info/1016/3442.htm",
+   "date": "2025-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学生态环境学院"
+  },
+  {
+   "id": "6ff4e65a0a3d9af5",
+   "sourceId": "rwxy-tzgg",
+   "sourceName": "宁夏大学文学院·通知公告",
+   "school": "nxu",
+   "title": "宁夏大学文学院2025年硕士研究生调剂考生复试成绩公示",
+   "url": "https://rwxy.nxu.edu.cn/info/1059/3281.htm",
+   "date": "2025-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学文学院"
+  },
+  {
+   "id": "476e64bae3da6adb",
+   "sourceId": "rwxy-tzgg",
+   "sourceName": "宁夏大学文学院·通知公告",
+   "school": "nxu",
+   "title": "宁夏大学文学院2025年硕士研究生复试一志愿考生复试成绩",
+   "url": "https://rwxy.nxu.edu.cn/info/1059/3263.htm",
+   "date": "2025-03-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:29.310Z",
+   "unit": "宁夏大学文学院"
   }
  ]
 }

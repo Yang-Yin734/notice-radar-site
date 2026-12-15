@@ -3,16 +3,57 @@
  "name": "湖南工程学院",
  "province": "湖南省",
  "city": "湘潭市",
- "generatedAt": "2026-12-14T04:25:26.634Z",
- "total": 5,
+ "generatedAt": "2026-12-15T05:24:31.836Z",
+ "total": 30,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "energy-tzgg",
+   "sourceName": "智慧建造与能源工程学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学与工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "医学工程技术学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学与工程学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
+  {
+   "id": "智慧建造与能源工程学院",
+   "name": "智慧建造与能源工程学院",
+   "sources": [
+    "智慧建造与能源工程学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "医学工程技术学院",
+   "name": "医学工程技术学院",
+   "sources": [
+    "医学工程技术学院·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -20,6 +61,30 @@
     "教务·通知公告"
    ],
    "count": 5
+  },
+  {
+   "id": "信息科学与工程学院",
+   "name": "信息科学与工程学院",
+   "sources": [
+    "信息科学与工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "体育科学与工程学院",
+   "name": "体育科学与工程学院",
+   "sources": [
+    "体育科学与工程学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -73,6 +138,36 @@
    "unit": "教务"
   },
   {
+   "id": "3fa8d4bc887851cb",
+   "sourceId": "energy-tzgg",
+   "sourceName": "智慧建造与能源工程学院·通知公告",
+   "school": "4143011342",
+   "title": "关于2026年湖南省大学生风景园林与可持续建筑设计竞赛湖南工程学院校内选拔赛评选结果的通报",
+   "url": "https://jzx.hnie.edu.cn/info/1040/5394.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "智慧建造与能源工程学院"
+  },
+  {
+   "id": "6a972768659b11bc",
+   "sourceId": "energy-tzgg",
+   "sourceName": "智慧建造与能源工程学院·通知公告",
+   "school": "4143011342",
+   "title": "关于2026年湖南省大学生风景园林与可持续建筑设计竞赛湖南工程学院校内选拔赛获奖作品的公示（排名不分先后）",
+   "url": "https://jzx.hnie.edu.cn/info/1040/5395.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "智慧建造与能源工程学院"
+  },
+  {
    "id": "909d3708daa84f6e",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -104,6 +199,36 @@
    "unit": "教务"
   },
   {
+   "id": "bcc48a375b78eee3",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学与工程学院·通知公告",
+   "school": "4143011342",
+   "title": "信息科学与工程学院 2026－2027学年第一学期本科生转专业实施细则",
+   "url": "https://sise.hnie.edu.cn/info/1055/3671.htm",
+   "date": "2026-07-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "信息科学与工程学院"
+  },
+  {
+   "id": "c851252843e08f0a",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学工程技术学院·通知公告",
+   "school": "4143011342",
+   "title": "医学工程技术学院2026-2027学年第一学期本科生转专业实施细则",
+   "url": "https://yxgc.hnie.edu.cn/info/1044/1480.htm",
+   "date": "2026-06-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "医学工程技术学院"
+  },
+  {
    "id": "758a7db65eb093ab",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -117,6 +242,322 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:08:02.139Z",
    "unit": "教务"
+  },
+  {
+   "id": "ec760501ece1bfa9",
+   "sourceId": "energy-tzgg",
+   "sourceName": "智慧建造与能源工程学院·通知公告",
+   "school": "4143011342",
+   "title": "关于举办2026年湖南省大学生风景园林与可持续建筑设计竞赛（校内选拔）的通知",
+   "url": "https://jzx.hnie.edu.cn/info/1040/5382.htm",
+   "date": "2026-06-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "智慧建造与能源工程学院"
+  },
+  {
+   "id": "daea4430a25c9d2e",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学工程技术学院·通知公告",
+   "school": "4143011342",
+   "title": "第十二届全国大学生医学创新大赛暨“一带一路”国际竞赛——湖南工程学院校赛结果公示",
+   "url": "https://yxgc.hnie.edu.cn/info/1044/1416.htm",
+   "date": "2026-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "医学工程技术学院"
+  },
+  {
+   "id": "666f6b9590d08cdb",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学工程技术学院·通知公告",
+   "school": "4143011342",
+   "title": "关于举办第十二届全国大学生医学创新大赛暨“一带一路”国际竞赛校内选拔赛的通知",
+   "url": "https://yxgc.hnie.edu.cn/info/1044/1410.htm",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "医学工程技术学院"
+  },
+  {
+   "id": "f82ec9389f62d01b",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学工程技术学院·通知公告",
+   "school": "4143011342",
+   "title": "关于组织参加第十二届全国大学生医学创新大赛暨“一带一路”国际竞赛（医创赛）的通知",
+   "url": "https://yxgc.hnie.edu.cn/info/1044/1407.htm",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "医学工程技术学院"
+  },
+  {
+   "id": "4a4925d17fcd8d98",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学与工程学院·通知公告",
+   "school": "4143011342",
+   "title": "信息科学与工程学院2026年春季学期本科生转专业工作细则",
+   "url": "https://sise.hnie.edu.cn/info/1055/3221.htm",
+   "date": "2026-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "信息科学与工程学院"
+  },
+  {
+   "id": "e903da47186b12f8",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学工程技术学院·通知公告",
+   "school": "4143011342",
+   "title": "医学工程技术学院2026年春季学期本科生转专业工作细则",
+   "url": "https://yxgc.hnie.edu.cn/info/1044/1373.htm",
+   "date": "2026-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "医学工程技术学院"
+  },
+  {
+   "id": "cf550dbb2d4c5863",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学工程技术学院·通知公告",
+   "school": "4143011342",
+   "title": "【创新创业讲座】全国大学生医学创新大赛暨 “一带一路”国际竞赛2026赛季解析",
+   "url": "https://yxgc.hnie.edu.cn/info/1044/1304.htm",
+   "date": "2025-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "医学工程技术学院"
+  },
+  {
+   "id": "4f86fd14230d9b9d",
+   "sourceId": "energy-tzgg",
+   "sourceName": "智慧建造与能源工程学院·通知公告",
+   "school": "4143011342",
+   "title": "关于2025年上半年团员发展名单的公示",
+   "url": "https://jzx.hnie.edu.cn/info/1040/5027.htm",
+   "date": "2025-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "智慧建造与能源工程学院"
+  },
+  {
+   "id": "825e83a9757dca3e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4143011342",
+   "title": "湖南工程学院关于举办第十一届大学生思想政治理论课研究性学习成果展示竞赛的通知",
+   "url": "https://rwx.hnie.edu.cn/info/1044/1611.htm",
+   "date": "2025-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "843b1c92d2a84855",
+   "sourceId": "energy-tzgg",
+   "sourceName": "智慧建造与能源工程学院·通知公告",
+   "school": "4143011342",
+   "title": "湖南省教育厅关于组织举办2025年全省普通高校大学生学科竞赛的通知",
+   "url": "https://jzx.hnie.edu.cn/info/1040/5017.htm",
+   "date": "2025-03-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "智慧建造与能源工程学院"
+  },
+  {
+   "id": "419d9494b3d53d7b",
+   "sourceId": "energy-tzgg",
+   "sourceName": "智慧建造与能源工程学院·通知公告",
+   "school": "4143011342",
+   "title": "关于2024年秋季学期文化素质教育课程选课的通知",
+   "url": "https://jzx.hnie.edu.cn/info/1040/4732.htm",
+   "date": "2024-10-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "智慧建造与能源工程学院"
+  },
+  {
+   "id": "af1a2207760a0f23",
+   "sourceId": "energy-tzgg",
+   "sourceName": "智慧建造与能源工程学院·通知公告",
+   "school": "4143011342",
+   "title": "关于开展2023~2024学年湖南工程学院大学生创新创业奖学金评选工作的通知",
+   "url": "https://jzx.hnie.edu.cn/info/1040/4706.htm",
+   "date": "2024-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "智慧建造与能源工程学院"
+  },
+  {
+   "id": "6cc45b7a92fa1ac9",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学与工程学院·通知公告",
+   "school": "4143011342",
+   "title": "【2024年度普法考试通知】",
+   "url": "https://tyb.hnie.edu.cn/info/1045/3353.htm",
+   "date": "2024-10-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "体育科学与工程学院"
+  },
+  {
+   "id": "4f30cfcd3226f2e0",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学与工程学院·通知公告",
+   "school": "4143011342",
+   "title": "信息科学与工程学院2024届本科优秀设计（论文） 推荐公示",
+   "url": "https://sise.hnie.edu.cn/info/1055/2873.htm",
+   "date": "2024-06-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "信息科学与工程学院"
+  },
+  {
+   "id": "1593d14c565d1c47",
+   "sourceId": "energy-tzgg",
+   "sourceName": "智慧建造与能源工程学院·通知公告",
+   "school": "4143011342",
+   "title": "关于举办 2024年第五届湖南省大学生可持续建筑设计竞赛（校内选拔）的通知",
+   "url": "https://jzx.hnie.edu.cn/info/1040/4702.htm",
+   "date": "2024-05-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "智慧建造与能源工程学院"
+  },
+  {
+   "id": "101ea44002e30625",
+   "sourceId": "energy-tzgg",
+   "sourceName": "智慧建造与能源工程学院·通知公告",
+   "school": "4143011342",
+   "title": "关于湖南工程学院第十五届力学竞赛暨湖南省第二十届大学生力学竞赛选拔赛获奖的通知",
+   "url": "https://jzx.hnie.edu.cn/info/1040/4703.htm",
+   "date": "2024-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "智慧建造与能源工程学院"
+  },
+  {
+   "id": "6a2f61ec70ab33a8",
+   "sourceId": "energy-tzgg",
+   "sourceName": "智慧建造与能源工程学院·通知公告",
+   "school": "4143011342",
+   "title": "教通〔2023〕49号关于做好2023年入学新生学信网学籍信息查询工作的通知",
+   "url": "https://jzx.hnie.edu.cn/info/1040/4178.htm",
+   "date": "2023-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "智慧建造与能源工程学院"
+  },
+  {
+   "id": "0205d9ca3e3a13a7",
+   "sourceId": "energy-tzgg",
+   "sourceName": "智慧建造与能源工程学院·通知公告",
+   "school": "4143011342",
+   "title": "关于启动2024年“挑战杯”湖南工程学院大学生创业计划竞赛的预通知",
+   "url": "https://jzx.hnie.edu.cn/info/1040/4176.htm",
+   "date": "2023-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "智慧建造与能源工程学院"
+  },
+  {
+   "id": "261fe1c546fb62dd",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学与工程学院·通知公告",
+   "school": "4143011342",
+   "title": "湖南工程学院2023年秋季学期2023级学生体育俱乐部课程网上选课通知",
+   "url": "https://tyb.hnie.edu.cn/info/1045/3169.htm",
+   "date": "2023-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2023-10-09",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "体育科学与工程学院"
+  },
+  {
+   "id": "870b20917d71daa0",
+   "sourceId": "energy-tzgg",
+   "sourceName": "智慧建造与能源工程学院·通知公告",
+   "school": "4143011342",
+   "title": "毕业生就业推荐表",
+   "url": "https://jzx.hnie.edu.cn/info/1040/4185.htm",
+   "date": "2023-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "智慧建造与能源工程学院"
+  },
+  {
+   "id": "6b81f15b1e0b50ca",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学与工程学院·通知公告",
+   "school": "4143011342",
+   "title": "文明寝室评比结果公示",
+   "url": "https://sise.hnie.edu.cn/info/1055/2406.htm",
+   "date": "2022-11-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:58.101Z",
+   "unit": "信息科学与工程学院"
   }
  ]
 }

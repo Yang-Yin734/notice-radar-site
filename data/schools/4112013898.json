@@ -3,18 +3,18 @@
  "name": "北京科技大学天津学院",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-14T03:24:34.748Z",
+ "generatedAt": "2026-12-15T05:22:59.489Z",
  "total": 11,
  "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·教学运行",
-   "count": 4
-  },
   {
    "sourceId": "jwc-kskw",
    "sourceName": "教务·考试考务",
    "count": 7
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·教学运行",
+   "count": 4
   }
  ],
  "units": [
@@ -22,8 +22,8 @@
    "id": "教务",
    "name": "教务",
    "sources": [
-    "教务·教学运行",
-    "教务·考试考务"
+    "教务·考试考务",
+    "教务·教学运行"
    ],
    "count": 11
   }
@@ -62,27 +62,28 @@
  },
  "items": [
   {
+   "id": "2c172d57818d7d85",
+   "sourceId": "jwc-kskw",
+   "sourceName": "教务·考试考务",
+   "school": "4112013898",
+   "title": "2026年下半年全国大学英语四六级考试报名通知",
+   "url": "https://tj.ustb.edu.cn/jwc/info/1171/3191.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-10-12",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:20:36.281Z",
+   "unit": "教务"
+  },
+  {
    "id": "330718a341e853f1",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·教学运行",
    "school": "4112013898",
    "title": "2025-2026-2学期选课安排",
    "url": "https://tj.ustb.edu.cn/jwc/info/1161/2961.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T17:20:36.281Z",
-   "unit": "教务"
-  },
-  {
-   "id": "8e88d650768687d0",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·教学运行",
-   "school": "4112013898",
-   "title": "2025-2026-1学期选课安排",
-   "url": "https://tj.ustb.edu.cn/jwc/info/1161/2751.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -108,44 +109,12 @@
    "unit": "教务"
   },
   {
-   "id": "9dd73f8083ee1356",
+   "id": "8e88d650768687d0",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·教学运行",
    "school": "4112013898",
-   "title": "2024-2025-1学期选课安排",
-   "url": "https://tj.ustb.edu.cn/jwc/info/1161/1511.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-08-30",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T17:20:36.281Z",
-   "unit": "教务"
-  },
-  {
-   "id": "2c172d57818d7d85",
-   "sourceId": "jwc-kskw",
-   "sourceName": "教务·考试考务",
-   "school": "4112013898",
-   "title": "2026年下半年全国大学英语四六级考试报名通知",
-   "url": "https://tj.ustb.edu.cn/jwc/info/1171/3191.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-10-12",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T17:20:36.281Z",
-   "unit": "教务"
-  },
-  {
-   "id": "d5bf35c3300627f7",
-   "sourceId": "jwc-kskw",
-   "sourceName": "教务·考试考务",
-   "school": "4112013898",
-   "title": "2026年下半年（第78次）全国计算机等级考试报考简章",
-   "url": "https://tj.ustb.edu.cn/jwc/info/1171/3131.htm",
+   "title": "2025-2026-1学期选课安排",
+   "url": "https://tj.ustb.edu.cn/jwc/info/1161/2751.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -170,31 +139,17 @@
    "unit": "教务"
   },
   {
-   "id": "e79150cfe4ef2f6e",
-   "sourceId": "jwc-kskw",
-   "sourceName": "教务·考试考务",
+   "id": "9dd73f8083ee1356",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·教学运行",
    "school": "4112013898",
-   "title": "2025年9月（第76次）全国计算机等级考试北京科技大学天津学院报考简章",
-   "url": "https://tj.ustb.edu.cn/jwc/info/1171/2701.htm",
+   "title": "2024-2025-1学期选课安排",
+   "url": "https://tj.ustb.edu.cn/jwc/info/1161/1511.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T17:20:36.281Z",
-   "unit": "教务"
-  },
-  {
-   "id": "fdcdf6856cd567b2",
-   "sourceId": "jwc-kskw",
-   "sourceName": "教务·考试考务",
-   "school": "4112013898",
-   "title": "2025年3月（第75次）全国计算机等级考试北京科技大学天津学院报考简章",
-   "url": "https://tj.ustb.edu.cn/jwc/info/1171/2531.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
+   "deadline": "2027-08-30",
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T17:20:36.281Z",
    "unit": "教务"
@@ -215,6 +170,36 @@
    "unit": "教务"
   },
   {
+   "id": "d5bf35c3300627f7",
+   "sourceId": "jwc-kskw",
+   "sourceName": "教务·考试考务",
+   "school": "4112013898",
+   "title": "2026年下半年（第78次）全国计算机等级考试报考简章",
+   "url": "https://tj.ustb.edu.cn/jwc/info/1171/3131.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:20:36.281Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e79150cfe4ef2f6e",
+   "sourceId": "jwc-kskw",
+   "sourceName": "教务·考试考务",
+   "school": "4112013898",
+   "title": "2025年9月（第76次）全国计算机等级考试北京科技大学天津学院报考简章",
+   "url": "https://tj.ustb.edu.cn/jwc/info/1171/2701.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:20:36.281Z",
+   "unit": "教务"
+  },
+  {
    "id": "f6aaf118ca0a608a",
    "sourceId": "jwc-kskw",
    "sourceName": "教务·考试考务",
@@ -226,6 +211,21 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2027-03-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:20:36.281Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fdcdf6856cd567b2",
+   "sourceId": "jwc-kskw",
+   "sourceName": "教务·考试考务",
+   "school": "4112013898",
+   "title": "2025年3月（第75次）全国计算机等级考试北京科技大学天津学院报考简章",
+   "url": "https://tj.ustb.edu.cn/jwc/info/1171/2531.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T17:20:36.281Z",
    "unit": "教务"

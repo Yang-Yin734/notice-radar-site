@@ -1,0 +1,59 @@
+{
+ "school": "4112010072",
+ "name": "天津音乐学院",
+ "province": "天津市",
+ "city": "",
+ "generatedAt": "2026-12-15T05:22:58.618Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
+ "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  }
+ ],
+ "sourceCatalog": [],
+ "sourceChecks": {},
+ "items": [
+  {
+   "id": "512cabbda5568244",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010072",
+   "title": "我校本科生毕业设计（论文）获评“第十六届天津市级本科生优秀毕业设计（论文）”",
+   "url": "https://mp.weixin.qq.com/s/wWzqabhxxAwT8iC6BMQZmg",
+   "date": "2026-06-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:12.656Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6f73a16b841feb3b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010072",
+   "title": "学生选课系统",
+   "url": "http://jwxk.tjcm.edu.cn:8080/tjyyjw/",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:12.656Z",
+   "unit": "教务"
+  }
+ ]
+}

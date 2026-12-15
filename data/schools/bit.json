@@ -3,28 +3,28 @@
  "name": "北京理工大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-14T04:25:26.634Z",
- "total": 52,
+ "generatedAt": "2026-12-15T05:25:17.657Z",
+ "total": 55,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 8
+   "count": 9
   },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
-   "count": 11
+   "count": 12
   },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学与化工学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "law-tzgg",
@@ -47,7 +47,7 @@
    "sources": [
     "物理学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "数学与统计学院",
@@ -55,7 +55,7 @@
    "sources": [
     "数学与统计学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "教务处",
@@ -63,7 +63,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "化学与化工学院",
@@ -189,6 +189,51 @@
   }
  },
  "items": [
+  {
+   "id": "ecb016bda1ece964",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "bit",
+   "title": "2026-12-15 预答辩公示",
+   "url": "http://physics.bit.edu.cn/tzgg4/ac2bc1a7a89d4e969f7ec1ad8f2a5553.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:52.808Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "2c990182e5b39b06",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "bit",
+   "title": "关于2026—2027学年第一学期转专业安排的通知",
+   "url": "https://jwb.bit.edu.cn/xs/xjgl/tzgg_xs/255ea46944ce4d9997ea4939efe6bc5b.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:17.553Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "747e4e1eac1f8154",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "bit",
+   "title": "数学与统计学院关于厚博奖学金评选推荐结果的公示",
+   "url": "http://math.bit.edu.cn/xsgz/pjpy/e7f9d0c7cc7b47a4acc18bac5b3d89ce.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:52.808Z",
+   "unit": "数学与统计学院"
+  },
   {
    "id": "66d3129153615573",
    "sourceId": "jwc-tzgg",
@@ -573,21 +618,6 @@
    "unit": "法学院"
   },
   {
-   "id": "2f3159f7d35ed851",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "school": "bit",
-   "title": "2026-09-04 北京理工大学物理学院2027年接收优秀应届本科毕业生推荐免试攻读研究生（含直博生）办法",
-   "url": "http://physics.bit.edu.cn/tzgg4/6e324b7772794c5ab424bb2a14b06a2f.htm",
-   "date": "2026-09-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T03:13:32.079Z",
-   "unit": "物理学院"
-  },
-  {
    "id": "0ed7f3ecca8f33a9",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -601,6 +631,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T03:13:32.079Z",
    "unit": "法学院"
+  },
+  {
+   "id": "2f3159f7d35ed851",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "bit",
+   "title": "2026-09-04 北京理工大学物理学院2027年接收优秀应届本科毕业生推荐免试攻读研究生（含直博生）办法",
+   "url": "http://physics.bit.edu.cn/tzgg4/6e324b7772794c5ab424bb2a14b06a2f.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:13:32.079Z",
+   "unit": "物理学院"
   },
   {
    "id": "9d4d2f25f01840bb",

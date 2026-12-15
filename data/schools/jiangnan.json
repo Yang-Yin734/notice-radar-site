@@ -3,16 +3,44 @@
  "name": "江南大学",
  "province": "江苏省",
  "city": "无锡市",
- "generatedAt": "2026-12-14T04:25:26.634Z",
- "total": 9,
+ "generatedAt": "2026-12-15T05:25:30.187Z",
+ "total": 31,
  "bySource": [
+  {
+   "sourceId": "renwen-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "see-tzgg",
+   "sourceName": "环境与生态学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "foodsci-tzgg",
+   "sourceName": "食品学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
+  {
+   "id": "生物工程学院",
+   "name": "生物工程学院",
+   "sources": [
+    "生物工程学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -24,8 +52,26 @@
   {
    "id": "环境与生态学院",
    "name": "环境与生态学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "环境与生态学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "人文学院",
+   "name": "人文学院",
+   "sources": [
+    "人文学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "食品学院",
+   "name": "食品学院",
+   "sources": [
+    "食品学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "人工智能与计算机学院",
@@ -34,26 +80,8 @@
    "count": 0
   },
   {
-   "id": "人文学院",
-   "name": "人文学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "商学院",
    "name": "商学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "生物工程学院",
-   "name": "生物工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "食品学院",
-   "name": "食品学院",
    "sources": [],
    "count": 0
   }
@@ -162,6 +190,36 @@
  },
  "items": [
   {
+   "id": "c4029be3bccd2e54",
+   "sourceId": "renwen-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "jiangnan",
+   "title": "关于2026-2027学年第2学期人文学院拟选用本科教材的公示",
+   "url": "https://renwen.jiangnan.edu.cn/info/1012/5000.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "18ebe3ff13d80433",
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "school": "jiangnan",
+   "title": "出国团组信息公示2026017号",
+   "url": "https://biotech.jiangnan.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1472&wbnewsid=13848",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "生物工程学院"
+  },
+  {
    "id": "4abb1f0741c412f2",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -172,7 +230,38 @@
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-12T02:02:14.497Z",
-   "unit": "教务处"
+   "unit": "教务处",
+   "tier": "urgent"
+  },
+  {
+   "id": "4861b1ea9f647e82",
+   "sourceId": "renwen-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "jiangnan",
+   "title": "江南大学人文学院2027年接收推荐免试研究生复试名单公示（第二批）",
+   "url": "https://renwen.jiangnan.edu.cn/info/1012/4901.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "2b9a3b91a4429963",
+   "sourceId": "renwen-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "jiangnan",
+   "title": "江南大学人文学院2027年接收推荐免试研究生复试名单公示（第一批）",
+   "url": "https://renwen.jiangnan.edu.cn/info/1012/4887.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "人文学院"
   },
   {
    "id": "6ae6007342fbf1da",
@@ -185,7 +274,23 @@
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-04T06:15:51.343Z",
-   "unit": "教务处"
+   "unit": "教务处",
+   "tier": "digest"
+  },
+  {
+   "id": "0bc949a0e19edb98",
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "school": "jiangnan",
+   "title": "江南大学生物工程学院关于推荐2027届优秀本科毕业生免试攻读硕士学位研究生资格工作的通知",
+   "url": "https://biotech.jiangnan.edu.cn/info/1472/13801.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "生物工程学院"
   },
   {
    "id": "7ef386a7c5620b27",
@@ -199,7 +304,8 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-04T06:15:51.343Z",
    "deadline": "2026-09-14",
-   "unit": "教务处"
+   "unit": "教务处",
+   "tier": "urgent"
   },
   {
    "id": "ddf6abc67f28dae5",
@@ -212,7 +318,83 @@
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-04T06:15:51.343Z",
-   "unit": "教务处"
+   "unit": "教务处",
+   "tier": "urgent"
+  },
+  {
+   "id": "7ff0dccd0625ea0c",
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "school": "jiangnan",
+   "title": "关于公布2026级生物技术（生物AI卓越创新班）二次选拔名单的通知",
+   "url": "https://biotech.jiangnan.edu.cn/info/1472/13779.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "生物工程学院"
+  },
+  {
+   "id": "a1d86bd2e39b8e49",
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "school": "jiangnan",
+   "title": "2026级生物技术（生物AI卓越创新班）选拔考试笔试及心理素质测试安排",
+   "url": "https://biotech.jiangnan.edu.cn/info/1472/13772.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "生物工程学院"
+  },
+  {
+   "id": "1788822340323e7e",
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "school": "jiangnan",
+   "title": "出国团组信息公示2026016号",
+   "url": "https://biotech.jiangnan.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1472&wbnewsid=13768",
+   "date": "2026-08-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "生物工程学院"
+  },
+  {
+   "id": "409cff10594ad38e",
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "school": "jiangnan",
+   "title": "出国团组信息公示2026015号",
+   "url": "https://biotech.jiangnan.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1472&wbnewsid=13767",
+   "date": "2026-08-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "生物工程学院"
+  },
+  {
+   "id": "8bf571d3b6555201",
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "school": "jiangnan",
+   "title": "生物工程学院2026级新生班主任拟聘用名单公示",
+   "url": "https://biotech.jiangnan.edu.cn/info/1472/13699.htm",
+   "date": "2026-07-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "生物工程学院"
   },
   {
    "id": "7f4da6f128af9724",
@@ -225,7 +407,53 @@
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-04T06:15:51.343Z",
-   "unit": "教务处"
+   "unit": "教务处",
+   "tier": "urgent"
+  },
+  {
+   "id": "30989e5ff898123d",
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "school": "jiangnan",
+   "title": "出国团组信息公示2026014号",
+   "url": "https://biotech.jiangnan.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1472&wbnewsid=13695",
+   "date": "2026-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "生物工程学院"
+  },
+  {
+   "id": "9c38b77666498a6b",
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "school": "jiangnan",
+   "title": "出国团组信息公示2026013号",
+   "url": "https://biotech.jiangnan.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1472&wbnewsid=13691",
+   "date": "2026-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "生物工程学院"
+  },
+  {
+   "id": "4f3827a64dbee63d",
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "school": "jiangnan",
+   "title": "出国组团信息公示2026012号",
+   "url": "https://biotech.jiangnan.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1472&wbnewsid=13662",
+   "date": "2026-07-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "生物工程学院"
   },
   {
    "id": "4d8debc7f3863350",
@@ -239,7 +467,23 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-04T06:15:51.343Z",
    "deadline": "2026-07-13",
-   "unit": "教务处"
+   "unit": "教务处",
+   "tier": "urgent"
+  },
+  {
+   "id": "b522a79492ef93fa",
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "school": "jiangnan",
+   "title": "出国组团信息公示2026011号",
+   "url": "https://biotech.jiangnan.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1472&wbnewsid=13661",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "生物工程学院"
   },
   {
    "id": "67a8857073346304",
@@ -279,6 +523,126 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-04T06:15:51.343Z",
    "unit": "教务处"
+  },
+  {
+   "id": "147bdd2c0d350e96",
+   "sourceId": "see-tzgg",
+   "sourceName": "环境与生态学院·通知公告",
+   "school": "jiangnan",
+   "title": "关于做好2025年研究生国家奖学金评选工作的通知",
+   "url": "https://see.jiangnan.edu.cn/info/1078/8348.htm",
+   "date": "2025-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "环境与生态学院"
+  },
+  {
+   "id": "e23b9d478d1c85b1",
+   "sourceId": "see-tzgg",
+   "sourceName": "环境与生态学院·通知公告",
+   "school": "jiangnan",
+   "title": "关于做好2024-2025学年本科生国家奖学金评选工作的通知",
+   "url": "https://see.jiangnan.edu.cn/info/1078/8350.htm",
+   "date": "2025-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "环境与生态学院"
+  },
+  {
+   "id": "cf5e7a9059c82d38",
+   "sourceId": "see-tzgg",
+   "sourceName": "环境与生态学院·通知公告",
+   "school": "jiangnan",
+   "title": "关于开展2024-2025学年本科学生综合素质测评和综合奖学金、单项奖学金评定工作的通知",
+   "url": "https://see.jiangnan.edu.cn/info/1078/8347.htm",
+   "date": "2025-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "环境与生态学院"
+  },
+  {
+   "id": "07bf37490d160db9",
+   "sourceId": "see-tzgg",
+   "sourceName": "环境与生态学院·通知公告",
+   "school": "jiangnan",
+   "title": "关于做好2024年研究生国家奖学金评选工作的通知",
+   "url": "https://see.jiangnan.edu.cn/info/1078/8345.htm",
+   "date": "2024-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "环境与生态学院"
+  },
+  {
+   "id": "b45228aafe467789",
+   "sourceId": "see-tzgg",
+   "sourceName": "环境与生态学院·通知公告",
+   "school": "jiangnan",
+   "title": "关于做好2023-2024学年本科生国家奖学金评选工作的通知",
+   "url": "https://see.jiangnan.edu.cn/info/1078/8344.htm",
+   "date": "2024-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "环境与生态学院"
+  },
+  {
+   "id": "11deb8eadd290791",
+   "sourceId": "see-tzgg",
+   "sourceName": "环境与生态学院·通知公告",
+   "school": "jiangnan",
+   "title": "关于开展2023-2024学年本科学生综合素质测评和综合奖学金评定工作的通知",
+   "url": "https://see.jiangnan.edu.cn/info/1078/8343.htm",
+   "date": "2024-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "环境与生态学院"
+  },
+  {
+   "id": "6840da49daaf77ec",
+   "sourceId": "see-tzgg",
+   "sourceName": "环境与生态学院·通知公告",
+   "school": "jiangnan",
+   "title": "关于评定2023-2024学年度无锡市滨湖区慈善基金会“四方友信”助学金的通知",
+   "url": "https://see.jiangnan.edu.cn/info/1078/7355.htm",
+   "date": "2023-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "环境与生态学院"
+  },
+  {
+   "id": "ea6946a6bc239bcc",
+   "sourceId": "foodsci-tzgg",
+   "sourceName": "食品学院·通知公告",
+   "school": "jiangnan",
+   "title": "关于第二届苏州锦华宠物“ibone杯”创意设计大赛入围名单的通知",
+   "url": "https://foodsci.jiangnan.edu.cn/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1083&wbnewsid=10353",
+   "date": "2017-11-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.091Z",
+   "unit": "食品学院"
   }
  ]
 }

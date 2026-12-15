@@ -3,47 +3,75 @@
  "name": "上海理工大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-14T04:25:26.634Z",
- "total": 8,
+ "generatedAt": "2026-12-15T05:25:44.365Z",
+ "total": 35,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教学运行管理",
-   "count": 8
+   "count": 10
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "光电信息与计算机工程学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 11
   }
  ],
  "units": [
+  {
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "环境与建筑学院",
+   "name": "环境与建筑学院",
+   "sources": [
+    "环境与建筑学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·教学运行管理"
    ],
-   "count": 8
-  },
-  {
-   "id": "管理学院",
-   "name": "管理学院",
-   "sources": [],
-   "count": 0
+   "count": 10
   },
   {
    "id": "光电信息与计算机工程学院",
    "name": "光电信息与计算机工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "环境与建筑学院",
-   "name": "环境与建筑学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "光电信息与计算机工程学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "机械工程学院",
    "name": "机械工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "马克思主义学院",
@@ -142,6 +170,52 @@
  },
  "items": [
   {
+   "id": "ab8e193a8515ec87",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学运行管理",
+   "school": "usst",
+   "title": "关于开展2027年本科生转专业工作的通知",
+   "url": "https://jwc.usst.edu.cn/2026/1214/c10239a377030/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:30.649Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "b647f4109cdc69c0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学运行管理",
+   "school": "usst",
+   "title": "关于开展2027年辅修专业报名工作的通知",
+   "url": "https://jwc.usst.edu.cn/2026/1214/c10239a377024/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-22",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:30.649Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "4ded791bc773340d",
+   "sourceId": "cs-tzgg",
+   "sourceName": "光电信息与计算机工程学院·通知公告",
+   "school": "usst",
+   "title": "关于光电学院教师公用房使用情况公示的通知",
+   "url": "http://oece.usst.edu.cn/2026/1208/c17593a376584/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "光电信息与计算机工程学院"
+  },
+  {
    "id": "1ef5974174e9f19c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教学运行管理",
@@ -187,6 +261,111 @@
    "unit": "教务处"
   },
   {
+   "id": "456c25911765cda2",
+   "sourceId": "cs-tzgg",
+   "sourceName": "光电信息与计算机工程学院·通知公告",
+   "school": "usst",
+   "title": "关于举办2026年度光电学院“学习贯彻党的二十届五中全会精神”知识竞赛的通知",
+   "url": "http://oece.usst.edu.cn/2026/1120/c17593a375268/page.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "光电信息与计算机工程学院"
+  },
+  {
+   "id": "83a30412ef299169",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "school": "usst",
+   "title": "环境与建筑学院2026-2027学年获得冬令补助学生名单公示",
+   "url": "http://sea.usst.edu.cn/2026/1119/c1761a375195/page.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "环境与建筑学院"
+  },
+  {
+   "id": "f07ff0133996fdc6",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "school": "usst",
+   "title": "环境与建筑学院2026-2027学年少数民族本科生奖学金公示名单",
+   "url": "http://sea.usst.edu.cn/2026/1117/c1761a375038/page.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "环境与建筑学院"
+  },
+  {
+   "id": "496643b760243660",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "school": "usst",
+   "title": "关于2026年环境与建筑学院长聘岗位聘任评议会推荐结果公示的通知（新）",
+   "url": "http://sea.usst.edu.cn/2026/1112/c1761a374692/page.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "环境与建筑学院"
+  },
+  {
+   "id": "61a7fec2ee4e00c3",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "school": "usst",
+   "title": "2026—2027学年上海理工大学“ 张振军助学金”（学费减免专项）名单公示",
+   "url": "http://sea.usst.edu.cn/2026/1110/c1761a374559/page.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "环境与建筑学院"
+  },
+  {
+   "id": "71417e5954cdf18f",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "school": "usst",
+   "title": "2025-2026年度上海理工大学 “奔奔奖学金”获奖名单公示",
+   "url": "http://sea.usst.edu.cn/2026/1110/c1761a374557/page.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "环境与建筑学院"
+  },
+  {
+   "id": "8231d5d20dba8dbb",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "school": "usst",
+   "title": "2026年度环境与建筑学院聘期期满考核情况公示",
+   "url": "http://sea.usst.edu.cn/2026/1110/c1761a374546/page.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "环境与建筑学院"
+  },
+  {
    "id": "dbef92b755042d0e",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教学运行管理",
@@ -201,6 +380,81 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T23:36:46.738Z",
    "unit": "教务处"
+  },
+  {
+   "id": "32f81ea5cc433a38",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "school": "usst",
+   "title": "环境与建筑学院2025-2026学年上海理工大学优秀学生、 优秀学生干部、先进班集体推荐名单公示",
+   "url": "http://sea.usst.edu.cn/2026/1109/c1761a374448/page.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "环境与建筑学院"
+  },
+  {
+   "id": "1e0df9338b7f00df",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "school": "usst",
+   "title": "关于开展2025-26学年上海理工大学 “奔奔奖学金”评选工作的通知",
+   "url": "http://sea.usst.edu.cn/2026/1104/c1761a374131/page.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "环境与建筑学院"
+  },
+  {
+   "id": "93515a2549cc2044",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "school": "usst",
+   "title": "上海理工大学2026—2027学年张振军助学金（学费减免专项）评选通知",
+   "url": "http://sea.usst.edu.cn/2026/1104/c1761a374142/page.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "环境与建筑学院"
+  },
+  {
+   "id": "3e9ad38ca8c15d05",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "school": "usst",
+   "title": "2027届环境与建筑学院本科毕业论文（设计）工作预安排",
+   "url": "http://sea.usst.edu.cn/2026/1029/c1761a373210/page.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "环境与建筑学院"
+  },
+  {
+   "id": "5593ed941efd6d3c",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "school": "usst",
+   "title": "关于2025级研究生学位论文开题工作的通知",
+   "url": "http://sea.usst.edu.cn/2026/1023/c1761a372799/page.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "环境与建筑学院"
   },
   {
    "id": "0646110716cb0d8f",
@@ -262,6 +516,186 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:36:46.738Z",
    "unit": "教务处"
+  },
+  {
+   "id": "73b3d0625fddf5d2",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "usst",
+   "title": "任前公示",
+   "url": "https://me.usst.edu.cn/2026/0923/c12289a371033/page.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "550af0c0a4ae91dd",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "usst",
+   "title": "管理学院2019级经贸类专业2019-2020学年综合表现评定结果公示",
+   "url": "http://bs.usst.edu.cn/2020/0703/c10682a224858/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "5680a9f79ce9d77d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "usst",
+   "title": "2022年度管理学院校优秀团员标兵、优秀团员、优秀团干部候选名单（本科）",
+   "url": "http://bs.usst.edu.cn/2023/0406/c10682a290983/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "782113ba368247b5",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "usst",
+   "title": "上海理工大学管理学院2020年本科生市优秀毕业生候选名单公示",
+   "url": "http://bs.usst.edu.cn/2020/0424/c10682a218608/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "84186a54d83d1aa3",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "usst",
+   "title": "2020年度管理学院校优秀团员标兵、优秀团员、优秀团干部候选名单（本科）",
+   "url": "http://bs.usst.edu.cn/2021/0420/c10682a245710/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "96a08854f4cafc00",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "usst",
+   "title": "管理学院2019级经贸类专业2019-2020学年第一学期综合表现评定结果公示",
+   "url": "http://bs.usst.edu.cn/2020/0518/c10682a220208/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "a01f27d359b8463d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "usst",
+   "title": "2022-2023学年第一学期管理学院 “青年大学习”网上主题团课先进团支部、先进个人候选名单",
+   "url": "http://bs.usst.edu.cn/2023/0329/c10682a289337/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "a0ca03cf7a7c277b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "usst",
+   "title": "2022-2023学年上海理工大学优秀学生、优秀学生干部、先进班集体管理学院候选名单（本科）",
+   "url": "http://bs.usst.edu.cn/2023/1024/c10682a309509/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "ba6142c3ce6f54b6",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "usst",
+   "title": "2019年度管理学院校优秀团员标兵、优秀团员、优秀团干部候选名单（本科）",
+   "url": "http://bs.usst.edu.cn/2020/0422/c10682a218494/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "e5dabbd70c8ce486",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "usst",
+   "title": "2021-2022学年上海理工大学优秀学生、优秀学生干部管理学院候选名单（本科）",
+   "url": "http://bs.usst.edu.cn/2022/1102/c10682a282025/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "f3d39e6eada49e3b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "usst",
+   "title": "管理学院2019-2020学年优秀学生、优秀学生干部、先进班集体候选名单公示（本科）",
+   "url": "http://bs.usst.edu.cn/2020/1022/c10682a231751/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "fc21a870711ac1a0",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "usst",
+   "title": "2025-2026学年校优秀学生（本科）、优秀学生干部（本科）和先进班集体候选名单公示",
+   "url": "http://bs.usst.edu.cn/2026/1104/c10682a374108/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:33.471Z",
+   "unit": "管理学院"
   }
  ]
 }

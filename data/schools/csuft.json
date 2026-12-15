@@ -3,8 +3,8 @@
  "name": "中南林业科技大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-14T04:25:26.634Z",
- "total": 97,
+ "generatedAt": "2026-12-15T05:25:20.562Z",
+ "total": 116,
  "bySource": [
   {
    "sourceId": "econ-tzgg",
@@ -17,14 +17,14 @@
    "count": 20
   },
   {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 16
-  },
-  {
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息工程学院·通知公告",
    "count": 14
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 16
   },
   {
    "sourceId": "econ2-tzgg",
@@ -35,6 +35,11 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "本科生院·通知公告",
    "count": 16
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "count": 19
   }
  ],
  "units": [
@@ -51,6 +56,14 @@
    "name": "经济管理学院",
    "sources": [
     "经济管理学院·通知公告"
+   ],
+   "count": 19
+  },
+  {
+   "id": "生命科学与技术学院",
+   "name": "生命科学与技术学院",
+   "sources": [
+    "生命科学与技术学院·通知公告"
    ],
    "count": 19
   },
@@ -85,12 +98,6 @@
     "低空经济学院·通知公告"
    ],
    "count": 12
-  },
-  {
-   "id": "生命科学与技术学院",
-   "name": "生命科学与技术学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -227,21 +234,6 @@
    "unit": "机械与智能制造学院"
   },
   {
-   "id": "79d920d1d82b90bd",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "csuft",
-   "title": "法学院申请转入学生报名资格审查情况公示",
-   "url": "https://fxy.csuft.edu.cn/info/1091/18611.htm",
-   "date": "2026-12-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "法学院"
-  },
-  {
    "id": "2a534d3c080d02de",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息工程学院·通知公告",
@@ -257,6 +249,21 @@
    "unit": "电子信息工程学院"
   },
   {
+   "id": "79d920d1d82b90bd",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "csuft",
+   "title": "法学院申请转入学生报名资格审查情况公示",
+   "url": "https://fxy.csuft.edu.cn/info/1091/18611.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "法学院"
+  },
+  {
    "id": "968d240ffb13529c",
    "sourceId": "econ2-tzgg",
    "sourceName": "低空经济学院·通知公告",
@@ -270,21 +277,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
    "unit": "低空经济学院"
-  },
-  {
-   "id": "68ed1d852c276aa9",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与智能制造学院·通知公告",
-   "school": "csuft",
-   "title": "机械与智能制造学院关于2025-2026学年研究生优秀个人、2027届优秀毕业研究生拟推荐名单的公示",
-   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/26471.htm",
-   "date": "2026-12-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "机械与智能制造学院"
   },
   {
    "id": "086edda6b1b6cc5e",
@@ -317,6 +309,21 @@
    "unit": "低空经济学院"
   },
   {
+   "id": "68ed1d852c276aa9",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与智能制造学院·通知公告",
+   "school": "csuft",
+   "title": "机械与智能制造学院关于2025-2026学年研究生优秀个人、2027届优秀毕业研究生拟推荐名单的公示",
+   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/26471.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "机械与智能制造学院"
+  },
+  {
    "id": "8b0f521a15f81bd2",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -347,21 +354,6 @@
    "unit": "本科生院"
   },
   {
-   "id": "a628d42dfb3ee5ea",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "csuft",
-   "title": "2026-2027学年第一学期经济管理学院在籍本科学生转专业实施方案",
-   "url": "https://jgxy.csuft.edu.cn/info/1491/33971.htm",
-   "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "经济管理学院"
-  },
-  {
    "id": "37d01d75355ee063",
    "sourceId": "me-tzgg",
    "sourceName": "机械与智能制造学院·通知公告",
@@ -375,6 +367,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
    "unit": "机械与智能制造学院"
+  },
+  {
+   "id": "41ede1187600eafa",
+   "sourceId": "econ2-tzgg",
+   "sourceName": "低空经济学院·通知公告",
+   "school": "csuft",
+   "title": "低空经济学院2026-2027 学年第一学期本科生转专业工作方案",
+   "url": "https://qyjcxy.csuft.edu.cn/info/1351/6561.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "低空经济学院"
+  },
+  {
+   "id": "a628d42dfb3ee5ea",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "csuft",
+   "title": "2026-2027学年第一学期经济管理学院在籍本科学生转专业实施方案",
+   "url": "https://jgxy.csuft.edu.cn/info/1491/33971.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "经济管理学院"
   },
   {
    "id": "b06ac4d23a5db99f",
@@ -405,21 +427,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
    "unit": "电子信息工程学院"
-  },
-  {
-   "id": "41ede1187600eafa",
-   "sourceId": "econ2-tzgg",
-   "sourceName": "低空经济学院·通知公告",
-   "school": "csuft",
-   "title": "低空经济学院2026-2027 学年第一学期本科生转专业工作方案",
-   "url": "https://qyjcxy.csuft.edu.cn/info/1351/6561.htm",
-   "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "低空经济学院"
   },
   {
    "id": "ce2b84e5a086ad77",
@@ -617,12 +624,12 @@
    "unit": "本科生院"
   },
   {
-   "id": "ea2697d76befff25",
+   "id": "22cff86867bdd93a",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
    "school": "csuft",
-   "title": "经济管理学院2026年金龙鱼奖学金初评公示",
-   "url": "https://jgxy.csuft.edu.cn/info/1491/32721.htm",
+   "title": "经济管理学院2025-2026学年国家励志奖学金、2026-2027学年国家助学金评定结果公示",
+   "url": "https://jgxy.csuft.edu.cn/info/1491/32691.htm",
    "date": "2026-10-29",
    "tag": null,
    "category": null,
@@ -647,21 +654,6 @@
    "unit": "经济管理学院"
   },
   {
-   "id": "22cff86867bdd93a",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "csuft",
-   "title": "经济管理学院2025-2026学年国家励志奖学金、2026-2027学年国家助学金评定结果公示",
-   "url": "https://jgxy.csuft.edu.cn/info/1491/32691.htm",
-   "date": "2026-10-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "经济管理学院"
-  },
-  {
    "id": "a599bdd3585d3860",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -675,6 +667,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
    "unit": "法学院"
+  },
+  {
+   "id": "ea2697d76befff25",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "csuft",
+   "title": "经济管理学院2026年金龙鱼奖学金初评公示",
+   "url": "https://jgxy.csuft.edu.cn/info/1491/32721.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "经济管理学院"
   },
   {
    "id": "6730963d02064610",
@@ -722,12 +729,12 @@
    "unit": "机械与智能制造学院"
   },
   {
-   "id": "d6b50e5746495fa7",
+   "id": "153dcf3b6666e805",
    "sourceId": "me-tzgg",
    "sourceName": "机械与智能制造学院·通知公告",
    "school": "csuft",
-   "title": "机械与智能制造学院2025-2026学年国家励志奖学金和2026-2027学年国家助学金名单公示",
-   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/25761.htm",
+   "title": "机械与智能制造学院2025-2026学年金龙鱼奖学金和2026年金龙鱼助学金推荐名单公示",
+   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/25751.htm",
    "date": "2026-10-23",
    "tag": null,
    "category": null,
@@ -737,12 +744,12 @@
    "unit": "机械与智能制造学院"
   },
   {
-   "id": "153dcf3b6666e805",
+   "id": "193dd04fb250a1df",
    "sourceId": "me-tzgg",
    "sourceName": "机械与智能制造学院·通知公告",
    "school": "csuft",
-   "title": "机械与智能制造学院2025-2026学年金龙鱼奖学金和2026年金龙鱼助学金推荐名单公示",
-   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/25751.htm",
+   "title": "机械与智能制造学院2025-2026学年陶铸奖学金推荐人选公示",
+   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/25731.htm",
    "date": "2026-10-23",
    "tag": null,
    "category": null,
@@ -767,12 +774,12 @@
    "unit": "机械与智能制造学院"
   },
   {
-   "id": "193dd04fb250a1df",
+   "id": "6f5424ebb411d841",
    "sourceId": "me-tzgg",
    "sourceName": "机械与智能制造学院·通知公告",
    "school": "csuft",
-   "title": "机械与智能制造学院2025-2026学年陶铸奖学金推荐人选公示",
-   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/25731.htm",
+   "title": "机械与智能制造学院2025-2026学年学生评优、评奖名单公示",
+   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/25721.htm",
    "date": "2026-10-23",
    "tag": null,
    "category": null,
@@ -782,12 +789,12 @@
    "unit": "机械与智能制造学院"
   },
   {
-   "id": "6f5424ebb411d841",
+   "id": "d6b50e5746495fa7",
    "sourceId": "me-tzgg",
    "sourceName": "机械与智能制造学院·通知公告",
    "school": "csuft",
-   "title": "机械与智能制造学院2025-2026学年学生评优、评奖名单公示",
-   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/25721.htm",
+   "title": "机械与智能制造学院2025-2026学年国家励志奖学金和2026-2027学年国家助学金名单公示",
+   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/25761.htm",
    "date": "2026-10-23",
    "tag": null,
    "category": null,
@@ -828,21 +835,6 @@
    "unit": "机械与智能制造学院"
   },
   {
-   "id": "40c086a7f9a7b19b",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "csuft",
-   "title": "经济管理学院2025-2026学年研究生学业奖学金名单公示",
-   "url": "https://jgxy.csuft.edu.cn/info/1491/32351.htm",
-   "date": "2026-10-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "经济管理学院"
-  },
-  {
    "id": "3c11b8d69b433a5e",
    "sourceId": "econ2-tzgg",
    "sourceName": "低空经济学院·通知公告",
@@ -858,13 +850,13 @@
    "unit": "低空经济学院"
   },
   {
-   "id": "217b9b27a67463d5",
+   "id": "40c086a7f9a7b19b",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
    "school": "csuft",
-   "title": "经济管理学院2026年秋季学期研究生国家助学金名单公示",
-   "url": "https://jgxy.csuft.edu.cn/info/1491/32321.htm",
-   "date": "2026-10-19",
+   "title": "经济管理学院2025-2026学年研究生学业奖学金名单公示",
+   "url": "https://jgxy.csuft.edu.cn/info/1491/32351.htm",
+   "date": "2026-10-20",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -886,6 +878,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
    "unit": "机械与智能制造学院"
+  },
+  {
+   "id": "217b9b27a67463d5",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "csuft",
+   "title": "经济管理学院2026年秋季学期研究生国家助学金名单公示",
+   "url": "https://jgxy.csuft.edu.cn/info/1491/32321.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "51a626c77bed9757",
+   "sourceId": "econ2-tzgg",
+   "sourceName": "低空经济学院·通知公告",
+   "school": "csuft",
+   "title": "低空经济学院2026年秋季学期研究生国家助学金资格审查结果公示",
+   "url": "https://qyjcxy.csuft.edu.cn/info/1351/5791.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "低空经济学院"
   },
   {
    "id": "af050c54a2b82ad3",
@@ -918,21 +940,6 @@
    "unit": "低空经济学院"
   },
   {
-   "id": "51a626c77bed9757",
-   "sourceId": "econ2-tzgg",
-   "sourceName": "低空经济学院·通知公告",
-   "school": "csuft",
-   "title": "低空经济学院2026年秋季学期研究生国家助学金资格审查结果公示",
-   "url": "https://qyjcxy.csuft.edu.cn/info/1351/5791.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "低空经济学院"
-  },
-  {
    "id": "566f9ab9527da7bc",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -945,21 +952,6 @@
    "alsoIn": [],
    "deadline": "2026-11-06",
    "tier": "digest",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "经济管理学院"
-  },
-  {
-   "id": "ce39d105d48634ea",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "csuft",
-   "title": "经济管理学院2026年研究生国家奖学金推荐名单公示",
-   "url": "https://jgxy.csuft.edu.cn/info/1491/31051.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
    "unit": "经济管理学院"
   },
@@ -979,6 +971,21 @@
    "unit": "机械与智能制造学院"
   },
   {
+   "id": "32fc4170fab7e116",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "csuft",
+   "title": "关于举办第十届湖南省研究生电子设计竞赛中南林业科技大学校内选拔赛的通知",
+   "url": "https://dzwlxy.csuft.edu.cn/info/1411/5871.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "电子信息工程学院"
+  },
+  {
    "id": "921bdbee04b297ad",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -994,19 +1001,19 @@
    "unit": "法学院"
   },
   {
-   "id": "32fc4170fab7e116",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子信息工程学院·通知公告",
+   "id": "ce39d105d48634ea",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
    "school": "csuft",
-   "title": "关于举办第十届湖南省研究生电子设计竞赛中南林业科技大学校内选拔赛的通知",
-   "url": "https://dzwlxy.csuft.edu.cn/info/1411/5871.htm",
+   "title": "经济管理学院2026年研究生国家奖学金推荐名单公示",
+   "url": "https://jgxy.csuft.edu.cn/info/1491/31051.htm",
    "date": "2026-09-28",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
+   "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "电子信息工程学院"
+   "unit": "经济管理学院"
   },
   {
    "id": "61c0c0c700500e5c",
@@ -1024,21 +1031,6 @@
    "unit": "本科生院"
   },
   {
-   "id": "c5c05c33c7893bec",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "csuft",
-   "title": "法学院2025-2026学年本科生国家奖学金名单公示",
-   "url": "https://fxy.csuft.edu.cn/info/1091/18261.htm",
-   "date": "2026-09-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "法学院"
-  },
-  {
    "id": "55c35523db804f7c",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息工程学院·通知公告",
@@ -1054,6 +1046,21 @@
    "unit": "电子信息工程学院"
   },
   {
+   "id": "c5c05c33c7893bec",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "csuft",
+   "title": "法学院2025-2026学年本科生国家奖学金名单公示",
+   "url": "https://fxy.csuft.edu.cn/info/1091/18261.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "法学院"
+  },
+  {
    "id": "333762cf61149e52",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -1067,6 +1074,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
    "unit": "经济管理学院"
+  },
+  {
+   "id": "647f8af7d5d4a8f3",
+   "sourceId": "econ2-tzgg",
+   "sourceName": "低空经济学院·通知公告",
+   "school": "csuft",
+   "title": "关于前沿交叉学科学院2025-2026学年本科生国家奖学金推荐名单公示",
+   "url": "https://qyjcxy.csuft.edu.cn/info/1351/5611.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "低空经济学院"
   },
   {
    "id": "931e6a350022a874",
@@ -1099,36 +1121,6 @@
    "unit": "低空经济学院"
   },
   {
-   "id": "647f8af7d5d4a8f3",
-   "sourceId": "econ2-tzgg",
-   "sourceName": "低空经济学院·通知公告",
-   "school": "csuft",
-   "title": "关于前沿交叉学科学院2025-2026学年本科生国家奖学金推荐名单公示",
-   "url": "https://qyjcxy.csuft.edu.cn/info/1351/5611.htm",
-   "date": "2026-09-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "低空经济学院"
-  },
-  {
-   "id": "3937803cf3741983",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "csuft",
-   "title": "经济管理学院2026-2027学年各班级、团支部主要学生干部名单",
-   "url": "https://jgxy.csuft.edu.cn/info/1491/30961.htm",
-   "date": "2026-09-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "经济管理学院"
-  },
-  {
    "id": "00a6d31772d28a1c",
    "sourceId": "me-tzgg",
    "sourceName": "机械与智能制造学院·通知公告",
@@ -1159,6 +1151,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
    "unit": "电子信息工程学院"
+  },
+  {
+   "id": "3937803cf3741983",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "csuft",
+   "title": "经济管理学院2026-2027学年各班级、团支部主要学生干部名单",
+   "url": "https://jgxy.csuft.edu.cn/info/1491/30961.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "经济管理学院"
   },
   {
    "id": "a0c7887800b4d41b",
@@ -1253,36 +1260,6 @@
    "unit": "本科生院"
   },
   {
-   "id": "f72dc0b2ff5fe7e9",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与智能制造学院·通知公告",
-   "school": "csuft",
-   "title": "机械与智能制造学院2027年免试攻读硕士学位研究生推荐名单公示",
-   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/25361.htm",
-   "date": "2026-09-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "机械与智能制造学院"
-  },
-  {
-   "id": "d5a6a207ffb35e3b",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "csuft",
-   "title": "法学院2027年拟推荐优秀应届本科毕业生免试攻读硕士研究生名单公示",
-   "url": "https://fxy.csuft.edu.cn/info/1091/18181.htm",
-   "date": "2026-09-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "法学院"
-  },
-  {
    "id": "2c721c2c4791c474",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息工程学院·通知公告",
@@ -1313,19 +1290,34 @@
    "unit": "电子信息工程学院"
   },
   {
-   "id": "437a4bcff379211f",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
+   "id": "d5a6a207ffb35e3b",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
    "school": "csuft",
-   "title": "2027年经济管理学院免试攻读硕士学位拔尖创新指标推荐名单公示",
-   "url": "https://jgxy.csuft.edu.cn/info/1491/30831.htm",
-   "date": "2026-09-05",
+   "title": "法学院2027年拟推荐优秀应届本科毕业生免试攻读硕士研究生名单公示",
+   "url": "https://fxy.csuft.edu.cn/info/1091/18181.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "f72dc0b2ff5fe7e9",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与智能制造学院·通知公告",
+   "school": "csuft",
+   "title": "机械与智能制造学院2027年免试攻读硕士学位研究生推荐名单公示",
+   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/25361.htm",
+   "date": "2026-09-07",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "经济管理学院"
+   "unit": "机械与智能制造学院"
   },
   {
    "id": "252a2692fab0a271",
@@ -1339,6 +1331,21 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "437a4bcff379211f",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "csuft",
+   "title": "2027年经济管理学院免试攻读硕士学位拔尖创新指标推荐名单公示",
+   "url": "https://jgxy.csuft.edu.cn/info/1491/30831.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
    "unit": "经济管理学院"
   },
@@ -1448,21 +1455,6 @@
    "unit": "经济管理学院"
   },
   {
-   "id": "c35e7626b09770df",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "csuft",
-   "title": "经济管理学院第二学士学位考生录取公示",
-   "url": "https://jgxy.csuft.edu.cn/info/1491/30361.htm",
-   "date": "2026-06-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "经济管理学院"
-  },
-  {
    "id": "866992283b58ebf8",
    "sourceId": "me-tzgg",
    "sourceName": "机械与智能制造学院·通知公告",
@@ -1476,6 +1468,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
    "unit": "机械与智能制造学院"
+  },
+  {
+   "id": "c35e7626b09770df",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "csuft",
+   "title": "经济管理学院第二学士学位考生录取公示",
+   "url": "https://jgxy.csuft.edu.cn/info/1491/30361.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "经济管理学院"
   },
   {
    "id": "e653857830a346a4",
@@ -1495,21 +1502,6 @@
    "unit": "经济管理学院"
   },
   {
-   "id": "ade5ca3b8b2539b9",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与智能制造学院·通知公告",
-   "school": "csuft",
-   "title": "2025-2026学年第二学期机械与智能制造学院本科生转专业工作实施方案",
-   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/24551.htm",
-   "date": "2026-06-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T04:14:16.206Z",
-   "unit": "机械与智能制造学院"
-  },
-  {
    "id": "30ef09402bf28813",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -1523,6 +1515,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
    "unit": "法学院"
+  },
+  {
+   "id": "ade5ca3b8b2539b9",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与智能制造学院·通知公告",
+   "school": "csuft",
+   "title": "2025-2026学年第二学期机械与智能制造学院本科生转专业工作实施方案",
+   "url": "https://jxyznzzxy.csuft.edu.cn/info/1411/24551.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:16.206Z",
+   "unit": "机械与智能制造学院"
   },
   {
    "id": "d0cc03f13c879294",
@@ -1659,6 +1666,291 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:14:16.206Z",
    "unit": "电子信息工程学院"
+  },
+  {
+   "id": "1bf11bf3134ea9b8",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "生命科学与技术学院2026-2027学年第一学期本科生转专业工作方案",
+   "url": "https://sky.csuft.edu.cn/info/1581/13211.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "2a8c0a9d34a7871e",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "生命科学与技术学院2025-2026年度研究生国家奖学金推荐名单公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/12631.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "3e8a8ca399bec335",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "生命科学与技术学院2027年推免生名单公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/12441.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "4bf5d3e4a9218134",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "2025-2026学年国家励志奖学金和2026-2027学年国家助学金名单公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/12861.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "5c23eba024a8ecd0",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "生命科学与技术学院 2025-2026学年“圣湘生物奖学金”2026年“圣湘生物助学金”拟推荐名单公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/13311.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "5cf9110ab6e0e3e6",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "生命科学技术学院2026年秋季教材公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/12341.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "7d94b7b84d4b3fa3",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "2025-2026学年生命科学与技术学院本科生评优、评奖名单公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/12941.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "7f39116eebbd0e84",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "公示 | 2026年生命科学与技术学院研究生学业奖学金名单公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/12801.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "841d0cfa9be9fbe3",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "生命科学与技术学院湖南省普通高等学校2026届优秀毕业生和创新创业优秀毕业生推荐名单公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/11961.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "9fcce3563c961f59",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "2025-2026学年度生命科学与技术学院班主任考核结果公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/12821.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "a09cdf42f1da4122",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "生命科学与技术学院 2026 年转专业报名资格审查结果公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/13321.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "a5121ee26dedc2cf",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "2025-2026学年“金龙鱼奖学金” 2026年“金龙鱼助学金”推荐名单公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/13001.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "a7f13b2801e958c2",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "生命科学与技术学院2025—2026学年第二学期本科生转专业名单公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/12271.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "b6016b7747cdc112",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "生命科学与技术学院2027年推免生工作方案",
+   "url": "https://sky.csuft.edu.cn/info/1581/12411.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "c4da1a1a682159a5",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "中南林业科技大学生命科学与技术学院2026届优秀研究生、优秀研究生干部、优秀毕业生拟推荐人选公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/13301.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "cf68db000d3c14cf",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "生命科学与技术学院2026年度专业技术职称申报推荐人员名单公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/12551.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "d463062453edf70c",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "生命科学与技术学院2025—2026学年第二学期本科生转专业工作方案",
+   "url": "https://sky.csuft.edu.cn/info/1581/12251.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "e547af25eb32b09e",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "生命科学与技术学院2025-2026年研究生国家助学金名单公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/12791.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "ff3ded8c1ccca85b",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "csuft",
+   "title": "生命科学与技术学院2025-2026学年国家奖学金评选结果公示",
+   "url": "https://sky.csuft.edu.cn/info/1581/12611.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:44.622Z",
+   "unit": "生命科学与技术学院"
   }
  ]
 }

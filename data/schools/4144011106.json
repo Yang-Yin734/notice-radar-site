@@ -3,23 +3,75 @@
  "name": "广州航海学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-14T04:25:26.634Z",
- "total": 3,
+ "generatedAt": "2026-12-15T05:24:38.701Z",
+ "total": 12,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 3
+   "count": 4
+  },
+  {
+   "sourceId": "transport-tzgg",
+   "sourceName": "未来交通学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "hy-tzgg",
+   "sourceName": "航运学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "dkxy-tzgg",
+   "sourceName": "低空装备与智能控制学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
+  {
+   "id": "航运学院",
+   "name": "航运学院",
+   "sources": [
+    "航运学院·通知公告"
+   ],
+   "count": 4
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 3
+   "count": 4
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "低空装备与智能控制学院",
+   "name": "低空装备与智能控制学院",
+   "sources": [
+    "低空装备与智能控制学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "未来交通学院",
+   "name": "未来交通学院",
+   "sources": [
+    "未来交通学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -41,6 +93,21 @@
   }
  },
  "items": [
+  {
+   "id": "24039372c825c9d4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011106",
+   "title": "关于2027年本科生转专业工作的通知",
+   "url": "https://jwc.gzmtu.edu.cn/info/1057/1774.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:21.326Z",
+   "unit": "教务"
+  },
   {
    "id": "d279728ec4aa77c2",
    "sourceId": "jwc-tzgg",
@@ -85,6 +152,126 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:08:44.631Z",
    "unit": "教务"
+  },
+  {
+   "id": "e63122c496205fca",
+   "sourceId": "transport-tzgg",
+   "sourceName": "未来交通学院·通知公告",
+   "school": "4144011106",
+   "title": "未来交通学院 2026年上半年学生转专业(转入)考核方案和录取规则",
+   "url": "https://tmygcgl.gzmtu.edu.cn/info/1172/3813.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:49.568Z",
+   "unit": "未来交通学院"
+  },
+  {
+   "id": "083a44cb55ddddde",
+   "sourceId": "hy-tzgg",
+   "sourceName": "航运学院·通知公告",
+   "school": "4144011106",
+   "title": "2026年航运学院第二轮转专业（转入）拟同意名单公示",
+   "url": "https://hy.gzmtu.edu.cn/info/1084/5605.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:49.568Z",
+   "unit": "航运学院"
+  },
+  {
+   "id": "2452ee939485c799",
+   "sourceId": "hy-tzgg",
+   "sourceName": "航运学院·通知公告",
+   "school": "4144011106",
+   "title": "2026年航运学院转专业（转入）拟同意名单公示",
+   "url": "https://hy.gzmtu.edu.cn/info/1084/5597.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:49.568Z",
+   "unit": "航运学院"
+  },
+  {
+   "id": "9a3aef52be208f8f",
+   "sourceId": "hy-tzgg",
+   "sourceName": "航运学院·通知公告",
+   "school": "4144011106",
+   "title": "航运学院2024-2025学年国家奖学金、国家励志奖学金拟推荐名单公示",
+   "url": "https://hy.gzmtu.edu.cn/info/1084/5420.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:49.568Z",
+   "unit": "航运学院"
+  },
+  {
+   "id": "cc5eb3204a80cee7",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144011106",
+   "title": "外国语学院2025年转专业工作方案",
+   "url": "https://wy.gzmtu.edu.cn/info/1003/2395.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:49.568Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e7bcce813723cd33",
+   "sourceId": "dkxy-tzgg",
+   "sourceName": "低空装备与智能控制学院·通知公告",
+   "school": "4144011106",
+   "title": "低空装备与智能控制学院2026年学生转专业（转入）考核方案",
+   "url": "https://dkxy.gzmtu.edu.cn/info/1066/6521.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:49.568Z",
+   "unit": "低空装备与智能控制学院"
+  },
+  {
+   "id": "ed2037038a80cb55",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144011106",
+   "title": "外国语学院2026年转专业工作方案",
+   "url": "https://wy.gzmtu.edu.cn/info/1003/2522.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:49.568Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "fac00ba17c2c4dc6",
+   "sourceId": "hy-tzgg",
+   "sourceName": "航运学院·通知公告",
+   "school": "4144011106",
+   "title": "航运学院2026届普通本科生学位授予资格名单公示",
+   "url": "https://hy.gzmtu.edu.cn/info/1084/5717.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:49.568Z",
+   "unit": "航运学院"
   }
  ]
 }
