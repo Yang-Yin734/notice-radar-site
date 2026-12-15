@@ -3,23 +3,28 @@
  "name": "郑州工商学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-15T05:24:17.599Z",
- "total": 35,
+ "generatedAt": "2026-12-15T14:39:35.157Z",
+ "total": 36,
  "bySource": [
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 5
   },
   {
-   "sourceId": "engineering-tzgg",
-   "sourceName": "工学院·通知公告",
-   "count": 4
-  },
-  {
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "csxy-tzgg",
+   "sourceName": "财税学院·通知公告",
+   "count": 1
   },
   {
    "sourceId": "law-tzgg",
@@ -35,11 +40,6 @@
    "sourceId": "cxcyxy-tzgg",
    "sourceName": "创新创业学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "csxy-tzgg",
-   "sourceName": "财税学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
@@ -60,20 +60,20 @@
    "count": 8
   },
   {
+   "id": "工学院",
+   "name": "工学院",
+   "sources": [
+    "工学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 5
-  },
-  {
-   "id": "工学院",
-   "name": "工学院",
-   "sources": [
-    "工学院·通知公告"
-   ],
-   "count": 4
   },
   {
    "id": "信息工程学院",
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "0fdbdbca626d7acc",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工学院·通知公告",
+   "school": "4141013507",
+   "title": "关于开展工学院2027届毕业论文（设计）开题答辩的通知",
+   "url": "http://gxy.ztbu.edu.cn/2026_12/15_13/content-79297.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T14:26:05.155Z",
+   "unit": "工学院"
+  },
   {
    "id": "f091d7ee40e70a34",
    "sourceId": "jwc-tzgg",
@@ -256,6 +271,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:55.473Z",
    "unit": "信息工程学院"
+  },
+  {
+   "id": "28059d532426174e",
+   "sourceId": "csxy-tzgg",
+   "sourceName": "财税学院·通知公告",
+   "school": "4141013507",
+   "title": "关于第十四届全国高校商业精英挑战赛会计与商业管理案例竞赛的通知",
+   "url": "http://csxy.ztbu.edu.cn/2026_10/30_19/content-76567.html",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:55.473Z",
+   "unit": "财税学院"
   },
   {
    "id": "35c21bac3cdfd717",
@@ -637,21 +667,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:55.473Z",
    "unit": "创新创业学院"
-  },
-  {
-   "id": "28059d532426174e",
-   "sourceId": "csxy-tzgg",
-   "sourceName": "财税学院·通知公告",
-   "school": "4141013507",
-   "title": "关于第十四届全国高校商业精英挑战赛会计与商业管理案例竞赛的通知",
-   "url": "http://csxy.ztbu.edu.cn/2026_10/30_19/content-76567.html",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:55.473Z",
-   "unit": "财税学院"
   }
  ]
 }

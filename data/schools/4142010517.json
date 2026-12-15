@@ -3,23 +3,28 @@
  "name": "湖北民族大学",
  "province": "湖北省",
  "city": "恩施土家族苗族自治州",
- "generatedAt": "2026-12-15T05:24:21.625Z",
- "total": 38,
+ "generatedAt": "2026-12-15T14:39:38.928Z",
+ "total": 47,
  "bySource": [
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 5
-  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
    "count": 9
   },
   {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 9
+  },
+  {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 5
   },
   {
    "sourceId": "econ-tzgg",
@@ -46,6 +51,14 @@
    "name": "法学院",
    "sources": [
     "法学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
    ],
    "count": 9
   },
@@ -78,21 +91,6 @@
  "sourceChecks": {},
  "items": [
   {
-   "id": "bbd2e54adc545f1e",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142010517",
-   "title": "马克思主义学院2024级普通本科生转专业工作通知",
-   "url": "https://www.hbmzu.edu.cn/mkszyxy/info/1043/3502.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:21.799Z",
-   "unit": "马克思主义学院"
-  },
-  {
    "id": "8b69019c9b701bfe",
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -106,6 +104,66 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:21.799Z",
    "unit": "数学与统计学院"
+  },
+  {
+   "id": "ed57fdd1603d241d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "关于做好2027届本科生毕业论文（设计） 工作的通知",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2614.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T14:26:28.640Z",
+   "unit": "教务"
+  },
+  {
+   "id": "99e96757d9aa0b12",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "关于2026年下半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2584.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T14:26:28.640Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b955e7f137274702",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学2026年度第二学士学位考核成绩公示公告",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2583.htm",
+   "date": "2026-07-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T14:26:28.640Z",
+   "unit": "教务"
+  },
+  {
+   "id": "56213c6391bdd3e0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学2026年度第二学士学位面试考核公告",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2582.htm",
+   "date": "2026-07-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T14:26:28.640Z",
+   "unit": "教务"
   },
   {
    "id": "31c8ab24b54a2f34",
@@ -137,6 +195,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:21.799Z",
    "unit": "数学与统计学院"
+  },
+  {
+   "id": "b881c90da608a683",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学2026年度第二学士学位招生简章",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2576.htm",
+   "date": "2026-07-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T14:26:28.640Z",
+   "unit": "教务"
+  },
+  {
+   "id": "849ced2fc722b6fc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "关于2026年基础教育国家教学成果奖拟推荐申报名单的公示",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2574.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T14:26:28.640Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e2f110eaf901c7bb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "关于2026年基础教育国家教学成果奖申报推荐的公示",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2572.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T14:26:28.640Z",
+   "unit": "教务"
   },
   {
    "id": "64fa36b14280667d",
@@ -199,6 +302,21 @@
    "unit": "数学与统计学院"
   },
   {
+   "id": "cbd61ef874eebe1e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学关于2026年普通专升本考试成绩复核结果的公告",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2559.htm",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T14:26:28.640Z",
+   "unit": "教务"
+  },
+  {
    "id": "197a31785821e8a8",
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -242,6 +360,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:07:21.799Z",
    "unit": "经济管理学院"
+  },
+  {
+   "id": "ed9af897ac869751",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学 2026 年免试认定中小学教师资格考试成绩公示",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2556.htm",
+   "date": "2026-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T14:26:28.640Z",
+   "unit": "教务"
   },
   {
    "id": "34d281d348b0764d",
@@ -588,6 +721,22 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:21.799Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "bbd2e54adc545f1e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4142010517",
+   "title": "马克思主义学院2024级普通本科生转专业工作通知",
+   "url": "https://www.hbmzu.edu.cn/mkszyxy/info/1043/3502.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:21.799Z",
+   "unit": "马克思主义学院",
+   "dateSuspect": "2026-12-24"
   },
   {
    "id": "cde4d487ee376c74",

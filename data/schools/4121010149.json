@@ -3,18 +3,18 @@
  "name": "沈阳化工大学",
  "province": "辽宁省",
  "city": "沈阳市",
- "generatedAt": "2026-12-15T05:23:15.704Z",
+ "generatedAt": "2026-12-15T14:38:32.467Z",
  "total": 39,
  "bySource": [
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 8
-  },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械与动力工程学院·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 8
   },
   {
    "sourceId": "jwc-tzgg",
@@ -113,21 +113,6 @@
   }
  },
  "items": [
-  {
-   "id": "f3e0dc7f0a14b717",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4121010149",
-   "title": "马克思主义学院2026届优秀毕业生评审结果公示",
-   "url": "https://szb.syuct.edu.cn/info/1033/1841.htm",
-   "date": "2026-12-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:39.377Z",
-   "unit": "马克思主义学院"
-  },
   {
    "id": "9409a3dcb1c4545b",
    "sourceId": "me-tzgg",
@@ -702,6 +687,22 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:02:39.377Z",
    "unit": "环境与安全工程学院"
+  },
+  {
+   "id": "f3e0dc7f0a14b717",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010149",
+   "title": "马克思主义学院2026届优秀毕业生评审结果公示",
+   "url": "https://szb.syuct.edu.cn/info/1033/1841.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:39.377Z",
+   "unit": "马克思主义学院",
+   "dateSuspect": "2026-12-18"
   }
  ]
 }

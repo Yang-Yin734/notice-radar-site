@@ -3,8 +3,8 @@
  "name": "安徽中医药大学",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-15T05:23:45.895Z",
- "total": 11,
+ "generatedAt": "2026-12-15T14:39:03.295Z",
+ "total": 12,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "nursing-tzgg",
    "sourceName": "护理学院·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
   },
   {
    "sourceId": "sports-tzgg",
@@ -46,6 +51,14 @@
     "体育健康学院·通知公告"
    ],
    "count": 2
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [],
@@ -185,6 +198,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:04:28.107Z",
    "unit": "护理学院"
+  },
+  {
+   "id": "c190a5d066029aa0",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4134010369",
+   "title": "马克思主义学院2023级硕士研究生学位论文答辩",
+   "url": "https://szjy.ahtcm.edu.cn/info/1018/9278.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T14:23:29.979Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "b867660cd0674ef7",

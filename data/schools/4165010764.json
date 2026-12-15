@@ -3,8 +3,8 @@
  "name": "伊犁师范大学",
  "province": "新疆维吾尔自治区",
  "city": "伊犁哈萨克自治州",
- "generatedAt": "2026-12-15T05:25:15.314Z",
- "total": 56,
+ "generatedAt": "2026-12-15T14:40:32.766Z",
+ "total": 50,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -22,6 +22,11 @@
    "count": 12
   },
   {
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "count": 11
+  },
+  {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 6
@@ -32,11 +37,6 @@
    "count": 4
   },
   {
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "count": 17
-  },
-  {
    "sourceId": "literature-tzgg",
    "sourceName": "中国语言文学学院·通知公告",
    "count": 9
@@ -44,20 +44,20 @@
  ],
  "units": [
   {
-   "id": "资源与环境学院",
-   "name": "资源与环境学院",
-   "sources": [
-    "资源与环境学院·通知公告"
-   ],
-   "count": 17
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
    ],
    "count": 12
+  },
+  {
+   "id": "资源与环境学院",
+   "name": "资源与环境学院",
+   "sources": [
+    "资源与环境学院·通知公告"
+   ],
+   "count": 11
   },
   {
    "id": "中国语言文学学院",
@@ -210,6 +210,21 @@
    "unit": "化学化工学院"
   },
   {
+   "id": "9a8593e0046a24f5",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4165010764",
+   "title": "·伊犁师范大学资源与环境学院2026年第1次调剂进入复试考生名单（28人）",
+   "url": "https://zyhj.ylnu.edu.cn/info/1281/9481.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:47.785Z",
+   "unit": "资源与环境学院"
+  },
+  {
    "id": "f2c1ed4bf2364606",
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学化工学院·通知公告",
@@ -315,6 +330,36 @@
    "unit": "化学化工学院"
   },
   {
+   "id": "9cb7d12380992839",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4165010764",
+   "title": "·资源与环境学院关于转发伊犁师范大学“C Green公益助教计划”奖学金的评选通知",
+   "url": "https://zyhj.ylnu.edu.cn/info/1281/8361.htm",
+   "date": "2025-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:47.785Z",
+   "unit": "资源与环境学院"
+  },
+  {
+   "id": "924bc47892f1a8ec",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4165010764",
+   "title": "·资源与环境学院2025年秋季学期普通本科学生转专业工作方案",
+   "url": "https://zyhj.ylnu.edu.cn/info/1281/8291.htm",
+   "date": "2025-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:47.785Z",
+   "unit": "资源与环境学院"
+  },
+  {
    "id": "4275a0f38b395488",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -328,6 +373,66 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:10:47.785Z",
    "unit": "法学院"
+  },
+  {
+   "id": "48657d83c416354a",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4165010764",
+   "title": "·资源与环境学院2024-2025学年国家励志、自治区人民政府高校励志奖学金评选结果公示",
+   "url": "https://zyhj.ylnu.edu.cn/info/1281/7991.htm",
+   "date": "2025-10-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:47.785Z",
+   "unit": "资源与环境学院"
+  },
+  {
+   "id": "2a121958e7f3d10a",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4165010764",
+   "title": "·资源与环境学院关于转发《关于做好2024-2025学年国家励志、自治区人民政府高校励志奖学金评选工作的通知》的通知",
+   "url": "https://zyhj.ylnu.edu.cn/info/1281/7901.htm",
+   "date": "2025-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:47.785Z",
+   "unit": "资源与环境学院"
+  },
+  {
+   "id": "537d471f84c7cc64",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4165010764",
+   "title": "· 资源与环境学院关于2024-2025学年本科生国家奖学金候选推荐人选的公示",
+   "url": "https://zyhj.ylnu.edu.cn/info/1281/7891.htm",
+   "date": "2025-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:47.785Z",
+   "unit": "资源与环境学院"
+  },
+  {
+   "id": "1e67fea39122fd71",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4165010764",
+   "title": "·关于开展资源与环境学院2024-2025学年本科生国家奖学金评选工作的通知",
+   "url": "https://zyhj.ylnu.edu.cn/info/1281/7881.htm",
+   "date": "2025-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:47.785Z",
+   "unit": "资源与环境学院"
   },
   {
    "id": "9e032fcae50bc507",
@@ -388,6 +493,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:10:47.785Z",
    "unit": "法学院"
+  },
+  {
+   "id": "b29c3c8388a9b11b",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4165010764",
+   "title": "·资源与环境学院2024年秋季转专业拟接收学生名单公示",
+   "url": "https://zyhj.ylnu.edu.cn/info/1281/6671.htm",
+   "date": "2024-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:47.785Z",
+   "unit": "资源与环境学院"
+  },
+  {
+   "id": "a6b3f2a7fac93066",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4165010764",
+   "title": "·关于开展资源与环境学院2024-2025学年度国家助学金、自治区助学金评选工作的通知",
+   "url": "https://zyhj.ylnu.edu.cn/info/1281/6511.htm",
+   "date": "2024-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:47.785Z",
+   "unit": "资源与环境学院"
+  },
+  {
+   "id": "b5d5cb8479967177",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4165010764",
+   "title": "·资源与环境学院2024年本科生转专业工作方案",
+   "url": "https://zyhj.ylnu.edu.cn/info/1281/6281.htm",
+   "date": "2024-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:47.785Z",
+   "unit": "资源与环境学院"
   },
   {
    "id": "a5836195d74541fe",
@@ -525,66 +675,6 @@
    "unit": "电子工程学院"
   },
   {
-   "id": "1e67fea39122fd71",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "2025-09-17·关于开展资源与环境学院2024-2025学年本科生国家奖学金评选工作的通知",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/7881.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "2a121958e7f3d10a",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "资源与环境学院关于转发《关于做好2024-2025学年国家励志、自治区人民政府高校励志奖学金评选工作的通知》的通知",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/7901.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "40e9cae3c795c5f2",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "2025-09-29·资源与环境学院关于转发《关于做好2024-2025学年国家励志、自治区人民政府高校励志奖学金评选工作的通知》的通知",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/7901.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "48657d83c416354a",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "2025-10-11·资源与环境学院2024-2025学年国家励志、自治区人民政府高校励志奖学金评选结果公示",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/7991.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
    "id": "49c326b8ebeaec1e",
    "sourceId": "literature-tzgg",
    "sourceName": "中国语言文学学院·通知公告",
@@ -598,21 +688,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:10:47.785Z",
    "unit": "中国语言文学学院"
-  },
-  {
-   "id": "537d471f84c7cc64",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "资源与环境学院关于2024-2025学年本科生国家奖学金候选推荐人选的公示",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/7891.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
   },
   {
    "id": "577b754578ccd029",
@@ -660,21 +735,6 @@
    "unit": "中国语言文学学院"
   },
   {
-   "id": "7ca4b92b80c210dc",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "2025-09-25· 资源与环境学院关于2024-2025学年本科生国家奖学金候选推荐人选的公示",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/7891.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
    "id": "860146a4b6f5cbe7",
    "sourceId": "literature-tzgg",
    "sourceName": "中国语言文学学院·通知公告",
@@ -688,111 +748,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:10:47.785Z",
    "unit": "中国语言文学学院"
-  },
-  {
-   "id": "924bc47892f1a8ec",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "资源与环境学院2025年秋季学期普通本科学生转专业工作方案",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/8291.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "9a8593e0046a24f5",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "伊犁师范大学资源与环境学院2026年第1次调剂进入复试考生名单（28人）",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/9481.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "9cb7d12380992839",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "资源与环境学院关于转发伊犁师范大学“C Green公益助教计划”奖学金的评选通知",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/8361.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "a6b3f2a7fac93066",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "2024-12-04·关于开展资源与环境学院2024-2025学年度国家助学金、自治区助学金评选工作的通知",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/6511.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "b29c3c8388a9b11b",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "2024-12-19·资源与环境学院2024年秋季转专业拟接收学生名单公示",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/6671.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "b5d5cb8479967177",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "2024-11-20·资源与环境学院2024年本科生转专业工作方案",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/6281.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "bd15becb517073f9",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "2025-11-05·资源与环境学院2025年秋季学期普通本科学生转专业工作方案",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/8291.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
   },
   {
    "id": "c867040203a95f6b",
@@ -824,21 +779,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:10:47.785Z",
    "unit": "电子工程学院"
-  },
-  {
-   "id": "d87aa58e46c6dddb",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "2026-04-08·伊犁师范大学资源与环境学院2026年第1次调剂进入复试考生名单（28人）",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/9481.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
   },
   {
    "id": "d9363fe76dd00689",
@@ -901,42 +841,12 @@
    "unit": "中国语言文学学院"
   },
   {
-   "id": "f49a05fb8e029e30",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "2025-11-06·资源与环境学院关于转发伊犁师范大学“C Green公益助教计划”奖学金的评选通知",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/8361.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
    "id": "f83dde31c2c892eb",
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境学院·通知公告",
    "school": "4165010764",
    "title": "关于开展资源与环境学院2024-2025学年本科生国家奖学金评选工作的通知",
    "url": "https://zyhj.ylnu.edu.cn/info/1281/7881.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "fff41f0fe2b319d3",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "资源与环境学院2024-2025学年国家励志、自治区人民政府高校励志奖学金评选结果公示",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/7991.htm",
    "date": null,
    "tag": null,
    "category": null,

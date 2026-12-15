@@ -3,7 +3,7 @@
  "name": "广州城市理工学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-15T05:24:40.020Z",
+ "generatedAt": "2026-12-15T14:39:57.346Z",
  "total": 77,
  "bySource": [
   {
@@ -15,6 +15,11 @@
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 20
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
   },
   {
    "sourceId": "me-tzgg",
@@ -30,11 +35,6 @@
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 17
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 2
   }
  ],
  "units": [
@@ -149,6 +149,37 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:08:17.425Z",
    "unit": "土木工程学院"
+  },
+  {
+   "id": "99a997dca9750bb8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012617",
+   "title": "| 关于公示第七届“优秀助教生”名...",
+   "url": "https://jwc.gcut.edu.cn/2026/1110/c2278a215824/page.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:35.627Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f418d8d4ff8b4391",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012617",
+   "title": "| 关于开展2027届毕业生毕业资格审...",
+   "url": "https://jwc.gcut.edu.cn/2026/1106/c2278a215747/page.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-05-28",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:35.627Z",
+   "unit": "教务"
   },
   {
    "id": "33a9325372e30126",
@@ -1215,37 +1246,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:08:17.425Z",
    "unit": "马克思主义学院"
-  },
-  {
-   "id": "99a997dca9750bb8",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144012617",
-   "title": "2026-11-10 | 关于公示第七届“优秀助教生”名...",
-   "url": "https://jwc.gcut.edu.cn/2026/1110/c2278a215824/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:35.627Z",
-   "unit": "教务"
-  },
-  {
-   "id": "f418d8d4ff8b4391",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144012617",
-   "title": "2026-11-06 | 关于开展2027届毕业生毕业资格审...",
-   "url": "https://jwc.gcut.edu.cn/2026/1106/c2278a215747/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-05-28",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:35.627Z",
-   "unit": "教务"
   }
  ]
 }

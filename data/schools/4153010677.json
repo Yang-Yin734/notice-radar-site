@@ -3,13 +3,18 @@
  "name": "西南林业大学",
  "province": "云南省",
  "city": "昆明市",
- "generatedAt": "2026-12-15T05:25:02.497Z",
+ "generatedAt": "2026-12-15T14:40:19.960Z",
  "total": 51,
  "bySource": [
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
   },
   {
    "sourceId": "me-tzgg",
@@ -25,11 +30,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "文法学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 2
   },
   {
    "sourceId": "horticulture-tzgg",
@@ -134,6 +134,21 @@
    "unit": "经济管理学院"
   },
   {
+   "id": "da38280b11e70f0c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4153010677",
+   "title": "2026年高本“3+2”贯通培养学生转段考核成绩公示",
+   "url": "https://jwc.swfu.edu.cn/info/1461/10971.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:54.824Z",
+   "unit": "教务"
+  },
+  {
    "id": "dbd93ffc9982c15e",
    "sourceId": "me-tzgg",
    "sourceName": "机械与交通学院·通知公告",
@@ -207,6 +222,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:09:43.941Z",
    "unit": "文法学院"
+  },
+  {
+   "id": "35c109741cd5db7a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4153010677",
+   "title": "关于2026年新增学士学位授权专业的公示",
+   "url": "https://jwc.swfu.edu.cn/info/1461/10871.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:54.824Z",
+   "unit": "教务"
   },
   {
    "id": "a8ee9ecb0a46f7e8",
@@ -492,36 +522,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:09:43.941Z",
    "unit": "生物与食品工程学院"
-  },
-  {
-   "id": "35c109741cd5db7a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4153010677",
-   "title": "关于2026年新增学士学位授权专业的公示 2026-10-29",
-   "url": "https://jwc.swfu.edu.cn/info/1461/10871.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:54.824Z",
-   "unit": "教务"
-  },
-  {
-   "id": "da38280b11e70f0c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4153010677",
-   "title": "2026年高本“3+2”贯通培养学生转段考核成绩公示 2026-11-18",
-   "url": "https://jwc.swfu.edu.cn/info/1461/10971.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:54.824Z",
-   "unit": "教务"
   },
   {
    "id": "17b03df2bc9e94d6",

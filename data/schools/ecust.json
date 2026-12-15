@@ -3,7 +3,7 @@
  "name": "华东理工大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-15T05:25:22.156Z",
+ "generatedAt": "2026-12-15T14:40:39.740Z",
  "total": 27,
  "bySource": [
   {
@@ -12,14 +12,14 @@
    "count": 14
   },
   {
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料学院·通知公告",
-   "count": 10
-  },
-  {
    "sourceId": "chemeng-tzgg",
    "sourceName": "华东化工学院·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "count": 10
   }
  ],
  "units": [
@@ -81,6 +81,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:10:51.691Z",
    "unit": "教务处"
+  },
+  {
+   "id": "1eb8a2f4ae87c43c",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "华东化工学院·通知公告",
+   "school": "ecust",
+   "title": "【新民晚报·上观】华理博士生谈求职：不是毕业前的临时起意，而是水到渠成的回响",
+   "url": "http://news.ecust.edu.cn/2026/1214/c160a205859/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:56.879Z",
+   "unit": "华东化工学院"
   },
   {
    "id": "50187c4f43d92f19",
@@ -427,21 +442,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:11:56.879Z",
    "unit": "材料学院"
-  },
-  {
-   "id": "1eb8a2f4ae87c43c",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "华东化工学院·通知公告",
-   "school": "ecust",
-   "title": "【新民晚报·上观】华理博士生谈求职：不是毕业前的临时起意，而是水到渠成的回响",
-   "url": "http://news.ecust.edu.cn/2026/1214/c160a205859/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:56.879Z",
-   "unit": "华东化工学院"
   },
   {
    "id": "6b7dc30e9f90fefe",

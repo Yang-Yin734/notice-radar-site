@@ -3,13 +3,18 @@
  "name": "山东财经大学",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-15T05:24:05.052Z",
+ "generatedAt": "2026-12-15T14:39:22.588Z",
  "total": 31,
  "bySource": [
   {
    "sourceId": "sem-tzgg",
    "sourceName": "管理科学与工程学院·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 2
   },
   {
    "sourceId": "jwc-tzgg",
@@ -35,11 +40,6 @@
    "sourceId": "education-tzgg",
    "sourceName": "创新创业教育学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 2
   }
  ],
  "units": [
@@ -133,6 +133,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:00.913Z",
    "unit": "管理科学与工程学院"
+  },
+  {
+   "id": "91bf0588df9522ff",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4137010456",
+   "title": "2026届法律硕士研究生毕业论文答辩安排",
+   "url": "https://law.sdufe.edu.cn/info/1287/6970.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "unit": "法学院"
   },
   {
    "id": "7cda3b2d75210d2a",
@@ -364,6 +379,22 @@
    "unit": "马克思主义学院"
   },
   {
+   "id": "605387791785ead8",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4137010456",
+   "title": "法学院2026年接收同等学力人员在职申请硕士学位招生简章",
+   "url": "https://law.sdufe.edu.cn/info/1287/5763.htm",
+   "date": "2025-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "unit": "法学院"
+  },
+  {
    "id": "14a3eefb31ca272e",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -527,37 +558,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:06:00.913Z",
    "unit": "数学与数量经济学院"
-  },
-  {
-   "id": "605387791785ead8",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4137010456",
-   "title": "22 2025-04 法学院2026年接收同等学力人员在职申请硕士学位招生简章",
-   "url": "https://law.sdufe.edu.cn/info/1287/5763.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-07-30",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "91bf0588df9522ff",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4137010456",
-   "title": "19 2026-11 2026届法律硕士研究生毕业论文答辩安排",
-   "url": "https://law.sdufe.edu.cn/info/1287/6970.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
-   "unit": "法学院"
   },
   {
    "id": "aa82db9b7ff36668",

@@ -3,7 +3,7 @@
  "name": "郑州工业应用技术学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-15T06:34:29.211Z",
+ "generatedAt": "2026-12-15T14:39:33.353Z",
  "total": 42,
  "bySource": [
   {
@@ -15,6 +15,11 @@
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
   },
   {
    "sourceId": "sxy-tzgg",
@@ -30,11 +35,6 @@
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 1
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 3
   }
  ],
  "units": [
@@ -134,6 +134,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T06:26:20.508Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "d65c093b85ca34bf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012747",
+   "title": "关于举办第十三届“广联达杯”BIM毕业设计创新大赛校园赛的通知查看详情>>",
+   "url": "https://www.zzuit.edu.cn/info/1120/8781.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:54.319Z",
+   "unit": "教务"
   },
   {
    "id": "fe01e9304e3230bf",
@@ -271,6 +286,37 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T06:26:20.508Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "8bf84386b6f2a9ea",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012747",
+   "title": "关于组织参加第十八届蓝桥杯全国大学生软件和信息技术大赛的报名通知查看详情>>",
+   "url": "https://www.zzuit.edu.cn/info/1120/8742.htm",
+   "date": "2026-10-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-08",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:54.319Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bbaec14d8678e1b0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012747",
+   "title": "关于组织参加第十一届华为ICT大赛的报名通知查看详情>>",
+   "url": "https://www.zzuit.edu.cn/info/1120/8711.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:54.319Z",
+   "unit": "教务"
   },
   {
    "id": "2b7d8489c72190c6",
@@ -676,52 +722,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:37.567Z",
    "unit": "马克思主义学院"
-  },
-  {
-   "id": "8bf84386b6f2a9ea",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141012747",
-   "title": "关于组织参加第十八届蓝桥杯全国大学生软件和信息技术大赛的报名通知查看详情>> 2026-10-31",
-   "url": "https://www.zzuit.edu.cn/info/1120/8742.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-10-08",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:54.319Z",
-   "unit": "教务"
-  },
-  {
-   "id": "bbaec14d8678e1b0",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141012747",
-   "title": "关于组织参加第十一届华为ICT大赛的报名通知查看详情>> 2026-10-14",
-   "url": "https://www.zzuit.edu.cn/info/1120/8711.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:54.319Z",
-   "unit": "教务"
-  },
-  {
-   "id": "d65c093b85ca34bf",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141012747",
-   "title": "关于举办第十三届“广联达杯”BIM毕业设计创新大赛校园赛的通知查看详情>> 2026-11-18",
-   "url": "https://www.zzuit.edu.cn/info/1120/8781.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:54.319Z",
-   "unit": "教务"
   }
  ]
 }
