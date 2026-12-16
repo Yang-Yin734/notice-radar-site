@@ -3,9 +3,14 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-16T04:35:43.966Z",
- "total": 74,
+ "generatedAt": "2026-12-16T22:35:37.690Z",
+ "total": 75,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算学部·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "seie-xygg",
    "sourceName": "电子与信息工程学院·学院公告",
@@ -35,11 +40,6 @@
    "sourceId": "chemeng-tzgg",
    "sourceName": "化工与化学学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算学部·通知公告",
-   "count": 8
   }
  ],
  "units": [
@@ -76,20 +76,20 @@
    "count": 11
   },
   {
+   "id": "计算学部",
+   "name": "计算学部",
+   "sources": [
+    "计算学部·通知公告"
+   ],
+   "count": 9
+  },
+  {
    "id": "物理学院",
    "name": "物理学院",
    "sources": [
     "物理学院·通知公告"
    ],
    "count": 9
-  },
-  {
-   "id": "计算学部",
-   "name": "计算学部",
-   "sources": [
-    "计算学部·通知公告"
-   ],
-   "count": 8
   },
   {
    "id": "化工与化学学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "c59f54b907dba182",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算学部·通知公告",
+   "school": "hit",
+   "title": "计算类学科学位评定分委员会第200次会议优秀硕士学位论文评选结果公示",
+   "url": "https://cs.hit.edu.cn/2026/1216/c11271a409465/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T22:29:57.841Z",
+   "unit": "计算学部"
+  },
   {
    "id": "5d89e7cfe89133c6",
    "sourceId": "seie-xygg",
