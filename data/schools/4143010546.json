@@ -3,13 +3,18 @@
  "name": "衡阳师范学院",
  "province": "湖南省",
  "city": "衡阳市",
- "generatedAt": "2026-12-15T05:24:30.463Z",
- "total": 21,
+ "generatedAt": "2026-12-16T10:34:45.074Z",
+ "total": 22,
  "bySource": [
   {
    "sourceId": "education-tzgg",
    "sourceName": "教育科学学院·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
   },
   {
    "sourceId": "foreign-tzgg",
@@ -20,11 +25,6 @@
    "sourceId": "geo-tzgg",
    "sourceName": "地理与旅游学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 3
   }
  ],
  "units": [
@@ -50,7 +50,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "外国语学院",
@@ -169,6 +169,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:33.504Z",
    "unit": "教育科学学院"
+  },
+  {
+   "id": "3190e121a291a184",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010546",
+   "title": "(2026教101)关于做好2026年本科生转专业工作的通知",
+   "url": "https://jwc.hynu.edu.cn/info/1098/8843.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T10:26:41.802Z",
+   "unit": "教务"
   },
   {
    "id": "016deebb4b9a2726",

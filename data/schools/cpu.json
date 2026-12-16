@@ -3,8 +3,8 @@
  "name": "中国药科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-16T04:35:36.086Z",
- "total": 42,
+ "generatedAt": "2026-12-16T10:35:33.820Z",
+ "total": 43,
  "bySource": [
   {
    "sourceId": "mhc-tzgg",
@@ -27,14 +27,14 @@
    "count": 12
   },
   {
+   "sourceId": "zyxy-tzgg",
+   "sourceName": "中药学院·通知公告",
+   "count": 4
+  },
+  {
    "sourceId": "swywxy-tzgg",
    "sourceName": "生物药物学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "zyxy-tzgg",
-   "sourceName": "中药学院·通知公告",
-   "count": 3
   }
  ],
  "units": [
@@ -84,7 +84,7 @@
    "sources": [
     "中药学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   }
  ],
  "sourceCatalog": [],
@@ -497,6 +497,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "孟目的学院"
+  },
+  {
+   "id": "9d3b850ff19cd22f",
+   "sourceId": "zyxy-tzgg",
+   "sourceName": "中药学院·通知公告",
+   "school": "cpu",
+   "title": "任职公示",
+   "url": "http://zyxy.cpu.edu.cn/ce/9d/c9040a249501/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T10:29:25.393Z",
+   "unit": "中药学院"
   },
   {
    "id": "f7b05526851946ad",

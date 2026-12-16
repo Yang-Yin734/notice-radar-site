@@ -3,28 +3,28 @@
  "name": "北京航空航天大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-16T02:40:36.344Z",
- "total": 48,
+ "generatedAt": "2026-12-16T10:35:32.447Z",
+ "total": 51,
  "bySource": [
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
-   "count": 3
+   "count": 4
   },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
-   "count": 3
+   "count": 4
+  },
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "count": 10
   },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子信息工程学院·通知公告",
-   "count": 9
   },
   {
    "sourceId": "math-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "电子信息工程学院·通知公告"
    ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "计算机学院",
@@ -89,7 +89,7 @@
    "sources": [
     "化学学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "经济管理学院",
@@ -97,7 +97,7 @@
    "sources": [
     "经济管理学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,51 @@
   }
  },
  "items": [
+  {
+   "id": "523b0b8ca74db48b",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "buaa",
+   "title": "经济管理学院关于2025-2026学年科技创新奖学金等5项校级优秀奖学金获奖结果公示",
+   "url": "http://sem.buaa.edu.cn/info/1096/23575.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T10:29:10.778Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "8f5d7fd6b9f3c0de",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "buaa",
+   "title": "化学学院2025-2026学年科技创新奖学金、文艺优胜奖学金、社会工作优秀奖学金、社会实践优秀奖学金、志愿公益奖学金评选结果公示",
+   "url": "http://sce.buaa.edu.cn/info/1014/2466.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T10:29:10.778Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "fa9f517918669cb1",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "buaa",
+   "title": "北京航空航天大学电子信息工程学院无相近场测试系统测控软件项目外协单位遴选比价结果公示",
+   "url": "https://ee.buaa.edu.cn/info/1080/14417.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T10:29:10.778Z",
+   "unit": "电子信息工程学院"
+  },
   {
    "id": "16373872bc067e7a",
    "sourceId": "econ-tzgg",

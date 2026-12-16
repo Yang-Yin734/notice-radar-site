@@ -3,9 +3,14 @@
  "name": "四川农业大学",
  "province": "四川省",
  "city": "雅安市",
- "generatedAt": "2026-12-16T04:35:56.291Z",
- "total": 42,
+ "generatedAt": "2026-12-16T10:35:52.950Z",
+ "total": 43,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 1
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "公共管理学院·通知公告",
-   "count": 3
   }
  ],
  "units": [
@@ -63,7 +63,7 @@
    "sources": [
     "公共管理学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "法学院",
@@ -149,6 +149,21 @@
   }
  },
  "items": [
+  {
+   "id": "6f8184fe3f1de8fc",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "sicau",
+   "title": "2025-2026学年公共管理学院“中土奖学金”“柒零叁奖学金”拟推人员名单公示",
+   "url": "https://fpa.sicau.edu.cn/info/1074/10180.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T10:31:13.937Z",
+   "unit": "公共管理学院"
+  },
   {
    "id": "6f3c24842f06d4f3",
    "sourceId": "jwc-tzgg",

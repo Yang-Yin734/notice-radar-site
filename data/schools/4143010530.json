@@ -3,9 +3,14 @@
  "name": "湘潭大学",
  "province": "湖南省",
  "city": "湘潭市",
- "generatedAt": "2026-12-16T08:34:43.126Z",
- "total": 68,
+ "generatedAt": "2026-12-16T10:34:43.711Z",
+ "total": 69,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "count": 20
+  },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理与光电工程学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "literature-tzgg",
    "sourceName": "文学与新闻学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "count": 19
   },
   {
    "sourceId": "foreign-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "化学学院·通知公告"
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "物理与光电工程学院",
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "9dc84ed2514867b2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4143010530",
+   "title": "化学学院2026年“伟人之托”研究生奖学金拟推荐名单公示",
+   "url": "https://hxxy.xtu.edu.cn/info/1047/7684.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T10:26:25.247Z",
+   "unit": "化学学院"
+  },
   {
    "id": "e5bab29bd1426000",
    "sourceId": "physics-tzgg",

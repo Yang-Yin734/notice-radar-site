@@ -3,13 +3,13 @@
  "name": "西安电子科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-16T04:36:03.049Z",
- "total": 57,
+ "generatedAt": "2026-12-16T10:35:59.348Z",
+ "total": 58,
  "bySource": [
   {
    "sourceId": "phy-tzgg",
    "sourceName": "物理学院·通知公告",
-   "count": 14
+   "count": 15
   },
   {
    "sourceId": "jwc-tzgg",
@@ -44,18 +44,18 @@
  ],
  "units": [
   {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 14
-  },
-  {
    "id": "物理学院",
    "name": "物理学院",
    "sources": [
     "物理学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
    ],
    "count": 14
   },
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "126bbdedb865ea19",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "科研协作项目公示信息20261216-1",
+   "url": "https://phy.xidian.edu.cn/info/1012/12953.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T10:31:07.821Z",
+   "unit": "物理学院"
+  },
   {
    "id": "18316b9e11c931f4",
    "sourceId": "phy-tzgg",

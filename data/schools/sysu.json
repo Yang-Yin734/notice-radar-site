@@ -3,18 +3,18 @@
  "name": "中山大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-16T06:41:04.175Z",
- "total": 84,
+ "generatedAt": "2026-12-16T10:35:55.456Z",
+ "total": 85,
  "bySource": [
+  {
+   "sourceId": "phys-bks-tzgg",
+   "sourceName": "物理学院·本科生通知",
+   "count": 13
+  },
   {
    "sourceId": "mse-tzgg",
    "sourceName": "材料科学与工程学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "phys-bks-tzgg",
-   "sourceName": "物理学院·本科生通知",
-   "count": 12
   },
   {
    "sourceId": "jwb-tzgg",
@@ -83,7 +83,7 @@
    "sources": [
     "物理学院·本科生通知"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "材料科学与工程学院",
@@ -257,6 +257,21 @@
   }
  },
  "items": [
+  {
+   "id": "60b1021ec33dc5ff",
+   "sourceId": "phys-bks-tzgg",
+   "sourceName": "物理学院·本科生通知",
+   "school": "sysu",
+   "title": "物理学院关于2026学年第1学期本科生期末考试安排的通知",
+   "url": "https://phys.sysu.edu.cn/article/1936",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T10:30:48.394Z",
+   "unit": "物理学院"
+  },
   {
    "id": "b95e2c888b497176",
    "sourceId": "mse-tzgg",

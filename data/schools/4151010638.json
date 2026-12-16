@@ -3,8 +3,8 @@
  "name": "西华师范大学",
  "province": "四川省",
  "city": "南充市",
- "generatedAt": "2026-12-15T12:40:07.183Z",
- "total": 100,
+ "generatedAt": "2026-12-16T10:35:09.002Z",
+ "total": 101,
  "bySource": [
   {
    "sourceId": "env-tzgg",
@@ -17,14 +17,14 @@
    "count": 9
   },
   {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 26
+  },
+  {
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 25
   },
   {
    "sourceId": "law-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 25
+   "count": 26
   },
   {
    "id": "化学化工学院",
@@ -147,6 +147,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T08:28:34.888Z",
    "unit": "教务"
+  },
+  {
+   "id": "ac85df4a1c3f4630",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4151010638",
+   "title": "外国语学院关于2026年下半年未提档教职工攻读博士学位期间工作量公示",
+   "url": "https://fl.cwnu.edu.cn/info/1010/27104.htm",
+   "date": "2026-12-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T10:28:02.513Z",
+   "unit": "外国语学院"
   },
   {
    "id": "7ad583bab5180d06",

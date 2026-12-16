@@ -3,18 +3,18 @@
  "name": "武汉理工大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T14:41:02.387Z",
- "total": 52,
+ "generatedAt": "2026-12-16T10:35:58.453Z",
+ "total": 53,
  "bySource": [
+  {
+   "sourceId": "sfl-tzgg",
+   "sourceName": "武汉理工大学外国语学院·通知公告",
+   "count": 18
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "sfl-tzgg",
-   "sourceName": "武汉理工大学外国语学院·通知公告",
-   "count": 17
   },
   {
    "sourceId": "econ-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "武汉理工大学外国语学院·通知公告"
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "武汉理工大学安全科学与应急管理学院",
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "add5181da73cfc1d",
+   "sourceId": "sfl-tzgg",
+   "sourceName": "武汉理工大学外国语学院·通知公告",
+   "school": "wut",
+   "title": "托福考试武汉理工大学大学考点考生入校须知",
+   "url": "http://sfl.whut.edu.cn/tzgg/202612/t20261216_1441951.shtml",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T10:31:02.639Z",
+   "unit": "武汉理工大学外国语学院"
+  },
   {
    "id": "fffaec249257e8df",
    "sourceId": "jwc-tzgg",

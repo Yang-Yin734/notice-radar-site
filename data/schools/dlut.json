@@ -3,9 +3,14 @@
  "name": "大连理工大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-16T08:35:35.543Z",
- "total": 92,
+ "generatedAt": "2026-12-16T10:35:35.904Z",
+ "total": 93,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
@@ -35,11 +40,6 @@
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
   }
  ],
  "units": [
@@ -97,7 +97,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "00630f50a221ac33",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "dlut",
+   "title": "关于组织申报2026年“兴辽英才计划”教学名师的通知",
+   "url": "https://teach.dlut.edu.cn/jiaoxuewenjian/wenjian.jsp?urltype=news.NewsContentUrl&wbtreeid=1082&wbnewsid=18458",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T10:29:44.109Z",
+   "unit": "教务"
+  },
   {
    "id": "789a23690ffbd7cc",
    "sourceId": "me-tzgg",
