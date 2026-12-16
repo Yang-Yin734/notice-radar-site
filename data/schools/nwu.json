@@ -3,18 +3,18 @@
  "name": "西北大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-15T05:25:35.295Z",
- "total": 14,
+ "generatedAt": "2026-12-16T04:35:51.776Z",
+ "total": 15,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "math-tzgg",
@@ -37,7 +37,7 @@
    "sources": [
     "物理学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "数学学院",
@@ -115,6 +115,22 @@
   }
  },
  "items": [
+  {
+   "id": "07fa1e68dfb2d41a",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "nwu",
+   "title": "2026年物理学院教师系列职称第二次特别评审资格审查结果公示（补充）",
+   "url": "https://physics.nwu.edu.cn/info/1067/6002.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-20",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T04:31:13.802Z",
+   "unit": "物理学院"
+  },
   {
    "id": "6e19300db9e45b6f",
    "sourceId": "jwc-tzgg",

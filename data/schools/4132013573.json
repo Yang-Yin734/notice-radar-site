@@ -3,8 +3,8 @@
  "name": "金陵科技学院",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-15T06:33:49.236Z",
- "total": 84,
+ "generatedAt": "2026-12-16T04:33:51.021Z",
+ "total": 85,
  "bySource": [
   {
    "sourceId": "materials-tzgg",
@@ -12,14 +12,14 @@
    "count": 25
   },
   {
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "网络安全学院·通知公告",
+   "count": 21
+  },
+  {
    "sourceId": "arch-tzgg",
    "sourceName": "建筑工程学院·通知公告",
    "count": 16
-  },
-  {
-   "sourceId": "comm-eng-tzgg",
-   "sourceName": "网络安全学院·通知公告",
-   "count": 20
   },
   {
    "sourceId": "sem-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "网络安全学院·通知公告"
    ],
-   "count": 20
+   "count": 21
   },
   {
    "id": "建筑工程学院",
@@ -104,6 +104,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:04:03.162Z",
    "unit": "材料工程学院"
+  },
+  {
+   "id": "55b13ac5ddb61b20",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "网络安全学院·通知公告",
+   "school": "4132013573",
+   "title": "网络安全学院党委2026下半年预备党员转正公示",
+   "url": "https://wlaq.jit.edu.cn/info/1541/11082.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T04:22:59.431Z",
+   "unit": "网络安全学院"
   },
   {
    "id": "52f68a5d42c46c70",

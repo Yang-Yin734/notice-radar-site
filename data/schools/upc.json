@@ -3,18 +3,18 @@
  "name": "中国石油大学（华东）",
  "province": "山东省",
  "city": "青岛市",
- "generatedAt": "2026-12-15T05:25:44.149Z",
- "total": 34,
+ "generatedAt": "2026-12-16T04:36:00.941Z",
+ "total": 35,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "青岛软件学院、计算机科学与技术学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "青岛软件学院、计算机科学与技术学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "law-tzgg",
@@ -68,18 +68,18 @@
    "count": 6
   },
   {
-   "id": "储运与建筑工程学院",
-   "name": "储运与建筑工程学院",
-   "sources": [
-    "储运与建筑工程学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "青岛软件学院、计算机科学与技术学院",
    "name": "青岛软件学院、计算机科学与技术学院",
    "sources": [
     "青岛软件学院、计算机科学与技术学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "储运与建筑工程学院",
+   "name": "储运与建筑工程学院",
+   "sources": [
+    "储运与建筑工程学院·通知公告"
    ],
    "count": 5
   },
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "6bdf0555c5f0e43e",
+   "sourceId": "cs-tzgg",
+   "sourceName": "青岛软件学院、计算机科学与技术学院·通知公告",
+   "school": "upc",
+   "title": "2026年度岗位聘期期满考核材料公示",
+   "url": "http://computer.upc.edu.cn/2026/1216/c21968a511278/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T04:31:43.419Z",
+   "unit": "青岛软件学院、计算机科学与技术学院"
+  },
   {
    "id": "168a4da52de3f63f",
    "sourceId": "jwc-tzgg",

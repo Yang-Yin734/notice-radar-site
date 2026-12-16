@@ -3,9 +3,19 @@
  "name": "郑州经贸学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-15T05:24:17.841Z",
- "total": 58,
+ "generatedAt": "2026-12-16T04:34:33.729Z",
+ "total": 60,
  "bySource": [
+  {
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "大数据与人工智能学院·通知公告",
+   "count": 14
+  },
   {
    "sourceId": "cxcy-tzgg",
    "sourceName": "创新创业学院·通知公告",
@@ -27,19 +37,9 @@
    "count": 13
   },
   {
-   "sourceId": "ai-tzgg",
-   "sourceName": "大数据与人工智能学院·通知公告",
-   "count": 13
-  },
-  {
    "sourceId": "sem-tzgg",
    "sourceName": "工程管理学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "sxy-tzgg",
-   "sourceName": "商学院·通知公告",
-   "count": 4
   }
  ],
  "units": [
@@ -49,7 +49,7 @@
    "sources": [
     "大数据与人工智能学院·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "会计学院",
@@ -89,7 +89,7 @@
    "sources": [
     "商学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "教务",
@@ -103,6 +103,36 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "2169823ed0c04bec",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013508",
+   "title": "商学院接收转专业考核方案",
+   "url": "https://sxy.zueb.edu.cn/info/1058/4115.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T04:26:01.349Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "973e2b3f1b8bbe45",
+   "sourceId": "ai-tzgg",
+   "sourceName": "大数据与人工智能学院·通知公告",
+   "school": "4141013508",
+   "title": "大数据与人工智能学院2026级学生转专业工作方案",
+   "url": "https://data.zueb.edu.cn/info/1044/2595.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T04:26:01.349Z",
+   "unit": "大数据与人工智能学院"
+  },
   {
    "id": "a92a80d24a26455c",
    "sourceId": "cxcy-tzgg",

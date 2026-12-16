@@ -3,9 +3,14 @@
  "name": "河北工程大学",
  "province": "河北省",
  "city": "邯郸市",
- "generatedAt": "2026-12-16T02:38:14.527Z",
- "total": 300,
+ "generatedAt": "2026-12-16T04:33:15.033Z",
+ "total": 301,
  "bySource": [
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与装备工程学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与食品工程学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与装备工程学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "env-tzgg",
@@ -81,7 +81,7 @@
    "sources": [
     "机械与装备工程学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "教务",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "8d067db410a0e909",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与装备工程学院·通知公告",
+   "school": "4113010076",
+   "title": "河北工程大学机械与装备工程学院校内聘用专业技术职务推荐结果公示",
+   "url": "https://jixie.hebeu.edu.cn/info/1012/15303.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T04:20:42.108Z",
+   "unit": "机械与装备工程学院"
+  },
   {
    "id": "bc32d23b2e6545bf",
    "sourceId": "life-tzgg",

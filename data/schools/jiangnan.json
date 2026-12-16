@@ -3,18 +3,18 @@
  "name": "江南大学",
  "province": "江苏省",
  "city": "无锡市",
- "generatedAt": "2026-12-15T06:35:40.459Z",
- "total": 35,
+ "generatedAt": "2026-12-16T04:35:46.674Z",
+ "total": 36,
  "bySource": [
+  {
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "renwen-tzgg",
    "sourceName": "人文学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "biotech-tzgg",
-   "sourceName": "生物工程学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "jwc-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "生物工程学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "教务处",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "5d33813964dcc2a4",
+   "sourceId": "biotech-tzgg",
+   "sourceName": "生物工程学院·通知公告",
+   "school": "jiangnan",
+   "title": "出国团组信息公示2026018号",
+   "url": "https://biotech.jiangnan.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1472&wbnewsid=13925",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T04:30:50.733Z",
+   "unit": "生物工程学院"
+  },
   {
    "id": "c4029be3bccd2e54",
    "sourceId": "renwen-tzgg",

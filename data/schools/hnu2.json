@@ -3,9 +3,14 @@
  "name": "海南大学",
  "province": "海南省",
  "city": "海口市",
- "generatedAt": "2026-12-15T14:40:45.612Z",
- "total": 78,
+ "generatedAt": "2026-12-16T04:35:44.448Z",
+ "total": 79,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与技术学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "国际商学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "math-tzgg",
@@ -84,20 +84,20 @@
    "count": 7
   },
   {
+   "id": "国际商学院",
+   "name": "国际商学院",
+   "sources": [
+    "国际商学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "计算机科学与技术学院",
    "name": "计算机科学与技术学院",
    "sources": [
     "计算机科学与技术学院·通知公告"
    ],
    "count": 6
-  },
-  {
-   "id": "国际商学院",
-   "name": "国际商学院",
-   "sources": [
-    "国际商学院·通知公告"
-   ],
-   "count": 5
   },
   {
    "id": "本科生院",
@@ -211,6 +211,22 @@
   }
  },
  "items": [
+  {
+   "id": "a32e3408ffb89ef4",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学国际商学院2026年度专业技术资格评审教授会评议结果公示",
+   "url": "https://ibs.hainanu.edu.cn/info/1016/25811.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T04:30:23.808Z",
+   "unit": "国际商学院"
+  },
   {
    "id": "3ff6c953ae15b9bd",
    "sourceId": "law-tzgg",
