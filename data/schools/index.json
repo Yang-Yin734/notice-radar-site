@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-16T14:36:04.622Z",
+ "generatedAt": "2026-12-16T16:36:12.958Z",
  "source": "教育部《全国高等学校名单》（config/schools/directory.tsv，见 config/schools/README.md）",
  "note": "status=active 表示真抓过、能出通知；pending 只是目录条目，选中会提示尚未接入。接入方法见 docs/add-your-school.md",
  "counts": {
   "total": 3167,
-  "active": 783,
-  "pending": 2384,
+  "active": 784,
+  "pending": 2383,
   "featured": 196,
   "doubleFirst": 144,
   "bachelor": 1365,
@@ -2594,7 +2594,7 @@
     {
      "id": "生命科学与食品工程学院",
      "name": "生命科学与食品工程学院",
-     "count": 70
+     "count": 71
     },
     {
      "id": "土木工程学院",
@@ -2617,7 +2617,7 @@
      "count": 4
     }
    ],
-   "total": 303
+   "total": 304
   },
   {
    "id": "4113010077",
@@ -30420,7 +30420,7 @@
     {
      "id": "经济管理学院",
      "name": "经济管理学院",
-     "count": 7
+     "count": 8
     },
     {
      "id": "外国语学院",
@@ -30428,7 +30428,7 @@
      "count": 2
     }
    ],
-   "total": 70
+   "total": 71
   },
   {
    "id": "4144010566",
@@ -42365,7 +42365,16 @@
    "province": "宁夏回族自治区",
    "city": "固原市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4164010753.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "4164011407",
