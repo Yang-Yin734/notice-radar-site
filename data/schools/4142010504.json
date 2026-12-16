@@ -3,9 +3,14 @@
  "name": "华中农业大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T16:34:38.508Z",
- "total": 73,
+ "generatedAt": "2026-12-16T12:34:39.612Z",
+ "total": 74,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "lst-tzgg",
    "sourceName": "生命科学技术学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "文法学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "fisheries-tzgg",
@@ -52,18 +52,18 @@
    "count": 16
   },
   {
-   "id": "水产学院",
-   "name": "水产学院",
-   "sources": [
-    "水产学院·通知公告"
-   ],
-   "count": 12
-  },
-  {
    "id": "文法学院",
    "name": "文法学院",
    "sources": [
     "文法学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "水产学院",
+   "name": "水产学院",
+   "sources": [
+    "水产学院·通知公告"
    ],
    "count": 12
   },
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "df4f17e66f4f9e68",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4142010504",
+   "title": "文法学院2026年本科生转专业考核工作安排",
+   "url": "https://wf.hzau.edu.cn/info/1098/22168.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T12:25:57.180Z",
+   "unit": "文法学院"
+  },
   {
    "id": "e07074914dfa797f",
    "sourceId": "lst-tzgg",

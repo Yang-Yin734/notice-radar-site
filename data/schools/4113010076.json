@@ -3,9 +3,14 @@
  "name": "河北工程大学",
  "province": "河北省",
  "city": "邯郸市",
- "generatedAt": "2026-12-16T10:33:15.996Z",
- "total": 302,
+ "generatedAt": "2026-12-16T12:33:16.024Z",
+ "total": 303,
  "bySource": [
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "能源与环境工程学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息与电气工程学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "env-tzgg",
-   "sourceName": "能源与环境工程学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "materials-tzgg",
@@ -97,12 +97,27 @@
    "sources": [
     "能源与环境工程学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "068e5a58f8364aa4",
+   "sourceId": "env-tzgg",
+   "sourceName": "能源与环境工程学院·通知公告",
+   "school": "4113010076",
+   "title": "能源与环境工程学院校内聘用高级专业技术职务推荐结果公示",
+   "url": "https://nenghuan.hebeu.edu.cn/new_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1013&wbnewsid=26970",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T12:20:41.520Z",
+   "unit": "能源与环境工程学院"
+  },
   {
    "id": "5789e953013667cb",
    "sourceId": "info-tzgg",
