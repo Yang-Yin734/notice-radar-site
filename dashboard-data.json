@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T04:36:06.771Z",
- "total": 20794,
+ "generatedAt": "2026-12-16T06:36:51.597Z",
+ "total": 20796,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -338,6 +338,11 @@
    "count": 25
   },
   {
+   "sourceId": "jwc-important",
+   "sourceName": "教务处·重要公告",
+   "count": 24
+  },
+  {
    "sourceId": "cxcyxy-tzgg",
    "sourceName": "创新创业学院·通知公告",
    "count": 24
@@ -360,11 +365,6 @@
   {
    "sourceId": "sme-tzgg",
    "sourceName": "机电工程学院·通知公告",
-   "count": 22
-  },
-  {
-   "sourceId": "jwc-important",
-   "sourceName": "教务处·重要公告",
    "count": 22
   },
   {
@@ -2716,6 +2716,22 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-16T00:22:14.519Z"
+  },
+  {
+   "id": "5cd81098e6fab56c",
+   "sourceId": "jwc-important",
+   "sourceName": "教务处·重要公告",
+   "school": "uestc",
+   "title": "关于2026-2027-2学期本科生选课工作的通知",
+   "url": "https://www.jwc.uestc.edu.cn/info/1125/24624.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "教务处·学生事务公告"
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T06:25:14.848Z"
   },
   {
    "id": "973e2b3f1b8bbe45",
@@ -7454,6 +7470,22 @@
    "deadline": "2026-12-14",
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:01:46.074Z"
+  },
+  {
+   "id": "cbada005c9f59f30",
+   "sourceId": "jwc-important",
+   "sourceName": "教务处·重要公告",
+   "school": "uestc",
+   "title": "关于2026-2027-1学期大学体育重新学习的考试通知",
+   "url": "https://www.jwc.uestc.edu.cn/info/1126/24617.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "教务处·学生事务公告"
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T06:25:14.848Z"
   },
   {
    "id": "4d2fdb7463a6187b",
