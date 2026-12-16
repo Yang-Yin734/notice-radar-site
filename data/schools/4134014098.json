@@ -3,9 +3,14 @@
  "name": "合肥师范学院",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-15T06:34:03.166Z",
- "total": 34,
+ "generatedAt": "2026-12-16T14:34:04.402Z",
+ "total": 35,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与材料工程学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学与制药工程学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "sports-tzgg",
    "sourceName": "体育科学学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与材料工程学院·通知公告",
-   "count": 2
   },
   {
    "sourceId": "jwc-tzgg",
@@ -58,7 +58,7 @@
    "sources": [
     "物理与材料工程学院·通知公告"
    ],
-   "count": 2
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -80,6 +80,21 @@
   }
  },
  "items": [
+  {
+   "id": "aa0e6adee2dcb18a",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与材料工程学院·通知公告",
+   "school": "4134014098",
+   "title": "物理与材料工程学院转专业考核实施方案",
+   "url": "https://wlycl.hfnu.edu.cn/info/1050/18751.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T14:24:30.485Z",
+   "unit": "物理与材料工程学院"
+  },
   {
    "id": "f852f0666afd384e",
    "sourceId": "chem-tzgg",

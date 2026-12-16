@@ -3,13 +3,18 @@
  "name": "郑州工商学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-15T14:39:35.157Z",
- "total": 36,
+ "generatedAt": "2026-12-16T14:34:32.013Z",
+ "total": 37,
  "bySource": [
   {
    "sourceId": "engineering-tzgg",
    "sourceName": "工学院·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "count": 14
   },
   {
    "sourceId": "jwc-tzgg",
@@ -25,11 +30,6 @@
    "sourceId": "csxy-tzgg",
    "sourceName": "财税学院·通知公告",
    "count": 1
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "文法学院·通知公告",
-   "count": 13
   },
   {
    "sourceId": "lankao-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "文法学院·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "创新创业学院",
@@ -133,6 +133,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T14:26:05.155Z",
    "unit": "工学院"
+  },
+  {
+   "id": "94e32e923227579c",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "文法学院关于2027届毕业论文开题答辩安排的通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_12/14_17/content-79365.html",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T14:26:05.320Z",
+   "unit": "文法学院"
   },
   {
    "id": "f091d7ee40e70a34",
