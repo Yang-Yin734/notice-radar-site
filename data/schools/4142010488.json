@@ -3,18 +3,18 @@
  "name": "武汉科技大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T05:24:19.448Z",
- "total": 65,
+ "generatedAt": "2026-12-16T06:39:37.928Z",
+ "total": 66,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 18
+  },
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学与化工学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 17
   },
   {
    "sourceId": "materials-tzgg",
@@ -39,18 +39,18 @@
  ],
  "units": [
   {
-   "id": "生命科学与健康学院",
-   "name": "生命科学与健康学院",
-   "sources": [
-    "生命科学与健康学院·通知公告"
-   ],
-   "count": 17
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
+   ],
+   "count": 18
+  },
+  {
+   "id": "生命科学与健康学院",
+   "name": "生命科学与健康学院",
+   "sources": [
+    "生命科学与健康学院·通知公告"
    ],
    "count": 17
   },
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "0f0968cca863beea",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142010488",
+   "title": "武汉科技大学外国语学院认知实习经费公示表",
+   "url": "https://wgy.wust.edu.cn/info/1521/38642.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T06:26:51.560Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "059cbfeba05a3cc5",
    "sourceId": "chemeng-tzgg",

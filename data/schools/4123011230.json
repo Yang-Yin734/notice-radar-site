@@ -3,18 +3,18 @@
  "name": "齐齐哈尔医学院",
  "province": "黑龙江省",
  "city": "齐齐哈尔市",
- "generatedAt": "2026-12-15T08:38:42.445Z",
- "total": 32,
+ "generatedAt": "2026-12-16T06:38:43.435Z",
+ "total": 33,
  "bySource": [
+  {
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "med-tzgg",
    "sourceName": "医学技术学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "jwc-tzgg",
@@ -50,7 +50,7 @@
    "sources": [
     "护理学院·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "教务",
@@ -80,6 +80,21 @@
   }
  },
  "items": [
+  {
+   "id": "a9ff134e31578bb8",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4123011230",
+   "title": "护理学院2026年院级教学成果奖公示",
+   "url": "https://huli.qmu.edu.cn/2026/1216/c2067a213090/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T06:22:42.674Z",
+   "unit": "护理学院"
+  },
   {
    "id": "d024cc4ff28a0a1b",
    "sourceId": "med-tzgg",

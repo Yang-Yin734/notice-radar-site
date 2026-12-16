@@ -3,9 +3,14 @@
  "name": "武汉生物工程学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T08:39:40.600Z",
- "total": 49,
+ "generatedAt": "2026-12-16T06:39:43.581Z",
+ "total": 51,
  "bySource": [
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 17
+  },
   {
    "sourceId": "sports-tzgg",
    "sourceName": "体育学院·通知公告",
@@ -17,19 +22,14 @@
    "count": 5
   },
   {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "count": 16
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 12
   },
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与技术学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 11
   }
  ],
  "units": [
@@ -39,7 +39,7 @@
    "sources": [
     "文学院·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "教务",
@@ -47,7 +47,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "生命科学与技术学院",
@@ -77,6 +77,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "24ce4e4fb9c8e945",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4142012362",
+   "title": "文学院2026-2027学年第二学期专业任选课明细公示",
+   "url": "https://www.whsw.cn/wxy/info/1033/2775.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T06:27:29.759Z",
+   "unit": "文学院"
+  },
   {
    "id": "07d2dcc09947fd36",
    "sourceId": "sports-tzgg",
@@ -485,6 +500,22 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "医药学院"
+  },
+  {
+   "id": "ae9eb9409addbd56",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142012362",
+   "title": "关于开展2027年上半年全国计算机等级考试报名工作的通知",
+   "url": "https://www.whsw.cn/jwc/info/1059/6897.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T06:27:29.023Z",
+   "unit": "教务"
   },
   {
    "id": "021aa85169acabce",

@@ -3,18 +3,18 @@
  "name": "南昌交通学院",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-15T14:39:17.150Z",
- "total": 44,
+ "generatedAt": "2026-12-16T06:39:17.388Z",
+ "total": 46,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "art-tzgg",
    "sourceName": "艺术与体育学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 1
   },
   {
    "sourceId": "transport-tzgg",
@@ -71,25 +71,55 @@
    "count": 5
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "艺术与体育学院",
    "name": "艺术与体育学院",
    "sources": [
     "艺术与体育学院·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 1
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "7a0a595bca0e37b8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013431",
+   "title": "关于第二期试题库建设项目验收结果的公示",
+   "url": "https://jwc.ncjti.edu.cn/info/1025/2961.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T06:25:21.047Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fee7aba1cef30f2e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013431",
+   "title": "关于第五批课程思政示范课建设项目结项答辩结果的公示",
+   "url": "https://jwc.ncjti.edu.cn/info/1025/2960.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T06:25:21.047Z",
+   "unit": "教务"
+  },
   {
    "id": "bd4fd0feacb15ec9",
    "sourceId": "art-tzgg",
