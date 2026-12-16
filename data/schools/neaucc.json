@@ -3,9 +3,14 @@
  "name": "东北师范大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-15T14:40:49.907Z",
- "total": 77,
+ "generatedAt": "2026-12-16T02:40:50.169Z",
+ "total": 78,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "econ-tzgg",
    "sourceName": "经济与管理学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "政法学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "chem-tzgg",
@@ -84,18 +84,18 @@
    "count": 8
   },
   {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 7
-  },
-  {
    "id": "政法学院",
    "name": "政法学院",
    "sources": [
     "政法学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
    ],
    "count": 7
   }
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "be4600d83c11c699",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "neaucc",
+   "title": "东北师范大学政法学院2025级全日制教育硕士学科教学（思政）学位论文预答辩",
+   "url": "https://zf.nenu.edu.cn/info/1063/10858.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:32:31.842Z",
+   "unit": "政法学院"
+  },
   {
    "id": "dc695f91571e842e",
    "sourceId": "jwc-tzgg",

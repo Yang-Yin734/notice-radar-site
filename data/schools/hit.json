@@ -3,18 +3,23 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-15T10:35:38.764Z",
- "total": 69,
+ "generatedAt": "2026-12-16T02:40:45.306Z",
+ "total": 73,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 13
+   "count": 14
+  },
+  {
+   "sourceId": "sme-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "count": 11
   },
   {
    "sourceId": "seie-xygg",
    "sourceName": "电子与信息工程学院·学院公告",
-   "count": 12
+   "count": 13
   },
   {
    "sourceId": "physics-tzgg",
@@ -35,11 +40,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算学部·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "sme-tzgg",
-   "sourceName": "机电工程学院·通知公告",
-   "count": 9
   }
  ],
  "units": [
@@ -57,7 +57,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "电子与信息工程学院",
@@ -65,7 +65,7 @@
    "sources": [
     "电子与信息工程学院·学院公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "机电工程学院",
@@ -73,7 +73,7 @@
    "sources": [
     "机电工程学院·通知公告"
    ],
-   "count": 9
+   "count": 11
   },
   {
    "id": "物理学院",
@@ -203,6 +203,66 @@
   }
  },
  "items": [
+  {
+   "id": "6c80bca143dbb96c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hit",
+   "title": "关于公布通过2026年秋季学期第二批本科课堂教学准入教师名单的通知",
+   "url": "https://hituc.hit.edu.cn/2026/1216/c17860a409445/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:32:07.543Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "36a984e3c1502098",
+   "sourceId": "sme-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "hit",
+   "title": "机电工程学院关于2026年第二批博士后副研究员及春雁英才计划申报材料公示的通知",
+   "url": "https://sme.hit.edu.cn/2026/1216/c18013a409448/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:31:17.787Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "523b139c3a6181a7",
+   "sourceId": "sme-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "hit",
+   "title": "机电工程学院关于“筑基策源”计划青年科学家工作室申报材料公示的通知",
+   "url": "https://sme.hit.edu.cn/2026/1216/c18013a409449/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:31:17.787Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "f276c1697ed642e1",
+   "sourceId": "seie-xygg",
+   "sourceName": "电子与信息工程学院·学院公告",
+   "school": "hit",
+   "title": "电子与信息工程学院2025-2026年度特殊奖学金评选结果公示（二）",
+   "url": "https://seie.hit.edu.cn/2026/1216/c9263a409437/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:31:17.787Z",
+   "unit": "电子与信息工程学院"
+  },
   {
    "id": "1d69b0c9283ea39d",
    "sourceId": "jwc-tzgg",

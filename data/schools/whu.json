@@ -3,18 +3,18 @@
  "name": "武汉大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T05:25:45.035Z",
- "total": 17,
+ "generatedAt": "2026-12-16T02:41:02.476Z",
+ "total": 19,
  "bySource": [
+  {
+   "sourceId": "ems-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "notice-list",
    "sourceName": "官网·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "ems-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "maths-tzgg",
@@ -37,7 +37,7 @@
    "sources": [
     "经济与管理学院·通知公告"
    ],
-   "count": 5
+   "count": 7
   },
   {
    "id": "数学与统计学院",
@@ -175,6 +175,36 @@
   }
  },
  "items": [
+  {
+   "id": "17964a861ff58fd0",
+   "sourceId": "ems-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "whu",
+   "title": "武汉大学2025-2026学年本科教学管理工作先进个人推荐候选人公示",
+   "url": "https://ems.whu.edu.cn/info/1588/314951.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:32:49.356Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "2be58714f5b80322",
+   "sourceId": "ems-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "whu",
+   "title": "经济与管理学院2025级博士研究生学科综合考试结果公示",
+   "url": "https://ems.whu.edu.cn/info/2018/314611.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:32:49.356Z",
+   "unit": "经济与管理学院"
+  },
   {
    "id": "83937513f156ef91",
    "sourceId": "notice-list",

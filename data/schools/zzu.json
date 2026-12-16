@@ -3,9 +3,14 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-15T05:25:48.238Z",
- "total": 222,
+ "generatedAt": "2026-12-16T02:41:05.747Z",
+ "total": 228,
  "bySource": [
+  {
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "count": 43
+  },
   {
    "sourceId": "lifesci-tzgg",
    "sourceName": "生命科学学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "gs-gg",
    "sourceName": "研究生院·公告",
    "count": 27
-  },
-  {
-   "sourceId": "news",
-   "sourceName": "新闻网·综合",
-   "count": 37
   },
   {
    "sourceId": "jwc-xwkd",
@@ -97,7 +97,7 @@
    "sources": [
     "新闻网·综合"
    ],
-   "count": 37
+   "count": 43
   },
   {
    "id": "人事部",
@@ -352,6 +352,81 @@
  },
  "items": [
   {
+   "id": "25b0f7ba7bf0d60e",
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "school": "zzu",
+   "title": "郑州大学主办“检护荣光”涉军检察公益诉讼理论研究论坛",
+   "url": "https://www.zzu.edu.cn/info/1217/89679.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": "综合",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:32:57.812Z",
+   "unit": "新闻网"
+  },
+  {
+   "id": "c1849c1a1f1fdc7c",
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "school": "zzu",
+   "title": "郑州大学举行“嵩阳大讲堂”孟杰教授报告会",
+   "url": "https://www.zzu.edu.cn/info/1217/89670.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": "综合",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:32:57.812Z",
+   "unit": "新闻网"
+  },
+  {
+   "id": "3bace890b0a91079",
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "school": "zzu",
+   "title": "郑州大学社会治理河南省协同创新中心发布《河南社会治理发展报告（2026）》",
+   "url": "https://www.zzu.edu.cn/info/1217/89674.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": "综合",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:32:57.812Z",
+   "unit": "新闻网"
+  },
+  {
+   "id": "466d19bde7d69833",
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "school": "zzu",
+   "title": "郑州大学在第二十三届中国研究生数学建模竞赛中荣获佳绩",
+   "url": "https://www.zzu.edu.cn/info/1217/89669.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": "综合",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:32:57.812Z",
+   "unit": "新闻网"
+  },
+  {
+   "id": "5e482d5fb45c82f2",
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "school": "zzu",
+   "title": "郑州大学举行“嵩阳大讲堂”魏辅文院士报告会",
+   "url": "https://www.zzu.edu.cn/info/1217/89671.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": "综合",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:32:57.812Z",
+   "unit": "新闻网"
+  },
+  {
    "id": "fdc1d8fdd5ee731e",
    "sourceId": "lifesci-tzgg",
    "sourceName": "生命科学学院·通知公告",
@@ -381,6 +456,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:13:25.020Z",
    "unit": "研究生院"
+  },
+  {
+   "id": "f1fc64c8bb9dac69",
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "school": "zzu",
+   "title": "“日记与近现代中国”学术工作坊在郑州大学举行",
+   "url": "https://www.zzu.edu.cn/info/1217/89660.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": "综合",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:32:57.812Z",
+   "unit": "新闻网"
   },
   {
    "id": "3b5230f15e276b0c",

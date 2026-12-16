@@ -3,9 +3,14 @@
  "name": "杭州师范大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-15T08:40:44.903Z",
- "total": 57,
+ "generatedAt": "2026-12-16T02:40:47.416Z",
+ "total": 58,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·公示公告",
+   "count": 7
+  },
   {
    "sourceId": "rwxy-tzgg",
    "sourceName": "人文学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "msxy-tzgg",
    "sourceName": "美术学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·公示公告",
-   "count": 6
   }
  ],
  "units": [
@@ -63,20 +63,20 @@
    "count": 8
   },
   {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·公示公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "人文学院",
    "name": "人文学院",
    "sources": [
     "人文学院·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·公示公告"
-   ],
-   "count": 6
   },
   {
    "id": "美术学院",
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "99614ea35eba02a9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·公示公告",
+   "school": "hznu",
+   "title": "关于杭州师范大学2026年教师教学竞赛获奖名单的公示",
+   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3223952&platformID=pc",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:31:48.110Z",
+   "unit": "教务处"
+  },
   {
    "id": "845fc4fe8c040986",
    "sourceId": "rwxy-tzgg",

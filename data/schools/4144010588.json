@@ -3,18 +3,18 @@
  "name": "广东技术师范大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-15T05:24:37.464Z",
- "total": 118,
+ "generatedAt": "2026-12-16T02:39:54.025Z",
+ "total": 119,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 27
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 26
   },
   {
    "sourceId": "electrical-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "管理学院·通知公告"
    ],
-   "count": 26
+   "count": 27
   },
   {
    "id": "财经学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "0c9799c0d5cabf3d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4144010588",
+   "title": "公示|关于管理学院2026-2027学年拟同意接收转专业学生名单公示",
+   "url": "https://glxy.gpnu.edu.cn/info/1187/7125.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:27:28.760Z",
+   "unit": "管理学院"
+  },
   {
    "id": "7d1156eca02e2024",
    "sourceId": "jwc-tzgg",

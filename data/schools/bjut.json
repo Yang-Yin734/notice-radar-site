@@ -3,18 +3,18 @@
  "name": "北京工业大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-15T14:40:35.516Z",
- "total": 34,
+ "generatedAt": "2026-12-16T02:40:35.895Z",
+ "total": 35,
  "bySource": [
+  {
+   "sourceId": "jxny-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "cie-tzgg",
    "sourceName": "创新创业学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "jxny-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "cs-tzgg",
@@ -47,20 +47,20 @@
    "count": 8
   },
   {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "经济与管理学院",
    "name": "经济与管理学院",
    "sources": [
     "经济与管理学院·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [
-    "机械工程学院·通知公告"
-   ],
-   "count": 6
   },
   {
    "id": "计算机学院",
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "7661d3e762d5d54a",
+   "sourceId": "jxny-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "bjut",
+   "title": "【机械|竞赛】2027年（A2817112-F-中国大学生机械工程创新创意大赛-毕业设计赛）竞赛通知",
+   "url": "https://jxny.bjut.edu.cn/info/1049/3350.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:30:50.476Z",
+   "unit": "机械工程学院"
+  },
   {
    "id": "428bd9fe9720ebff",
    "sourceId": "cie-tzgg",

@@ -3,18 +3,18 @@
  "name": "石家庄铁道大学",
  "province": "河北省",
  "city": "石家庄市",
- "generatedAt": "2026-12-15T14:38:20.375Z",
- "total": 42,
+ "generatedAt": "2026-12-16T02:38:17.661Z",
+ "total": 44,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·教学动态",
-   "count": 2
+   "count": 3
   },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
-   "count": 17
+   "count": 18
   },
   {
    "sourceId": "sem-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "机械工程学院·通知公告"
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "电气与电子工程学院",
@@ -71,12 +71,42 @@
    "sources": [
     "教务·教学动态"
    ],
-   "count": 2
+   "count": 3
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "3468feba85404300",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·教学动态",
+   "school": "4113010107",
+   "title": "2027年全国硕士研究生招生考试（初试）考前提示",
+   "url": "https://jwc.stdu.edu.cn/2023-02-21-01-49-05/2027nian-quan-guo-shuo-shi-yan-jiu-sheng-zhao-sheng-kao-shi-chu-shi-kao-qian-ti-shi",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:20:57.151Z",
+   "unit": "教务"
+  },
+  {
+   "id": "058857483d43b758",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4113010107",
+   "title": "博士学位论文开题报告公告(陈明辉)",
+   "url": "https://jxxynew.stdu.edu.cn/notice-2/bo-shi-xue-wei-lun-wen-kai-ti-bao-gao-gong-gao-chen-ming-hui",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:20:56.733Z",
+   "unit": "机械工程学院"
+  },
   {
    "id": "19b585ae510a09b3",
    "sourceId": "jwc-tzgg",

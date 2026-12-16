@@ -3,9 +3,14 @@
  "name": "长春师范大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-15T05:23:21.978Z",
- "total": 56,
+ "generatedAt": "2026-12-16T02:38:36.675Z",
+ "total": 58,
  "bySource": [
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "jiaoke-tzgg",
    "sourceName": "教育学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "count": 9
   },
   {
    "sourceId": "education-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "文学院·通知公告"
    ],
-   "count": 9
+   "count": 11
   },
   {
    "id": "物理学院",
@@ -103,6 +103,36 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "dc7a33ba461f5b91",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4122010205",
+   "title": "2026年下半年研究生学位论文开题结果公示",
+   "url": "https://wenxue.ccsfu.edu.cn/info/1411/13521.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:22:17.423Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "a7233591b43cda0f",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4122010205",
+   "title": "2026年下半年研究生学位论文预答辩结果公示",
+   "url": "https://wenxue.ccsfu.edu.cn/info/1411/13531.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:22:17.423Z",
+   "unit": "文学院"
+  },
   {
    "id": "8f876b6ee4db8817",
    "sourceId": "chem-tzgg",

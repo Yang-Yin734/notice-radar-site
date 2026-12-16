@@ -3,9 +3,14 @@
  "name": "梧州学院",
  "province": "广西壮族自治区",
  "city": "梧州市",
- "generatedAt": "2026-12-15T14:40:03.951Z",
- "total": 43,
+ "generatedAt": "2026-12-16T02:40:03.354Z",
+ "total": 44,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "art-tzgg",
    "sourceName": "宝石与艺术设计学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 14
   },
   {
    "sourceId": "jwc-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "管理学院·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "宝石与艺术设计学院",
@@ -90,6 +90,22 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "e1714984e2de4fa9",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院2026-2027学年第2学期专业选修课网上选课的通知",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/14973.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-16",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:28:38.753Z",
+   "unit": "管理学院"
+  },
   {
    "id": "832ce7c4ce1b20ad",
    "sourceId": "foreign-tzgg",

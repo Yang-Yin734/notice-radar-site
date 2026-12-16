@@ -3,18 +3,18 @@
  "name": "中国海洋大学",
  "province": "山东省",
  "city": "青岛市",
- "generatedAt": "2026-12-15T16:35:53.742Z",
- "total": 60,
+ "generatedAt": "2026-12-16T02:40:53.394Z",
+ "total": 62,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 18
+  },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 16
   },
   {
    "sourceId": "econ-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 16
+   "count": 18
   },
   {
    "id": "信息科学与工程学部",
@@ -196,6 +196,37 @@
   }
  },
  "items": [
+  {
+   "id": "10954ae1269e8bc9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "ouc",
+   "title": "公示",
+   "url": "https://jwc.ouc.edu.cn/2026/1216/c6517a543640/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T02:32:27.443Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "8f5dae641b166bd9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "ouc",
+   "title": "关于2027年春季学期本科生网上选课的通知",
+   "url": "https://jwc.ouc.edu.cn/2026/1216/c6517a543636/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-28",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:32:27.443Z",
+   "unit": "教务处"
+  },
   {
    "id": "638e8cc1b7b2b12c",
    "sourceId": "foreign-tzgg",
