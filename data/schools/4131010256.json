@@ -3,18 +3,18 @@
  "name": "上海电力大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-15T08:38:44.123Z",
- "total": 78,
+ "generatedAt": "2026-12-16T08:33:43.105Z",
+ "total": 79,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  },
   {
    "sourceId": "ai-tzgg",
    "sourceName": "人工智能学部·通知公告",
    "count": 15
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 1
   },
   {
    "sourceId": "chem-tzgg",
@@ -71,12 +71,27 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 1
+   "count": 2
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "85443fe57e1b9dee",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010256",
+   "title": "> 关于2026-2027学年第二学期课程选课的通知",
+   "url": "https://jwc.shiep.edu.cn/_t196/5b/16/c227a285462/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T08:22:17.480Z",
+   "unit": "教务"
+  },
   {
    "id": "036dc7c54540ed94",
    "sourceId": "ai-tzgg",

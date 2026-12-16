@@ -3,9 +3,14 @@
  "name": "北京工商大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-15T14:38:08.742Z",
- "total": 55,
+ "generatedAt": "2026-12-16T08:33:06.916Z",
+ "total": 56,
  "bySource": [
+  {
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "food-tzgg",
-   "sourceName": "食品与健康学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "jwc-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "食品与健康学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "法学院",
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "facebb66bbad3506",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4111010011",
+   "title": "食品与健康学院2026年度师德考核拟推荐优秀人员（公示）",
+   "url": "https://spxy.btbu.edu.cn/tzgg/3a9992761d904f2787312f5fbd30825a.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T08:20:10.500Z",
+   "unit": "食品与健康学院"
+  },
   {
    "id": "597438add9f26084",
    "sourceId": "math-tzgg",
@@ -891,6 +906,22 @@
    "unit": "法学院"
   },
   {
+   "id": "cf59b19a5bba6a76",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4111010011",
+   "title": "法学院2022年度考核优秀和师德考核优秀人员公示",
+   "url": "https://law.btbu.edu.cn/ywgk/yngs/79e74fe6b970462d9816eacff9352adf.htm",
+   "date": "2025-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:16.963Z",
+   "unit": "法学院",
+   "dateSuspect": "2026-12-29"
+  },
+  {
    "id": "9be5623c78f94799",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -904,22 +935,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:01:16.963Z",
    "unit": "法学院"
-  },
-  {
-   "id": "cf59b19a5bba6a76",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4111010011",
-   "title": "法学院2022年度考核优秀和师德考核优秀人员公示",
-   "url": "https://law.btbu.edu.cn/ywgk/yngs/79e74fe6b970462d9816eacff9352adf.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.963Z",
-   "unit": "法学院",
-   "dateSuspect": "2026-12-29"
   }
  ]
 }

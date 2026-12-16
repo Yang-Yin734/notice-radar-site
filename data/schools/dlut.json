@@ -3,13 +3,13 @@
  "name": "大连理工大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-16T06:40:43.617Z",
- "total": 91,
+ "generatedAt": "2026-12-16T08:35:35.543Z",
+ "total": 92,
  "bySource": [
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
-   "count": 10
+   "count": 11
   },
   {
    "sourceId": "chem-tzgg",
@@ -68,20 +68,20 @@
    "count": 18
   },
   {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
    "id": "计算机科学与技术学院",
    "name": "计算机科学与技术学院",
    "sources": [
     "计算机科学与技术学院·通知公告"
    ],
    "count": 11
-  },
-  {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [
-    "机械工程学院·通知公告"
-   ],
-   "count": 10
   },
   {
    "id": "电气工程学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "789a23690ffbd7cc",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "dlut",
+   "title": "对高尚、马建伟和孙健淞有关情况的公示",
+   "url": "https://me.dlut.edu.cn/info/1064/24727.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T08:29:20.479Z",
+   "unit": "机械工程学院"
+  },
   {
    "id": "b98d996cda82708b",
    "sourceId": "me-tzgg",

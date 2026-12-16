@@ -3,9 +3,14 @@
  "name": "湖南师范大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-16T02:40:46.938Z",
- "total": 46,
+ "generatedAt": "2026-12-16T08:35:42.737Z",
+ "total": 47,
  "bySource": [
+  {
+   "sourceId": "fxy-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "med-tzgg",
    "sourceName": "医学部·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "sdwxy-tzgg",
    "sourceName": "文学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "fxy-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "msxy-tzgg",
@@ -68,7 +68,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "医学部",
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "f740b326e0b59099",
+   "sourceId": "fxy-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hunnu",
+   "title": "湖南师范大学法学院2026年本科生转专业实施细则",
+   "url": "http://fxy.hunnu.edu.cn/info/1093/9642.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T08:29:45.973Z",
+   "unit": "法学院"
+  },
   {
    "id": "9222ff2044ab0fe4",
    "sourceId": "med-tzgg",

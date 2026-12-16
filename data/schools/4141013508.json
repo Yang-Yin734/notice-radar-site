@@ -3,9 +3,14 @@
  "name": "郑州经贸学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-16T04:34:33.729Z",
- "total": 60,
+ "generatedAt": "2026-12-16T08:34:32.114Z",
+ "total": 61,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "工程管理学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "sxy-tzgg",
    "sourceName": "商学院·通知公告",
@@ -35,11 +40,6 @@
    "sourceId": "accounting-tzgg",
    "sourceName": "会计学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "工程管理学院·通知公告",
-   "count": 12
   }
  ],
  "units": [
@@ -52,20 +52,20 @@
    "count": 14
   },
   {
+   "id": "工程管理学院",
+   "name": "工程管理学院",
+   "sources": [
+    "工程管理学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
    "id": "会计学院",
    "name": "会计学院",
    "sources": [
     "会计学院·通知公告"
    ],
    "count": 13
-  },
-  {
-   "id": "工程管理学院",
-   "name": "工程管理学院",
-   "sources": [
-    "工程管理学院·通知公告"
-   ],
-   "count": 12
   },
   {
    "id": "法律与传媒学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "7dcca2e22d22ff47",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工程管理学院·通知公告",
+   "school": "4141013508",
+   "title": "工程管理学院2026级转专业工作方案",
+   "url": "https://tmjz.zueb.edu.cn/info/1013/2864.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T08:25:31.672Z",
+   "unit": "工程管理学院"
+  },
   {
    "id": "2169823ed0c04bec",
    "sourceId": "sxy-tzgg",

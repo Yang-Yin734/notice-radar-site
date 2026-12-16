@@ -3,8 +3,8 @@
  "name": "安徽工业大学",
  "province": "安徽省",
  "city": "马鞍山市",
- "generatedAt": "2026-12-16T04:34:00.338Z",
- "total": 68,
+ "generatedAt": "2026-12-16T08:33:59.206Z",
+ "total": 69,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -22,6 +22,11 @@
    "count": 14
   },
   {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 5
+  },
+  {
    "sourceId": "info-tzgg",
    "sourceName": "电气与信息工程学院·通知公告",
    "count": 13
@@ -30,11 +35,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与技术学院·通知公告",
    "count": 16
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 4
   }
  ],
  "units": [
@@ -84,7 +84,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [],
@@ -585,6 +585,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:04:38.817Z",
    "unit": "机械工程学院"
+  },
+  {
+   "id": "63b84a03e8adb663",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4134010360",
+   "title": "关于组织我校学生参加2027年全国大学生英语竞赛(NECCS)安徽工业大学校赛的通知",
+   "url": "https://wgy.ahut.edu.cn/info/1075/9158.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T08:23:24.393Z",
+   "unit": "外国语学院"
   },
   {
    "id": "00f03c2c87f6b639",
