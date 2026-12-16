@@ -3,9 +3,14 @@
  "name": "南京医科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-15T14:38:49.752Z",
- "total": 36,
+ "generatedAt": "2026-12-16T00:38:48.256Z",
+ "total": 37,
  "bySource": [
+  {
+   "sourceId": "kfyxy-tzgg",
+   "sourceName": "康复医学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "erlin-tzgg",
    "sourceName": "第二临床医学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "med-tzgg",
    "sourceName": "基础医学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "kfyxy-tzgg",
-   "sourceName": "康复医学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "silin-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "康复医学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "第二临床医学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "b73eb9c00eda1880",
+   "sourceId": "kfyxy-tzgg",
+   "sourceName": "康复医学院·通知公告",
+   "school": "4132010312",
+   "title": "2026年下半年第二批团员发展名单公示",
+   "url": "https://kfyxy.njmu.edu.cn/2026/1214/c20276a312257/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T00:22:49.655Z",
+   "unit": "康复医学院"
+  },
   {
    "id": "af4e2d7c296e65e7",
    "sourceId": "erlin-tzgg",
