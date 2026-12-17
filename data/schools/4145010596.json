@@ -3,8 +3,8 @@
  "name": "桂林理工大学",
  "province": "广西壮族自治区",
  "city": "桂林市",
- "generatedAt": "2026-12-15T14:40:02.153Z",
- "total": 21,
+ "generatedAt": "2026-12-17T10:39:57.846Z",
+ "total": 22,
  "bySource": [
   {
    "sourceId": "me-tzgg",
@@ -17,14 +17,14 @@
    "count": 1
   },
   {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  },
+  {
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 6
   }
  ],
  "units": [
@@ -42,7 +42,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "商学院",
@@ -258,6 +258,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:09:29.480Z",
    "unit": "机械与控制工程学院"
+  },
+  {
+   "id": "2647aec86814614c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010596",
+   "title": "关于组织做好2027届毕业实习与毕业设计(论文)工作的通知",
+   "url": "https://jwc.glut.edu.cn/info/1837/10352.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T10:29:18.400Z",
+   "unit": "教务"
   },
   {
    "id": "467f5113fe5a3a0e",

@@ -3,8 +3,8 @@
  "name": "武汉生物工程学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-16T06:39:43.581Z",
- "total": 51,
+ "generatedAt": "2026-12-17T10:39:38.676Z",
+ "total": 53,
  "bySource": [
   {
    "sourceId": "literature-tzgg",
@@ -22,14 +22,14 @@
    "count": 5
   },
   {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "count": 11
+  },
+  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学与技术学院·通知公告",
-   "count": 9
   }
  ],
  "units": [
@@ -55,7 +55,7 @@
    "sources": [
     "生命科学与技术学院·通知公告"
    ],
-   "count": 9
+   "count": 11
   },
   {
    "id": "体育学院",
@@ -500,6 +500,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "医药学院"
+  },
+  {
+   "id": "74c077dcc3f0fec5",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "4142012362",
+   "title": "关于武生院2026年实验室安全隐患“随手拍”大赛获奖名单的公示",
+   "url": "https://www.whsw.cn/sky/info/1158/2373.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T10:28:15.008Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "ba05253f7100db77",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "4142012362",
+   "title": "生命科学与技术学院2026-2027学年第二学期专业任选课明细公示",
+   "url": "https://www.whsw.cn/sky/info/1158/2372.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T10:28:15.008Z",
+   "unit": "生命科学与技术学院"
   },
   {
    "id": "ae9eb9409addbd56",

@@ -3,9 +3,19 @@
  "name": "北京工商大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-17T06:38:05.255Z",
- "total": 58,
+ "generatedAt": "2026-12-17T10:38:05.879Z",
+ "total": 60,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 17
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "sports-tzgg",
    "sourceName": "体育教学部·通知公告",
@@ -22,19 +32,9 @@
    "count": 12
   },
   {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "count": 16
-  },
-  {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 5
   }
  ],
  "units": [
@@ -44,7 +44,7 @@
    "sources": [
     "数学与统计学院·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "食品与健康学院",
@@ -71,25 +71,55 @@
    "count": 9
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "体育教学部",
    "name": "体育教学部",
    "sources": [
     "体育教学部·通知公告"
    ],
    "count": 6
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 5
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "3628113080c84446",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "北京工商大学数学与统计学院关于2026年度师德考核优秀人员的公示",
+   "url": "https://stxy.btbu.edu.cn/tzgg/007c1fcd3b644e909f9a8c44437f3a2a.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T10:20:11.402Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "a59110e57dfecc8d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010011",
+   "title": "关于2026-2027-1学期校定必修课期末考试考场安排的通知",
+   "url": "https://jwc.btbu.edu.cn/jwkw/ksgl/5a5ac2ffc6fe46d8958896e33648c797.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T10:20:10.231Z",
+   "unit": "教务"
+  },
   {
    "id": "e4488e2b216e704a",
    "sourceId": "sports-tzgg",

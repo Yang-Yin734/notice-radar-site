@@ -3,18 +3,18 @@
  "name": "广东石油化工学院",
  "province": "广东省",
  "city": "茂名市",
- "generatedAt": "2026-12-17T02:34:54.787Z",
- "total": 27,
+ "generatedAt": "2026-12-17T10:39:52.706Z",
+ "total": 28,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "count": 10
+  },
   {
    "sourceId": "www-tzgg",
    "sourceName": "化学学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学工程学院·通知公告",
-   "count": 9
   },
   {
    "sourceId": "cs-tzgg",
@@ -24,20 +24,20 @@
  ],
  "units": [
   {
+   "id": "化学工程学院",
+   "name": "化学工程学院",
+   "sources": [
+    "化学工程学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "化学学院",
    "name": "化学学院",
    "sources": [
     "化学学院·通知公告"
    ],
    "count": 10
-  },
-  {
-   "id": "化学工程学院",
-   "name": "化学工程学院",
-   "sources": [
-    "化学工程学院·通知公告"
-   ],
-   "count": 9
   },
   {
    "id": "计算机学院",
@@ -51,6 +51,22 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "b5b2bdd811572c8f",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "school": "4144011656",
+   "title": "关于同意王慧等14名教师申报职称的公示",
+   "url": "https://gdupt.edu.cn/hxgc/info/1084/4993.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-19",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T10:29:03.842Z",
+   "unit": "化学工程学院"
+  },
   {
    "id": "ab4ed47f3c741e7a",
    "sourceId": "www-tzgg",

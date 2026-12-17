@@ -3,13 +3,13 @@
  "name": "中国药科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-17T04:35:32.122Z",
- "total": 44,
+ "generatedAt": "2026-12-17T10:40:32.596Z",
+ "total": 46,
  "bySource": [
   {
    "sourceId": "zyxy-tzgg",
    "sourceName": "中药学院·通知公告",
-   "count": 5
+   "count": 6
   },
   {
    "sourceId": "mhc-tzgg",
@@ -24,7 +24,7 @@
   {
    "sourceId": "wywy-tzgg",
    "sourceName": "外国语学院·通知公告",
-   "count": 6
+   "count": 7
   },
   {
    "sourceId": "lxy-tzgg",
@@ -63,18 +63,18 @@
    "count": 7
   },
   {
-   "id": "生物药物学院",
-   "name": "生物药物学院",
-   "sources": [
-    "生物药物学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "生物药物学院",
+   "name": "生物药物学院",
+   "sources": [
+    "生物药物学院·通知公告"
    ],
    "count": 6
   },
@@ -84,7 +84,7 @@
    "sources": [
     "中药学院·通知公告"
    ],
-   "count": 5
+   "count": 6
   }
  ],
  "sourceCatalog": [],
@@ -512,6 +512,37 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "孟目的学院"
+  },
+  {
+   "id": "212829b59805cff2",
+   "sourceId": "wywy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "cpu",
+   "title": "外国语学院第八轮岗位聘用结果公示",
+   "url": "http://wywy.cpu.edu.cn/ce/d0/c6016a249552/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T10:31:31.753Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "7e79e49517154385",
+   "sourceId": "zyxy-tzgg",
+   "sourceName": "中药学院·通知公告",
+   "school": "cpu",
+   "title": "关于中药学院第八轮岗位聘用评审结果的公示（第一轮）",
+   "url": "http://zyxy.cpu.edu.cn/ce/ce/c9040a249550/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-17",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T10:31:31.753Z",
+   "unit": "中药学院"
   },
   {
    "id": "9d3b850ff19cd22f",

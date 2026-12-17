@@ -3,8 +3,8 @@
  "name": "华北水利水电大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-15T05:24:10.734Z",
- "total": 37,
+ "generatedAt": "2026-12-17T10:39:24.885Z",
+ "total": 38,
  "bySource": [
   {
    "sourceId": "ee-tzgg",
@@ -14,7 +14,7 @@
   {
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
-   "count": 4
+   "count": 5
   },
   {
    "sourceId": "jwc-tzgg",
@@ -52,6 +52,14 @@
    "count": 12
   },
   {
+   "id": "电气工程学院",
+   "name": "电气工程学院",
+   "sources": [
+    "电气工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "电子工程学院",
    "name": "电子工程学院",
    "sources": [
@@ -74,14 +82,6 @@
     "数学与统计学院·通知公告"
    ],
    "count": 5
-  },
-  {
-   "id": "电气工程学院",
-   "name": "电气工程学院",
-   "sources": [
-    "电气工程学院·通知公告"
-   ],
-   "count": 4
   },
   {
    "id": "公共管理学院",
@@ -269,6 +269,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:07:13.213Z",
    "unit": "材料学院"
+  },
+  {
+   "id": "be7cd24399832ce7",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4141010078",
+   "title": "关于2026年电气工程学院研究生国家奖助学金评选结果的公示 09-22",
+   "url": "https://www2.ncwu.edu.cn/dianqi/info/1008/3527.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T10:27:19.003Z",
+   "unit": "电气工程学院"
   },
   {
    "id": "0f6866e20e07e415",

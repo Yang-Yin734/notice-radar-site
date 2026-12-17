@@ -3,9 +3,14 @@
  "name": "西北工业大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-16T10:35:48.454Z",
- "total": 65,
+ "generatedAt": "2026-12-17T10:40:47.486Z",
+ "total": 66,
  "bySource": [
+  {
+   "sourceId": "dianzi-tzgg",
+   "sourceName": "电子信息学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jiaowu-tzgg",
    "sourceName": "教务部·通知公告",
@@ -35,11 +40,6 @@
    "sourceId": "hangkong-bks-tzgg",
    "sourceName": "航空学院·本科教学通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "dianzi-tzgg",
-   "sourceName": "电子信息学院·通知公告",
-   "count": 2
   },
   {
    "sourceId": "hangtian-tzgg",
@@ -110,7 +110,7 @@
    "sources": [
     "电子信息学院·通知公告"
    ],
-   "count": 2
+   "count": 3
   },
   {
    "id": "航海学院",
@@ -250,6 +250,21 @@
   }
  },
  "items": [
+  {
+   "id": "f3339d91ab57955c",
+   "sourceId": "dianzi-tzgg",
+   "sourceName": "电子信息学院·通知公告",
+   "school": "nwpu",
+   "title": "关于拟聘用陶涛来院工作的公示",
+   "url": "https://dianzi.nwpu.edu.cn/info/1455/48591.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T10:33:06.285Z",
+   "unit": "电子信息学院"
+  },
   {
    "id": "e183f3589261cd6e",
    "sourceId": "jiaowu-tzgg",

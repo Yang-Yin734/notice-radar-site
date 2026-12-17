@@ -3,9 +3,14 @@
  "name": "北京航空航天大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-17T06:40:33.798Z",
- "total": 53,
+ "generatedAt": "2026-12-17T10:40:31.271Z",
+ "total": 55,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -35,11 +40,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "count": 7
   }
  ],
  "units": [
@@ -60,18 +60,18 @@
    "count": 10
   },
   {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
    "id": "计算机学院",
    "name": "计算机学院",
    "sources": [
     "计算机学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
    ],
    "count": 7
   },
@@ -203,6 +203,36 @@
   }
  },
  "items": [
+  {
+   "id": "2081d9de8cc70cf7",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "buaa",
+   "title": "计算机学院2025-2026学年科技创新奖学金等五项校级优秀奖学金院级公示",
+   "url": "http://scse.buaa.edu.cn/info/1093/3426.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T10:31:21.499Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "f9e69f2acf9dcdc4",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "buaa",
+   "title": "计算机学院2025-2026学年学科竞赛奖学金院级公示",
+   "url": "http://scse.buaa.edu.cn/info/1093/3427.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T10:31:21.499Z",
+   "unit": "计算机学院"
+  },
   {
    "id": "82fa073a31b5acc3",
    "sourceId": "law-tzgg",

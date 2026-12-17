@@ -3,9 +3,14 @@
  "name": "合肥师范学院",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-17T04:34:04.018Z",
- "total": 36,
+ "generatedAt": "2026-12-17T10:39:04.093Z",
+ "total": 37,
  "bySource": [
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学与制药工程学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "physics-tzgg",
    "sourceName": "物理与材料工程学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "sports-tzgg",
-   "sourceName": "体育科学学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "jwc-tzgg",
@@ -42,7 +42,7 @@
    "sources": [
     "体育科学学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "化学与制药工程学院",
@@ -80,6 +80,21 @@
   }
  },
  "items": [
+  {
+   "id": "3f135a2f19e6ae5d",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "school": "4134014098",
+   "title": "体育科学学院2026级学生转专业工作总体方案",
+   "url": "https://tykxxy.hfnu.edu.cn/info/1601/32826.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T10:25:42.537Z",
+   "unit": "体育科学学院"
+  },
   {
    "id": "4fe44bdb01dd3b2f",
    "sourceId": "chem-tzgg",

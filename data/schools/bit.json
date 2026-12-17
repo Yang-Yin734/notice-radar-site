@@ -3,18 +3,18 @@
  "name": "北京理工大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-17T02:35:32.655Z",
- "total": 57,
+ "generatedAt": "2026-12-17T10:40:30.376Z",
+ "total": 58,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 10
   },
   {
    "sourceId": "math-tzgg",
@@ -63,7 +63,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "化学与化工学院",
@@ -189,6 +189,22 @@
   }
  },
  "items": [
+  {
+   "id": "bdcbce3cbe24e1ac",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "bit",
+   "title": "2027年法国图尔大学工程师学院毕业设计(论文)报名通知",
+   "url": "https://jwb.bit.edu.cn/xs/xjgl_25/glzd__25/aecaa55516124f1c86a6fb6ef9c24481.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-04",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T10:31:36.924Z",
+   "unit": "教务处"
+  },
   {
    "id": "9fc93db6e15ff068",
    "sourceId": "physics-tzgg",
