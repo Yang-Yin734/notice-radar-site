@@ -3,9 +3,14 @@
  "name": "华中科技大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T08:40:44.678Z",
- "total": 83,
+ "generatedAt": "2026-12-17T18:35:41.599Z",
+ "total": 84,
  "bySource": [
+  {
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "life-bkjy-tzgg",
    "sourceName": "生命科学与技术学院·本科教育通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "aia-tzgg",
-   "sourceName": "人工智能与自动化学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "cs-bks-tzgg",
@@ -97,7 +97,7 @@
    "sources": [
     "人工智能与自动化学院·通知公告"
    ],
-   "count": 6
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "9e494b9df2a443a7",
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "school": "hust",
+   "title": "人工智能与自动化学院2026级转专业面试考核方案",
+   "url": "https://aia.hust.edu.cn/info/1176/11784.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T18:30:32.151Z",
+   "unit": "人工智能与自动化学院"
+  },
   {
    "id": "7d307c801d4f0b33",
    "sourceId": "ugs-tzgg",
