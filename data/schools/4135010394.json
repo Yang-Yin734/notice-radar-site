@@ -3,8 +3,8 @@
  "name": "福建师范大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-17T06:39:06.967Z",
- "total": 43,
+ "generatedAt": "2026-12-17T16:34:07.537Z",
+ "total": 45,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -12,14 +12,14 @@
    "count": 2
   },
   {
-   "sourceId": "info-tzgg",
-   "sourceName": "光电与信息工程学院·通知公告",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
    "count": 6
   },
   {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "count": 4
+   "sourceId": "info-tzgg",
+   "sourceName": "光电与信息工程学院·通知公告",
+   "count": 6
   },
   {
    "sourceId": "jsjyxy-tzgg",
@@ -76,20 +76,20 @@
    "count": 6
   },
   {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "数学与统计学院",
    "name": "数学与统计学院",
    "sources": [
     "数学与统计学院·通知公告"
    ],
    "count": 6
-  },
-  {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [
-    "经济学院·通知公告"
-   ],
-   "count": 4
   },
   {
    "id": "教务",
@@ -148,6 +148,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:19:40.053Z",
    "unit": "教务"
+  },
+  {
+   "id": "24767261c3f5d2f3",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "关于经济学院家庭经济困难毕业生就业补助金资助人选推荐的公示",
+   "url": "https://jjxy.fjnu.edu.cn/ff/ec/c3814a458732/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T16:23:30.604Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "f3d1b64b66d5467d",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "关于经济学院寒假返乡路费临时困难补助对象名单的公示",
+   "url": "https://jjxy.fjnu.edu.cn/ff/ed/c3814a458733/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T16:23:30.604Z",
+   "unit": "经济学院"
   },
   {
    "id": "a7ee44320224fbf2",
