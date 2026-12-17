@@ -3,9 +3,14 @@
  "name": "中国海洋大学",
  "province": "山东省",
  "city": "青岛市",
- "generatedAt": "2026-12-16T02:40:53.394Z",
- "total": 62,
+ "generatedAt": "2026-12-17T14:35:50.393Z",
+ "total": 63,
  "bySource": [
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -89,8 +94,10 @@
   {
    "id": "文学与新闻传播学院",
    "name": "文学与新闻传播学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "文学与新闻传播学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -196,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "61a5c3a443a5abc1",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "school": "ouc",
+   "title": "公示",
+   "url": "https://clajc.ouc.edu.cn/2026/1217/c31591a543820/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T14:30:08.880Z",
+   "unit": "文学与新闻传播学院"
+  },
   {
    "id": "10954ae1269e8bc9",
    "sourceId": "jwc-tzgg",
