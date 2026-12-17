@@ -3,13 +3,13 @@
  "name": "海南师范大学",
  "province": "海南省",
  "city": "海口市",
- "generatedAt": "2026-12-15T14:40:43.101Z",
- "total": 52,
+ "generatedAt": "2026-12-17T08:35:40.120Z",
+ "total": 53,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 9
+   "count": 10
   },
   {
    "sourceId": "physics-tzgg",
@@ -55,20 +55,20 @@
    "count": 11
   },
   {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
    ],
    "count": 10
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 9
   },
   {
    "id": "地理与环境科学学院",
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "0b64e5397f2fa180",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hainanu",
+   "title": "海南师范大学关于2026年微专业建设项目拟立项名单的补充公示",
+   "url": "https://jwc.hainnu.edu.cn/2026/1217/c1930a173102/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T08:29:50.338Z",
+   "unit": "教务处"
+  },
   {
    "id": "5ab40b9851bf3e16",
    "sourceId": "jwc-tzgg",

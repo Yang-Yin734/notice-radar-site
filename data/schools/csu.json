@@ -3,18 +3,18 @@
  "name": "中南大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-15T05:25:20.312Z",
- "total": 60,
+ "generatedAt": "2026-12-17T08:35:34.789Z",
+ "total": 61,
  "bySource": [
+  {
+   "sourceId": "auto-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "public-admin-tzgg",
    "sourceName": "公共管理学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "auto-tzgg",
-   "sourceName": "自动化学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "math-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "自动化学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "公共管理学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "2e727ecc9be2eadf",
+   "sourceId": "auto-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "csu",
+   "title": "自动化学院大连泰星能源教育基金奖励金拟推荐名单公示",
+   "url": "https://soa.csu.edu.cn/info/1025/9978.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T08:30:08.826Z",
+   "unit": "自动化学院"
+  },
   {
    "id": "9643386004936614",
    "sourceId": "public-admin-tzgg",

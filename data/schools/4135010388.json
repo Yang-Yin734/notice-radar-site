@@ -3,28 +3,28 @@
  "name": "福建理工大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-17T06:39:06.514Z",
- "total": 59,
+ "generatedAt": "2026-12-17T08:34:05.530Z",
+ "total": 61,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械与汽车工程学院·通知公告",
    "count": 5
   },
   {
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 12
-  },
-  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "law-tzgg",
@@ -57,7 +57,15 @@
    "sources": [
     "管理学院·通知公告"
    ],
-   "count": 12
+   "count": 13
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "马克思主义学院",
@@ -72,14 +80,6 @@
    "name": "法学院",
    "sources": [
     "法学院·通知公告"
-   ],
-   "count": 8
-  },
-  {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [
-    "经济学院·通知公告"
    ],
    "count": 8
   },
@@ -104,6 +104,36 @@
  "sourceChecks": {},
  "items": [
   {
+   "id": "55a0106718cbd502",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010388",
+   "title": "2026-2027学年第一学期经济学院《福建理工大学学生校内参赛次数乐跑抵扣》名单公示",
+   "url": "https://jjxy.fjut.edu.cn/2026/1217/c5698a275473/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T08:23:42.162Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "efdeb65e5020163c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4135010388",
+   "title": "管理学院关于2026—2027学年本科生转专业第二志愿拟录取名单的公示",
+   "url": "https://glxy.fjut.edu.cn/2026/1217/c2331a275478/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T08:23:42.162Z",
+   "unit": "管理学院"
+  },
+  {
    "id": "68f075aac6965785",
    "sourceId": "me-tzgg",
    "sourceName": "机械与汽车工程学院·通知公告",
@@ -123,7 +153,7 @@
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4135010388",
-   "title": "管理学院硕士研究生学位论文开题公告（12月17日上午）",
+   "title": "管理学院硕士研究生学位论文开题公告（12月19日上午）",
    "url": "https://glxy.fjut.edu.cn/2026/1215/c6779a275284/page.htm",
    "date": "2026-12-15",
    "tag": null,

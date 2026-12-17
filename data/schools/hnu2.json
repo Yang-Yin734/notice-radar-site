@@ -3,9 +3,14 @@
  "name": "海南大学",
  "province": "海南省",
  "city": "海口市",
- "generatedAt": "2026-12-16T04:35:44.448Z",
- "total": 79,
+ "generatedAt": "2026-12-17T08:35:42.696Z",
+ "total": 80,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "国际商学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 23
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "本科生院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "materials-tzgg",
@@ -105,7 +105,7 @@
    "sources": [
     "本科生院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -211,6 +211,21 @@
   }
  },
  "items": [
+  {
+   "id": "134bcc8efccb875c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "hnu2",
+   "title": "本科生院关于2026—2027学年第二学期选课的通知",
+   "url": "https://ugs.hainanu.edu.cn/info/1032/31855.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T08:30:44.143Z",
+   "unit": "本科生院"
+  },
   {
    "id": "a32e3408ffb89ef4",
    "sourceId": "sem-tzgg",

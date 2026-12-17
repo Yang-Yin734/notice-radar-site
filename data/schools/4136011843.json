@@ -3,9 +3,14 @@
  "name": "九江学院",
  "province": "江西省",
  "city": "九江市",
- "generatedAt": "2026-12-16T10:34:13.461Z",
- "total": 27,
+ "generatedAt": "2026-12-17T08:34:13.395Z",
+ "total": 28,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机与大数据科学学院·通知公告",
    "count": 1
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 2
   },
   {
    "sourceId": "law-tzgg",
@@ -63,7 +63,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 2
+   "count": 3
   },
   {
    "id": "计算机与大数据科学学院",
@@ -93,6 +93,21 @@
   }
  },
  "items": [
+  {
+   "id": "5e42c4bf1959ad76",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136011843",
+   "title": "关于2026年申请增列学士学位授权专业评审结果的公示",
+   "url": "https://jwc.jju.edu.cn/info/1995/8923.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T08:24:14.533Z",
+   "unit": "教务"
+  },
   {
    "id": "04240bb0890008b8",
    "sourceId": "econ-tzgg",

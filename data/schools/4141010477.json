@@ -3,9 +3,14 @@
  "name": "信阳师范大学",
  "province": "河南省",
  "city": "信阳市",
- "generatedAt": "2026-12-17T04:34:26.152Z",
- "total": 99,
+ "generatedAt": "2026-12-17T08:34:27.403Z",
+ "total": 100,
  "bySource": [
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理电子工程学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "geo-tzgg",
    "sourceName": "地理科学学院·通知公告",
    "count": 20
-  },
-  {
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "sem-tzgg",
@@ -73,7 +73,7 @@
    "sources": [
     "化学化工学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "物理电子工程学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "fce5ee2165d08122",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4141010477",
+   "title": "化学化工学院2026年转专业第一志愿转入考核资格名单",
+   "url": "http://cce.xynu.edu.cn/info/1047/16113.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T08:25:25.314Z",
+   "unit": "化学化工学院"
+  },
   {
    "id": "fd29eb2c81f1a3dd",
    "sourceId": "physics-tzgg",
