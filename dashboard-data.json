@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-17T12:06:08.874Z",
- "total": 21134,
+ "generatedAt": "2026-12-17T12:36:03.582Z",
+ "total": 21141,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 5175
+   "count": 5178
   },
   {
    "sourceId": "sem-tzgg",
@@ -20,7 +20,7 @@
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
-   "count": 859
+   "count": 860
   },
   {
    "sourceId": "econ-tzgg",
@@ -34,13 +34,13 @@
   },
   {
    "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "count": 688
+   "sourceName": "自动化学院·通知公告",
+   "count": 689
   },
   {
    "sourceId": "cs-tzgg",
-   "sourceName": "计算机与信息科学学院·通知公告",
-   "count": 562
+   "sourceName": "光电信息与计算机工程学院·通知公告",
+   "count": 563
   },
   {
    "sourceId": "life-tzgg",
@@ -304,8 +304,8 @@
   },
   {
    "sourceId": "notice-list",
-   "sourceName": "教务处·教务信息",
-   "count": 28
+   "sourceName": "官网·通知公告",
+   "count": 29
   },
   {
    "sourceId": "news-notice",
@@ -1849,6 +1849,76 @@
   }
  ],
  "items": [
+  {
+   "id": "ef33d093a70a029c",
+   "sourceId": "notice-list",
+   "sourceName": "官网·通知公告",
+   "school": "whu",
+   "title": "关于2027年硕士研究生招生考试期间校园部分路段临时管控的通知",
+   "url": "https://www.whu.edu.cn/info/5231/280604.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T12:31:28.356Z"
+  },
+  {
+   "id": "9c020151c16a80bf",
+   "sourceId": "cs-tzgg",
+   "sourceName": "光电信息与计算机工程学院·通知公告",
+   "school": "usst",
+   "title": "光电信息与计算机工程学院内设干部任前公示",
+   "url": "http://oece.usst.edu.cn/2026/1217/c17593a377298/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T12:31:15.712Z"
+  },
+  {
+   "id": "2f16ea65fd54ad74",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "sdust",
+   "title": "山东能源班拟录取学生名单公示2026-12-17",
+   "url": "https://jwc.sdust.edu.cn/info/1012/4616.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T12:30:49.848Z"
+  },
+  {
+   "id": "9945fde79b2094f2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "4151010621",
+   "title": "关于开展自动化学院2026年转专业考核的通知",
+   "url": "https://kzgcxy.cuit.edu.cn/info/2046/5119.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T12:28:00.171Z"
+  },
+  {
+   "id": "74982d94c9927be6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010099",
+   "title": "2027河北省高等教育教学改革研究与实践项目立项评审推荐结果公示",
+   "url": "https://jwc.tstc.edu.cn/info/1207/2788.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T12:21:02.453Z"
+  },
   {
    "id": "53d3c7e8c6014c43",
    "sourceId": "math-jwgg",
@@ -227728,6 +227798,34 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T06:21:21.352Z"
+  },
+  {
+   "id": "2324f3d90193d894",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "关于组织2027年全国硕士研究生招生考试考务工作培训的通知",
+   "url": "https://www.glmc.edu.cn/jwc/info/1058/64882.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T12:27:53.337Z"
+  },
+  {
+   "id": "2f9d2f5ec90ed442",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4143010530",
+   "title": "数学与交叉学部2027年硕博连读及“申请-考核”制博士生招生考试进入综合能力考核相关事项公告（第一批）",
+   "url": "https://math.xtu.edu.cn/info/1059/5829.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T12:26:37.967Z"
   },
   {
    "id": "1334fdadf34bee99",

@@ -3,9 +3,14 @@
  "name": "山东科技大学",
  "province": "山东省",
  "city": "青岛市",
- "generatedAt": "2026-12-15T05:25:38.277Z",
- "total": 40,
+ "generatedAt": "2026-12-17T12:35:52.273Z",
+ "total": 41,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "civil-tzgg",
    "sourceName": "土木工程与建筑学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 7
   },
   {
    "sourceId": "materials-tzgg",
@@ -68,7 +68,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "经济管理学院",
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "2f16ea65fd54ad74",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "sdust",
+   "title": "山东能源班拟录取学生名单公示2026-12-17",
+   "url": "https://jwc.sdust.edu.cn/info/1012/4616.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T12:30:49.848Z",
+   "unit": "教务处"
+  },
   {
    "id": "65c06bac640f3d5c",
    "sourceId": "econ-tzgg",

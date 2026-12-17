@@ -3,18 +3,18 @@
  "name": "上海理工大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-17T02:35:58.938Z",
- "total": 42,
+ "generatedAt": "2026-12-17T12:35:58.043Z",
+ "total": 43,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "光电信息与计算机工程学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教学运行管理",
    "count": 12
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "光电信息与计算机工程学院·通知公告",
-   "count": 2
   },
   {
    "sourceId": "marxism-tzgg",
@@ -76,7 +76,7 @@
    "sources": [
     "光电信息与计算机工程学院·通知公告"
    ],
-   "count": 2
+   "count": 3
   },
   {
    "id": "机械工程学院",
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "9c020151c16a80bf",
+   "sourceId": "cs-tzgg",
+   "sourceName": "光电信息与计算机工程学院·通知公告",
+   "school": "usst",
+   "title": "光电信息与计算机工程学院内设干部任前公示",
+   "url": "http://oece.usst.edu.cn/2026/1217/c17593a377298/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T12:31:15.712Z",
+   "unit": "光电信息与计算机工程学院"
+  },
   {
    "id": "8742f1b33f397b08",
    "sourceId": "jwc-tzgg",

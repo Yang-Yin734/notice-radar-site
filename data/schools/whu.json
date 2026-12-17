@@ -3,18 +3,18 @@
  "name": "武汉大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-16T02:41:02.476Z",
- "total": 19,
+ "generatedAt": "2026-12-17T12:35:58.705Z",
+ "total": 20,
  "bySource": [
+  {
+   "sourceId": "notice-list",
+   "sourceName": "官网·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "ems-tzgg",
    "sourceName": "经济与管理学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "notice-list",
-   "sourceName": "官网·通知公告",
-   "count": 8
   },
   {
    "sourceId": "maths-tzgg",
@@ -29,7 +29,7 @@
    "sources": [
     "官网·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "经济与管理学院",
@@ -175,6 +175,21 @@
   }
  },
  "items": [
+  {
+   "id": "ef33d093a70a029c",
+   "sourceId": "notice-list",
+   "sourceName": "官网·通知公告",
+   "school": "whu",
+   "title": "关于2027年硕士研究生招生考试期间校园部分路段临时管控的通知",
+   "url": "https://www.whu.edu.cn/info/5231/280604.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T12:31:28.356Z",
+   "unit": "官网"
+  },
   {
    "id": "17964a861ff58fd0",
    "sourceId": "ems-tzgg",
