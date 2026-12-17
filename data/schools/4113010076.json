@@ -3,9 +3,19 @@
  "name": "河北工程大学",
  "province": "河北省",
  "city": "邯郸市",
- "generatedAt": "2026-12-16T16:33:18.651Z",
- "total": 304,
+ "generatedAt": "2026-12-17T02:33:16.670Z",
+ "total": 307,
  "bySource": [
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息与电气工程学院·通知公告",
+   "count": 87
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与装备工程学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与食品工程学院·通知公告",
@@ -15,16 +25,6 @@
    "sourceId": "env-tzgg",
    "sourceName": "能源与环境工程学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "info-tzgg",
-   "sourceName": "信息与电气工程学院·通知公告",
-   "count": 85
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与装备工程学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "jwc-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "信息与电气工程学院·通知公告"
    ],
-   "count": 85
+   "count": 87
   },
   {
    "id": "生命科学与食品工程学院",
@@ -81,7 +81,7 @@
    "sources": [
     "机械与装备工程学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "教务",
@@ -103,6 +103,51 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "112f5e1530a242a7",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息与电气工程学院·通知公告",
+   "school": "4113010076",
+   "title": "关于常旭康等3人中级职称考核认定情况的公示",
+   "url": "https://xindian.hebeu.edu.cn/xdneirong.jsp?urltype=news.NewsContentUrl&wbtreeid=1013&wbnewsid=17943",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T02:20:42.747Z",
+   "unit": "信息与电气工程学院"
+  },
+  {
+   "id": "2b66280ae7756a49",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息与电气工程学院·通知公告",
+   "school": "4113010076",
+   "title": "信电学院2026-2027-1学期第17周考试安排",
+   "url": "https://xindian.hebeu.edu.cn/info/1013/17933.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T02:20:42.747Z",
+   "unit": "信息与电气工程学院"
+  },
+  {
+   "id": "4c8e772f984da40b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与装备工程学院·通知公告",
+   "school": "4113010076",
+   "title": "机械学院26-27-1学期第18周考试安排",
+   "url": "https://jixie.hebeu.edu.cn/info/1012/15323.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T02:20:42.747Z",
+   "unit": "机械与装备工程学院"
+  },
   {
    "id": "63217dcd75a964d4",
    "sourceId": "life-tzgg",

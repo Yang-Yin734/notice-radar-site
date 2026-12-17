@@ -3,8 +3,8 @@
  "name": "郑州经贸学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-16T08:34:32.114Z",
- "total": 61,
+ "generatedAt": "2026-12-17T02:34:33.953Z",
+ "total": 62,
  "bySource": [
   {
    "sourceId": "sem-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "sxy-tzgg",
    "sourceName": "商学院·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 14
   },
   {
    "sourceId": "ai-tzgg",
@@ -35,11 +40,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法律与传媒学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "count": 13
   }
  ],
  "units": [
@@ -52,18 +52,18 @@
    "count": 14
   },
   {
-   "id": "工程管理学院",
-   "name": "工程管理学院",
-   "sources": [
-    "工程管理学院·通知公告"
-   ],
-   "count": 13
-  },
-  {
    "id": "会计学院",
    "name": "会计学院",
    "sources": [
     "会计学院·通知公告"
+   ],
+   "count": 14
+  },
+  {
+   "id": "工程管理学院",
+   "name": "工程管理学院",
+   "sources": [
+    "工程管理学院·通知公告"
    ],
    "count": 13
   },
@@ -132,6 +132,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-16T04:26:01.349Z",
    "unit": "商学院"
+  },
+  {
+   "id": "4c10258545249176",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4141013508",
+   "title": "会计学院2026级转专业工作实施方案",
+   "url": "https://kjxy.zueb.edu.cn/info/1048/3758.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T02:25:26.644Z",
+   "unit": "会计学院"
   },
   {
    "id": "973e2b3f1b8bbe45",

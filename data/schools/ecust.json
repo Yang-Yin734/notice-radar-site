@@ -3,18 +3,18 @@
  "name": "华东理工大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-15T14:40:39.740Z",
- "total": 27,
+ "generatedAt": "2026-12-17T02:35:37.355Z",
+ "total": 28,
  "bySource": [
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "华东化工学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "华东化工学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "clxy-tzgg",
@@ -45,7 +45,7 @@
    "sources": [
     "华东化工学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -67,6 +67,21 @@
   }
  },
  "items": [
+  {
+   "id": "51c64af17cdfabba",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "华东化工学院·通知公告",
+   "school": "ecust",
+   "title": "关于研究生招生考试期间徐汇校区部分道路机动车禁行、禁停的通知",
+   "url": "http://news.ecust.edu.cn/_s4/2026/1216/c16a205912/page.psp",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T02:29:10.522Z",
+   "unit": "华东化工学院"
+  },
   {
    "id": "1dbed7a64eb33148",
    "sourceId": "jwc-tzgg",

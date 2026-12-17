@@ -3,13 +3,13 @@
  "name": "上海理工大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-15T14:41:01.455Z",
- "total": 41,
+ "generatedAt": "2026-12-17T02:35:58.938Z",
+ "total": 42,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教学运行管理",
-   "count": 11
+   "count": 12
   },
   {
    "sourceId": "cs-tzgg",
@@ -39,6 +39,14 @@
  ],
  "units": [
   {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·教学运行管理"
+   ],
+   "count": 12
+  },
+  {
    "id": "管理学院",
    "name": "管理学院",
    "sources": [
@@ -51,14 +59,6 @@
    "name": "环境与建筑学院",
    "sources": [
     "环境与建筑学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·教学运行管理"
    ],
    "count": 11
   },
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "8742f1b33f397b08",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学运行管理",
+   "school": "usst",
+   "title": "关于查询2026-2027学年第一学期期末考试周课程考试安排通知",
+   "url": "https://jwc.usst.edu.cn/2026/1216/c10239a377237/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T02:30:46.602Z",
+   "unit": "教务处"
+  },
   {
    "id": "73dc7ae29d82db73",
    "sourceId": "jwc-tzgg",

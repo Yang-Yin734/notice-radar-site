@@ -3,8 +3,8 @@
  "name": "长春大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-15T05:23:23.106Z",
- "total": 35,
+ "generatedAt": "2026-12-17T02:33:39.396Z",
+ "total": 36,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -22,6 +22,11 @@
    "count": 10
   },
   {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与车辆工程学院·通知公告",
+   "count": 4
+  },
+  {
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息工程学院·通知公告",
    "count": 8
@@ -30,11 +35,6 @@
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与车辆工程学院·通知公告",
-   "count": 3
   }
  ],
  "units": [
@@ -71,20 +71,20 @@
    "count": 5
   },
   {
+   "id": "机械与车辆工程学院",
+   "name": "机械与车辆工程学院",
+   "sources": [
+    "机械与车辆工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "机械与车辆工程学院",
-   "name": "机械与车辆工程学院",
-   "sources": [
-    "机械与车辆工程学院·通知公告"
-   ],
-   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -408,6 +408,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:02:58.357Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "633e4bda947d872b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与车辆工程学院·通知公告",
+   "school": "4122011726",
+   "title": "机械与车辆工程学院2026年度教学奖励公示",
+   "url": "https://cdjxxy.ccu.edu.cn/info/1224/6458.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T02:21:59.808Z",
+   "unit": "机械与车辆工程学院"
   },
   {
    "id": "157fb1848df79e54",

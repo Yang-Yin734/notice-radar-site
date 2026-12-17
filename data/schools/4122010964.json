@@ -3,9 +3,14 @@
  "name": "吉林外国语大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-15T14:38:39.394Z",
- "total": 25,
+ "generatedAt": "2026-12-17T02:33:38.700Z",
+ "total": 26,
  "bySource": [
+  {
+   "sourceId": "gsti-tzgg",
+   "sourceName": "高级翻译学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "yyxy-tzgg",
    "sourceName": "英语学院·通知公告",
@@ -72,11 +77,34 @@
     "东方语学院·通知公告"
    ],
    "count": 2
+  },
+  {
+   "id": "高级翻译学院",
+   "name": "高级翻译学院",
+   "sources": [
+    "高级翻译学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "b697c0eaecd5c6e6",
+   "sourceId": "gsti-tzgg",
+   "sourceName": "高级翻译学院·通知公告",
+   "school": "4122010964",
+   "title": "高级翻译学院2027届优秀硕士论文拟推荐人选公示",
+   "url": "https://gsti.jisu.edu.cn/info/1105/2313.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T02:21:58.050Z",
+   "unit": "高级翻译学院"
+  },
   {
    "id": "46f9fbdf2fb13057",
    "sourceId": "yyxy-tzgg",

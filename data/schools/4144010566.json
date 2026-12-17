@@ -3,18 +3,18 @@
  "name": "广东海洋大学",
  "province": "广东省",
  "city": "湛江市",
- "generatedAt": "2026-12-15T14:39:53.081Z",
- "total": 52,
+ "generatedAt": "2026-12-17T02:34:51.254Z",
+ "total": 53,
  "bySource": [
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "ee-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "文学与新闻传播学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "教务",
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "0d3d233f1dd03662",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "school": "4144010566",
+   "title": "2026年度广东省本科教育教学改革研究项目拟推荐对象公示",
+   "url": "https://wxy.gdou.edu.cn/info/1017/6553.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T02:26:17.853Z",
+   "unit": "文学与新闻传播学院"
+  },
   {
    "id": "08368add80d0d5f4",
    "sourceId": "jwc-tzgg",

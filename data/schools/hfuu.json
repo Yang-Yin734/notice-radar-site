@@ -3,8 +3,8 @@
  "name": "合肥大学",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-16T06:40:49.104Z",
- "total": 26,
+ "generatedAt": "2026-12-17T02:35:42.155Z",
+ "total": 28,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -12,14 +12,14 @@
    "count": 9
   },
   {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 9
+  },
+  {
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "ee-tzgg",
@@ -42,7 +42,7 @@
    "sources": [
     "经济学院·通知公告"
    ],
-   "count": 7
+   "count": 9
   },
   {
    "id": "管理学院",
@@ -170,6 +170,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-08T14:29:09.039Z",
    "unit": "教务"
+  },
+  {
+   "id": "6f8ab4ba6faeb479",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "hfuu",
+   "title": "经济学院关于2025—2026学年“国元证券奖助学金”拟推荐名单的公示",
+   "url": "https://www.hfuu.edu.cn/jjxy/87/d4/c11408a165844/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T02:30:21.029Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "a9322400b48c0cd5",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "hfuu",
+   "title": "经济学院关于2025—2026学年 “上海德环奖助学金”拟推荐名单的公示",
+   "url": "https://www.hfuu.edu.cn/jjxy/8a/81/c11408a166529/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T02:30:21.029Z",
+   "unit": "经济学院"
   },
   {
    "id": "d75f930fd21abc30",

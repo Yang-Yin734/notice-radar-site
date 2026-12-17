@@ -3,18 +3,18 @@
  "name": "北京师范大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-16T08:35:31.952Z",
- "total": 77,
+ "generatedAt": "2026-12-17T02:35:33.360Z",
+ "total": 78,
  "bySource": [
+  {
+   "sourceId": "jwb-tzgg",
+   "sourceName": "教务部·通知公告",
+   "count": 37
+  },
   {
    "sourceId": "psych-tzgg",
    "sourceName": "心理学部·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "jwb-tzgg",
-   "sourceName": "教务部·通知公告",
-   "count": 36
   },
   {
    "sourceId": "literature-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "教务部·通知公告"
    ],
-   "count": 36
+   "count": 37
   },
   {
    "id": "哲学院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "9fa8e5df79d3f64d",
+   "sourceId": "jwb-tzgg",
+   "sourceName": "教务部·通知公告",
+   "school": "bnu",
+   "title": "【国际交流】 关于启动2027年与莫斯科大学互换奖学金、与圣彼得堡大学互换奖学金遴选工作的通知",
+   "url": "https://jwb.bnu.edu.cn/pygc/gjjl/gjgpxmxsl/f832189660994aac99e4dba55b227721.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T02:28:38.538Z",
+   "unit": "教务部"
+  },
   {
    "id": "8891a55e74c13601",
    "sourceId": "psych-tzgg",
