@@ -3,8 +3,8 @@
  "name": "西华师范大学",
  "province": "四川省",
  "city": "南充市",
- "generatedAt": "2026-12-17T02:35:10.207Z",
- "total": 102,
+ "generatedAt": "2026-12-17T04:35:07.522Z",
+ "total": 103,
  "bySource": [
   {
    "sourceId": "sem-tzgg",
@@ -22,14 +22,14 @@
    "count": 9
   },
   {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 14
+  },
+  {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 26
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 13
   },
   {
    "sourceId": "chemeng-tzgg",
@@ -68,20 +68,20 @@
    "count": 15
   },
   {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 14
+  },
+  {
    "id": "环境科学与工程学院",
    "name": "环境科学与工程学院",
    "sources": [
     "环境科学与工程学院·通知公告"
    ],
    "count": 14
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 13
   },
   {
    "id": "电子信息工程学院",
@@ -162,6 +162,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T08:28:34.888Z",
    "unit": "教务"
+  },
+  {
+   "id": "4501cd07e7c6ebd2",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4151010638",
+   "title": "法学院2026年秋季团员发展结果公示",
+   "url": "https://law.cwnu.edu.cn/info/1121/66220.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T04:27:35.810Z",
+   "unit": "法学院"
   },
   {
    "id": "ac85df4a1c3f4630",

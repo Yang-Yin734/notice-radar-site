@@ -3,23 +3,23 @@
  "name": "黄冈师范学院",
  "province": "湖北省",
  "city": "黄冈市",
- "generatedAt": "2026-12-15T20:39:38.944Z",
- "total": 20,
+ "generatedAt": "2026-12-17T04:34:34.890Z",
+ "total": 22,
  "bySource": [
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
    "count": 4
   },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 7
+   "count": 8
   },
   {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与人工智能学院·通知公告",
-   "count": 3
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
   },
   {
    "sourceId": "foreign-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "马克思主义学院·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "李时珍中医药学院",
@@ -50,20 +50,20 @@
    "count": 5
   },
   {
+   "id": "计算机与人工智能学院",
+   "name": "计算机与人工智能学院",
+   "sources": [
+    "计算机与人工智能学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "计算机与人工智能学院",
-   "name": "计算机与人工智能学院",
-   "sources": [
-    "计算机与人工智能学院·通知公告"
-   ],
-   "count": 3
   },
   {
    "id": "外国语学院",
@@ -77,6 +77,36 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "2f7b426307347333",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4142010514",
+   "title": "2026年黄冈师范学院计算机与人工智能学院转专业工作方案",
+   "url": "https://computer.hgnu.edu.cn/2026/1217/c2229a131860/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T04:25:50.455Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "a6bf403ef2389af8",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4142010514",
+   "title": "马克思主义学院关于接受2026级本科生转专业的工作方案",
+   "url": "https://marx.hgnu.edu.cn/2026/1217/c59a131865/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T04:25:50.455Z",
+   "unit": "马克思主义学院"
+  },
   {
    "id": "1a89dfa5fc33e97d",
    "sourceId": "jwc-tzgg",

@@ -3,9 +3,14 @@
  "name": "浙江财经大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-15T14:38:57.878Z",
- "total": 36,
+ "generatedAt": "2026-12-17T04:33:54.840Z",
+ "total": 37,
  "bySource": [
+  {
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "finance-tzgg",
    "sourceName": "盈阳金融科技学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "foreign-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "会计学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "盈阳金融科技学院",
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "ad0cd856750e1702",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4133011482",
+   "title": "会计学院关于拟推荐2025-2026学年“天健奖学金”候选人的公示",
+   "url": "https://zjacc.zufe.edu.cn/info/1334/18602.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T04:23:03.666Z",
+   "unit": "会计学院"
+  },
   {
    "id": "72fa6447d1c0e1dd",
    "sourceId": "marxism-tzgg",

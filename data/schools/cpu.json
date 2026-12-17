@@ -3,9 +3,14 @@
  "name": "中国药科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-16T10:35:33.820Z",
- "total": 43,
+ "generatedAt": "2026-12-17T04:35:32.122Z",
+ "total": 44,
  "bySource": [
+  {
+   "sourceId": "zyxy-tzgg",
+   "sourceName": "中药学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "mhc-tzgg",
    "sourceName": "孟目的学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "lxy-tzgg",
    "sourceName": "理学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "zyxy-tzgg",
-   "sourceName": "中药学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "swywxy-tzgg",
@@ -84,12 +84,27 @@
    "sources": [
     "中药学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "58df2e0decc7dfa9",
+   "sourceId": "zyxy-tzgg",
+   "sourceName": "中药学院·通知公告",
+   "school": "cpu",
+   "title": "我校举办第三届“天江药业杯”中医药经典知识竞赛",
+   "url": "https://mp.weixin.qq.com/s/zeqWR9Cqg8iWiTFa89WozQ",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T04:29:39.262Z",
+   "unit": "中药学院"
+  },
   {
    "id": "cb36b1e5ebfe93af",
    "sourceId": "mhc-tzgg",
