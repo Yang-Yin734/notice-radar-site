@@ -3,9 +3,14 @@
  "name": "黄冈师范学院",
  "province": "湖北省",
  "city": "黄冈市",
- "generatedAt": "2026-12-17T04:34:34.890Z",
- "total": 22,
+ "generatedAt": "2026-12-17T06:39:37.538Z",
+ "total": 23,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 2
+  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机与人工智能学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 1
   },
   {
    "sourceId": "pharm-tzgg",
@@ -71,12 +71,27 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 1
+   "count": 2
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "05c80cdba75b6786",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142010514",
+   "title": "2026年黄冈师范学院外国语学院转专业工作方案",
+   "url": "https://waiyu.hgnu.edu.cn/2026/1217/c1480a131879/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T06:27:43.886Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "2f7b426307347333",
    "sourceId": "cs-tzgg",

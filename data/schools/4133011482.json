@@ -3,9 +3,14 @@
  "name": "浙江财经大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-17T04:33:54.840Z",
- "total": 37,
+ "generatedAt": "2026-12-17T06:38:56.390Z",
+ "total": 38,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "accounting-tzgg",
    "sourceName": "会计学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "finance-tzgg",
    "sourceName": "盈阳金融科技学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "law-tzgg",
@@ -76,7 +76,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "法学院",
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "3485708b193598e6",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4133011482",
+   "title": "外国语学院关于2026年中级专业技术职务评聘结果的公示",
+   "url": "https://wgy.zufe.edu.cn/2020nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1123&wbnewsid=20461",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T06:24:35.183Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "ad0cd856750e1702",
    "sourceId": "accounting-tzgg",

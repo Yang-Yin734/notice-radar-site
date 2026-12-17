@@ -3,13 +3,18 @@
  "name": "南京邮电大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-15T14:40:51.309Z",
- "total": 25,
+ "generatedAt": "2026-12-17T06:40:48.937Z",
+ "total": 29,
  "bySource": [
+  {
+   "sourceId": "coa-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 12
+   "count": 15
   },
   {
    "sourceId": "psu-tzgg",
@@ -25,11 +30,6 @@
    "sourceId": "jjxy-tzgg",
    "sourceName": "经济学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "coa-tzgg",
-   "sourceName": "自动化学院·通知公告",
-   "count": 2
   }
  ],
  "units": [
@@ -39,7 +39,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 12
+   "count": 15
   },
   {
    "id": "物联网学院",
@@ -58,18 +58,18 @@
    "count": 3
   },
   {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [
-    "经济学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
    "id": "自动化学院",
    "name": "自动化学院",
    "sources": [
     "自动化学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
    ],
    "count": 2
   }
@@ -93,6 +93,66 @@
   }
  },
  "items": [
+  {
+   "id": "f411899d16b9344e",
+   "sourceId": "coa-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "njupt",
+   "title": "中共预备党员拟转正公示",
+   "url": "http://coa.njupt.edu.cn/2026/1217/c2238a313979/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T06:32:20.981Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "3c83a5375fb94893",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njupt",
+   "title": "【创新创业教育学院】2027年寒假英国剑桥大学、牛剑双校卓越计划项目推荐人选公示",
+   "url": "https://jwc.njupt.edu.cn/2026/1217/c1594a313958/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T06:31:57.261Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "e97696fef54f45e0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njupt",
+   "title": "【创新创业教育学院】2027年寒假新加坡国立大学访学项目推荐人选公示",
+   "url": "https://jwc.njupt.edu.cn/2026/1217/c1594a313957/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T06:31:57.261Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "fbc4ee8b87e7f59c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njupt",
+   "title": "【创新创业教育学院】2027年加拿大阿尔伯塔大学本科生实习奖学金项目候选人评选结果公示",
+   "url": "https://jwc.njupt.edu.cn/2026/1217/c1594a313956/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T06:31:57.261Z",
+   "unit": "教务处"
+  },
   {
    "id": "b167d9844135140f",
    "sourceId": "jwc-tzgg",
