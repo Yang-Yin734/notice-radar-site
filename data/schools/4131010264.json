@@ -3,9 +3,14 @@
  "name": "上海海洋大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-18T02:33:44.137Z",
- "total": 111,
+ "generatedAt": "2026-12-18T16:33:45.055Z",
+ "total": 112,
  "bySource": [
+  {
+   "sourceId": "food-tzgg",
+   "sourceName": "食品学院·通知公告",
+   "count": 14
+  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "海洋生物资源与管理学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "engineering-tzgg",
    "sourceName": "工程学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "food-tzgg",
-   "sourceName": "食品学院·通知公告",
-   "count": 13
   },
   {
    "sourceId": "jwc-tzgg",
@@ -68,7 +68,7 @@
    "sources": [
     "食品学院·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "工程学院",
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "955d5b3828e0c44f",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品学院·通知公告",
+   "school": "4131010264",
+   "title": "食品学院2026年优秀导师团队推荐名单公示",
+   "url": "https://spxy.shou.edu.cn/2026/1219/c17577a372325/page.htm",
+   "date": "2026-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T16:23:37.794Z",
+   "unit": "食品学院"
+  },
   {
    "id": "dfcd6e3fa7302249",
    "sourceId": "sem-tzgg",
