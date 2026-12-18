@@ -3,13 +3,13 @@
  "name": "新疆工业学院",
  "province": "新疆维吾尔自治区",
  "city": "和田地区",
- "generatedAt": "2026-12-15T05:25:16.481Z",
- "total": 26,
+ "generatedAt": "2026-12-18T12:35:32.477Z",
+ "total": 32,
  "bySource": [
   {
    "sourceId": "data-tzgg",
    "sourceName": "大数据与信息工程学院·通知公告",
-   "count": 8
+   "count": 12
   },
   {
    "sourceId": "energy-tzgg",
@@ -17,14 +17,14 @@
    "count": 5
   },
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "机电与自动化工程学院·通知公告",
    "count": 6
   },
   {
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "机电与自动化工程学院·通知公告",
-   "count": 4
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
   },
   {
    "sourceId": "econ-tzgg",
@@ -39,7 +39,15 @@
    "sources": [
     "大数据与信息工程学院·通知公告"
    ],
-   "count": 8
+   "count": 12
+  },
+  {
+   "id": "机电与自动化工程学院",
+   "name": "机电与自动化工程学院",
+   "sources": [
+    "机电与自动化工程学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "教务",
@@ -56,14 +64,6 @@
     "新能源与矿业学院·通知公告"
    ],
    "count": 5
-  },
-  {
-   "id": "机电与自动化工程学院",
-   "name": "机电与自动化工程学院",
-   "sources": [
-    "机电与自动化工程学院·通知公告"
-   ],
-   "count": 4
   },
   {
    "id": "经济与管理学院",
@@ -215,6 +215,21 @@
    "unit": "大数据与信息工程学院"
   },
   {
+   "id": "d8bdb8f4f5562864",
+   "sourceId": "data-tzgg",
+   "sourceName": "大数据与信息工程学院·通知公告",
+   "school": "4165014897",
+   "title": "大数据与信息工程学院2025级“1+2+1”联合培养拟录取名单公示",
+   "url": "https://sdjxxxy.xjut.edu.cn/info/1241/3241.htm",
+   "date": "2026-04-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T12:30:08.491Z",
+   "unit": "大数据与信息工程学院"
+  },
+  {
    "id": "3f6e2aae9fc6871d",
    "sourceId": "energy-tzgg",
    "sourceName": "新能源与矿业学院·通知公告",
@@ -230,6 +245,21 @@
    "unit": "新能源与矿业学院"
   },
   {
+   "id": "f556ad56d72ddea9",
+   "sourceId": "data-tzgg",
+   "sourceName": "大数据与信息工程学院·通知公告",
+   "school": "4165014897",
+   "title": "大数据与信息工程学院2025-2026学年第二学期转专业拟录取名单公示",
+   "url": "https://sdjxxxy.xjut.edu.cn/info/1241/3151.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T12:30:08.491Z",
+   "unit": "大数据与信息工程学院"
+  },
+  {
    "id": "4138b88060fa2224",
    "sourceId": "energy-tzgg",
    "sourceName": "新能源与矿业学院·通知公告",
@@ -243,6 +273,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:13.143Z",
    "unit": "新能源与矿业学院"
+  },
+  {
+   "id": "1385c4c63bf980f2",
+   "sourceId": "data-tzgg",
+   "sourceName": "大数据与信息工程学院·通知公告",
+   "school": "4165014897",
+   "title": "大数据与信息工程学院 2025-2026 学年第二学期本科生转专业面试安排",
+   "url": "https://sdjxxxy.xjut.edu.cn/info/1241/3141.htm",
+   "date": "2026-03-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T12:30:08.491Z",
+   "unit": "大数据与信息工程学院"
+  },
+  {
+   "id": "ac327fb252d5ccba",
+   "sourceId": "data-tzgg",
+   "sourceName": "大数据与信息工程学院·通知公告",
+   "school": "4165014897",
+   "title": "关于举办新疆工业学院第二届青年教师教学竞赛院赛的通知",
+   "url": "https://sdjxxxy.xjut.edu.cn/info/1241/3111.htm",
+   "date": "2026-03-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T12:30:08.491Z",
+   "unit": "大数据与信息工程学院"
   },
   {
    "id": "a7338d313e33adbe",
@@ -273,6 +333,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:13.143Z",
    "unit": "新能源与矿业学院"
+  },
+  {
+   "id": "4a39c32c1fb1c808",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "机电与自动化工程学院·通知公告",
+   "school": "4165014897",
+   "title": "机电与自动化工程学院选派2025级学生参加“1+2+1”交流培养学习拟录取名单公示",
+   "url": "https://jdzdh.xjut.edu.cn/info/1351/3971.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T12:30:08.491Z",
+   "unit": "机电与自动化工程学院"
+  },
+  {
+   "id": "707314d498c16227",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "机电与自动化工程学院·通知公告",
+   "school": "4165014897",
+   "title": "机电与自动化工程学院2025-2026学年第二学期转专业拟录取名单公示",
+   "url": "https://jdzdh.xjut.edu.cn/info/1351/3841.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T12:30:08.491Z",
+   "unit": "机电与自动化工程学院"
   },
   {
    "id": "0e3e48dce63dbd15",
