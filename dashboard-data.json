@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T02:36:04.617Z",
- "total": 21202,
+ "generatedAt": "2026-12-18T04:06:05.246Z",
+ "total": 21204,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -69,8 +69,8 @@
   },
   {
    "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "count": 412
+   "sourceName": "材料与能源学院·通知公告",
+   "count": 413
   },
   {
    "sourceId": "literature-tzgg",
@@ -368,6 +368,11 @@
    "count": 23
   },
   {
+   "sourceId": "bksy-tzgg",
+   "sourceName": "本科生院·学生通知",
+   "count": 22
+  },
+  {
    "sourceId": "sxxy-tzgg",
    "sourceName": "数学学院·通知公告",
    "count": 22
@@ -386,11 +391,6 @@
    "sourceId": "geology-tzgg",
    "sourceName": "城市地质与工程学院·通知公告",
    "count": 22
-  },
-  {
-   "sourceId": "bksy-tzgg",
-   "sourceName": "本科生院·学生通知",
-   "count": 21
   },
   {
    "sourceId": "math-xsgz",
@@ -1849,6 +1849,34 @@
   }
  ],
  "items": [
+  {
+   "id": "caa76598a17b6d0e",
+   "sourceId": "bksy-tzgg",
+   "sourceName": "本科生院·学生通知",
+   "school": "ecnu",
+   "title": "关于2027年华东师范大学本科生转专业工作的通知",
+   "url": "https://bksy.ecnu.edu.cn/3b/94/c40503a801684/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T04:02:21.697Z"
+  },
+  {
+   "id": "2e8b1f770bde826e",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料与能源学院·通知公告",
+   "school": "uestc",
+   "title": "东材科技奖学金评选通知",
+   "url": "https://materials.uestc.edu.cn/info/1055/9169.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T04:01:40.844Z"
+  },
   {
    "id": "8d266764db575744",
    "sourceId": "civil-tzgg",
