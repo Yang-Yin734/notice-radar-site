@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-18T04:36:05.101Z",
- "total": 21249,
+ "generatedAt": "2026-12-18T06:41:29.529Z",
+ "total": 21261,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·学生公告",
-   "count": 5232
+   "sourceName": "教务·通知公告",
+   "count": 5239
   },
   {
    "sourceId": "sem-tzgg",
@@ -25,12 +25,12 @@
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
-   "count": 833
+   "count": 834
   },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 692
+   "count": 694
   },
   {
    "sourceId": "chem-tzgg",
@@ -59,8 +59,8 @@
   },
   {
    "sourceId": "info-tzgg",
-   "sourceName": "自动化与信息工程学院·通知公告",
-   "count": 426
+   "sourceName": "信息工程学院·通知公告",
+   "count": 427
   },
   {
    "sourceId": "me-tzgg",
@@ -718,6 +718,11 @@
    "count": 12
   },
   {
+   "sourceId": "chem-bks-tzgg",
+   "sourceName": "化学与化工学院·本科生通知公告",
+   "count": 11
+  },
+  {
    "sourceId": "kj-tzgg",
    "sourceName": "会计学院·通知公告",
    "count": 11
@@ -815,11 +820,6 @@
   {
    "sourceId": "jjxy-tzgg",
    "sourceName": "经济学院·通知公告",
-   "count": 10
-  },
-  {
-   "sourceId": "chem-bks-tzgg",
-   "sourceName": "化学与化工学院·本科生通知公告",
    "count": 10
   },
   {
@@ -1850,6 +1850,133 @@
  ],
  "items": [
   {
+   "id": "2e5e22ba76b9ef8c",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "sicau",
+   "title": "法学院2026年度师德评价考核推荐建议结果公示",
+   "url": "https://fxy.sicau.edu.cn/info/1045/13452.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T06:36:01.428Z"
+  },
+  {
+   "id": "4cbcef4c18d96903",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "sicau",
+   "title": "法学院教职工2026年度考核结果公示",
+   "url": "https://fxy.sicau.edu.cn/info/1045/13462.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T06:36:01.428Z"
+  },
+  {
+   "id": "e0d9a5fbdbd914ce",
+   "sourceId": "chem-bks-tzgg",
+   "sourceName": "化学与化工学院·本科生通知公告",
+   "school": "hust",
+   "title": "化学与化工学院2026年度普通全日制本科生转专业面试结果公...",
+   "url": "https://chem.hust.edu.cn/info/1013/12664.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T06:34:55.960Z"
+  },
+  {
+   "id": "eced218163d5e31b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "lntu",
+   "title": "学生考试违规通告",
+   "url": "https://jwzx.lntu.edu.cn/info/1103/6958.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T06:34:23.734Z"
+  },
+  {
+   "id": "6478999eeb07c0e7",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "dlut",
+   "title": "经济管理学院2027年“卓优计划”博士研究生招生拟录取名单公示 （12月批次）",
+   "url": "https://sem.dlut.edu.cn/info/1006/31191.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T06:33:35.665Z"
+  },
+  {
+   "id": "41ab5543d9438a1c",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4161013125",
+   "title": "信息工程学院2026年度教职工科研工作量公示",
+   "url": "https://xxgcxy.sxfu.cn/info/1008/15267.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T06:32:20.831Z"
+  },
+  {
+   "id": "7e2406e9f6c2ea89",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013431",
+   "title": "关于2026年新增学士学位授予专业的公示",
+   "url": "https://jwc.ncjti.edu.cn/info/1025/2967.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T06:26:19.884Z"
+  },
+  {
+   "id": "bb9c1a2e0a614476",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013612",
+   "title": "关于2026-2027学年第一学期第17周考试安排的通知",
+   "url": "https://jwc.hfit.edu.cn/2026/1218/c347a4561/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T06:25:18.260Z"
+  },
+  {
+   "id": "000ab2affb1fd8a8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132014436",
+   "title": "江苏第二师范学院关于组织学生参加2027寒假\"人工智能向未来——联合国可持续发展目标青年创新峰会\"项目的报名通知",
+   "url": "https://www.jssnu.edu.cn/2026/1218/c4884a73953/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-27",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T06:24:17.377Z"
+  },
+  {
    "id": "8aa8b96977a8716a",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·学生公告",
@@ -2664,6 +2791,20 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-17T16:22:48.043Z"
+  },
+  {
+   "id": "78b4801160cee2f7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135013469",
+   "title": "2026—2027学年第二学期技能选修课、通识选修课选课说明",
+   "url": "https://jwb.xujc.com/2026/1217/c3389a174705/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T06:25:45.417Z"
   },
   {
    "id": "3f347544b810f5b5",
@@ -228981,6 +229122,34 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T06:21:21.352Z"
+  },
+  {
+   "id": "277f63082725a4bd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145013645",
+   "title": "162026-122026年度各教学单位教学相关工作考核评分公示",
+   "url": "https://jwc.nnlgxy.cn/tzgg/2026/12/b0b3e676c59943b4a1a6fef0e13d500f.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T06:30:51.214Z"
+  },
+  {
+   "id": "e4bb8dae6dafb2f2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "cau",
+   "title": "学籍通知 12/18, 2026 关于公布2026年本科生国际化素养提升项目评审结果的通知",
+   "url": "https://one.cau.edu.cn/tp_up/view?m=up#act=up/pim/showpim&id=712098179026944",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T06:20:12.433Z"
   },
   {
    "id": "ca806acc5da983c1",

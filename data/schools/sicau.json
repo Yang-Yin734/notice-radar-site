@@ -3,9 +3,14 @@
  "name": "四川农业大学",
  "province": "四川省",
  "city": "雅安市",
- "generatedAt": "2026-12-18T02:35:54.372Z",
- "total": 47,
+ "generatedAt": "2026-12-18T06:41:14.896Z",
+ "total": 49,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "civil-tzgg",
    "sourceName": "土木工程学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "公共管理学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
@@ -71,7 +71,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 1
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -149,6 +149,36 @@
   }
  },
  "items": [
+  {
+   "id": "2e5e22ba76b9ef8c",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "sicau",
+   "title": "法学院2026年度师德评价考核推荐建议结果公示",
+   "url": "https://fxy.sicau.edu.cn/info/1045/13452.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T06:36:01.428Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "4cbcef4c18d96903",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "sicau",
+   "title": "法学院教职工2026年度考核结果公示",
+   "url": "https://fxy.sicau.edu.cn/info/1045/13462.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T06:36:01.428Z",
+   "unit": "法学院"
+  },
   {
    "id": "8d266764db575744",
    "sourceId": "civil-tzgg",

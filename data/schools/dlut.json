@@ -3,9 +3,14 @@
  "name": "大连理工大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-17T14:35:36.597Z",
- "total": 95,
+ "generatedAt": "2026-12-18T06:40:47.226Z",
+ "total": 96,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 19
+  },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
    "count": 19
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "count": 18
   },
   {
    "sourceId": "cs-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "经济管理学院·通知公告"
    ],
-   "count": 18
+   "count": 19
   },
   {
    "id": "机械工程学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "6478999eeb07c0e7",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "dlut",
+   "title": "经济管理学院2027年“卓优计划”博士研究生招生拟录取名单公示 （12月批次）",
+   "url": "https://sem.dlut.edu.cn/info/1006/31191.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T06:33:35.665Z",
+   "unit": "经济管理学院"
+  },
   {
    "id": "6b788198f6c62e59",
    "sourceId": "me-tzgg",

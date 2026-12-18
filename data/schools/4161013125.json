@@ -3,18 +3,18 @@
  "name": "陕西服装工程学院",
  "province": "陕西省",
  "city": "咸阳市",
- "generatedAt": "2026-12-16T10:35:24.346Z",
- "total": 43,
+ "generatedAt": "2026-12-18T06:40:34.657Z",
+ "total": 44,
  "bySource": [
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "education-tzgg",
    "sourceName": "教育学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "fzxy-tzgg",
@@ -60,6 +60,14 @@
    "count": 7
   },
   {
+   "id": "信息工程学院",
+   "name": "信息工程学院",
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "应用技术学院",
    "name": "应用技术学院",
    "sources": [
@@ -72,14 +80,6 @@
    "name": "经济管理学院",
    "sources": [
     "经济管理学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
-   "id": "信息工程学院",
-   "name": "信息工程学院",
-   "sources": [
-    "信息工程学院·通知公告"
    ],
    "count": 5
   },
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "41ab5543d9438a1c",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4161013125",
+   "title": "信息工程学院2026年度教职工科研工作量公示",
+   "url": "https://xxgcxy.sxfu.cn/info/1008/15267.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T06:32:20.831Z",
+   "unit": "信息工程学院"
+  },
   {
    "id": "16dd551c8bcd2bba",
    "sourceId": "education-tzgg",
