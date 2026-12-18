@@ -3,9 +3,14 @@
  "name": "西安电子科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-16T10:35:59.348Z",
- "total": 58,
+ "generatedAt": "2026-12-18T02:36:00.787Z",
+ "total": 59,
  "bySource": [
+  {
+   "sourceId": "ste-bkjy",
+   "sourceName": "通信工程学院·本科教育通知",
+   "count": 8
+  },
   {
    "sourceId": "phy-tzgg",
    "sourceName": "物理学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "cs-jxtz",
    "sourceName": "计算机科学与技术学院·教学通知",
    "count": 10
-  },
-  {
-   "sourceId": "ste-bkjy",
-   "sourceName": "通信工程学院·本科教育通知",
-   "count": 7
   },
   {
    "sourceId": "ce-jxtz",
@@ -73,7 +73,7 @@
    "sources": [
     "通信工程学院·本科教育通知"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "网络与信息安全学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "7b975818140d066c",
+   "sourceId": "ste-bkjy",
+   "sourceName": "通信工程学院·本科教育通知",
+   "school": "xidian",
+   "title": "通信工程学院关于评选2026年度本科优质教学奖推荐公示",
+   "url": "https://ste.xidian.edu.cn/info/1336/17056.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T02:31:30.869Z",
+   "unit": "通信工程学院"
+  },
   {
    "id": "126bbdedb865ea19",
    "sourceId": "phy-tzgg",

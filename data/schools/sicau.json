@@ -3,9 +3,14 @@
  "name": "四川农业大学",
  "province": "四川省",
  "city": "雅安市",
- "generatedAt": "2026-12-17T04:35:51.671Z",
- "total": 46,
+ "generatedAt": "2026-12-18T02:35:54.372Z",
+ "total": 47,
  "bySource": [
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "公共管理学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木工程学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "law-tzgg",
@@ -55,7 +55,7 @@
    "sources": [
     "土木工程学院·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "公共管理学院",
@@ -149,6 +149,21 @@
   }
  },
  "items": [
+  {
+   "id": "8d266764db575744",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "sicau",
+   "title": "土木工程学院关于寒假社会实践重点团队评选结果的公示",
+   "url": "https://tmgcxy.sicau.edu.cn/info/1046/12444.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T02:31:57.469Z",
+   "unit": "土木工程学院"
+  },
   {
    "id": "ce7c9a4ea44acff9",
    "sourceId": "jwc-tzgg",

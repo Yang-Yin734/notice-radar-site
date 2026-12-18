@@ -3,13 +3,18 @@
  "name": "东北石油大学",
  "province": "黑龙江省",
  "city": "大庆市",
- "generatedAt": "2026-12-17T04:33:39.684Z",
- "total": 69,
+ "generatedAt": "2026-12-18T02:33:39.891Z",
+ "total": 71,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 11
+   "count": 12
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 12
   },
   {
    "sourceId": "physics-tzgg",
@@ -25,11 +30,6 @@
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学化工学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "materials-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "数学与统计学院",
@@ -73,7 +73,7 @@
    "sources": [
     "数学与统计学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "新能源与材料学院",
@@ -119,6 +119,36 @@
   }
  },
  "items": [
+  {
+   "id": "07825fd4cd977979",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4123010220",
+   "title": "关于开展2027届“项目式”毕业设计（论文）实施工作的通知",
+   "url": "https://jwc.nepu.edu.cn/info/1160/17542.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T02:22:52.772Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a180a13007a81ccf",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4123010220",
+   "title": "2027年美国大学生数学建模竞赛参赛通知",
+   "url": "https://sxytjxy.nepu.edu.cn/info/1085/6041.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T02:22:40.976Z",
+   "unit": "数学与统计学院"
+  },
   {
    "id": "f0fe2adf62b14289",
    "sourceId": "jwc-tzgg",

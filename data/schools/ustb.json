@@ -3,9 +3,14 @@
  "name": "北京科技大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-16T12:36:12.727Z",
- "total": 73,
+ "generatedAt": "2026-12-18T02:35:59.174Z",
+ "total": 74,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 14
+  },
   {
    "sourceId": "materials-tzgg",
    "sourceName": "材料科学与工程学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "jwc-tztg",
    "sourceName": "教务处·通知通告",
    "count": 17
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "count": 13
   },
   {
    "sourceId": "env-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "经济管理学院·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "自动化学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "41e869a6f8de7962",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "ustb",
+   "title": "北京科技大学经济管理学院2027年博士研究生入学考试综合考核（复试）安排",
+   "url": "https://sem.ustb.edu.cn/xwzx/tzgg/29c9467e1a1142a9bd6f84782c37d387.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T02:31:35.637Z",
+   "unit": "经济管理学院"
+  },
   {
    "id": "3056694fe15fe3ae",
    "sourceId": "materials-tzgg",

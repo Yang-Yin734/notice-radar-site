@@ -3,13 +3,18 @@
  "name": "华南农业大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-17T08:35:51.940Z",
- "total": 72,
+ "generatedAt": "2026-12-18T02:35:52.049Z",
+ "total": 74,
  "bySource": [
   {
    "sourceId": "sem-tzgg",
    "sourceName": "公共管理学院·通知公告",
-   "count": 17
+   "count": 18
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 13
   },
   {
    "sourceId": "law-tzgg",
@@ -20,11 +25,6 @@
    "sourceId": "life2-tzgg",
    "sourceName": "广州都柏林国际生命科学与技术学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "jwc-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "公共管理学院·通知公告"
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "人文与法学学院",
@@ -65,7 +65,7 @@
    "sources": [
     "生命科学学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "教务处",
@@ -203,6 +203,36 @@
   }
  },
  "items": [
+  {
+   "id": "5ad4f77ebd790735",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "scau",
+   "title": "关于公共管理学院2024-2025学年“优秀班主任”评选结果的公示",
+   "url": "https://ggglxy.scau.edu.cn/2026/1218/c13179a454417/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T02:31:11.024Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "4ef6de88ed02199a",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "scau",
+   "title": "关于刘桂婷等19名同学拟确定为团的发展对象的公示",
+   "url": "http://life.scau.edu.cn/2026/1217/c19097a454377/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T02:31:11.024Z",
+   "unit": "生命科学学院"
+  },
   {
    "id": "b59c7e304e86300e",
    "sourceId": "sem-tzgg",

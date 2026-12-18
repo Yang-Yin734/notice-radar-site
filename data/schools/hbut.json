@@ -3,9 +3,14 @@
  "name": "湖北工业大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T14:40:43.553Z",
- "total": 65,
+ "generatedAt": "2026-12-18T02:35:40.916Z",
+ "total": 66,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "civil-tzgg",
    "sourceName": "土木建筑与环境学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "art-tzgg",
    "sourceName": "艺术设计学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 12
   },
   {
    "sourceId": "marxism-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "经济与管理学院",
@@ -203,6 +203,22 @@
   }
  },
  "items": [
+  {
+   "id": "042f6cd5b02c2d79",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hbut",
+   "title": "关于2025级本科生辅修学士学位报名的通知",
+   "url": "https://jwc.hbut.edu.cn/info/1101/6176.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T02:30:24.382Z",
+   "unit": "教务处"
+  },
   {
    "id": "b6906df77f87d9aa",
    "sourceId": "civil-tzgg",

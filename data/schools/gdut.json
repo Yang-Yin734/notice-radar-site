@@ -3,9 +3,14 @@
  "name": "广东工业大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-16T04:35:39.986Z",
- "total": 63,
+ "generatedAt": "2026-12-18T02:35:38.625Z",
+ "total": 64,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "wgyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "xxgcxy-tzgg",
    "sourceName": "信息工程学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 8
   },
   {
    "sourceId": "glxy-tzgg",
@@ -76,7 +76,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "管理学院",
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "2123ef306a3bf618",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gdut",
+   "title": "关于2026年秋季学期结业换证名单公示",
+   "url": "https://jwc.gdut.edu.cn/info/1216/4623.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T02:30:12.228Z",
+   "unit": "教务处"
+  },
   {
    "id": "d7fff9c06edfa6dd",
    "sourceId": "wgyxy-tzgg",

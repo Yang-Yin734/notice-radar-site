@@ -3,13 +3,13 @@
  "name": "武昌工学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T05:24:26.124Z",
- "total": 54,
+ "generatedAt": "2026-12-18T02:34:41.717Z",
+ "total": 56,
  "bySource": [
   {
    "sourceId": "education-tzgg",
    "sourceName": "人文与教育学院·通知公告",
-   "count": 6
+   "count": 8
   },
   {
    "sourceId": "accounting-tzgg",
@@ -60,6 +60,14 @@
    "count": 11
   },
   {
+   "id": "人文与教育学院",
+   "name": "人文与教育学院",
+   "sources": [
+    "人文与教育学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
    "id": "会计学院",
    "name": "会计学院",
    "sources": [
@@ -72,14 +80,6 @@
    "name": "马克思主义学院",
    "sources": [
     "马克思主义学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
-   "id": "人文与教育学院",
-   "name": "人文与教育学院",
-   "sources": [
-    "人文与教育学院·通知公告"
    ],
    "count": 6
   },
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "e106ff9432fc4d37",
+   "sourceId": "education-tzgg",
+   "sourceName": "人文与教育学院·通知公告",
+   "school": "4142013241",
+   "title": "2027年全国大学生英语竞赛网上报名及武昌工学院初赛通知",
+   "url": "https://wyx.wuit.cn/info/1028/14230.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T02:26:54.034Z",
+   "unit": "人文与教育学院"
+  },
   {
    "id": "88c47521f76ac5d1",
    "sourceId": "education-tzgg",
@@ -267,6 +282,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:39.126Z",
    "unit": "会计学院"
+  },
+  {
+   "id": "4d1532b0e43c4e39",
+   "sourceId": "education-tzgg",
+   "sourceName": "人文与教育学院·通知公告",
+   "school": "4142013241",
+   "title": "人文与教育学院2026-2027学年第一学期重修安排通知",
+   "url": "https://wyx.wuit.cn/info/1028/13310.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T02:26:54.034Z",
+   "unit": "人文与教育学院"
   },
   {
    "id": "764c7395d6d63d84",

@@ -3,18 +3,18 @@
  "name": "齐齐哈尔医学院",
  "province": "黑龙江省",
  "city": "齐齐哈尔市",
- "generatedAt": "2026-12-16T06:38:43.435Z",
- "total": 33,
+ "generatedAt": "2026-12-18T02:33:42.128Z",
+ "total": 35,
  "bySource": [
-  {
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "count": 8
-  },
   {
    "sourceId": "med-tzgg",
    "sourceName": "医学技术学院·通知公告",
-   "count": 10
+   "count": 11
+  },
+  {
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "count": 9
   },
   {
    "sourceId": "jwc-tzgg",
@@ -42,7 +42,7 @@
    "sources": [
     "医学技术学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "护理学院",
@@ -50,7 +50,7 @@
    "sources": [
     "护理学院·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "教务",
@@ -80,6 +80,36 @@
   }
  },
  "items": [
+  {
+   "id": "6f53a82dc0a0f5b4",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "school": "4123011230",
+   "title": "医学技术学院 2026 年度“筑梦奖学金”拟推荐学生名单公示",
+   "url": "https://meditech.qmu.edu.cn/2026/1218/c1461a213135/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T02:22:44.225Z",
+   "unit": "医学技术学院"
+  },
+  {
+   "id": "8e9a3fc76bd82688",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4123011230",
+   "title": "护理学院关于2026年 “筑梦奖学金”的公示",
+   "url": "https://huli.qmu.edu.cn/2026/1218/c2067a213143/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T02:22:44.225Z",
+   "unit": "护理学院"
+  },
   {
    "id": "a9ff134e31578bb8",
    "sourceId": "nursing-tzgg",

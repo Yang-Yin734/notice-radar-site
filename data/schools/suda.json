@@ -3,17 +3,17 @@
  "name": "苏州大学",
  "province": "江苏省",
  "city": "苏州市",
- "generatedAt": "2026-12-15T14:40:57.528Z",
- "total": 41,
+ "generatedAt": "2026-12-18T02:35:55.077Z",
+ "total": 42,
  "bySource": [
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "材料与化学化工学部·通知公告",
-   "count": 11
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "材料与化学化工学部·通知公告",
    "count": 11
   },
   {
@@ -42,18 +42,18 @@
    "count": 14
   },
   {
-   "id": "材料与化学化工学部",
-   "name": "材料与化学化工学部",
-   "sources": [
-    "材料与化学化工学部·通知公告"
-   ],
-   "count": 11
-  },
-  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "材料与化学化工学部",
+   "name": "材料与化学化工学部",
+   "sources": [
+    "材料与化学化工学部·通知公告"
    ],
    "count": 11
   },
@@ -149,6 +149,21 @@
   }
  },
  "items": [
+  {
+   "id": "da9d948ce24011cd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "suda",
+   "title": "关于组织2027年3月全国计算机等级考试工作的通知",
+   "url": "https://jwc.suda.edu.cn/20/33/c8620a729139/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T02:31:04.865Z",
+   "unit": "教务处"
+  },
   {
    "id": "707c064517ea1cc1",
    "sourceId": "chem-tzgg",

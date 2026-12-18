@@ -3,23 +3,23 @@
  "name": "南京工业大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-17T08:35:47.985Z",
- "total": 45,
+ "generatedAt": "2026-12-18T02:35:48.115Z",
+ "total": 47,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·公告通知",
-   "count": 12
+   "count": 13
+  },
+  {
+   "sourceId": "tyxy-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "count": 14
   },
   {
    "sourceId": "2011college-tzgg",
    "sourceName": "2011学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "tyxy-tzgg",
-   "sourceName": "体育学院·通知公告",
-   "count": 13
   },
   {
    "sourceId": "pharm-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "体育学院·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "教务处",
@@ -47,7 +47,7 @@
    "sources": [
     "教务处·公告通知"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "语言文化学院",
@@ -93,6 +93,36 @@
   }
  },
  "items": [
+  {
+   "id": "fe9757323ade1a1d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·公告通知",
+   "school": "njtech",
+   "title": "南京工业大学2026年本科教学管理服务奖拟获奖名单公示",
+   "url": "https://jwc.njtech.edu.cn/info/1158/7093.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T02:31:37.466Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "fd89378dadb1bb18",
+   "sourceId": "tyxy-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "njtech",
+   "title": "体育学院2026-2027学年第1学期运动训练专业理论课程考试安排...",
+   "url": "https://tyxy.njtech.edu.cn/info/1196/11884.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T02:30:35.478Z",
+   "unit": "体育学院"
+  },
   {
    "id": "f72480291b77c057",
    "sourceId": "jwc-tzgg",
