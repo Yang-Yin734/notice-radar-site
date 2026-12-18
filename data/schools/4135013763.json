@@ -3,8 +3,8 @@
  "name": "福建江夏学院",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-16T02:39:10.262Z",
- "total": 79,
+ "generatedAt": "2026-12-18T04:34:11.557Z",
+ "total": 83,
  "bySource": [
   {
    "sourceId": "econ-tzgg",
@@ -24,7 +24,7 @@
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息科学学院·通知公告",
-   "count": 11
+   "count": 15
   },
   {
    "sourceId": "finance-tzgg",
@@ -43,6 +43,14 @@
   }
  ],
  "units": [
+  {
+   "id": "电子信息科学学院",
+   "name": "电子信息科学学院",
+   "sources": [
+    "电子信息科学学院·通知公告"
+   ],
+   "count": 15
+  },
   {
    "id": "经济贸易学院",
    "name": "经济贸易学院",
@@ -66,14 +74,6 @@
     "海峡财经学院·通知公告"
    ],
    "count": 13
-  },
-  {
-   "id": "电子信息科学学院",
-   "name": "电子信息科学学院",
-   "sources": [
-    "电子信息科学学院·通知公告"
-   ],
-   "count": 11
   },
   {
    "id": "设计与创意学院",
@@ -1008,6 +1008,21 @@
    "unit": "海峡财经学院"
   },
   {
+   "id": "12c2315c4700912c",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息科学学院·通知公告",
+   "school": "4135013763",
+   "title": "关于电子信息科学学院2025-2026学年学费减免名单的公示",
+   "url": "https://eis.fjjxu.edu.cn/2026/0604/c1553a121647/page.htm",
+   "date": "2026-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T04:23:51.207Z",
+   "unit": "电子信息科学学院"
+  },
+  {
    "id": "137d78b80083cf9a",
    "sourceId": "hxcjxy-tzgg",
    "sourceName": "海峡财经学院·通知公告",
@@ -1036,6 +1051,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:02.647Z",
    "unit": "设计与创意学院"
+  },
+  {
+   "id": "de7b5f2e14fd2494",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息科学学院·通知公告",
+   "school": "4135013763",
+   "title": "电子信息科学学院2024-2025学年院级评优评先学生名单公示",
+   "url": "https://eis.fjjxu.edu.cn/2026/0520/c1553a121194/page.htm",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T04:23:51.207Z",
+   "unit": "电子信息科学学院"
   },
   {
    "id": "0255134c30e4369c",
@@ -1142,6 +1172,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:02.647Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "7169e1b18d8e0245",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息科学学院·通知公告",
+   "school": "4135013763",
+   "title": "公示",
+   "url": "https://eis.fjjxu.edu.cn/2026/0511/c1553a120929/page.htm",
+   "date": "2026-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T04:23:51.207Z",
+   "unit": "电子信息科学学院"
+  },
+  {
+   "id": "ed336caca9045ac6",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息科学学院·通知公告",
+   "school": "4135013763",
+   "title": "电子信息科学学院关于2025-2026学年福建江夏学院“校长通令嘉奖”拟推荐十佳优毕人选公示",
+   "url": "https://eis.fjjxu.edu.cn/2026/0511/c1553a120927/page.htm",
+   "date": "2026-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T04:23:51.207Z",
+   "unit": "电子信息科学学院"
   },
   {
    "id": "120d77242c67d7b0",

@@ -3,9 +3,14 @@
  "name": "北京理工大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-17T10:40:30.376Z",
- "total": 58,
+ "generatedAt": "2026-12-18T04:35:33.457Z",
+ "total": 59,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "physics-tzgg",
    "sourceName": "物理学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "chem-tzgg",
@@ -55,7 +55,7 @@
    "sources": [
     "数学与统计学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "教务处",
@@ -189,6 +189,21 @@
   }
  },
  "items": [
+  {
+   "id": "6aab6ec55eae3a42",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "bit",
+   "title": "北京理工大学数学与统计学院2026-2027学年第一学期本科生转专业实施细则",
+   "url": "http://math.bit.edu.cn/rcpy/bkspy/jxtz/53d29ad7afe34b3d92d17039a3c7e180.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T04:28:24.394Z",
+   "unit": "数学与统计学院"
+  },
   {
    "id": "bdcbce3cbe24e1ac",
    "sourceId": "jwc-tzgg",

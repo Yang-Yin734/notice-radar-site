@@ -3,18 +3,18 @@
  "name": "广东工业大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-18T02:35:38.625Z",
- "total": 64,
+ "generatedAt": "2026-12-18T04:35:39.584Z",
+ "total": 65,
  "bySource": [
+  {
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 17
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "wgyxy-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 16
   },
   {
    "sourceId": "automation-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "自动化学院",
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "b7fec78537260353",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "关于广东工业大学2027年“大学生寒假回访母校”招生宣传活动外国语学院队伍名单的...",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3825.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T04:29:50.923Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "2123ef306a3bf618",
    "sourceId": "jwc-tzgg",

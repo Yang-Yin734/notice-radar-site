@@ -3,8 +3,8 @@
  "name": "兴义民族师范学院",
  "province": "贵州省",
  "city": "黔西南布依族苗族自治州",
- "generatedAt": "2026-12-15T05:24:59.977Z",
- "total": 34,
+ "generatedAt": "2026-12-18T04:35:16.358Z",
+ "total": 36,
  "bySource": [
   {
    "sourceId": "foreign-tzgg",
@@ -17,13 +17,13 @@
    "count": 3
   },
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 10
-  },
-  {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "count": 11
   }
  ],
@@ -34,7 +34,7 @@
    "sources": [
     "计算机学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "教务",
@@ -42,7 +42,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "外国语学院",
@@ -258,6 +258,38 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:09:28.895Z",
    "unit": "教育科学学院"
+  },
+  {
+   "id": "ca806acc5da983c1",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4152010666",
+   "title": "关于做好2027年上半年全国计算机等级考试报名工作的通知",
+   "url": "https://cs.xynun.edu.cn/info/1121/13371.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T04:27:54.314Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "a0d573d2e49b823c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010666",
+   "title": "关于做好2027年上半年全国计算机等级考试报名工作的通知",
+   "url": "https://jwc.xynun.edu.cn/info/1121/13371.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T04:27:51.701Z",
+   "unit": "教务"
   },
   {
    "id": "2231f750fce37bac",

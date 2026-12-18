@@ -3,9 +3,14 @@
  "name": "山西农业大学",
  "province": "山西省",
  "city": "晋中市",
- "generatedAt": "2026-12-15T08:38:22.289Z",
- "total": 59,
+ "generatedAt": "2026-12-18T04:33:24.530Z",
+ "total": 60,
  "bySource": [
+  {
+   "sourceId": "cyxy-tzgg",
+   "sourceName": "草业学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "med-tzgg",
    "sourceName": "动物医学学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "cyxy-tzgg",
-   "sourceName": "草业学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "forestry-tzgg",
@@ -76,20 +76,20 @@
    "count": 9
   },
   {
+   "id": "草业学院",
+   "name": "草业学院",
+   "sources": [
+    "草业学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "动物医学学院",
    "name": "动物医学学院",
    "sources": [
     "动物医学学院·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "草业学院",
-   "name": "草业学院",
-   "sources": [
-    "草业学院·通知公告"
-   ],
-   "count": 6
   },
   {
    "id": "创新创业学院",
@@ -103,6 +103,22 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "1f13b2f4af337736",
+   "sourceId": "cyxy-tzgg",
+   "sourceName": "草业学院·通知公告",
+   "school": "4114010113",
+   "title": "关于开展2026年度“王栋奖学金”申报评审工作的通知",
+   "url": "https://cyxy.sxau.edu.cn/info/1052/5211.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T04:21:03.761Z",
+   "unit": "草业学院"
+  },
   {
    "id": "7b3944b8081fa5b8",
    "sourceId": "jwc-tzgg",

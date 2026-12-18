@@ -3,8 +3,8 @@
  "name": "苏州大学",
  "province": "江苏省",
  "city": "苏州市",
- "generatedAt": "2026-12-18T02:35:55.077Z",
- "total": 42,
+ "generatedAt": "2026-12-18T04:35:55.529Z",
+ "total": 43,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -12,14 +12,14 @@
    "count": 12
   },
   {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·公示公告",
+   "count": 15
+  },
+  {
    "sourceId": "chem-tzgg",
    "sourceName": "材料与化学化工学部·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·公示公告",
-   "count": 14
   },
   {
    "sourceId": "math-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "物理科学与技术学院·公示公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "教务处",
@@ -163,6 +163,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-18T02:31:04.865Z",
    "unit": "教务处"
+  },
+  {
+   "id": "fc364390d3d8c281",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·公示公告",
+   "school": "suda",
+   "title": "【公示】关于拟将陈紫冉等四名同志转为中共正式党员的公示",
+   "url": "https://physics.suda.edu.cn/20/58/c32917a729176/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T04:30:47.154Z",
+   "unit": "物理科学与技术学院"
   },
   {
    "id": "707c064517ea1cc1",

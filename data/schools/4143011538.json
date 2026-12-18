@@ -3,9 +3,14 @@
  "name": "湖南女子学院",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-15T05:24:32.513Z",
- "total": 36,
+ "generatedAt": "2026-12-18T04:34:49.149Z",
+ "total": 37,
  "bySource": [
+  {
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐与舞蹈学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -17,11 +22,6 @@
    "count": 8
   },
   {
-   "sourceId": "music-tzgg",
-   "sourceName": "音乐与舞蹈学院·通知公告",
-   "count": 10
-  },
-  {
    "sourceId": "literature-tzgg",
    "sourceName": "文学与传播学院·通知公告",
    "count": 8
@@ -29,18 +29,18 @@
  ],
  "units": [
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 10
-  },
-  {
    "id": "音乐与舞蹈学院",
    "name": "音乐与舞蹈学院",
    "sources": [
     "音乐与舞蹈学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
    ],
    "count": 10
   },
@@ -80,6 +80,21 @@
   }
  },
  "items": [
+  {
+   "id": "3f347544b810f5b5",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐与舞蹈学院·通知公告",
+   "school": "4143011538",
+   "title": "音乐与舞蹈学院2026-2027学年转专业工作方案",
+   "url": "https://ysby.hnwu.edu.cn/2026_12/17_11/content-82482.html",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T04:26:21.476Z",
+   "unit": "音乐与舞蹈学院"
+  },
   {
    "id": "67a6090366756af0",
    "sourceId": "marxism-tzgg",

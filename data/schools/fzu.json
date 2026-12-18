@@ -3,13 +3,13 @@
  "name": "福州大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-16T08:35:36.867Z",
- "total": 88,
+ "generatedAt": "2026-12-18T04:35:39.126Z",
+ "total": 93,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 17
+   "count": 22
   },
   {
    "sourceId": "civil-tzgg",
@@ -44,20 +44,20 @@
  ],
  "units": [
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 22
+  },
+  {
    "id": "经济与管理学院",
    "name": "经济与管理学院",
    "sources": [
     "经济与管理学院·通知公告"
    ],
    "count": 19
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 17
   },
   {
    "id": "土木工程学院",
@@ -203,6 +203,81 @@
   }
  },
  "items": [
+  {
+   "id": "63c0076074608d9a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "fzu",
+   "title": "关于2026-2027学年第一学期《线性代数》和《线性代数与解析几何》课程期末考试安排的通知",
+   "url": "https://jwch.fzu.edu.cn/info/1036/14970.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T04:29:24.862Z",
+   "unit": "教务"
+  },
+  {
+   "id": "665c85d5c8972620",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "fzu",
+   "title": "关于2026-2027学年第一学期《工程制图C（上）》、《工程制图D》和《工程制图F》课程期末考试安排的通知",
+   "url": "https://jwch.fzu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1036&wbnewsid=14968",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T04:29:24.862Z",
+   "unit": "教务"
+  },
+  {
+   "id": "87ce407466207e80",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "fzu",
+   "title": "关于2026-2027学年第一学期计算机语言类课程期末考试安排的通知",
+   "url": "https://jwch.fzu.edu.cn/info/1036/14967.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T04:29:24.862Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b58c1823d755c6db",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "fzu",
+   "title": "关于2026-2027学年第一学期《概率论与数理统计》课程期末考试安排的通知",
+   "url": "https://jwch.fzu.edu.cn/info/1036/14969.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T04:29:24.862Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ed4faab3028fb43a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "fzu",
+   "title": "关于2026-2027学年第一学期《思想道德与法治》课程期末考试安排的通知",
+   "url": "https://jwch.fzu.edu.cn/info/1036/14966.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T04:29:24.862Z",
+   "unit": "教务"
+  },
   {
    "id": "d29ae0f694cf66e3",
    "sourceId": "jwc-tzgg",

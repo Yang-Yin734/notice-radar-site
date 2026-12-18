@@ -3,9 +3,14 @@
  "name": "东北石油大学",
  "province": "黑龙江省",
  "city": "大庆市",
- "generatedAt": "2026-12-18T02:33:39.891Z",
- "total": 71,
+ "generatedAt": "2026-12-18T04:33:41.674Z",
+ "total": 72,
  "bySource": [
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "新能源与材料学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学化工学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "materials-tzgg",
-   "sourceName": "新能源与材料学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "info-tzgg",
@@ -81,7 +81,7 @@
    "sources": [
     "新能源与材料学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "机械科学与工程学院",
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "092740a51ced5818",
+   "sourceId": "materials-tzgg",
+   "sourceName": "新能源与材料学院·通知公告",
+   "school": "4123010220",
+   "title": "新能源与材料学院本科生转专业实施细则",
+   "url": "https://xnyyclxy.nepu.edu.cn/info/1062/5042.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T04:22:00.441Z",
+   "unit": "新能源与材料学院"
+  },
   {
    "id": "07825fd4cd977979",
    "sourceId": "jwc-tzgg",
