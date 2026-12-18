@@ -3,13 +3,13 @@
  "name": "同济大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-15T14:41:00.029Z",
- "total": 55,
+ "generatedAt": "2026-12-18T14:36:18.351Z",
+ "total": 56,
  "bySource": [
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与技术学院·通知公告",
-   "count": 3
+   "count": 4
   },
   {
    "sourceId": "sfs-tzgg",
@@ -97,20 +97,20 @@
    "count": 4
   },
   {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "计算机科学与技术学院",
-   "name": "计算机科学与技术学院",
-   "sources": [
-    "计算机科学与技术学院·通知公告"
-   ],
-   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -230,6 +230,21 @@
   }
  },
  "items": [
+  {
+   "id": "1ececde8fe62b509",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "tongji",
+   "title": "同济大学计算机科学与技术学院2027年春季入学博士研究生招生复试成绩",
+   "url": "https://cs.tongji.edu.cn/info/1051/4007.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T14:30:57.086Z",
+   "unit": "计算机科学与技术学院"
+  },
   {
    "id": "1bc27c9403bd5d77",
    "sourceId": "cs-tzgg",

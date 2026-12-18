@@ -3,18 +3,18 @@
  "name": "山西农业大学",
  "province": "山西省",
  "city": "晋中市",
- "generatedAt": "2026-12-18T04:33:24.530Z",
- "total": 60,
+ "generatedAt": "2026-12-18T14:33:23.438Z",
+ "total": 61,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "cyxy-tzgg",
    "sourceName": "草业学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 10
   },
   {
    "sourceId": "med-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "林学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "4b488f4c0c01a532",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010113",
+   "title": "我校召开2026年新增学士学位授予专业授权评审会",
+   "url": "https://jwc.sxau.edu.cn/info/1351/9725.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T14:21:06.919Z",
+   "unit": "教务"
+  },
   {
    "id": "1f13b2f4af337736",
    "sourceId": "cyxy-tzgg",
