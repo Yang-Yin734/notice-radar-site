@@ -3,9 +3,14 @@
  "name": "华中科技大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-18T06:41:00.410Z",
- "total": 85,
+ "generatedAt": "2026-12-18T08:35:45.395Z",
+ "total": 86,
  "bySource": [
+  {
+   "sourceId": "life-bkjy-tzgg",
+   "sourceName": "生命科学与技术学院·本科教育通知公告",
+   "count": 13
+  },
   {
    "sourceId": "chem-bks-tzgg",
    "sourceName": "化学与化工学院·本科生通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "count": 30
-  },
-  {
-   "sourceId": "life-bkjy-tzgg",
-   "sourceName": "生命科学与技术学院·本科教育通知公告",
-   "count": 12
   },
   {
    "sourceId": "cs-bks-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "生命科学与技术学院·本科教育通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "化学与化工学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "c0c5d781dd954aaa",
+   "sourceId": "life-bkjy-tzgg",
+   "sourceName": "生命科学与技术学院·本科教育通知公告",
+   "school": "hust",
+   "title": "生命科学与技术学院关于2026年度本科生转专业拟录取名单的公示",
+   "url": "https://life.hust.edu.cn/info/1849/12913.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:30:34.254Z",
+   "unit": "生命科学与技术学院"
+  },
   {
    "id": "e0d9a5fbdbd914ce",
    "sourceId": "chem-bks-tzgg",

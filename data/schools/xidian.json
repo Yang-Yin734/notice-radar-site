@@ -3,23 +3,23 @@
  "name": "西安电子科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-18T02:36:00.787Z",
- "total": 59,
+ "generatedAt": "2026-12-18T08:36:01.989Z",
+ "total": 61,
  "bySource": [
   {
-   "sourceId": "ste-bkjy",
-   "sourceName": "通信工程学院·本科教育通知",
-   "count": 8
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 15
   },
   {
    "sourceId": "phy-tzgg",
    "sourceName": "物理学院·通知公告",
-   "count": 15
+   "count": 16
   },
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 14
+   "sourceId": "ste-bkjy",
+   "sourceName": "通信工程学院·本科教育通知",
+   "count": 8
   },
   {
    "sourceId": "math-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "物理学院·通知公告"
    ],
-   "count": 15
+   "count": 16
   },
   {
    "id": "教务处",
@@ -57,7 +57,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "计算机科学与技术学院",
@@ -203,6 +203,36 @@
   }
  },
  "items": [
+  {
+   "id": "7020c2caeabc94cb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xidian",
+   "title": "关于做好2027届毕业生图像信息采集工作的通知",
+   "url": "https://jwc.xidian.edu.cn/info/1012/24273.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:31:31.679Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "8558ab8877c76731",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "科研协作项目公示信息20261218-1",
+   "url": "https://phy.xidian.edu.cn/info/1012/12973.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:31:19.990Z",
+   "unit": "物理学院"
+  },
   {
    "id": "7b975818140d066c",
    "sourceId": "ste-bkjy",

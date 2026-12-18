@@ -3,9 +3,14 @@
  "name": "南京邮电大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-17T06:40:48.937Z",
- "total": 29,
+ "generatedAt": "2026-12-18T08:35:49.794Z",
+ "total": 30,
  "bySource": [
+  {
+   "sourceId": "psu-tzgg",
+   "sourceName": "波特兰学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "coa-tzgg",
    "sourceName": "自动化学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 15
-  },
-  {
-   "sourceId": "psu-tzgg",
-   "sourceName": "波特兰学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "ciot-tzgg",
@@ -55,7 +55,7 @@
    "sources": [
     "波特兰学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "自动化学院",
@@ -93,6 +93,21 @@
   }
  },
  "items": [
+  {
+   "id": "c1944d252ed7f7e7",
+   "sourceId": "psu-tzgg",
+   "sourceName": "波特兰学院·通知公告",
+   "school": "njupt",
+   "title": "拟发展中共预备党员公示",
+   "url": "http://psu.njupt.edu.cn/2026/1218/c14669a314198/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:30:56.661Z",
+   "unit": "波特兰学院"
+  },
   {
    "id": "f411899d16b9344e",
    "sourceId": "coa-tzgg",

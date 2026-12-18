@@ -3,9 +3,14 @@
  "name": "皖西学院",
  "province": "安徽省",
  "city": "六安市",
- "generatedAt": "2026-12-17T10:39:00.791Z",
- "total": 25,
+ "generatedAt": "2026-12-18T08:34:02.482Z",
+ "total": 26,
  "bySource": [
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与光电工程学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械与车辆工程学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "ee-tzgg",
-   "sourceName": "电气与光电工程学院·通知公告",
-   "count": 4
   }
  ],
  "units": [
@@ -45,25 +45,40 @@
    "count": 7
   },
   {
+   "id": "电气与光电工程学院",
+   "name": "电气与光电工程学院",
+   "sources": [
+    "电气与光电工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "智慧交通与城市建设学院",
    "name": "智慧交通与城市建设学院",
    "sources": [
     "智慧交通与城市建设学院·通知公告"
    ],
    "count": 5
-  },
-  {
-   "id": "电气与光电工程学院",
-   "name": "电气与光电工程学院",
-   "sources": [
-    "电气与光电工程学院·通知公告"
-   ],
-   "count": 4
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "fd3da30b057ddb37",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与光电工程学院·通知公告",
+   "school": "4134010376",
+   "title": "2026年秋学期《基础电子实验（1）》第二阶段考试安排",
+   "url": "https://dqxy.wxc.edu.cn/2026/1218/c3813a219900/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T08:23:28.446Z",
+   "unit": "电气与光电工程学院"
+  },
   {
    "id": "efbdb5330037a1b8",
    "sourceId": "me-tzgg",

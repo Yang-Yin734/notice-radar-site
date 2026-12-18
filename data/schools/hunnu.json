@@ -3,9 +3,14 @@
  "name": "湖南师范大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-16T08:35:42.737Z",
- "total": 47,
+ "generatedAt": "2026-12-18T08:35:45.157Z",
+ "total": 48,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "fxy-tzgg",
    "sourceName": "法学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "med-tzgg",
    "sourceName": "医学部·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 8
   },
   {
    "sourceId": "fsc-tzgg",
@@ -60,7 +60,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "法学院",
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "52b9de9601314ddf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hunnu",
+   "title": "2026年度“人工智能+本科教育教学”应用场景建设项目立项名单公示",
+   "url": "https://jwc.hunnu.edu.cn/info/1094/11075.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:30:04.829Z",
+   "unit": "教务处"
+  },
   {
    "id": "f740b326e0b59099",
    "sourceId": "fxy-tzgg",

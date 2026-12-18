@@ -3,9 +3,14 @@
  "name": "华南农业大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-18T02:35:52.049Z",
- "total": 74,
+ "generatedAt": "2026-12-18T08:35:52.975Z",
+ "total": 77,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "公共管理学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "life2-tzgg",
    "sourceName": "广州都柏林国际生命科学与技术学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 9
   },
   {
    "sourceId": "econ-tzgg",
@@ -73,7 +73,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 9
+   "count": 12
   },
   {
    "id": "广州都柏林国际生命科学与技术学院",
@@ -203,6 +203,53 @@
   }
  },
  "items": [
+  {
+   "id": "54ba183eef1ce4ad",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "scau",
+   "title": "关于2026-2027-2学期网络课程（公选课、A系列课、美育课）选课的通知",
+   "url": "https://jwc.scau.edu.cn/2026/1218/c12020a454508/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-31",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T08:30:52.807Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "81c715281a2cf348",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "scau",
+   "title": "关于2026-2027学年第一学期《国家安全教育与军事理论》课程期末考试的通知",
+   "url": "https://jwc.scau.edu.cn/2026/1218/c12020a454504/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T08:30:52.807Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "d1c52ead81b4d288",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "scau",
+   "title": "关于2026-2027-2学期A系列课、公共选修课及美育课选课安排的通知",
+   "url": "https://jwc.scau.edu.cn/2026/1218/c12020a454503/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-27",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T08:30:52.807Z",
+   "unit": "教务处"
+  },
   {
    "id": "5ad4f77ebd790735",
    "sourceId": "sem-tzgg",

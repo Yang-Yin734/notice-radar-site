@@ -3,18 +3,18 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-17T08:36:02.867Z",
- "total": 230,
+ "generatedAt": "2026-12-18T08:36:04.065Z",
+ "total": 231,
  "bySource": [
+  {
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "count": 45
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务部·通知公告",
    "count": 25
-  },
-  {
-   "sourceId": "news",
-   "sourceName": "新闻网·综合",
-   "count": 44
   },
   {
    "sourceId": "lifesci-tzgg",
@@ -97,7 +97,7 @@
    "sources": [
     "新闻网·综合"
    ],
-   "count": 44
+   "count": 45
   },
   {
    "id": "人事部",
@@ -351,6 +351,21 @@
   }
  },
  "items": [
+  {
+   "id": "cd1bfb7689fa5901",
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "school": "zzu",
+   "title": "郑州大学承办第九届中国金融教育发展论坛",
+   "url": "https://www.zzu.edu.cn/info/1217/89694.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": "综合",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:31:39.235Z",
+   "unit": "新闻网"
+  },
   {
    "id": "dd3e54a3d29aad87",
    "sourceId": "jwc-tzgg",

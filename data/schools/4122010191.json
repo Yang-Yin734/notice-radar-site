@@ -3,13 +3,13 @@
  "name": "吉林建筑大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-15T05:23:21.541Z",
- "total": 23,
+ "generatedAt": "2026-12-18T08:33:37.616Z",
+ "total": 24,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 6
+   "count": 7
   },
   {
    "sourceId": "surveying-tzgg",
@@ -34,18 +34,18 @@
  ],
  "units": [
   {
-   "id": "测绘与勘查工程学院",
-   "name": "测绘与勘查工程学院",
-   "sources": [
-    "测绘与勘查工程学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "测绘与勘查工程学院",
+   "name": "测绘与勘查工程学院",
+   "sources": [
+    "测绘与勘查工程学院·通知公告"
    ],
    "count": 6
   },
@@ -77,6 +77,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "b331e156629cda6c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010191",
+   "title": "关于2026年度吉林建筑大学教育科学规划课题立项名单公示的通知",
+   "url": "https://jwc.jlju.edu.cn/info/1551/15551.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:21:56.413Z",
+   "unit": "教务"
+  },
   {
    "id": "9a9e198e020c3126",
    "sourceId": "jwc-tzgg",
