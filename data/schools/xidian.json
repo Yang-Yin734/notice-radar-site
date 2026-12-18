@@ -3,18 +3,18 @@
  "name": "西安电子科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-18T08:36:01.989Z",
- "total": 61,
+ "generatedAt": "2026-12-18T10:36:00.717Z",
+ "total": 62,
  "bySource": [
+  {
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 17
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 15
-  },
-  {
-   "sourceId": "phy-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "count": 16
   },
   {
    "sourceId": "ste-bkjy",
@@ -49,7 +49,7 @@
    "sources": [
     "物理学院·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "教务处",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "9e1c1f403382616d",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "物理学院关于2026年“吃空饷”问题自查自纠情况公示的通知",
+   "url": "https://phy.xidian.edu.cn/info/1012/12983.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T10:32:23.484Z",
+   "unit": "物理学院"
+  },
   {
    "id": "7020c2caeabc94cb",
    "sourceId": "jwc-tzgg",

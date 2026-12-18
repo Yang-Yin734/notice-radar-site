@@ -3,13 +3,13 @@
  "name": "南京航空航天大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-17T02:35:49.267Z",
- "total": 79,
+ "generatedAt": "2026-12-18T10:35:49.299Z",
+ "total": 80,
  "bySource": [
   {
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 12
+   "count": 13
   },
   {
    "sourceId": "econ-tzgg",
@@ -44,20 +44,20 @@
  ],
  "units": [
   {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 13
+  },
+  {
    "id": "自动化学院",
    "name": "自动化学院",
    "sources": [
     "自动化学院·通知公告"
    ],
    "count": 13
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 12
   },
   {
    "id": "电子信息工程学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "290dad2d61b9189c",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nuaa",
+   "title": "关于开展本科生高质量创业实践替代毕业设计（论文）试点工作的通知",
+   "url": "https://aao.nuaa.edu.cn/2026/1130/c8222a419208/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T10:32:06.209Z",
+   "unit": "教务处"
+  },
   {
    "id": "0936ed7afab8c0da",
    "sourceId": "aao-tzgg",

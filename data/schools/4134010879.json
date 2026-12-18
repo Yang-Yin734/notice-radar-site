@@ -3,8 +3,8 @@
  "name": "安徽科技学院",
  "province": "安徽省",
  "city": "滁州市",
- "generatedAt": "2026-12-15T05:23:48.008Z",
- "total": 23,
+ "generatedAt": "2026-12-18T10:34:02.395Z",
+ "total": 24,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -19,7 +19,7 @@
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学与材料工程学院·通知公告",
-   "count": 8
+   "count": 9
   },
   {
    "sourceId": "foreign-tzgg",
@@ -29,20 +29,20 @@
  ],
  "units": [
   {
+   "id": "化学与材料工程学院",
+   "name": "化学与材料工程学院",
+   "sources": [
+    "化学与材料工程学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 9
-  },
-  {
-   "id": "化学与材料工程学院",
-   "name": "化学与材料工程学院",
-   "sources": [
-    "化学与材料工程学院·通知公告"
-   ],
-   "count": 8
   },
   {
    "id": "管理学院",
@@ -259,6 +259,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:04:51.220Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "d56609f0164da86d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "关于2026年下半年党费收缴情况的公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/15773.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T10:25:01.641Z",
+   "unit": "化学与材料工程学院"
   },
   {
    "id": "03c94563d2c1939d",

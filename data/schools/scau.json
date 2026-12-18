@@ -3,13 +3,13 @@
  "name": "华南农业大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-18T08:35:52.975Z",
- "total": 77,
+ "generatedAt": "2026-12-18T10:35:51.988Z",
+ "total": 78,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 12
+   "count": 13
   },
   {
    "sourceId": "sem-tzgg",
@@ -60,20 +60,20 @@
    "count": 16
   },
   {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 13
+  },
+  {
    "id": "生命科学学院",
    "name": "生命科学学院",
    "sources": [
     "生命科学学院·通知公告"
    ],
    "count": 13
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 12
   },
   {
    "id": "广州都柏林国际生命科学与技术学院",
@@ -203,6 +203,22 @@
   }
  },
  "items": [
+  {
+   "id": "243a69c6f94fda76",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "scau",
+   "title": "关于2026～2027学年第二学期语言类、四史系列、专业选修、大学日语、辅修等课程选课的通知",
+   "url": "https://jwc.scau.edu.cn/2026/1218/c12020a454538/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-31",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T10:31:50.468Z",
+   "unit": "教务处"
+  },
   {
    "id": "54ba183eef1ce4ad",
    "sourceId": "jwc-tzgg",

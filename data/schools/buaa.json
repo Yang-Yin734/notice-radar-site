@@ -3,13 +3,18 @@
  "name": "北京航空航天大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-18T08:35:34.324Z",
- "total": 56,
+ "generatedAt": "2026-12-18T10:35:33.653Z",
+ "total": 59,
  "bySource": [
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "count": 13
   },
   {
    "sourceId": "cs-tzgg",
@@ -25,11 +30,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子信息工程学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "math-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "电子信息工程学院·通知公告"
    ],
-   "count": 10
+   "count": 13
   },
   {
    "id": "计算机学院",
@@ -219,6 +219,21 @@
    "unit": "法学院"
   },
   {
+   "id": "1d84dc4e27c51aa7",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "buaa",
+   "title": "电子信息工程学院2025-2026学年校级优秀奖学金评定结果公示",
+   "url": "https://ee.buaa.edu.cn/info/1078/14418.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T10:30:19.102Z",
+   "unit": "电子信息工程学院"
+  },
+  {
    "id": "2081d9de8cc70cf7",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
@@ -306,6 +321,36 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-16T10:29:10.778Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "38ca44082a95f723",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "buaa",
+   "title": "电子信息工程学院2026年研究生“北航之友”奖学金评审通知",
+   "url": "https://ee.buaa.edu.cn/info/1078/14416.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T10:30:19.102Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "8b34e32e518d648f",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "buaa",
+   "title": "电子信息工程学院2025-2026学年学科竞赛奖学金评定结果公示",
+   "url": "https://ee.buaa.edu.cn/info/1078/14415.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T10:30:19.102Z",
    "unit": "电子信息工程学院"
   },
   {

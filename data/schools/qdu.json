@@ -3,13 +3,13 @@
  "name": "青岛大学",
  "province": "山东省",
  "city": "青岛市",
- "generatedAt": "2026-12-17T08:35:51.227Z",
- "total": 40,
+ "generatedAt": "2026-12-18T10:35:51.317Z",
+ "total": 41,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 7
+   "count": 8
   },
   {
    "sourceId": "cs-tzgg",
@@ -55,18 +55,18 @@
    "count": 10
   },
   {
-   "id": "计算机科学技术学院",
-   "name": "计算机科学技术学院",
-   "sources": [
-    "计算机科学技术学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "计算机科学技术学院",
+   "name": "计算机科学技术学院",
+   "sources": [
+    "计算机科学技术学院·通知公告"
    ],
    "count": 7
   },
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "b7345a27aac3e6bd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "qdu",
+   "title": "关于正式启用智慧考试阅卷系统的通知",
+   "url": "https://jwc.qdu.edu.cn/info/1009/6738.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T10:32:15.032Z",
+   "unit": "教务处"
+  },
   {
    "id": "8b6471bd212622f6",
    "sourceId": "jwc-tzgg",

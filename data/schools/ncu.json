@@ -3,9 +3,14 @@
  "name": "南昌大学",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-15T14:40:49.467Z",
- "total": 46,
+ "generatedAt": "2026-12-18T10:35:47.013Z",
+ "total": 47,
  "bySource": [
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
@@ -32,11 +37,6 @@
    "count": 6
   },
   {
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "count": 12
-  },
-  {
    "sourceId": "software-tzgg",
    "sourceName": "软件学院·通知公告",
    "count": 5
@@ -49,7 +49,7 @@
    "sources": [
     "资源与环境学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "数学与计算机学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "f169fdcc6dc335d7",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "ncu",
+   "title": "资源与环境学院2027年第一批次博士材料评议成绩公示",
+   "url": "https://zhxy.ncu.edu.cn/xtzgg/f708c729f0f8411d95e04e7eaf03135b.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T10:31:29.701Z",
+   "unit": "资源与环境学院"
+  },
   {
    "id": "4c8045363b67888c",
    "sourceId": "info-tzgg",

@@ -3,9 +3,29 @@
  "name": "华中师范大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-18T08:35:35.012Z",
- "total": 40,
+ "generatedAt": "2026-12-18T10:35:34.316Z",
+ "total": 44,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "count": 16
+  },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
@@ -15,26 +35,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "count": 1
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学学院·通知公告",
-   "count": 1
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·通知公告",
-   "count": 15
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 10
   }
  ],
  "units": [
@@ -44,7 +44,7 @@
    "sources": [
     "物理科学与技术学院·通知公告"
    ],
-   "count": 15
+   "count": 16
   },
   {
    "id": "法学院",
@@ -52,7 +52,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "教务处",
@@ -76,7 +76,7 @@
    "sources": [
     "计算机学院·通知公告"
    ],
-   "count": 1
+   "count": 2
   },
   {
    "id": "数学与统计学学院",
@@ -84,7 +84,7 @@
    "sources": [
     "数学与统计学学院·通知公告"
    ],
-   "count": 1
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -176,6 +176,66 @@
   }
  },
  "items": [
+  {
+   "id": "49687ee0e6e13cc4",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "ccnu",
+   "title": "法学院2026年本科生转专业考核安排 2026-12-18 查看详情",
+   "url": "https://law.ccnu.edu.cn/info/1145/11284.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T10:30:45.871Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "ac0c001a6d4a3174",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学学院·通知公告",
+   "school": "ccnu",
+   "title": "关于数学与统计学学院2026年本科生转专业选拔考试的通知",
+   "url": "https://maths.ccnu.edu.cn/info/1751/59301.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T10:30:45.871Z",
+   "unit": "数学与统计学学院"
+  },
+  {
+   "id": "b8101da309be0209",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "ccnu",
+   "title": "华中师范大学计算机学院转专业工作方案与考试安排",
+   "url": "https://cs.ccnu.edu.cn/info/1056/15646.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T10:30:45.871Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "d16f1f8ba21cb3c2",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "物理科学与技术学院2026年转专业资格审核通过名单及笔试安排",
+   "url": "https://phy.ccnu.edu.cn/info/1027/66341.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T10:30:45.871Z",
+   "unit": "物理科学与技术学院"
+  },
   {
    "id": "9924434347ecc932",
    "sourceId": "chem-tzgg",

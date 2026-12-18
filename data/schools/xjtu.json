@@ -3,18 +3,18 @@
  "name": "西安交通大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-17T06:41:00.992Z",
- "total": 53,
+ "generatedAt": "2026-12-18T10:36:01.175Z",
+ "total": 54,
  "bySource": [
+  {
+   "sourceId": "epe-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
+   "count": 2
+  },
   {
    "sourceId": "jwc-jxtz",
    "sourceName": "教务处·教学通知",
    "count": 33
-  },
-  {
-   "sourceId": "epe-tzgg",
-   "sourceName": "能源与动力工程学院·通知公告",
-   "count": 1
   },
   {
    "sourceId": "phy-tzgg",
@@ -84,7 +84,7 @@
    "sources": [
     "能源与动力工程学院·通知公告"
    ],
-   "count": 1
+   "count": 2
   },
   {
    "id": "数学与统计学院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "1e205d69d3b5b833",
+   "sourceId": "epe-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
+   "school": "xjtu",
+   "title": "2026年秋季学期能动学院海外访学奖助金公示",
+   "url": "https://epe.xjtu.edu.cn/info/1483/6071.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T10:32:49.890Z",
+   "unit": "能源与动力工程学院"
+  },
   {
    "id": "37edf9e846db10ca",
    "sourceId": "jwc-jxtz",
