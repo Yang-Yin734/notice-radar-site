@@ -3,18 +3,18 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-18T10:36:02.811Z",
- "total": 232,
+ "generatedAt": "2026-12-19T00:35:59.148Z",
+ "total": 233,
  "bySource": [
+  {
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "count": 46
+  },
   {
    "sourceId": "jwc-xwkd",
    "sourceName": "教务部·新闻快递",
    "count": 26
-  },
-  {
-   "sourceId": "news",
-   "sourceName": "新闻网·综合",
-   "count": 45
   },
   {
    "sourceId": "jwc-tzgg",
@@ -97,7 +97,7 @@
    "sources": [
     "新闻网·综合"
    ],
-   "count": 45
+   "count": 46
   },
   {
    "id": "人事部",
@@ -351,6 +351,21 @@
   }
  },
  "items": [
+  {
+   "id": "bc50a1511a6095e3",
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "school": "zzu",
+   "title": "郑州大学主办“双碳目标下化工—生态环境交叉创新”博士后学术论坛",
+   "url": "https://www.zzu.edu.cn/info/1217/89700.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": "综合",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-19T00:32:01.432Z",
+   "unit": "新闻网"
+  },
   {
    "id": "73b059fd6c44d97e",
    "sourceId": "jwc-xwkd",
