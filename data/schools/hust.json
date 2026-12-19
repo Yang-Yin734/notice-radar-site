@@ -3,9 +3,14 @@
  "name": "华中科技大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-18T08:35:45.395Z",
- "total": 86,
+ "generatedAt": "2026-12-19T12:35:42.113Z",
+ "total": 87,
  "bySource": [
+  {
+   "sourceId": "cs-bks-tzgg",
+   "sourceName": "计算机科学与技术学院·本科生通知公告",
+   "count": 8
+  },
   {
    "sourceId": "life-bkjy-tzgg",
    "sourceName": "生命科学与技术学院·本科教育通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "count": 30
-  },
-  {
-   "sourceId": "cs-bks-tzgg",
-   "sourceName": "计算机科学与技术学院·本科生通知公告",
-   "count": 7
   },
   {
    "sourceId": "eic-bkjy-tzgg",
@@ -89,7 +89,7 @@
    "sources": [
     "计算机科学与技术学院·本科生通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "人工智能与自动化学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "18739f011257d75b",
+   "sourceId": "cs-bks-tzgg",
+   "sourceName": "计算机科学与技术学院·本科生通知公告",
+   "school": "hust",
+   "title": "计算机学院2026级本科生转专业拟录取名单公示",
+   "url": "https://cs.hust.edu.cn/info/1074/6527.htm",
+   "date": "2026-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-19T12:30:15.760Z",
+   "unit": "计算机科学与技术学院"
+  },
   {
    "id": "c0c5d781dd954aaa",
    "sourceId": "life-bkjy-tzgg",
