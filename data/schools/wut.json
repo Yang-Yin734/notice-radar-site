@@ -3,9 +3,14 @@
  "name": "武汉理工大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-16T10:35:58.453Z",
- "total": 53,
+ "generatedAt": "2026-12-19T16:35:58.117Z",
+ "total": 54,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "武汉理工大学经济学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "sfl-tzgg",
    "sourceName": "武汉理工大学外国语学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "武汉理工大学经济学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "ai-tzgg",
@@ -60,20 +60,20 @@
    "count": 11
   },
   {
+   "id": "武汉理工大学经济学院",
+   "name": "武汉理工大学经济学院",
+   "sources": [
+    "武汉理工大学经济学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
    "id": "武汉理工大学人工智能学院",
    "name": "武汉理工大学人工智能学院",
    "sources": [
     "武汉理工大学人工智能学院·通知公告"
    ],
    "count": 8
-  },
-  {
-   "id": "武汉理工大学经济学院",
-   "name": "武汉理工大学经济学院",
-   "sources": [
-    "武汉理工大学经济学院·通知公告"
-   ],
-   "count": 7
   },
   {
    "id": "武汉理工大学数学与统计学院",
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "ffce1a57a716c161",
+   "sourceId": "econ-tzgg",
+   "sourceName": "武汉理工大学经济学院·通知公告",
+   "school": "wut",
+   "title": "【卓越远航】经济学院举办研究生毕业班就业指导与学术道德教育专题活动",
+   "url": "http://econ.whut.edu.cn/xsgz/xggg/202612/t20261219_1443245.shtml",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-19T16:31:45.106Z",
+   "unit": "武汉理工大学经济学院"
+  },
   {
    "id": "add5181da73cfc1d",
    "sourceId": "sfl-tzgg",

@@ -3,8 +3,8 @@
  "name": "山西农业大学",
  "province": "山西省",
  "city": "晋中市",
- "generatedAt": "2026-12-18T14:33:23.438Z",
- "total": 61,
+ "generatedAt": "2026-12-19T16:33:23.971Z",
+ "total": 63,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -24,7 +24,7 @@
   {
    "sourceId": "forestry-tzgg",
    "sourceName": "林学院·通知公告",
-   "count": 10
+   "count": 12
   },
   {
    "sourceId": "sem-tzgg",
@@ -52,20 +52,20 @@
    "count": 13
   },
   {
+   "id": "林学院",
+   "name": "林学院",
+   "sources": [
+    "林学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 11
-  },
-  {
-   "id": "林学院",
-   "name": "林学院",
-   "sources": [
-    "林学院·通知公告"
-   ],
-   "count": 10
   },
   {
    "id": "公共管理学院",
@@ -513,6 +513,22 @@
    "unit": "公共管理学院"
   },
   {
+   "id": "b654d674a89e6642",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "林学院2027年推荐优秀应届本科毕业生免试攻读研究生申报材料审核及答辩结果公示说明",
+   "url": "https://lxy.sxau.edu.cn/info/1003/9630.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-01",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-19T16:21:42.462Z",
+   "unit": "林学院"
+  },
+  {
    "id": "993107ef9f233f1d",
    "sourceId": "forestry-tzgg",
    "sourceName": "林学院·通知公告",
@@ -525,6 +541,21 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:02:04.707Z",
+   "unit": "林学院"
+  },
+  {
+   "id": "6b092fc7c9a32353",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "关于开展林学院申请2027年推免资格学生学术成果公开答辩的通知",
+   "url": "https://lxy.sxau.edu.cn/info/1003/9628.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-19T16:21:42.462Z",
    "unit": "林学院"
   },
   {
