@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T06:36:00.519Z",
- "total": 21391,
+ "generatedAt": "2026-12-19T08:36:02.691Z",
+ "total": 21396,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 5279
+   "sourceName": "教务处·通知公告",
+   "count": 5280
   },
   {
    "sourceId": "foreign-tzgg",
@@ -29,8 +29,8 @@
   },
   {
    "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 698
+   "sourceName": "政法学院·通知公告",
+   "count": 699
   },
   {
    "sourceId": "chem-tzgg",
@@ -39,8 +39,8 @@
   },
   {
    "sourceId": "cs-tzgg",
-   "sourceName": "计算机科学与技术学院·通知公告",
-   "count": 567
+   "sourceName": "青岛软件学院、计算机科学与技术学院·通知公告",
+   "count": 568
   },
   {
    "sourceId": "life-tzgg",
@@ -55,7 +55,7 @@
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理科学与技术学院·通知公告",
-   "count": 458
+   "count": 459
   },
   {
    "sourceId": "info-tzgg",
@@ -808,6 +808,11 @@
    "count": 11
   },
   {
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "count": 10
+  },
+  {
    "sourceId": "som-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 10
@@ -905,11 +910,6 @@
   {
    "sourceId": "cyxy-tzgg",
    "sourceName": "草业学院·通知公告",
-   "count": 9
-  },
-  {
-   "sourceId": "kyxy-tzgg",
-   "sourceName": "康养学院·通知公告",
    "count": 9
   },
   {
@@ -1849,6 +1849,48 @@
   }
  ],
  "items": [
+  {
+   "id": "c63755731b444df2",
+   "sourceId": "cs-tzgg",
+   "sourceName": "青岛软件学院、计算机科学与技术学院·通知公告",
+   "school": "upc",
+   "title": "2026年岗位聘期期满考核和中期检查结果公示",
+   "url": "http://computer.upc.edu.cn/2026/1219/c21968a511526/page.htm",
+   "date": "2026-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-19T08:30:55.196Z"
+  },
+  {
+   "id": "88c04c7519a6bb0f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "qdu",
+   "title": "关于对推免和转专业拟修订文件征求意见的通知",
+   "url": "https://jwc.qdu.edu.cn/info/1009/6741.htm",
+   "date": "2026-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-19T08:30:33.151Z"
+  },
+  {
+   "id": "312e3fd882a811d0",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "neaucc",
+   "title": "政法学院关于2026年教师岗位评聘推荐人选的公示",
+   "url": "https://zf.nenu.edu.cn/info/1063/10878.htm",
+   "date": "2026-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-19T08:30:10.379Z"
+  },
   {
    "id": "fa7ff50635b7c454",
    "sourceId": "jwc-tzgg",
@@ -8208,6 +8250,20 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-16T00:22:14.519Z"
+  },
+  {
+   "id": "d73d3b09f871d57e",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子工程学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学物理与电子工程学院2026-2027-2学期教材征订计划汇总表公示",
+   "url": "https://dzkxxy.nepu.edu.cn/info/1045/9512.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-19T08:21:58.634Z"
   },
   {
    "id": "38ca44082a95f723",
@@ -138902,6 +138958,20 @@
    "deadline": "2026-06-15",
    "tier": "digest",
    "firstSeenAt": "2026-11-09T14:17:44.710Z"
+  },
+  {
+   "id": "97cbafdbecc393e6",
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "school": "4114013598",
+   "title": "康养学院2026年青年教师教学竞赛实施方案",
+   "url": "https://kyxy.jzjkxy.com/detail/tzgg/381968.html",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-19T08:21:12.173Z"
   },
   {
    "id": "72cf0f7625b152d8",
