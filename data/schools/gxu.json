@@ -3,13 +3,13 @@
  "name": "广西大学",
  "province": "广西壮族自治区",
  "city": "南宁市",
- "generatedAt": "2026-12-15T14:40:42.158Z",
- "total": 39,
+ "generatedAt": "2026-12-19T04:35:52.836Z",
+ "total": 40,
  "bySource": [
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电气工程学院·通知公告",
-   "count": 6
+   "count": 7
   },
   {
    "sourceId": "life-tzgg",
@@ -55,20 +55,20 @@
    "count": 9
   },
   {
+   "id": "电气工程学院",
+   "name": "电气工程学院",
+   "sources": [
+    "电气工程学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "电气工程学院",
-   "name": "电气工程学院",
-   "sources": [
-    "电气工程学院·通知公告"
-   ],
-   "count": 6
   },
   {
    "id": "数学与信息科学学院",
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "af1fdeaeb4190cf7",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "gxu",
+   "title": "关于进行2027届毕业设计（论文）动员大会的通知",
+   "url": "https://dqgc.gxu.edu.cn/info/1015/5011.htm",
+   "date": "2026-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-19T04:29:01.193Z",
+   "unit": "电气工程学院"
+  },
   {
    "id": "43f2cc9837ea5b9b",
    "sourceId": "ee-tzgg",
