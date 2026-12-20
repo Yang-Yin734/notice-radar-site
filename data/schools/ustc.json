@@ -3,18 +3,18 @@
  "name": "中国科学技术大学",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-15T12:40:55.745Z",
- "total": 52,
+ "generatedAt": "2026-12-20T18:36:03.652Z",
+ "total": 53,
  "bySource": [
+  {
+   "sourceId": "scms-tzgg",
+   "sourceName": "化学与材料科学学院·通知公告",
+   "count": 14
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "scms-tzgg",
-   "sourceName": "化学与材料科学学院·通知公告",
-   "count": 13
   },
   {
    "sourceId": "som-tzgg",
@@ -44,20 +44,20 @@
  ],
  "units": [
   {
+   "id": "化学与材料科学学院",
+   "name": "化学与材料科学学院",
+   "sources": [
+    "化学与材料科学学院·通知公告"
+   ],
+   "count": 14
+  },
+  {
    "id": "数学科学学院",
    "name": "数学科学学院",
    "sources": [
     "数学科学学院·通知公告"
    ],
    "count": 14
-  },
-  {
-   "id": "化学与材料科学学院",
-   "name": "化学与材料科学学院",
-   "sources": [
-    "化学与材料科学学院·通知公告"
-   ],
-   "count": 13
   },
   {
    "id": "计算机科学与技术学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "0cb14652cb145c9f",
+   "sourceId": "scms-tzgg",
+   "sourceName": "化学与材料科学学院·通知公告",
+   "school": "ustc",
+   "title": "关于聘期制科研人员选聘固定教职的材料公示通知",
+   "url": "https://scms.ustc.edu.cn/2026/1218/c2402a763062/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-20T18:30:41.407Z",
+   "unit": "化学与材料科学学院"
+  },
   {
    "id": "88383cc262c63556",
    "sourceId": "math-tzgg",
