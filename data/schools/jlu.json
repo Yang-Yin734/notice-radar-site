@@ -3,8 +3,8 @@
  "name": "吉林大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-18T10:35:45.672Z",
- "total": 104,
+ "generatedAt": "2026-12-20T10:35:41.484Z",
+ "total": 105,
  "bySource": [
   {
    "sourceId": "life-tzgg",
@@ -32,14 +32,14 @@
    "count": 11
   },
   {
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 4
+  },
+  {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 15
-  },
-  {
-   "sourceId": "phy-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "count": 3
   }
  ],
  "units": [
@@ -97,7 +97,7 @@
    "sources": [
     "物理学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -1496,6 +1496,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:50.833Z",
    "unit": "教务处"
+  },
+  {
+   "id": "7d3d31366112610f",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "jlu",
+   "title": "关于开展超期国际学生学历生学籍清理工作的通知",
+   "url": "https://phy.jlu.edu.cn/info/1052/7513.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-20T10:30:08.997Z",
+   "unit": "物理学院"
   },
   {
    "id": "00c615ab5e11490f",
