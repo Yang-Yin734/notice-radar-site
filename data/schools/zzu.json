@@ -3,8 +3,8 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-19T00:35:59.148Z",
- "total": 233,
+ "generatedAt": "2026-12-20T12:36:02.137Z",
+ "total": 236,
  "bySource": [
   {
    "sourceId": "news",
@@ -15,6 +15,11 @@
    "sourceId": "jwc-xwkd",
    "sourceName": "教务部·新闻快递",
    "count": 26
+  },
+  {
+   "sourceId": "newlaw-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 9
   },
   {
    "sourceId": "jwc-tzgg",
@@ -55,11 +60,6 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "newlaw-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "csai-tzgg",
@@ -124,6 +124,14 @@
    "count": 11
   },
   {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
    "id": "物理学院",
    "name": "物理学院",
    "sources": [
@@ -146,14 +154,6 @@
     "生态与环境学院·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 6
   },
   {
    "id": "计算机与人工智能学院",
@@ -380,6 +380,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-18T10:32:40.554Z",
    "unit": "教务部"
+  },
+  {
+   "id": "5365919433673d35",
+   "sourceId": "newlaw-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "zzu",
+   "title": "关于开展2026年度郑州大学“省产权交易中心奖学金”评选活动的通知",
+   "url": "https://www5.zzu.edu.cn/newlaw/info/1022/7680.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-20T12:31:29.722Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "aa026f1482536477",
+   "sourceId": "newlaw-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "zzu",
+   "title": "关于开展2026年度郑州大学“德禾未来精英奖学金”评选活动的通知",
+   "url": "https://www5.zzu.edu.cn/newlaw/info/1022/7679.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-20T12:31:29.722Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "c1deb06ad0222bd5",
+   "sourceId": "newlaw-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "zzu",
+   "title": "关于开展2026年度郑州大学“炜衡奖学金”评选活动的通知",
+   "url": "https://www5.zzu.edu.cn/newlaw/info/1022/7681.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-20T12:31:29.722Z",
+   "unit": "法学院"
   },
   {
    "id": "cd1bfb7689fa5901",
