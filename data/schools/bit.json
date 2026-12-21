@@ -3,9 +3,19 @@
  "name": "北京理工大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-20T12:35:32.212Z",
- "total": 61,
+ "generatedAt": "2026-12-21T04:35:53.086Z",
+ "total": 63,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -20,16 +30,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "count": 14
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与化工学院·通知公告",
-   "count": 4
   }
  ],
  "units": [
@@ -42,18 +42,18 @@
    "count": 18
   },
   {
-   "id": "数学与统计学院",
-   "name": "数学与统计学院",
-   "sources": [
-    "数学与统计学院·通知公告"
-   ],
-   "count": 14
-  },
-  {
    "id": "物理学院",
    "name": "物理学院",
    "sources": [
     "物理学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
    ],
    "count": 14
   },
@@ -71,7 +71,7 @@
    "sources": [
     "化学与化工学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "计算机学院",
@@ -189,6 +189,36 @@
   }
  },
  "items": [
+  {
+   "id": "e1cbcc7c48e08bc4",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "bit",
+   "title": "化学与化工学院2026-2027学年第一学期接收转专业学生工作办法",
+   "url": "http://cce.bit.edu.cn/tzgg/1e1667b6a0f8464784b7569d622b17ed.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T04:28:42.497Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "fb0051699a5b4d63",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "bit",
+   "title": "北京理工大学物理学院2027年招收攻读博士学位研究生招考方案",
+   "url": "http://physics.bit.edu.cn/tzgg4/213f37898b334faabd5f86bd519f9ac0.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T04:28:42.497Z",
+   "unit": "物理学院"
+  },
   {
    "id": "138529b93ddd27e3",
    "sourceId": "law-tzgg",

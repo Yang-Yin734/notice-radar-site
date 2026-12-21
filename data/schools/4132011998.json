@@ -3,18 +3,18 @@
  "name": "徐州工程学院",
  "province": "江苏省",
  "city": "徐州市",
- "generatedAt": "2026-12-18T08:33:51.334Z",
- "total": 56,
+ "generatedAt": "2026-12-21T04:33:50.576Z",
+ "total": 57,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 20
+  },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 19
   },
   {
    "sourceId": "civil-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "土木工程学院",
@@ -93,6 +93,22 @@
   }
  },
  "items": [
+  {
+   "id": "6728d033941b1f60",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011998",
+   "title": "关于做好2027年3月全国计算机等级考试报名工作的通知",
+   "url": "https://jwc.xzit.edu.cn/32/a4/c6057a209572/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-28",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T04:23:06.604Z",
+   "unit": "教务"
+  },
   {
    "id": "a79646e28dbecb0e",
    "sourceId": "foreign-tzgg",

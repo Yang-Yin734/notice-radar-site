@@ -3,9 +3,14 @@
  "name": "湖北商贸学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-18T02:34:42.175Z",
- "total": 60,
+ "generatedAt": "2026-12-21T04:34:41.569Z",
+ "total": 61,
  "bySource": [
+  {
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 16
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "法商学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "count": 15
   },
   {
    "sourceId": "art-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "会计学院·通知公告"
    ],
-   "count": 15
+   "count": 16
   },
   {
    "id": "外国语学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "b071865f33a440c4",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4142013247",
+   "title": "会计学院2025-2026学年学业奖学金、先进班集体拟推荐名单公示",
+   "url": "https://kj.hbc.edu.cn/info/1066/5768.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T04:25:53.027Z",
+   "unit": "会计学院"
+  },
   {
    "id": "a19d0269442ee75b",
    "sourceId": "jwc-tzgg",

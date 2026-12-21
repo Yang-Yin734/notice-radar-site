@@ -3,9 +3,14 @@
  "name": "上海海洋大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-18T16:33:45.055Z",
- "total": 112,
+ "generatedAt": "2026-12-21T04:33:44.537Z",
+ "total": 113,
  "bySource": [
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工程学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "food-tzgg",
    "sourceName": "食品学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "海洋生物资源与管理学院·通知公告",
    "count": 15
-  },
-  {
-   "sourceId": "engineering-tzgg",
-   "sourceName": "工程学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "jwc-tzgg",
@@ -76,7 +76,7 @@
    "sources": [
     "工程学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "马克思主义学院",
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "1d12be1a05d6174c",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工程学院·通知公告",
+   "school": "4131010264",
+   "title": "第二十届“挑战杯”全国大学生课外学术科技作品竞赛校赛推荐项目公示",
+   "url": "https://gcxy.shou.edu.cn/2026/1221/c11246a372354/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T04:22:41.562Z",
+   "unit": "工程学院"
+  },
   {
    "id": "955d5b3828e0c44f",
    "sourceId": "food-tzgg",

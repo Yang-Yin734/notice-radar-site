@@ -3,9 +3,14 @@
  "name": "北京工业大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-18T08:35:33.861Z",
- "total": 37,
+ "generatedAt": "2026-12-21T04:35:53.700Z",
+ "total": 38,
  "bySource": [
+  {
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "jjyglxy-tzgg",
    "sourceName": "经济与管理学院·通知公告",
@@ -85,6 +90,14 @@
     "教务处·教学通知"
    ],
    "count": 3
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -106,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "21eb0e8a987cc327",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "bjut",
+   "title": "【马院|就业】马克思主义学院开展2027届毕业生面试能力提升专...",
+   "url": "https://marx.bjut.edu.cn/info/1051/3507.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T04:29:10.288Z",
+   "unit": "马克思主义学院"
+  },
   {
    "id": "21b077b34c0f2d1d",
    "sourceId": "jjyglxy-tzgg",

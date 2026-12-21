@@ -3,9 +3,14 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-21T02:35:59.354Z",
- "total": 237,
+ "generatedAt": "2026-12-21T04:36:30.502Z",
+ "total": 238,
  "bySource": [
+  {
+   "sourceId": "rsc-tzgg",
+   "sourceName": "人事部·通知公告",
+   "count": 20
+  },
   {
    "sourceId": "news",
    "sourceName": "新闻网·综合",
@@ -15,11 +20,6 @@
    "sourceId": "jwc-xwkd",
    "sourceName": "教务部·新闻快递",
    "count": 26
-  },
-  {
-   "sourceId": "rsc-tzgg",
-   "sourceName": "人事部·通知公告",
-   "count": 19
   },
   {
    "sourceId": "newlaw-tzgg",
@@ -105,7 +105,7 @@
    "sources": [
     "人事部·通知公告"
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "数学与统计学院",
@@ -351,6 +351,21 @@
   }
  },
  "items": [
+  {
+   "id": "4fcf36111919fc63",
+   "sourceId": "rsc-tzgg",
+   "sourceName": "人事部·通知公告",
+   "school": "zzu",
+   "title": "关于教师岗位“1+X”聘期考核工作的通知",
+   "url": "https://www.zzu.edu.cn/tzcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1481&wbnewsid=89721",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": "人事",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T04:30:41.119Z",
+   "unit": "人事部"
+  },
   {
    "id": "bc50a1511a6095e3",
    "sourceId": "news",

@@ -3,13 +3,13 @@
  "name": "河南大学",
  "province": "河南省",
  "city": "开封市",
- "generatedAt": "2026-12-15T05:25:26.617Z",
- "total": 25,
+ "generatedAt": "2026-12-21T04:36:05.217Z",
+ "total": 26,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 5
+   "count": 6
   },
   {
    "sourceId": "sem-tzgg",
@@ -45,20 +45,20 @@
    "count": 7
   },
   {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "哲学与公共管理学院",
    "name": "哲学与公共管理学院",
    "sources": [
     "哲学与公共管理学院·通知公告"
    ],
    "count": 6
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -122,6 +122,22 @@
   }
  },
  "items": [
+  {
+   "id": "deef145fef7f3f8f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "henu",
+   "title": "关于2026-2027学年第一学期本科生课程P/NP成绩记载申请的通知",
+   "url": "https://jwc.henu.edu.cn/info/2357/23483.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T04:30:24.373Z",
+   "unit": "教务处"
+  },
   {
    "id": "6d3a33e79b73be3a",
    "sourceId": "jwc-tzgg",

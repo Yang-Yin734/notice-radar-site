@@ -3,9 +3,14 @@
  "name": "信阳师范大学",
  "province": "河南省",
  "city": "信阳市",
- "generatedAt": "2026-12-17T08:34:27.403Z",
- "total": 100,
+ "generatedAt": "2026-12-21T04:34:27.374Z",
+ "total": 101,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学化工学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "physics-tzgg",
    "sourceName": "物理电子工程学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "历史文化学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "literature-tzgg",
@@ -89,7 +89,7 @@
    "sources": [
     "历史文化学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "教务",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "511093d697670705",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4141010477",
+   "title": "历史文化学院2026年转专业第一志愿拟录取名单",
+   "url": "http://lsxy.xynu.edu.cn/info/1042/12779.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T04:24:49.588Z",
+   "unit": "历史文化学院"
+  },
   {
    "id": "fce5ee2165d08122",
    "sourceId": "chemeng-tzgg",

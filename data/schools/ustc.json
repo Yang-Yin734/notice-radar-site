@@ -3,17 +3,17 @@
  "name": "中国科学技术大学",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-20T18:36:03.652Z",
- "total": 53,
+ "generatedAt": "2026-12-21T04:36:27.113Z",
+ "total": 55,
  "bySource": [
-  {
-   "sourceId": "scms-tzgg",
-   "sourceName": "化学与材料科学学院·通知公告",
-   "count": 14
-  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
+   "count": 16
+  },
+  {
+   "sourceId": "scms-tzgg",
+   "sourceName": "化学与材料科学学院·通知公告",
    "count": 14
   },
   {
@@ -44,18 +44,18 @@
  ],
  "units": [
   {
-   "id": "化学与材料科学学院",
-   "name": "化学与材料科学学院",
-   "sources": [
-    "化学与材料科学学院·通知公告"
-   ],
-   "count": 14
-  },
-  {
    "id": "数学科学学院",
    "name": "数学科学学院",
    "sources": [
     "数学科学学院·通知公告"
+   ],
+   "count": 16
+  },
+  {
+   "id": "化学与材料科学学院",
+   "name": "化学与材料科学学院",
+   "sources": [
+    "化学与材料科学学院·通知公告"
    ],
    "count": 14
   },
@@ -203,6 +203,38 @@
   }
  },
  "items": [
+  {
+   "id": "101baf2b450d7440",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "ustc",
+   "title": "2027年度新加坡国立大学数理与人工智能前沿实践项目报名通知",
+   "url": "https://math.ustc.edu.cn/2026/1221/c18650a763154/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T04:31:15.942Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "49491a01cb9758ea",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "ustc",
+   "title": "2027年度加拿大阿尔伯塔大学数学与统计科学系暑期研究实习项目报名通知",
+   "url": "https://math.ustc.edu.cn/2026/1221/c18650a763148/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-01",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T04:31:15.942Z",
+   "unit": "数学科学学院"
+  },
   {
    "id": "0cb14652cb145c9f",
    "sourceId": "scms-tzgg",

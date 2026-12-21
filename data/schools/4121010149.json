@@ -3,9 +3,14 @@
  "name": "沈阳化工大学",
  "province": "辽宁省",
  "city": "沈阳市",
- "generatedAt": "2026-12-17T10:38:29.115Z",
- "total": 39,
+ "generatedAt": "2026-12-21T04:33:30.813Z",
+ "total": 43,
  "bySource": [
+  {
+   "sourceId": "jwc-ksgl",
+   "sourceName": "教务·考试管理",
+   "count": 6
+  },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械与动力工程学院·通知公告",
@@ -22,11 +27,6 @@
    "count": 6
   },
   {
-   "sourceId": "jwc-ksgl",
-   "sourceName": "教务·考试管理",
-   "count": 2
-  },
-  {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 8
@@ -39,21 +39,21 @@
  ],
  "units": [
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·考试管理",
+    "教务·教学运行管理"
+   ],
+   "count": 12
+  },
+  {
    "id": "机械与动力工程学院",
    "name": "机械与动力工程学院",
    "sources": [
     "机械与动力工程学院·通知公告"
    ],
    "count": 9
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·教学运行管理",
-    "教务·考试管理"
-   ],
-   "count": 8
   },
   {
    "id": "马克思主义学院",
@@ -113,6 +113,66 @@
   }
  },
  "items": [
+  {
+   "id": "2d2fc49f3d005388",
+   "sourceId": "jwc-ksgl",
+   "sourceName": "教务·考试管理",
+   "school": "4121010149",
+   "title": "沈阳化工大学学生考试规范要求",
+   "url": "https://jiaowu.syuct.edu.cn/info/1090/3248.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T04:21:37.241Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3535d7a4d77083ce",
+   "sourceId": "jwc-ksgl",
+   "sourceName": "教务·考试管理",
+   "school": "4121010149",
+   "title": "2026-2027(1)期末考试监考、巡考、考务安排",
+   "url": "https://jiaowu.syuct.edu.cn/info/1090/3253.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T04:21:37.241Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e11230260e608290",
+   "sourceId": "jwc-ksgl",
+   "sourceName": "教务·考试管理",
+   "school": "4121010149",
+   "title": "2026-2027（1）期末考试冲突考场安排",
+   "url": "https://jiaowu.syuct.edu.cn/info/1090/3252.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T04:21:37.241Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ed7c5d723b29bbc4",
+   "sourceId": "jwc-ksgl",
+   "sourceName": "教务·考试管理",
+   "school": "4121010149",
+   "title": "严肃考风考纪、加强考试管理工作",
+   "url": "https://jiaowu.syuct.edu.cn/info/1090/3250.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T04:21:37.241Z",
+   "unit": "教务"
+  },
   {
    "id": "9409a3dcb1c4545b",
    "sourceId": "me-tzgg",
