@@ -3,9 +3,14 @@
  "name": "华侨大学",
  "province": "福建省",
  "city": "泉州市",
- "generatedAt": "2026-12-18T08:34:06.173Z",
- "total": 16,
+ "generatedAt": "2026-12-21T02:34:04.096Z",
+ "total": 17,
  "bySource": [
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化工学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "count": 6
   }
  ],
  "units": [
@@ -37,7 +37,7 @@
    "sources": [
     "文学院·通知公告"
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "化工学院",
@@ -67,6 +67,21 @@
   }
  },
  "items": [
+  {
+   "id": "88f24f5c9e404af1",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4135010385",
+   "title": "关于文学院2026年下半年拟推荐发展团员对象名单的公示",
+   "url": "https://wxy.hqu.edu.cn/info/1032/15621.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:23:39.973Z",
+   "unit": "文学院"
+  },
   {
    "id": "daa75cdc2c4e164d",
    "sourceId": "chemeng-tzgg",

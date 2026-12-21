@@ -3,18 +3,18 @@
  "name": "厦门大学",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-16T10:36:00.056Z",
- "total": 78,
+ "generatedAt": "2026-12-21T02:35:58.027Z",
+ "total": 80,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 25
+  },
   {
    "sourceId": "history-tzgg",
    "sourceName": "历史与文化遗产学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 23
   },
   {
    "sourceId": "journalism-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 23
+   "count": 25
   },
   {
    "id": "建筑与土木工程学院",
@@ -203,6 +203,37 @@
   }
  },
  "items": [
+  {
+   "id": "0ef25f3f4293a8ab",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xmu",
+   "title": "关于2026-2027学年春季学期本科生选课的通知",
+   "url": "https://jwc.xmu.edu.cn/info/1921/70262.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-08",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T02:31:35.538Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "636df90571ff3c15",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xmu",
+   "title": "关于公布2026-2027学年第二学期厦门大学与境内高校互派本科交流生名单的通知",
+   "url": "https://jwc.xmu.edu.cn/info/1911/70252.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:31:35.538Z",
+   "unit": "教务处"
+  },
   {
    "id": "1b3b97d5963bc88a",
    "sourceId": "history-tzgg",

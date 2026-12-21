@@ -3,9 +3,14 @@
  "name": "湖南工学院",
  "province": "湖南省",
  "city": "衡阳市",
- "generatedAt": "2026-12-17T08:34:46.882Z",
- "total": 55,
+ "generatedAt": "2026-12-21T02:34:45.027Z",
+ "total": 56,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言与文化学院·通知公告",
+   "count": 16
+  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "语言与文化学院·通知公告",
-   "count": 15
   },
   {
    "sourceId": "cs-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "语言与文化学院·通知公告"
    ],
-   "count": 15
+   "count": 16
   },
   {
    "id": "商学院",
@@ -93,6 +93,21 @@
   }
  },
  "items": [
+  {
+   "id": "5fede8d6ceadf75a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言与文化学院·通知公告",
+   "school": "4143011528",
+   "title": "语言与文化学院事业单位工作人员年度学时情况公示",
+   "url": "https://www.hnit.edu.cn/wgyxy/info/1028/7448.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:26:18.227Z",
+   "unit": "语言与文化学院"
+  },
   {
    "id": "be8f139af2a253f4",
    "sourceId": "sem-tzgg",

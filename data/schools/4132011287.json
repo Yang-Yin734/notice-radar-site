@@ -3,9 +3,14 @@
  "name": "南京审计大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-15T06:33:48.141Z",
- "total": 42,
+ "generatedAt": "2026-12-21T02:33:48.382Z",
+ "total": 43,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·纪检监察学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "econ-tzgg",
@@ -50,7 +50,7 @@
    "sources": [
     "数学学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "经济学院",
@@ -64,6 +64,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "cf289273b0ce3178",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4132011287",
+   "title": "数学学院团委关于2026年秋学期入团发展对象名单的公示",
+   "url": "https://sxxy.nau.edu.cn/2026/1221/c9263a165085/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:22:35.668Z",
+   "unit": "数学学院"
+  },
   {
    "id": "fccfda9f852416bb",
    "sourceId": "law-tzgg",

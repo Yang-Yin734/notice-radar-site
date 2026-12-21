@@ -3,12 +3,17 @@
  "name": "上海外国语大学贤达经济人文学院",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-15T16:33:48.134Z",
- "total": 45,
+ "generatedAt": "2026-12-21T02:33:45.221Z",
+ "total": 48,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "音乐与体育健康学院·通知公告",
    "count": 6
   },
   {
@@ -25,11 +30,6 @@
    "sourceId": "gjjlxy-tzgg",
    "sourceName": "国际交流学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "sports-tzgg",
-   "sourceName": "音乐与体育健康学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "sdct-tzgg",
@@ -55,6 +55,14 @@
    "count": 11
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "外语学院",
    "name": "外语学院",
    "sources": [
@@ -63,20 +71,12 @@
    "count": 7
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 6
-  },
-  {
    "id": "音乐与体育健康学院",
    "name": "音乐与体育健康学院",
    "sources": [
     "音乐与体育健康学院·通知公告"
    ],
-   "count": 4
+   "count": 6
   },
   {
    "id": "马克思主义学院",
@@ -90,6 +90,51 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "85ba08df93e25e78",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131013636",
+   "title": "2026-2027学年第一学期转专业考核安排",
+   "url": "https://jyjx.xdsisu.edu.cn/2026/1221/c593a60236/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:22:53.831Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3fdabbd2dcc08841",
+   "sourceId": "sports-tzgg",
+   "sourceName": "音乐与体育健康学院·通知公告",
+   "school": "4131013636",
+   "title": "原教育学院2025-2026学年学生校级奖学金学院初审名单公示",
+   "url": "https://tyjkxy.xdsisu.edu.cn/2026/1221/c3033a60233/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T02:22:26.132Z",
+   "unit": "音乐与体育健康学院"
+  },
+  {
+   "id": "c85bd420b9e37199",
+   "sourceId": "sports-tzgg",
+   "sourceName": "音乐与体育健康学院·通知公告",
+   "school": "4131013636",
+   "title": "原音乐学院2025-2026学年学生校级奖学金学院初审名单公示",
+   "url": "https://tyjkxy.xdsisu.edu.cn/2026/1221/c3033a60234/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T02:22:26.132Z",
+   "unit": "音乐与体育健康学院"
+  },
   {
    "id": "bc187198b42fe061",
    "sourceId": "jwc-tzgg",

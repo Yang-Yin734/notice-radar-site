@@ -3,18 +3,18 @@
  "name": "宁波工程学院",
  "province": "浙江省",
  "city": "宁波市",
- "generatedAt": "2026-12-15T16:33:57.203Z",
- "total": 52,
+ "generatedAt": "2026-12-21T02:33:53.960Z",
+ "total": 53,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "网络空间安全学院·通知公告",
+   "count": 16
+  },
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电子与信息工程学院·通知公告",
    "count": 20
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "网络空间安全学院·通知公告",
-   "count": 15
   },
   {
    "sourceId": "jwc-tzgg",
@@ -42,7 +42,7 @@
    "sources": [
     "网络空间安全学院·通知公告"
    ],
-   "count": 15
+   "count": 16
   },
   {
    "id": "教务",
@@ -64,6 +64,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "feb33682652ae3df",
+   "sourceId": "cs-tzgg",
+   "sourceName": "网络空间安全学院·通知公告",
+   "school": "4133011058",
+   "title": "网安学院2026-2027-1期末考试通知",
+   "url": "https://cse.nbut.edu.cn/info/1044/2181.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T02:22:54.884Z",
+   "unit": "网络空间安全学院"
+  },
   {
    "id": "26327f6d387a049f",
    "sourceId": "ee-tzgg",

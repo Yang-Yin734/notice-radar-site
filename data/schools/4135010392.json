@@ -3,9 +3,14 @@
  "name": "福建医科大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-18T10:34:05.310Z",
- "total": 50,
+ "generatedAt": "2026-12-21T02:34:04.552Z",
+ "total": 51,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "卫生管理学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -14,11 +19,6 @@
   {
    "sourceId": "art-tzgg",
    "sourceName": "文理艺术学院·通知公告",
-   "count": 7
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "卫生管理学院·通知公告",
    "count": 7
   },
   {
@@ -60,7 +60,7 @@
    "sources": [
     "卫生管理学院·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "文理艺术学院",
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "0c842946c5467a55",
+   "sourceId": "sem-tzgg",
+   "sourceName": "卫生管理学院·通知公告",
+   "school": "4135010392",
+   "title": "卫生管理学院2026年校级优秀硕士学位论文推荐名单的公示",
+   "url": "https://wsgl.fjmu.edu.cn/2026/1221/c7985a223639/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T02:23:41.028Z",
+   "unit": "卫生管理学院"
+  },
   {
    "id": "574c908f1e2f10c1",
    "sourceId": "jwc-tzgg",

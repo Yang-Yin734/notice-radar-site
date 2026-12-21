@@ -3,9 +3,14 @@
  "name": "杭州电子科技大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-15T10:35:37.433Z",
- "total": 55,
+ "generatedAt": "2026-12-21T02:35:38.221Z",
+ "total": 56,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "acc-tzgg",
    "sourceName": "会计学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "mgmt-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 10
   },
   {
    "sourceId": "me-tzgg",
@@ -52,18 +52,18 @@
    "count": 11
   },
   {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [
-    "机械工程学院·通知公告"
-   ],
-   "count": 10
-  },
-  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·通知公告"
    ],
    "count": 10
   },
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "cc505b51633dda96",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hdu",
+   "title": "2026年下半年省计算机等级考试成绩公布通知",
+   "url": "https://jwc.hdu.edu.cn/2026/1221/c13022a303944/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T02:29:33.447Z",
+   "unit": "教务处"
+  },
   {
    "id": "ad2e5f4efd53451a",
    "sourceId": "acc-tzgg",

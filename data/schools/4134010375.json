@@ -3,9 +3,14 @@
  "name": "黄山学院",
  "province": "安徽省",
  "city": "黄山市",
- "generatedAt": "2026-12-18T10:34:00.820Z",
- "total": 31,
+ "generatedAt": "2026-12-21T02:33:59.923Z",
+ "total": 32,
  "bySource": [
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "education-tzgg",
-   "sourceName": "教育科学学院·通知公告",
-   "count": 10
   }
  ],
  "units": [
@@ -42,7 +42,7 @@
    "sources": [
     "教育科学学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "外国语学院",
@@ -64,6 +64,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "33b27c3411f23110",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4134010375",
+   "title": "教育科学学院关于2026级第一次转专业面试考核结果的公示",
+   "url": "https://jyx.hsu.edu.cn/5f/45/c881a220997/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:23:46.128Z",
+   "unit": "教育科学学院"
+  },
   {
    "id": "3773a9d8a1683798",
    "sourceId": "jwc-tzgg",

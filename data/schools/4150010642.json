@@ -3,18 +3,18 @@
  "name": "重庆文理学院",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-18T04:35:06.742Z",
- "total": 21,
+ "generatedAt": "2026-12-21T02:35:02.903Z",
+ "total": 23,
  "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 7
-  },
   {
    "sourceId": "engineering-tzgg",
    "sourceName": "工程训练中心创新创业学院·通知公告",
-   "count": 3
+   "count": 4
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 8
   },
   {
    "sourceId": "chem-tzgg",
@@ -34,7 +34,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "化学与环境工程学院",
@@ -58,12 +58,44 @@
    "sources": [
     "工程训练中心创新创业学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "d7d47fbdce5e87f3",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工程训练中心创新创业学院·通知公告",
+   "school": "4150010642",
+   "title": "关于拟推荐参加第十期“优创优帮”大学生创业扶持计划市级片区遴选项目名单的公示",
+   "url": "https://cxcy.cqwu.edu.cn/article_439525.html",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "教务·通知公告"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:28:14.188Z",
+   "unit": "工程训练中心创新创业学院"
+  },
+  {
+   "id": "af61db9a31a23aab",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010642",
+   "title": "关于公布2026级本科生转专业资格审查结果的通告",
+   "url": "http://ehall.cqwu.edu.cn/publicapp/sys/tzggxt/noticeDetail.do?noticeId=439533#/noticeDetail",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:27:51.360Z",
+   "unit": "教务"
+  },
   {
    "id": "179f3c4beb4ae309",
    "sourceId": "jwc-tzgg",

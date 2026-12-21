@@ -3,13 +3,13 @@
  "name": "阳光学院",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-15T08:39:09.448Z",
- "total": 81,
+ "generatedAt": "2026-12-21T02:34:07.648Z",
+ "total": 83,
  "bySource": [
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
-   "count": 11
+   "count": 13
   },
   {
    "sourceId": "civil-tzgg",
@@ -60,20 +60,20 @@
    "count": 19
   },
   {
+   "id": "信息工程学院",
+   "name": "信息工程学院",
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
    "id": "经济管理学院",
    "name": "经济管理学院",
    "sources": [
     "经济管理学院·通知公告"
    ],
    "count": 12
-  },
-  {
-   "id": "信息工程学院",
-   "name": "信息工程学院",
-   "sources": [
-    "信息工程学院·通知公告"
-   ],
-   "count": 11
   },
   {
    "id": "马克思主义学院",
@@ -103,6 +103,36 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "6f63ae0af8c69e89",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4135013468",
+   "title": "【公示】关于2023级、2024级信息工程学院学生综合素质评定实施办法（2026修订）",
+   "url": "https://gyhlw.ygu.edu.cn/info/1016/3932.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:23:48.884Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "ab773135672eae55",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4135013468",
+   "title": "【公示】关于2025、2026级信息工程学院学生综合素质评定实施办法（2026修订）",
+   "url": "https://gyhlw.ygu.edu.cn/info/1016/3931.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:23:48.884Z",
+   "unit": "信息工程学院"
+  },
   {
    "id": "0b68315083f1b082",
    "sourceId": "info-tzgg",

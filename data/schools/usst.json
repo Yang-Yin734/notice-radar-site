@@ -3,9 +3,14 @@
  "name": "上海理工大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-17T12:35:58.043Z",
- "total": 43,
+ "generatedAt": "2026-12-21T02:35:55.551Z",
+ "total": 44,
  "bySource": [
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "光电信息与计算机工程学院·通知公告",
@@ -22,11 +27,6 @@
    "count": 5
   },
   {
-   "sourceId": "env-tzgg",
-   "sourceName": "环境与建筑学院·通知公告",
-   "count": 11
-  },
-  {
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 11
@@ -38,6 +38,14 @@
   }
  ],
  "units": [
+  {
+   "id": "环境与建筑学院",
+   "name": "环境与建筑学院",
+   "sources": [
+    "环境与建筑学院·通知公告"
+   ],
+   "count": 12
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -51,14 +59,6 @@
    "name": "管理学院",
    "sources": [
     "管理学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
-   "id": "环境与建筑学院",
-   "name": "环境与建筑学院",
-   "sources": [
-    "环境与建筑学院·通知公告"
    ],
    "count": 11
   },
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "c8524f4f4beaba8f",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "school": "usst",
+   "title": "2026年本科、研究生教学工作量公示",
+   "url": "http://sea.usst.edu.cn/2026/1221/c1761a377470/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:30:57.529Z",
+   "unit": "环境与建筑学院"
+  },
   {
    "id": "9c020151c16a80bf",
    "sourceId": "cs-tzgg",

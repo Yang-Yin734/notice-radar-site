@@ -3,8 +3,8 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-20T12:36:02.137Z",
- "total": 236,
+ "generatedAt": "2026-12-21T02:35:59.354Z",
+ "total": 237,
  "bySource": [
   {
    "sourceId": "news",
@@ -15,6 +15,11 @@
    "sourceId": "jwc-xwkd",
    "sourceName": "教务部·新闻快递",
    "count": 26
+  },
+  {
+   "sourceId": "rsc-tzgg",
+   "sourceName": "人事部·通知公告",
+   "count": 19
   },
   {
    "sourceId": "newlaw-tzgg",
@@ -50,11 +55,6 @@
    "sourceId": "sthj-notices",
    "sourceName": "生态与环境学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "rsc-tzgg",
-   "sourceName": "人事部·通知公告",
-   "count": 18
   },
   {
    "sourceId": "math-tzgg",
@@ -105,7 +105,7 @@
    "sources": [
     "人事部·通知公告"
    ],
-   "count": 18
+   "count": 19
   },
   {
    "id": "数学与统计学院",
@@ -380,6 +380,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-18T10:32:40.554Z",
    "unit": "教务部"
+  },
+  {
+   "id": "1b6716ff006112e8",
+   "sourceId": "rsc-tzgg",
+   "sourceName": "人事部·通知公告",
+   "school": "zzu",
+   "title": "关于增补博士后合作导师的通知",
+   "url": "https://www.zzu.edu.cn/tzcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1481&wbnewsid=89696",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": "人事",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:31:20.882Z",
+   "unit": "人事部"
   },
   {
    "id": "5365919433673d35",

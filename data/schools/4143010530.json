@@ -3,9 +3,14 @@
  "name": "湘潭大学",
  "province": "湖南省",
  "city": "湘潭市",
- "generatedAt": "2026-12-17T12:34:44.328Z",
- "total": 70,
+ "generatedAt": "2026-12-21T02:34:42.155Z",
+ "total": 71,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学学部·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "physics-tzgg",
    "sourceName": "物理与光电工程学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学学部·通知公告",
-   "count": 6
   },
   {
    "sourceId": "literature-tzgg",
@@ -89,7 +89,7 @@
    "sources": [
     "法学学部·通知公告"
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "教务",
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "6e0baa19e21d0f66",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学学部·通知公告",
+   "school": "4143010530",
+   "title": "首届湘江立法论坛主题征文获奖名单公告",
+   "url": "https://mp.weixin.qq.com/s/ebkUZlGn_xHyTeWdabSdCQ",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:26:08.906Z",
+   "unit": "法学学部"
+  },
   {
    "id": "9dc84ed2514867b2",
    "sourceId": "chem-tzgg",
