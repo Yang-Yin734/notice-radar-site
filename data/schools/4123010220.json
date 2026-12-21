@@ -3,9 +3,14 @@
  "name": "东北石油大学",
  "province": "黑龙江省",
  "city": "大庆市",
- "generatedAt": "2026-12-21T04:33:40.338Z",
- "total": 75,
+ "generatedAt": "2026-12-21T14:33:42.907Z",
+ "total": 76,
  "bySource": [
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "电气信息工程学院·通知公告",
+   "count": 2
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -35,11 +40,6 @@
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学化工学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "info-tzgg",
-   "sourceName": "电气信息工程学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
@@ -97,7 +97,7 @@
    "sources": [
     "电气信息工程学院·通知公告"
    ],
-   "count": 1
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "9f425a8b7d73931a",
+   "sourceId": "info-tzgg",
+   "sourceName": "电气信息工程学院·通知公告",
+   "school": "4123010220",
+   "title": "电气信息工程学院（人工智能能源研究院）2026年领导班子和领导干部述职述廉报告公示",
+   "url": "https://dqxxgcxy.nepu.edu.cn/info/1118/6151.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T14:23:01.616Z",
+   "unit": "电气信息工程学院"
+  },
   {
    "id": "16a9aa4713a3919e",
    "sourceId": "jwc-tzgg",

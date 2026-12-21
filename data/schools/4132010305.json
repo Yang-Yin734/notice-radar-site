@@ -3,9 +3,14 @@
  "name": "盐城工学院",
  "province": "江苏省",
  "city": "盐城市",
- "generatedAt": "2026-12-21T02:33:46.364Z",
- "total": 66,
+ "generatedAt": "2026-12-21T14:33:50.334Z",
+ "total": 67,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "civil-tzgg",
    "sourceName": "土木工程学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "sem-tzgg",
@@ -76,20 +76,20 @@
    "count": 7
   },
   {
+   "id": "化学化工学院",
+   "name": "化学化工学院",
+   "sources": [
+    "化学化工学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 6
-  },
-  {
-   "id": "化学化工学院",
-   "name": "化学化工学院",
-   "sources": [
-    "化学化工学院·通知公告"
-   ],
-   "count": 5
   },
   {
    "id": "人文学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "0bd6a80ba6dae588",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4132010305",
+   "title": "化学化工学院2026年秋学期接收新团员公示",
+   "url": "https://chem.ycit.edu.cn/info/1047/19516.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T14:23:41.295Z",
+   "unit": "化学化工学院"
+  },
   {
    "id": "33295550227f035f",
    "sourceId": "civil-tzgg",

@@ -3,8 +3,8 @@
  "name": "上海电力大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-21T06:33:44.563Z",
- "total": 84,
+ "generatedAt": "2026-12-21T14:33:46.652Z",
+ "total": 85,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -17,14 +17,14 @@
    "count": 15
   },
   {
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学部·通知公告",
+   "count": 28
+  },
+  {
    "sourceId": "chem-tzgg",
    "sourceName": "环境与化学工程学院·通知公告",
    "count": 29
-  },
-  {
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学部·通知公告",
-   "count": 27
   },
   {
    "sourceId": "econ-tzgg",
@@ -47,7 +47,7 @@
    "sources": [
     "电气工程学部·通知公告"
    ],
-   "count": 27
+   "count": 28
   },
   {
    "id": "人工智能学部",
@@ -348,6 +348,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:03:26.612Z",
    "unit": "人工智能学部"
+  },
+  {
+   "id": "178737dfdf44f90b",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学部·通知公告",
+   "school": "4131010256",
+   "title": "关于自设目录外二级学科调整方案的公示",
+   "url": "https://dqxb.shiep.edu.cn/5b/d7/c6637a285655/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T14:23:18.555Z",
+   "unit": "电气工程学部"
   },
   {
    "id": "6224e02fd1b980ab",
