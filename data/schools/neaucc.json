@@ -3,9 +3,14 @@
  "name": "东北师范大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-21T00:35:44.671Z",
- "total": 81,
+ "generatedAt": "2026-12-21T06:35:47.324Z",
+ "total": 82,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "政法学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "chem-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "经济与管理学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "数学与统计学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "35868d3dc6dae96a",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "neaucc",
+   "title": "经济与管理学院关于2026年教师岗位评聘推荐人选的公示",
+   "url": "https://bs.nenu.edu.cn/info/1045/9163.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T06:30:34.398Z",
+   "unit": "经济与管理学院"
+  },
   {
    "id": "312e3fd882a811d0",
    "sourceId": "law-tzgg",

@@ -3,8 +3,8 @@
  "name": "广东海洋大学",
  "province": "广东省",
  "city": "湛江市",
- "generatedAt": "2026-12-18T08:34:51.224Z",
- "total": 55,
+ "generatedAt": "2026-12-21T06:34:50.704Z",
+ "total": 57,
  "bySource": [
   {
    "sourceId": "literature-tzgg",
@@ -34,7 +34,7 @@
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
-   "count": 9
+   "count": 11
   }
  ],
  "units": [
@@ -55,18 +55,18 @@
    "count": 13
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 9
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
    ],
    "count": 9
   },
@@ -787,6 +787,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:08:03.791Z",
    "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "4ad51348452e3a1b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144010566",
+   "title": "关于钟芸芳博士科研启动项目的公示",
+   "url": "https://wgyxy.gdou.edu.cn/info/1077/6196.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T06:26:53.445Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "bba7ba1203b64481",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144010566",
+   "title": "外国语学院2026年度广东省本科教育教学改革研究项目推荐结果公示",
+   "url": "https://wgyxy.gdou.edu.cn/info/1077/6186.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T06:26:53.445Z",
+   "unit": "外国语学院"
   },
   {
    "id": "540d813dadcba29a",

@@ -3,8 +3,8 @@
  "name": "上海电力大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-17T10:38:42.926Z",
- "total": 82,
+ "generatedAt": "2026-12-21T06:33:44.563Z",
+ "total": 84,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -19,7 +19,7 @@
   {
    "sourceId": "chem-tzgg",
    "sourceName": "环境与化学工程学院·通知公告",
-   "count": 27
+   "count": 29
   },
   {
    "sourceId": "electrical-tzgg",
@@ -34,18 +34,18 @@
  ],
  "units": [
   {
-   "id": "电气工程学部",
-   "name": "电气工程学部",
-   "sources": [
-    "电气工程学部·通知公告"
-   ],
-   "count": 27
-  },
-  {
    "id": "环境与化学工程学院",
    "name": "环境与化学工程学院",
    "sources": [
     "环境与化学工程学院·通知公告"
+   ],
+   "count": 29
+  },
+  {
+   "id": "电气工程学部",
+   "name": "电气工程学部",
+   "sources": [
+    "电气工程学部·通知公告"
    ],
    "count": 27
   },
@@ -348,6 +348,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:03:26.612Z",
    "unit": "人工智能学部"
+  },
+  {
+   "id": "6224e02fd1b980ab",
+   "sourceId": "chem-tzgg",
+   "sourceName": "环境与化学工程学院·通知公告",
+   "school": "4131010256",
+   "title": "环化学院关于2026年下半年上海电力大学“康恒环境奖学金”评选通知 （本科生）",
+   "url": "https://hhxy.shiep.edu.cn/5b/c7/c5559a285639/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T06:22:16.665Z",
+   "unit": "环境与化学工程学院"
+  },
+  {
+   "id": "ca519efa8cf94bbe",
+   "sourceId": "chem-tzgg",
+   "sourceName": "环境与化学工程学院·通知公告",
+   "school": "4131010256",
+   "title": "《环境与化学工程学院自设二级学科对应调整工作方案》公示",
+   "url": "https://hhxy.shiep.edu.cn/4a/35/c5559a281141/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T06:22:16.665Z",
+   "unit": "环境与化学工程学院"
   },
   {
    "id": "8c09641a4c07d5ac",

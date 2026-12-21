@@ -3,8 +3,8 @@
  "name": "井冈山大学",
  "province": "江西省",
  "city": "吉安市",
- "generatedAt": "2026-12-15T05:23:57.694Z",
- "total": 20,
+ "generatedAt": "2026-12-21T06:34:13.178Z",
+ "total": 21,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -24,7 +24,7 @@
   {
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
-   "count": 5
+   "count": 6
   },
   {
    "sourceId": "chemeng-tzgg",
@@ -34,18 +34,18 @@
  ],
  "units": [
   {
-   "id": "化学化工学院",
-   "name": "化学化工学院",
-   "sources": [
-    "化学化工学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "人文学院",
    "name": "人文学院",
    "sources": [
     "人文学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "化学化工学院",
+   "name": "化学化工学院",
+   "sources": [
+    "化学化工学院·通知公告"
    ],
    "count": 5
   },
@@ -226,6 +226,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:05:31.235Z",
    "unit": "政法学院"
+  },
+  {
+   "id": "4ea549aaf7f679f0",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136010419",
+   "title": "人文学院汉语言专业2027年春季本科生转专业面试名单",
+   "url": "https://rwxy.jgsu.edu.cn/info/1017/88541.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T06:24:43.389Z",
+   "unit": "人文学院"
   },
   {
    "id": "2e1c036fcb212d8b",

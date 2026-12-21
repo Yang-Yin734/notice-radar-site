@@ -3,9 +3,14 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-16T22:35:37.690Z",
- "total": 75,
+ "generatedAt": "2026-12-21T06:35:42.452Z",
+ "total": 77,
  "bySource": [
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化工与化学学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算学部·通知公告",
@@ -35,11 +40,6 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "count": 16
-  },
-  {
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化工与化学学院·通知公告",
-   "count": 2
   }
  ],
  "units": [
@@ -97,7 +97,7 @@
    "sources": [
     "化工与化学学院·通知公告"
    ],
-   "count": 2
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,36 @@
   }
  },
  "items": [
+  {
+   "id": "578d4cdc461b97e4",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化工与化学学院·通知公告",
+   "school": "hit",
+   "title": "化工与化学学院关于2026年开展“筑基策源”计划青年科学家工作室项目申报材料公示的通知",
+   "url": "https://chemeng.hit.edu.cn/2026/1221/c4283a409629/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T06:29:52.184Z",
+   "unit": "化工与化学学院"
+  },
+  {
+   "id": "e1f8a68b08cb7104",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化工与化学学院·通知公告",
+   "school": "hit",
+   "title": "2026年哈尔滨工业大学电化学综合技能竞赛决赛答辩名单公示",
+   "url": "https://chemeng.hit.edu.cn/2026/1221/c4283a409626/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T06:29:52.184Z",
+   "unit": "化工与化学学院"
+  },
   {
    "id": "c59f54b907dba182",
    "sourceId": "cs-tzgg",

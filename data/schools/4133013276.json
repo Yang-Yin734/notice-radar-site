@@ -3,18 +3,18 @@
  "name": "浙江师范大学行知学院",
  "province": "浙江省",
  "city": "金华市",
- "generatedAt": "2026-12-18T04:33:58.743Z",
- "total": 37,
+ "generatedAt": "2026-12-21T06:33:57.783Z",
+ "total": 38,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "engineering-tzgg",
    "sourceName": "工学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 11
   },
   {
    "sourceId": "science-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "理学院",
@@ -77,6 +77,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "16522fee8d77026f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013276",
+   "title": "浙江师范大学行知学院2026-2027学年第一学期期末考试安排",
+   "url": "https://www.zjxz.edu.cn/2026/1221/c36a29958/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T06:23:39.820Z",
+   "unit": "教务"
+  },
   {
    "id": "258ee91105a4fb6f",
    "sourceId": "engineering-tzgg",

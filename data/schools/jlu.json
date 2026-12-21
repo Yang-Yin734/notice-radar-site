@@ -3,18 +3,18 @@
  "name": "吉林大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-20T10:35:41.484Z",
- "total": 105,
+ "generatedAt": "2026-12-21T06:35:45.492Z",
+ "total": 106,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "count": 22
+  },
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
    "count": 18
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "count": 21
   },
   {
    "sourceId": "math-xxgg",
@@ -57,7 +57,7 @@
    "sources": [
     "化学学院·通知公告"
    ],
-   "count": 21
+   "count": 22
   },
   {
    "id": "生命科学学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "47fa05cc59f2bc77",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "jlu",
+   "title": "化学学院2026年度吉林大学长春新区 “励志奖学金”拟推荐人员名单公示",
+   "url": "https://chem.jlu.edu.cn/info/1008/18851.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T06:30:42.280Z",
+   "unit": "化学学院"
+  },
   {
    "id": "6a35339dac56dbd1",
    "sourceId": "life-tzgg",
