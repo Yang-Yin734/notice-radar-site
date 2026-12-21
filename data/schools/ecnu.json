@@ -3,13 +3,13 @@
  "name": "华东师范大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-21T04:05:37.541Z",
- "total": 108,
+ "generatedAt": "2026-12-21T08:05:38.772Z",
+ "total": 109,
  "bySource": [
   {
    "sourceId": "bksy-tzgg",
    "sourceName": "本科生院·学生通知",
-   "count": 22
+   "count": 23
   },
   {
    "sourceId": "phy-tzgg",
@@ -65,7 +65,7 @@
     "本科生院·学生通知",
     "本科生院·通知公告"
    ],
-   "count": 22
+   "count": 23
   },
   {
    "id": "数学科学学院",
@@ -205,8 +205,8 @@
  "sourceChecks": {
   "bksy-tzgg": {
    "name": "本科生院·学生通知",
-   "checkedAt": "2026-12-21T04:02:26.246Z",
-   "lastSuccessAt": "2026-12-21T04:02:26.246Z",
+   "checkedAt": "2026-12-21T08:02:37.155Z",
+   "lastSuccessAt": "2026-12-21T08:02:37.155Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
@@ -285,6 +285,21 @@
   }
  },
  "items": [
+  {
+   "id": "a7cb741984bfde80",
+   "sourceId": "bksy-tzgg",
+   "sourceName": "本科生院·学生通知",
+   "school": "ecnu",
+   "title": "关于2027届本科毕业生学历证书照片采集工作的通知",
+   "url": "https://bksy.ecnu.edu.cn/3d/3d/c40503a802109/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:02:37.295Z",
+   "unit": "本科生院"
+  },
   {
    "id": "caa76598a17b6d0e",
    "sourceId": "bksy-tzgg",

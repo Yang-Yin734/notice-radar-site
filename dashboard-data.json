@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21T07:40:59.747Z",
- "total": 21546,
+ "generatedAt": "2026-12-21T08:06:05.006Z",
+ "total": 21547,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -353,6 +353,11 @@
    "count": 24
   },
   {
+   "sourceId": "bksy-tzgg",
+   "sourceName": "本科生院·学生通知",
+   "count": 23
+  },
+  {
    "sourceId": "math-jwgg",
    "sourceName": "数学科学学院·教务公告",
    "count": 23
@@ -366,11 +371,6 @@
    "sourceId": "fisheries-tzgg",
    "sourceName": "水产学院·通知公告",
    "count": 23
-  },
-  {
-   "sourceId": "bksy-tzgg",
-   "sourceName": "本科生院·学生通知",
-   "count": 22
   },
   {
    "sourceId": "sxxy-tzgg",
@@ -1849,6 +1849,20 @@
   }
  ],
  "items": [
+  {
+   "id": "a7cb741984bfde80",
+   "sourceId": "bksy-tzgg",
+   "sourceName": "本科生院·学生通知",
+   "school": "ecnu",
+   "title": "关于2027届本科毕业生学历证书照片采集工作的通知",
+   "url": "https://bksy.ecnu.edu.cn/3d/3d/c40503a802109/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:02:37.295Z"
+  },
   {
    "id": "47fa05cc59f2bc77",
    "sourceId": "chem-tzgg",
