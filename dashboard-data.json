@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-20T23:56:17.252Z",
- "total": 21414,
+ "generatedAt": "2026-12-21T00:36:00.343Z",
+ "total": 21420,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5284
+   "count": 5287
   },
   {
    "sourceId": "foreign-tzgg",
@@ -25,7 +25,7 @@
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
-   "count": 839
+   "count": 840
   },
   {
    "sourceId": "law-tzgg",
@@ -59,8 +59,8 @@
   },
   {
    "sourceId": "info-tzgg",
-   "sourceName": "自动化与信息工程学院·通知公告",
-   "count": 429
+   "sourceName": "信息科技学院·通知公告",
+   "count": 430
   },
   {
    "sourceId": "me-tzgg",
@@ -298,14 +298,14 @@
    "count": 31
   },
   {
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
+   "sourceId": "notice-list",
+   "sourceName": "官网·通知公告",
    "count": 30
   },
   {
-   "sourceId": "notice-list",
-   "sourceName": "官网·通知公告",
-   "count": 29
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 30
   },
   {
    "sourceId": "news-notice",
@@ -1850,6 +1850,20 @@
  ],
  "items": [
   {
+   "id": "80574145ce04bab9",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科技学院·通知公告",
+   "school": "4133011842",
+   "title": "关于做好2027届毕业生毕业设计开题答辩工作的通知",
+   "url": "https://xxxy.zjsru.edu.cn/info/1310/44421.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T00:23:05.450Z"
+  },
+  {
    "id": "0cb14652cb145c9f",
    "sourceId": "scms-tzgg",
    "sourceName": "化学与材料科学学院·通知公告",
@@ -1862,6 +1876,20 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-20T18:30:41.407Z"
+  },
+  {
+   "id": "e67e31e4e74a6b2e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "buaa",
+   "title": "2027年硕博连读博士研究生招生综合考核成绩公示",
+   "url": "http://sem.buaa.edu.cn/info/1096/23642.htm",
+   "date": "2026-12-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T00:28:51.550Z"
   },
   {
    "id": "138529b93ddd27e3",
@@ -2058,6 +2086,35 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-18T16:23:37.794Z"
+  },
+  {
+   "id": "ddc7904b888230d3",
+   "sourceId": "notice-list",
+   "sourceName": "官网·通知公告",
+   "school": "whu",
+   "title": "珞珈讲坛第556讲预告",
+   "url": "https://www.whu.edu.cn/info/5231/280714.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T00:30:57.322Z"
+  },
+  {
+   "id": "abd360378096ca85",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "neaucc",
+   "title": "关于2027年春季学期本科生选课的通知",
+   "url": "https://jwc.nenu.edu.cn/info/1084/15484.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T00:30:35.904Z"
   },
   {
    "id": "fdf7806e97551768",
@@ -230972,6 +231029,34 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T06:21:21.352Z"
+  },
+  {
+   "id": "7e3adc31118f0daa",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012872",
+   "title": "2026年12月26日电工（三级）职业技能等级认定考生信息公示",
+   "url": "https://www.hzvtc.edu.cn/info/1044/34563.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T00:23:14.930Z"
+  },
+  {
+   "id": "df65165a5feb719f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012872",
+   "title": "2026年12月27日电工（三级）职业技能等级认定考生信息公示",
+   "url": "https://www.hzvtc.edu.cn/info/1044/34564.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T00:23:14.930Z"
   },
   {
    "id": "7d3d31366112610f",

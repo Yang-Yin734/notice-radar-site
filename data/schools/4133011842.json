@@ -3,9 +3,14 @@
  "name": "浙江树人学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-15T05:23:41.043Z",
- "total": 19,
+ "generatedAt": "2026-12-21T00:33:55.382Z",
+ "total": 20,
  "bySource": [
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科技学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "cj-tzgg",
    "sourceName": "城建学院·通知公告",
@@ -14,11 +19,6 @@
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "人文与外国语学院·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "info-tzgg",
-   "sourceName": "信息科技学院·通知公告",
    "count": 5
   },
   {
@@ -42,18 +42,18 @@
    "count": 6
   },
   {
-   "id": "人文与外国语学院",
-   "name": "人文与外国语学院",
-   "sources": [
-    "人文与外国语学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "信息科技学院",
    "name": "信息科技学院",
    "sources": [
     "信息科技学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "人文与外国语学院",
+   "name": "人文与外国语学院",
+   "sources": [
+    "人文与外国语学院·通知公告"
    ],
    "count": 5
   },
@@ -77,6 +77,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "80574145ce04bab9",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科技学院·通知公告",
+   "school": "4133011842",
+   "title": "关于做好2027届毕业生毕业设计开题答辩工作的通知",
+   "url": "https://xxxy.zjsru.edu.cn/info/1310/44421.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T00:23:05.450Z",
+   "unit": "信息科技学院"
+  },
   {
    "id": "f8a4907b29724e3e",
    "sourceId": "cj-tzgg",
