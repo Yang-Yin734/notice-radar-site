@@ -3,18 +3,18 @@
  "name": "华中师范大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-18T10:35:34.316Z",
- "total": 44,
+ "generatedAt": "2026-12-21T10:35:33.749Z",
+ "total": 45,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学学院·通知公告",
-   "count": 2
   },
   {
    "sourceId": "cs-tzgg",
@@ -71,18 +71,18 @@
    "count": 6
   },
   {
-   "id": "计算机学院",
-   "name": "计算机学院",
-   "sources": [
-    "计算机学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
    "id": "数学与统计学学院",
    "name": "数学与统计学学院",
    "sources": [
     "数学与统计学学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [
+    "计算机学院·通知公告"
    ],
    "count": 2
   }
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "f1132dc67d49f26f",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学学院·通知公告",
+   "school": "ccnu",
+   "title": "数学与统计学学院2026年转专业面试安排及名单公示",
+   "url": "https://maths.ccnu.edu.cn/info/1751/59321.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T10:30:13.738Z",
+   "unit": "数学与统计学学院"
+  },
   {
    "id": "49687ee0e6e13cc4",
    "sourceId": "law-tzgg",

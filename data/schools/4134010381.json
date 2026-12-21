@@ -3,17 +3,17 @@
  "name": "淮南师范学院",
  "province": "安徽省",
  "city": "淮南市",
- "generatedAt": "2026-12-18T08:34:03.153Z",
- "total": 30,
+ "generatedAt": "2026-12-21T10:34:02.548Z",
+ "total": 31,
  "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "校级·通知公告",
-   "count": 3
-  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
    "count": 3
   },
   {
@@ -63,20 +63,20 @@
    "count": 6
   },
   {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [
+    "计算机学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "经济与管理学院",
    "name": "经济与管理学院",
    "sources": [
     "经济与管理学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "计算机学院",
-   "name": "计算机学院",
-   "sources": [
-    "计算机学院·通知公告"
-   ],
-   "count": 3
   },
   {
    "id": "校级",
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "57b5360654f1c622",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4134010381",
+   "title": "公示",
+   "url": "https://jsjxy.hnnu.edu.cn/2026/1221/c3694a178880/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T10:23:47.794Z",
+   "unit": "计算机学院"
+  },
   {
    "id": "19f5d86e44f1f3e1",
    "sourceId": "jwc-tzgg",

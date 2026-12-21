@@ -3,18 +3,18 @@
  "name": "陕西服装工程学院",
  "province": "陕西省",
  "city": "咸阳市",
- "generatedAt": "2026-12-21T06:35:25.096Z",
- "total": 45,
+ "generatedAt": "2026-12-21T10:35:24.771Z",
+ "total": 46,
  "bySource": [
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "education-tzgg",
-   "sourceName": "教育学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "fzxy-tzgg",
@@ -76,20 +76,20 @@
    "count": 6
   },
   {
+   "id": "教育学院",
+   "name": "教育学院",
+   "sources": [
+    "教育学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "经济管理学院",
    "name": "经济管理学院",
    "sources": [
     "经济管理学院·通知公告"
    ],
    "count": 5
-  },
-  {
-   "id": "教育学院",
-   "name": "教育学院",
-   "sources": [
-    "教育学院·通知公告"
-   ],
-   "count": 4
   },
   {
    "id": "艺术设计学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "5c5958af24c48228",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4161013125",
+   "title": "关于我院2026年度科研工作量积分公示",
+   "url": "https://jyxy.sxfu.cn/info/1008/13981.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T10:28:20.393Z",
+   "unit": "教育学院"
+  },
   {
    "id": "41ab5543d9438a1c",
    "sourceId": "info-tzgg",

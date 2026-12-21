@@ -3,9 +3,14 @@
  "name": "黄山学院",
  "province": "安徽省",
  "city": "黄山市",
- "generatedAt": "2026-12-21T02:33:59.923Z",
- "total": 32,
+ "generatedAt": "2026-12-21T10:34:01.631Z",
+ "total": 33,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "education-tzgg",
    "sourceName": "教育科学学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "me-tzgg",
    "sourceName": "机电工程学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 7
   }
  ],
  "units": [
@@ -50,7 +50,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "教务",
@@ -64,6 +64,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "c31a1b29a53b7403",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4134010375",
+   "title": "关于外国语学院2026级学生第一次转专业面试成绩的公示",
+   "url": "https://wgy.hsu.edu.cn/5f/73/c3517a221043/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T10:24:29.672Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "33b27c3411f23110",
    "sourceId": "education-tzgg",

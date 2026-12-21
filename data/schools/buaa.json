@@ -3,9 +3,14 @@
  "name": "北京航空航天大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-21T08:35:33.353Z",
- "total": 64,
+ "generatedAt": "2026-12-21T10:35:33.041Z",
+ "total": 65,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 15
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "cs-tzgg",
@@ -60,20 +60,20 @@
    "count": 14
   },
   {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
    "id": "计算机学院",
    "name": "计算机学院",
    "sources": [
     "计算机学院·通知公告"
    ],
    "count": 9
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 8
   },
   {
    "id": "数学科学学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "8fcd52e6b05ad4fe",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "buaa",
+   "title": "法学院2026年“北航之友”奖学金、社会助学金评审结果公示",
+   "url": "https://fxy.buaa.edu.cn/info/1093/3921.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T10:28:49.297Z",
+   "unit": "法学院"
+  },
   {
    "id": "bc10020cd24009f7",
    "sourceId": "chem-tzgg",

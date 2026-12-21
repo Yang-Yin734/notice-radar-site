@@ -3,13 +3,13 @@
  "name": "武汉学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-15T05:24:28.008Z",
- "total": 3,
+ "generatedAt": "2026-12-21T10:34:43.411Z",
+ "total": 5,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 3
+   "count": 5
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 3
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -41,6 +41,37 @@
   }
  },
  "items": [
+  {
+   "id": "b6987cbeb6f36c85",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013634",
+   "title": "关于开展2027届毕业生学信网学历信息核对工作的通知",
+   "url": "https://jw.whxy.edu.cn/info/1064/16633.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T10:26:26.820Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c3b4c626d0238866",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013634",
+   "title": "关于开展2027年上半年全国计算机等级考试报名工作的通知",
+   "url": "https://jw.whxy.edu.cn/info/1064/16613.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T10:26:26.820Z",
+   "unit": "教务"
+  },
   {
    "id": "396799a3670e1e5a",
    "sourceId": "jwc-tzgg",

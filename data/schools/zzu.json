@@ -3,9 +3,14 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-21T04:36:30.502Z",
- "total": 238,
+ "generatedAt": "2026-12-21T10:36:01.719Z",
+ "total": 239,
  "bySource": [
+  {
+   "sourceId": "newlaw-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 10
+  },
   {
    "sourceId": "rsc-tzgg",
    "sourceName": "人事部·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-xwkd",
    "sourceName": "教务部·新闻快递",
    "count": 26
-  },
-  {
-   "sourceId": "newlaw-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 9
   },
   {
    "sourceId": "jwc-tzgg",
@@ -129,7 +129,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "物理学院",
@@ -351,6 +351,21 @@
   }
  },
  "items": [
+  {
+   "id": "fc49d7f21dd2712b",
+   "sourceId": "newlaw-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "zzu",
+   "title": "关于开展2026年度郑州大学“国基奖学金”评选活动的通知",
+   "url": "https://www5.zzu.edu.cn/newlaw/info/1022/7682.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T10:31:49.593Z",
+   "unit": "法学院"
+  },
   {
    "id": "4fcf36111919fc63",
    "sourceId": "rsc-tzgg",

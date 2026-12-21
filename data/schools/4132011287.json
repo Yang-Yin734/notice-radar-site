@@ -3,9 +3,14 @@
  "name": "南京审计大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-21T02:33:48.382Z",
- "total": 43,
+ "generatedAt": "2026-12-21T10:33:49.615Z",
+ "total": 44,
  "bySource": [
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·纪检监察学院·通知公告",
    "count": 18
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "econ-tzgg",
@@ -42,7 +42,7 @@
    "sources": [
     "文学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "数学学院",
@@ -64,6 +64,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "a97acd467c73ff58",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4132011287",
+   "title": "文学院团委关于确定入团发展对象人选的公示",
+   "url": "https://wxy.nau.edu.cn/2026/1221/c10100a165128/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T10:22:54.984Z",
+   "unit": "文学院"
+  },
   {
    "id": "cf289273b0ce3178",
    "sourceId": "math-tzgg",

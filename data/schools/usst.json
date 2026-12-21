@@ -3,9 +3,14 @@
  "name": "上海理工大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-21T02:35:55.551Z",
- "total": 44,
+ "generatedAt": "2026-12-21T10:35:57.922Z",
+ "total": 46,
  "bySource": [
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "env-tzgg",
    "sourceName": "环境与建筑学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
@@ -84,7 +84,7 @@
    "sources": [
     "机械工程学院·通知公告"
    ],
-   "count": 1
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -176,6 +176,36 @@
   }
  },
  "items": [
+  {
+   "id": "8a8a7dd042726458",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "usst",
+   "title": "机械工程学院2026年度高级专业技术职务聘任推荐(评议)结果公示",
+   "url": "https://me.usst.edu.cn/2026/1221/c12289a377523/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T10:30:59.608Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "e68d4b5e1960199b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "usst",
+   "title": "关于2026年度五、六级岗位聘任评议通过人员名单公示",
+   "url": "https://me.usst.edu.cn/2026/1221/c12289a377525/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T10:30:59.608Z",
+   "unit": "机械工程学院"
+  },
   {
    "id": "c8524f4f4beaba8f",
    "sourceId": "env-tzgg",

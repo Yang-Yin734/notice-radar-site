@@ -3,23 +3,28 @@
  "name": "河南工学院",
  "province": "河南省",
  "city": "新乡市",
- "generatedAt": "2026-12-15T05:24:14.377Z",
- "total": 22,
+ "generatedAt": "2026-12-21T10:34:29.973Z",
+ "total": 24,
  "bySource": [
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
    "count": 9
   },
   {
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术设计学院·通知公告",
-   "count": 6
-  },
-  {
    "sourceId": "chem-tzgg",
    "sourceName": "电气工程与自动化学院·通知公告",
    "count": 7
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -45,12 +50,35 @@
    "sources": [
     "艺术设计学院·通知公告"
    ],
-   "count": 6
+   "count": 7
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "022587726b4e3a55",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4141011329",
+   "title": "2026年上半年拟转正预备党员计划名册公示",
+   "url": "https://yssjxy.hait.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1518&wbnewsid=7867&archive=0",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T10:25:11.453Z",
+   "unit": "艺术设计学院"
+  },
   {
    "id": "58ea682bd91321ed",
    "sourceId": "econ-tzgg",
@@ -380,6 +408,22 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "经济学院"
+  },
+  {
+   "id": "19ee42f9d79ba428",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011329",
+   "title": "关于做好2027年度高校教师资格考试有关事宜的通知",
+   "url": "https://www.hait.edu.cn/info/1063/19212.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-02-26",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T10:25:08.656Z",
+   "unit": "教务"
   }
  ]
 }
