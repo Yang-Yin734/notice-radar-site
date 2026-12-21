@@ -3,9 +3,19 @@
  "name": "华中师范大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-21T10:35:33.749Z",
- "total": 45,
+ "generatedAt": "2026-12-21T12:35:32.892Z",
+ "total": 47,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "count": 17
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学学院·通知公告",
@@ -15,16 +25,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·通知公告",
-   "count": 16
   },
   {
    "sourceId": "chem-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "物理科学与技术学院·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "法学院",
@@ -71,20 +71,20 @@
    "count": 6
   },
   {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [
+    "计算机学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "数学与统计学学院",
    "name": "数学与统计学学院",
    "sources": [
     "数学与统计学学院·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "计算机学院",
-   "name": "计算机学院",
-   "sources": [
-    "计算机学院·通知公告"
-   ],
-   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -176,6 +176,36 @@
   }
  },
  "items": [
+  {
+   "id": "375dba76d18cc6e4",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "ccnu",
+   "title": "2026年计算机学院转专业面试通知",
+   "url": "https://cs.ccnu.edu.cn/info/1056/15676.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T12:29:52.573Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "4dfe06d0440b34cb",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "物理科学与技术学院2026年本科生转专业面试通知",
+   "url": "https://phy.ccnu.edu.cn/info/1027/66461.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T12:29:52.573Z",
+   "unit": "物理科学与技术学院"
+  },
   {
    "id": "f1132dc67d49f26f",
    "sourceId": "math-tzgg",
