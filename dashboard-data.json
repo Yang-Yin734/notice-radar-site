@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-21T08:06:05.006Z",
- "total": 21547,
+ "generatedAt": "2026-12-21T08:36:02.875Z",
+ "total": 21602,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 5345
+   "sourceName": "教务处·通知公告",
+   "count": 5368
   },
   {
    "sourceId": "foreign-tzgg",
@@ -14,18 +14,18 @@
   },
   {
    "sourceId": "sem-tzgg",
-   "sourceName": "卫生管理学院·通知公告",
-   "count": 946
+   "sourceName": "商学院·通知公告",
+   "count": 951
   },
   {
    "sourceId": "math-tzgg",
-   "sourceName": "数学科学学院·通知公告",
-   "count": 868
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 869
   },
   {
    "sourceId": "econ-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "count": 842
+   "sourceName": "经济学院·通知公告",
+   "count": 844
   },
   {
    "sourceId": "law-tzgg",
@@ -35,27 +35,27 @@
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
-   "count": 700
+   "count": 701
   },
   {
    "sourceId": "cs-tzgg",
-   "sourceName": "网络空间安全学院·通知公告",
-   "count": 570
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "count": 571
   },
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
-   "count": 549
+   "count": 550
   },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 519
+   "count": 522
   },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理学院·通知公告",
-   "count": 460
+   "count": 462
   },
   {
    "sourceId": "info-tzgg",
@@ -63,14 +63,14 @@
    "count": 433
   },
   {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械科学与工程学院·通知公告",
-   "count": 420
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 423
   },
   {
-   "sourceId": "materials-tzgg",
-   "sourceName": "新能源与材料学院·通知公告",
-   "count": 416
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与汽车工程学院·通知公告",
+   "count": 421
   },
   {
    "sourceId": "literature-tzgg",
@@ -79,8 +79,8 @@
   },
   {
    "sourceId": "env-tzgg",
-   "sourceName": "环境与建筑学院·通知公告",
-   "count": 376
+   "sourceName": "海洋资源与环境学院·通知公告",
+   "count": 378
   },
   {
    "sourceId": "ee-tzgg",
@@ -90,7 +90,7 @@
   {
    "sourceId": "civil-tzgg",
    "sourceName": "土木工程学院·通知公告",
-   "count": 308
+   "count": 309
   },
   {
    "sourceId": "art-tzgg",
@@ -255,7 +255,7 @@
   {
    "sourceId": "jwc-jxtz",
    "sourceName": "教务处·教学通知",
-   "count": 36
+   "count": 37
   },
   {
    "sourceId": "tyxy-tzgg",
@@ -393,6 +393,11 @@
    "count": 22
   },
   {
+   "sourceId": "see-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "count": 21
+  },
+  {
    "sourceId": "acupuncture-tzgg",
    "sourceName": "针灸推拿学院·通知公告",
    "count": 21
@@ -425,11 +430,6 @@
   {
    "sourceId": "rsc-tzgg",
    "sourceName": "人事部·通知公告",
-   "count": 20
-  },
-  {
-   "sourceId": "see-tzgg",
-   "sourceName": "电子工程学院·通知公告",
    "count": 20
   },
   {
@@ -498,6 +498,11 @@
    "count": 18
   },
   {
+   "sourceId": "jwc-tztg",
+   "sourceName": "教务处·通知通告",
+   "count": 18
+  },
+  {
    "sourceId": "forestry-tzgg",
    "sourceName": "林学院·通知公告",
    "count": 18
@@ -515,11 +520,6 @@
   {
    "sourceId": "gjjlxy-tzgg",
    "sourceName": "国际交流学院·通知公告",
-   "count": 17
-  },
-  {
-   "sourceId": "jwc-tztg",
-   "sourceName": "教务处·通知通告",
    "count": 17
   },
   {
@@ -703,6 +703,11 @@
    "count": 12
   },
   {
+   "sourceId": "jmxy-tzgg",
+   "sourceName": "国际经贸学院·通知公告",
+   "count": 12
+  },
+  {
    "sourceId": "math-xg-tzgg",
    "sourceName": "数学科学学院·学工通知",
    "count": 12
@@ -865,11 +870,6 @@
   {
    "sourceId": "nmxy1-tzgg",
    "sourceName": "农牧学院·通知公告",
-   "count": 10
-  },
-  {
-   "sourceId": "jmxy-tzgg",
-   "sourceName": "国际经贸学院·通知公告",
    "count": 10
   },
   {
@@ -1849,6 +1849,489 @@
   }
  ],
  "items": [
+  {
+   "id": "7d6893416505a2f2",
+   "sourceId": "jwc-jxtz",
+   "sourceName": "教务处·教学通知",
+   "school": "xjtu",
+   "title": "[竞赛安排]关于第十二届全国大学生机械创新设计大赛数字孪生设计挑战赛推荐报名结果的通知",
+   "url": "https://jwc.xjtu.edu.cn/info/1172/10732.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:31:36.200Z"
+  },
+  {
+   "id": "1a14937261895480",
+   "sourceId": "see-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "xidian",
+   "title": "电子工程学院关于“吃空饷”问题自查自纠的情况公示",
+   "url": "https://see.xidian.edu.cn/info/1052/136401.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:31:19.021Z"
+  },
+  {
+   "id": "daab73a22a42cc40",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "sicau",
+   "title": "土木工程学院关于2026年度教职工年度考核结果的公示",
+   "url": "https://tmgcxy.sicau.edu.cn/info/1046/12474.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:31:15.980Z"
+  },
+  {
+   "id": "f52e34161ee0e3ed",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "sicau",
+   "title": "关于2026-2027-1学期智慧树平台在线考试的通知",
+   "url": "https://jiaowu.sicau.edu.cn/web/web/web/gwshenshow_x_2019.asp?bianhao=7161",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:31:12.137Z"
+  },
+  {
+   "id": "dd9315a91d566151",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "scau",
+   "title": "关于做好我院2026年度华大生物奖助学金评审工作的通知",
+   "url": "http://life.scau.edu.cn/2026/1221/c19097a454737/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-23",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:31:06.008Z"
+  },
+  {
+   "id": "6db934c47439e764",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "qdu",
+   "title": "关于做好2027届毕业论文（设计）选题和开题工作的通知",
+   "url": "https://jwc.qdu.edu.cn/info/1009/6745.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:30:56.636Z"
+  },
+  {
+   "id": "c4a3d418f3e5ec2c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "qdu",
+   "title": "【转发通知】山东省2027年上半年全国计算机等级考试报考须知",
+   "url": "https://jwc.qdu.edu.cn/info/1009/6744.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:30:56.636Z"
+  },
+  {
+   "id": "e9b6504643776f66",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·公告通知",
+   "school": "njtech",
+   "title": "关于公布2026年秋季学期退役大学生士兵转专业面试安排的通知",
+   "url": "https://jwc.njtech.edu.cn/info/1158/7097.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:30:47.583Z"
+  },
+  {
+   "id": "c2d58c33bf3a3237",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·学生通知",
+   "school": "hrbeu2",
+   "title": "【选课中心】2026-2027学年第二学期网络选课指南（面向校本部2026级本科生）",
+   "url": "https://bksy.nefu.edu.cn/info/1022/8785.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:30:38.070Z"
+  },
+  {
+   "id": "f00c8de99017ff54",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "sdut",
+   "title": "计算机科学与技术学院2027届本科毕业设计选题工作的通知",
+   "url": "https://jsjxy.sdut.edu.cn/2026/1221/c7529a579911/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "教务·通知公告"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:30:35.991Z"
+  },
+  {
+   "id": "7bf06f378f5eaecf",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "nankai",
+   "title": "【博士招生】经济学院2027年“申请-考核”制博士招生进入调剂面试的考生名单",
+   "url": "https://economics.nankai.edu.cn/2026/1221/c16001a609392/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:30:08.302Z"
+  },
+  {
+   "id": "860ec5d020e3995f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hdu",
+   "title": "关于开放2026-2027-1期末考试安排信息查询的通知",
+   "url": "https://jwc.hdu.edu.cn/2026/1221/c13022a303965/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:29:42.796Z"
+  },
+  {
+   "id": "bc10020cd24009f7",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "buaa",
+   "title": "化学学院关于2026年“北航之友”奖学金、社会助学金推荐结果的公示",
+   "url": "http://sce.buaa.edu.cn/info/1014/2474.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:29:11.163Z"
+  },
+  {
+   "id": "05c54de582998720",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010628",
+   "title": "参加（过）顶岗实习凉山支教的2027年毕业生四川省优秀大学生名单",
+   "url": "https://www.xcc.edu.cn/jwc/sy47/gsgg/893393/index.html",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:28:09.545Z"
+  },
+  {
+   "id": "a61513b8855974e5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4146013811",
+   "title": "2027年度海南省高等学校教育教学改革研究项目拟推荐申报名单公示 2026-12-21 14:51",
+   "url": "https://jwc.qtnu.edu.cn/info/1041/9241.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:27:53.641Z"
+  },
+  {
+   "id": "003b9ab2306ee8ac",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "关于2026年度教师教学创新大赛拟推荐名单的公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/5983.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:27:37.282Z"
+  },
+  {
+   "id": "2ada2a4e2d6d25fd",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4143011528",
+   "title": "商学院2026级学生转专业工作方案",
+   "url": "https://www.hnit.edu.cn/jgxy/info/1116/15546.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:26:33.856Z"
+  },
+  {
+   "id": "3b7f1dec0a15ff99",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4143011528",
+   "title": "关于新入职全日制博士毕业生一次性补贴申报的公示",
+   "url": "https://www.hnit.edu.cn/jgxy/info/1116/15543.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-21",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:26:33.856Z"
+  },
+  {
+   "id": "7bb9689fce8ce68f",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142014099",
+   "title": "关于数学与统计学院2026年第四届荣耀数统之星学生名单公示",
+   "url": "https://sty.hue.edu.cn/2026/1221/c12239a209004/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:26:30.896Z"
+  },
+  {
+   "id": "21927e9b884fabd9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011517",
+   "title": "关于开展2026-2027学年学生转专业工作的通知",
+   "url": "http://jwc.haue.edu.cn/info/1005/4919.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:25:54.258Z"
+  },
+  {
+   "id": "6214f7ac545fc6b5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4141010482",
+   "title": "关于做好2027年度高等学校教师资格考试有关事项的通知",
+   "url": "https://www.lynu.edu.cn/news.jsp?urltype=news.NewsContentUrl&wbtreeid=1002&wbnewsid=23750",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:40.840Z"
+  },
+  {
+   "id": "2581ef2f5c239a30",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010078",
+   "title": "关于2026-2027学年第二学期本科生网上选课的通知 12-21",
+   "url": "https://www2.ncwu.edu.cn/jiaowu/info/1008/3042.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-22",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:37.435Z"
+  },
+  {
+   "id": "1abd371f46ee6ed1",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理科学与工程学院·通知公告",
+   "school": "4137010456",
+   "title": "山东财经大学圣泉书院第二届大学生编程竞赛获奖名单公示",
+   "url": "https://gkgc.sdufe.edu.cn/info/1099/19400.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:25:05.445Z"
+  },
+  {
+   "id": "c0f3b68dcc2c257b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135013762",
+   "title": "福州外语外贸学院教务处关于进一步加强期末考试考风考纪的通知",
+   "url": "https://www.fzfu.edu.cn/jwc/info/1082/5575.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:24:21.710Z"
+  },
+  {
+   "id": "d9b1d7ac1bfb8ce1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135013762",
+   "title": "福州外语外贸学院教务处关于2027年3月全国计算机等级考试报名工作的通知",
+   "url": "https://www.fzfu.edu.cn/jwc/info/1082/5573.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:24:21.710Z"
+  },
+  {
+   "id": "70152e660b4c6975",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135013470",
+   "title": "关于2026-2027学年第1学期转专业学生名单的公示",
+   "url": "javascript:void(0);",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:24:16.761Z"
+  },
+  {
+   "id": "2123b9608e3c705f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "卫生管理学院·通知公告",
+   "school": "4135010392",
+   "title": "卫生管理学院关于自编教材《医患沟通技巧》拟出版情况的公示",
+   "url": "https://wsgl.fjmu.edu.cn/2026/1221/c7985a223706/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:24:09.580Z"
+  },
+  {
+   "id": "218ab070a9ff663c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013612",
+   "title": "关于2026-2027学年第二学期学生选课安排的通知",
+   "url": "https://jwc.hfit.edu.cn/2026/1221/c347a4571/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:24:07.683Z"
+  },
+  {
+   "id": "bff3470538af913e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013612",
+   "title": "关于2027年3月全国计算机等级考试的报名通知",
+   "url": "https://jwc.hfit.edu.cn/2026/1221/c347a4572/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:24:07.683Z"
+  },
+  {
+   "id": "22742e2a08cce2e8",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与汽车工程学院·通知公告",
+   "school": "4135010388",
+   "title": "机械与汽车工程学院2026-2027学年第一学期苍霞乐跑课程学生校内参赛次数抵扣的公示",
+   "url": "https://jxxy.fjut.edu.cn/2026/1221/c4792a275649/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:24:03.788Z"
+  },
+  {
+   "id": "3d5fa787eb98316f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122013605",
+   "title": "2027年上半年全国计算机等级考试报名通知",
+   "url": "http://jwc.jladi.com/2026/1221/c436a59814/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:22:29.628Z"
+  },
+  {
+   "id": "53e5a748f9ba5958",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010149",
+   "title": "马克思主义学院2027届优秀毕业生公示",
+   "url": "https://szb.syuct.edu.cn/info/1033/1919.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:22:00.494Z"
+  },
+  {
+   "id": "f33d9347f2eeb9f3",
+   "sourceId": "env-tzgg",
+   "sourceName": "海洋资源与环境学院·通知公告",
+   "school": "4113010798",
+   "title": "海洋资源与环境学院关于校级2026年毕业生就业工作先进工作者、创新创业工作先进工作者拟推荐人选的公示",
+   "url": "https://hyxy.hevttc.edu.cn/info/1106/4665.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:21:19.136Z"
+  },
+  {
+   "id": "7e8d79f7a3bac9fb",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4113010076",
+   "title": "材料学院关于中级职称考核认定情况的公示",
+   "url": "https://cailiao.hebeu.edu.cn/info/1013/44551.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:20:58.063Z"
+  },
   {
    "id": "a7cb741984bfde80",
    "sourceId": "bksy-tzgg",
@@ -12363,6 +12846,20 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:01:16.963Z"
+  },
+  {
+   "id": "3b24a523b3d206a8",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4161010709",
+   "title": "全国高校商业精英挑战赛会计与商业管理案例竞赛校内选拔赛通知",
+   "url": "https://guanlixy.xpu.edu.cn/info/1418/45881.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:28:41.862Z"
   },
   {
    "id": "4826a20a9567ff46",
@@ -26658,6 +27155,76 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-06T23:07:35.984Z"
+  },
+  {
+   "id": "323543a6cb6cd0f9",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "4141010078",
+   "title": "2026年度自立自强风采展示-国家奖学金获得者田子娴",
+   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2817.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:22.825Z"
+  },
+  {
+   "id": "45721db11462c678",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "4141010078",
+   "title": "2026年度自立自强风采展示-国家奖学金获得者王铜榜",
+   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2818.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:22.825Z"
+  },
+  {
+   "id": "baa2cdb02631107d",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "4141010078",
+   "title": "2026年度自立自强风采展示-国家奖学金获得者李园园",
+   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2815.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:22.825Z"
+  },
+  {
+   "id": "d86472090e673a8f",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "4141010078",
+   "title": "2026年度自立自强风采展示-国家奖学金获得者韩忆童",
+   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2814.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:22.825Z"
+  },
+  {
+   "id": "e5d9d3d99509cc1a",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "4141010078",
+   "title": "2026年度自立自强风采展示-国家奖学金获得者宋诗琪",
+   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2816.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:22.825Z"
   },
   {
    "id": "30178e489d2610f2",
@@ -45115,6 +45682,34 @@
    "firstSeenAt": "2026-11-21T11:46:50.042Z"
   },
   {
+   "id": "d8d44a27091ca5dc",
+   "sourceId": "jwc-tztg",
+   "sourceName": "教务处·通知通告",
+   "school": "ustb",
+   "title": "北京科技大学2026-2027学年第一学期《工科物理BII》《工科物理BI》《理科物理AI》 《力学》《光学》 《工科物理II(高精尖班)》期中考试安排通知",
+   "url": "https://jwc.ustb.edu.cn/tztg/819d2d6334de4b16ae4274e561178010.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:31:03.711Z"
+  },
+  {
+   "id": "ef29f73970829901",
+   "sourceId": "jmxy-tzgg",
+   "sourceName": "国际经贸学院·通知公告",
+   "school": "4122011261",
+   "title": "国际经贸学院2026-2027学年第一学期重修考试安排",
+   "url": "https://jmxy.jlbtc.edu.cn/info/1096/13950.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:22:25.958Z"
+  },
+  {
    "id": "e4ef702975627f6e",
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
@@ -55384,6 +55979,20 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-11-12T07:10:30.674Z"
+  },
+  {
+   "id": "7aeb5af391224f76",
+   "sourceId": "jmxy-tzgg",
+   "sourceName": "国际经贸学院·通知公告",
+   "school": "4122011261",
+   "title": "国际经贸学院2026-2027学年第一学期期末考试安排",
+   "url": "https://jmxy.jlbtc.edu.cn/info/1096/13970.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:22:25.958Z"
   },
   {
    "id": "02500cfb32798520",
@@ -219331,6 +219940,20 @@
    "firstSeenAt": "2026-12-15T05:09:31.998Z"
   },
   {
+   "id": "7f4a29727bd1190f",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4135010388",
+   "title": "马克思主义学院关于推荐申报2023年专业技术职务人员情况的公示",
+   "url": "https://mkszyxy.fjut.edu.cn/2023/0907/c5454a221269/page.htm",
+   "date": "2023-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:24:03.788Z"
+  },
+  {
    "id": "d58440f12059eeb3",
    "sourceId": "law-tzgg",
    "sourceName": "法学与公共管理学院、应急管理学院·通知公告",
@@ -223990,6 +224613,20 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:42.559Z"
+  },
+  {
+   "id": "e357e8736d23edc2",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4135010388",
+   "title": "公示",
+   "url": "https://mkszyxy.fjut.edu.cn/2022/0808/c5454a200754/page.htm",
+   "date": "2022-08-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:24:03.788Z"
   },
   {
    "id": "53f33be7bf74094b",
@@ -232416,6 +233053,148 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T06:21:21.352Z"
+  },
+  {
+   "id": "eddafcf3e01ccf13",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "pku",
+   "title": "北京大学经济学院2026-2027学年第一学期期末考试周时间表",
+   "url": "https://econ.pku.edu.cn/jxxm_20211101101134110383/jxtzgg/7e69da6cb4b0496d9593c90052fb005e.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:30:26.382Z"
+  },
+  {
+   "id": "217243d32fc75234",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子信息学院·通知公告",
+   "school": "4153010681",
+   "title": "云南师范大学物理与电子信息学院2027 年博士研究生报名资格审核通过名单（第一批次）",
+   "url": "https://wdxy.ynnu.edu.cn/info/1102/2673.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-27",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:28:48.841Z"
+  },
+  {
+   "id": "881a3d4d99822c01",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013668",
+   "title": "2027年“专升本”学生专科阶段专业成绩核算方案和排名规则",
+   "url": "https://jwc.cdutetc.cn/c/ce85e8b8-a216-410e-8f0b-8d74b17ba610.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:28:11.155Z"
+  },
+  {
+   "id": "59d31709cce942be",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011326",
+   "title": "关于2026-2027学年第一学期期末考试“诚信考场”申请结果的公示",
+   "url": "https://www.xyafu.edu.cn/jwc/info/1091/3288.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:32.579Z"
+  },
+  {
+   "id": "6306ae40f510e948",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132013655",
+   "title": "2027年3月全国计算机等级考试报名公告2026-12-21",
+   "url": "https://jkc.nhjcxy.edu.cn/tzgg/jwxj/webinfo/2026/12/1799109213412834.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:23:42.193Z"
+  },
+  {
+   "id": "7da73381a9cb93be",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013288",
+   "title": "关于做好结业生换发毕业和学位证书工作的通知",
+   "url": "https://jwc.zsit.edu.cn/info/1344/26920.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:23:37.006Z"
+  },
+  {
+   "id": "ffcc0ec848eb3136",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122013602",
+   "title": "长春电子科技学院2026年教改结项名单公示",
+   "url": "https://jwc.changdian2001.com/tongzhi/37.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:22:27.687Z"
+  },
+  {
+   "id": "147cc51999bc79e2",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与安全工程学院·通知公告",
+   "school": "4121010149",
+   "title": "环境与安全工程学院2027届优秀毕业生公示",
+   "url": "https://huanjing.syuct.edu.cn/info/1048/2121.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:22:00.494Z"
+  },
+  {
+   "id": "6e7756a62d7327e6",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4112010060",
+   "title": "材料科学与工程学院2026-2027学年第2学期选课指导组工作日程表",
+   "url": "https://clxy.tjut.edu.cn/info/1052/3971.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:20:34.219Z"
+  },
+  {
+   "id": "bad5b0a7c47eaa3a",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4112010060",
+   "title": "物理科学与技术学院选课指导组工作日程表",
+   "url": "https://physics.tjut.edu.cn/info/1020/3197.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:20:34.219Z"
   },
   {
    "id": "9701118f1793d6fd",

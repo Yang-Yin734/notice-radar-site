@@ -3,18 +3,18 @@
  "name": "东北林业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-15T14:40:46.520Z",
- "total": 29,
+ "generatedAt": "2026-12-21T08:35:43.690Z",
+ "total": 30,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·学生通知",
+   "count": 11
+  },
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学化工与资源利用学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "本科生院·学生通知",
-   "count": 10
   },
   {
    "sourceId": "marxism-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "本科生院·学生通知"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "文法学院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "c2d58c33bf3a3237",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·学生通知",
+   "school": "hrbeu2",
+   "title": "【选课中心】2026-2027学年第二学期网络选课指南（面向校本部2026级本科生）",
+   "url": "https://bksy.nefu.edu.cn/info/1022/8785.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:30:38.070Z",
+   "unit": "本科生院"
+  },
   {
    "id": "30d3d3ca4e166ea9",
    "sourceId": "chemeng-tzgg",

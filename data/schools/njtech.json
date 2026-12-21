@@ -3,13 +3,13 @@
  "name": "南京工业大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-18T02:35:48.115Z",
- "total": 47,
+ "generatedAt": "2026-12-21T08:35:47.859Z",
+ "total": 48,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·公告通知",
-   "count": 13
+   "count": 14
   },
   {
    "sourceId": "tyxy-tzgg",
@@ -34,20 +34,20 @@
  ],
  "units": [
   {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·公告通知"
+   ],
+   "count": 14
+  },
+  {
    "id": "体育学院",
    "name": "体育学院",
    "sources": [
     "体育学院·通知公告"
    ],
    "count": 14
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·公告通知"
-   ],
-   "count": 13
   },
   {
    "id": "语言文化学院",
@@ -93,6 +93,21 @@
   }
  },
  "items": [
+  {
+   "id": "e9b6504643776f66",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·公告通知",
+   "school": "njtech",
+   "title": "关于公布2026年秋季学期退役大学生士兵转专业面试安排的通知",
+   "url": "https://jwc.njtech.edu.cn/info/1158/7097.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:30:47.583Z",
+   "unit": "教务处"
+  },
   {
    "id": "fe9757323ade1a1d",
    "sourceId": "jwc-tzgg",

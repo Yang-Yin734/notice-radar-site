@@ -3,9 +3,14 @@
  "name": "沈阳化工大学",
  "province": "辽宁省",
  "city": "沈阳市",
- "generatedAt": "2026-12-21T04:33:30.813Z",
- "total": 43,
+ "generatedAt": "2026-12-21T08:33:31.891Z",
+ "total": 45,
  "bySource": [
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "jwc-ksgl",
    "sourceName": "教务·考试管理",
@@ -17,24 +22,19 @@
    "count": 9
   },
   {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 8
-  },
-  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·教学运行管理",
    "count": 6
   },
   {
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与安全工程学院·通知公告",
+   "count": 7
+  },
+  {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "env-tzgg",
-   "sourceName": "环境与安全工程学院·通知公告",
-   "count": 6
   }
  ],
  "units": [
@@ -61,7 +61,7 @@
    "sources": [
     "马克思主义学院·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "外国语学院",
@@ -77,7 +77,7 @@
    "sources": [
     "环境与安全工程学院·通知公告"
    ],
-   "count": 6
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -113,6 +113,21 @@
   }
  },
  "items": [
+  {
+   "id": "53e5a748f9ba5958",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010149",
+   "title": "马克思主义学院2027届优秀毕业生公示",
+   "url": "https://szb.syuct.edu.cn/info/1033/1919.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:22:00.494Z",
+   "unit": "马克思主义学院"
+  },
   {
    "id": "2d2fc49f3d005388",
    "sourceId": "jwc-ksgl",
@@ -553,6 +568,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:02:39.377Z",
    "unit": "机械与动力工程学院"
+  },
+  {
+   "id": "147cc51999bc79e2",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与安全工程学院·通知公告",
+   "school": "4121010149",
+   "title": "环境与安全工程学院2027届优秀毕业生公示",
+   "url": "https://huanjing.syuct.edu.cn/info/1048/2121.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:22:00.494Z",
+   "unit": "环境与安全工程学院"
   },
   {
    "id": "0b20026b30857b23",

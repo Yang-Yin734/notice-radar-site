@@ -3,13 +3,13 @@
  "name": "杭州电子科技大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-21T02:35:38.221Z",
- "total": 56,
+ "generatedAt": "2026-12-21T08:35:40.967Z",
+ "total": 57,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 11
+   "count": 12
   },
   {
    "sourceId": "acc-tzgg",
@@ -44,18 +44,18 @@
  ],
  "units": [
   {
-   "id": "管理学院",
-   "name": "管理学院",
-   "sources": [
-    "管理学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
    ],
    "count": 11
   },
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "860ec5d020e3995f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hdu",
+   "title": "关于开放2026-2027-1期末考试安排信息查询的通知",
+   "url": "https://jwc.hdu.edu.cn/2026/1221/c13022a303965/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:29:42.796Z",
+   "unit": "教务处"
+  },
   {
    "id": "cc505b51633dda96",
    "sourceId": "jwc-tzgg",

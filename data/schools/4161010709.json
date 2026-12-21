@@ -3,18 +3,18 @@
  "name": "西安工程大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-15T14:40:24.422Z",
- "total": 27,
+ "generatedAt": "2026-12-21T08:35:21.675Z",
+ "total": 28,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "marxism-tzgg",
@@ -45,25 +45,40 @@
    "count": 9
   },
   {
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "计算机科学学院",
    "name": "计算机科学学院",
    "sources": [
     "计算机科学学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "管理学院",
-   "name": "管理学院",
-   "sources": [
-    "管理学院·通知公告"
-   ],
-   "count": 3
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "3b24a523b3d206a8",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4161010709",
+   "title": "全国高校商业精英挑战赛会计与商业管理案例竞赛校内选拔赛通知",
+   "url": "https://guanlixy.xpu.edu.cn/info/1418/45881.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:28:41.862Z",
+   "unit": "管理学院"
+  },
   {
    "id": "5897a849d7b5374a",
    "sourceId": "ee-tzgg",

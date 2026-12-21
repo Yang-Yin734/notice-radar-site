@@ -3,9 +3,14 @@
  "name": "华北水利水电大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-21T04:34:25.780Z",
- "total": 39,
+ "generatedAt": "2026-12-21T08:34:26.282Z",
+ "total": 45,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
@@ -17,19 +22,14 @@
    "count": 5
   },
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 3
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "count": 17
   },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "公共管理学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "energy-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "材料学院·通知公告"
    ],
-   "count": 12
+   "count": 17
   },
   {
    "id": "电气工程学院",
@@ -84,18 +84,18 @@
    "count": 5
   },
   {
-   "id": "公共管理学院",
-   "name": "公共管理学院",
-   "sources": [
-    "公共管理学院·通知公告"
-   ],
-   "count": 3
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "公共管理学院",
+   "name": "公共管理学院",
+   "sources": [
+    "公共管理学院·通知公告"
    ],
    "count": 3
   }
@@ -103,6 +103,22 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "2581ef2f5c239a30",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010078",
+   "title": "关于2026-2027学年第二学期本科生网上选课的通知 12-21",
+   "url": "https://www2.ncwu.edu.cn/jiaowu/info/1008/3042.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-22",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:37.435Z",
+   "unit": "教务"
+  },
   {
    "id": "7fc284a7dbe834c8",
    "sourceId": "electrical-tzgg",
@@ -162,6 +178,81 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:06:28.516Z",
    "unit": "教务"
+  },
+  {
+   "id": "323543a6cb6cd0f9",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "4141010078",
+   "title": "2026年度自立自强风采展示-国家奖学金获得者田子娴",
+   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2817.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:22.825Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "45721db11462c678",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "4141010078",
+   "title": "2026年度自立自强风采展示-国家奖学金获得者王铜榜",
+   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2818.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:22.825Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "baa2cdb02631107d",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "4141010078",
+   "title": "2026年度自立自强风采展示-国家奖学金获得者李园园",
+   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2815.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:22.825Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "d86472090e673a8f",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "4141010078",
+   "title": "2026年度自立自强风采展示-国家奖学金获得者韩忆童",
+   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2814.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:22.825Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "e5d9d3d99509cc1a",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "4141010078",
+   "title": "2026年度自立自强风采展示-国家奖学金获得者宋诗琪",
+   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2816.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:25:22.825Z",
+   "unit": "材料学院"
   },
   {
    "id": "d7acb226f77d039f",

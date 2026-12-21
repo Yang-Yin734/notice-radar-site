@@ -3,9 +3,14 @@
  "name": "西安电子科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-18T10:36:00.717Z",
- "total": 62,
+ "generatedAt": "2026-12-21T08:36:00.321Z",
+ "total": 63,
  "bySource": [
+  {
+   "sourceId": "see-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "phy-tzgg",
    "sourceName": "物理学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "see-tzgg",
-   "sourceName": "电子工程学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "cs-jxtz",
@@ -76,20 +76,20 @@
    "count": 8
   },
   {
+   "id": "电子工程学院",
+   "name": "电子工程学院",
+   "sources": [
+    "电子工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "网络与信息安全学院",
    "name": "网络与信息安全学院",
    "sources": [
     "网络与信息安全学院·教学通知"
    ],
    "count": 5
-  },
-  {
-   "id": "电子工程学院",
-   "name": "电子工程学院",
-   "sources": [
-    "电子工程学院·通知公告"
-   ],
-   "count": 4
   },
   {
    "id": "数学与统计学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "1a14937261895480",
+   "sourceId": "see-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "xidian",
+   "title": "电子工程学院关于“吃空饷”问题自查自纠的情况公示",
+   "url": "https://see.xidian.edu.cn/info/1052/136401.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:31:19.021Z",
+   "unit": "电子工程学院"
+  },
   {
    "id": "9e1c1f403382616d",
    "sourceId": "phy-tzgg",

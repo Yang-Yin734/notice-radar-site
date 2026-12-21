@@ -3,9 +3,14 @@
  "name": "北京航空航天大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-21T06:35:33.252Z",
- "total": 63,
+ "generatedAt": "2026-12-21T08:35:33.353Z",
+ "total": 64,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "math-tzgg",
@@ -97,7 +97,7 @@
    "sources": [
     "化学学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "bc10020cd24009f7",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "buaa",
+   "title": "化学学院关于2026年“北航之友”奖学金、社会助学金推荐结果的公示",
+   "url": "http://sce.buaa.edu.cn/info/1014/2474.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:29:11.163Z",
+   "unit": "化学学院"
+  },
   {
    "id": "e67e31e4e74a6b2e",
    "sourceId": "econ-tzgg",

@@ -3,23 +3,23 @@
  "name": "四川农业大学",
  "province": "四川省",
  "city": "雅安市",
- "generatedAt": "2026-12-21T02:35:50.976Z",
- "total": 51,
+ "generatedAt": "2026-12-21T08:35:53.895Z",
+ "total": 53,
  "bySource": [
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 4
-  },
   {
    "sourceId": "civil-tzgg",
    "sourceName": "土木工程学院·通知公告",
-   "count": 9
+   "count": 10
   },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 23
+   "count": 24
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 4
   },
   {
    "sourceId": "env-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 23
+   "count": 24
   },
   {
    "id": "环境学院",
@@ -55,7 +55,7 @@
    "sources": [
     "土木工程学院·通知公告"
    ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "公共管理学院",
@@ -149,6 +149,36 @@
   }
  },
  "items": [
+  {
+   "id": "daab73a22a42cc40",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "sicau",
+   "title": "土木工程学院关于2026年度教职工年度考核结果的公示",
+   "url": "https://tmgcxy.sicau.edu.cn/info/1046/12474.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:31:15.980Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "f52e34161ee0e3ed",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "sicau",
+   "title": "关于2026-2027-1学期智慧树平台在线考试的通知",
+   "url": "https://jiaowu.sicau.edu.cn/web/web/web/gwshenshow_x_2019.asp?bianhao=7161",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T08:31:12.137Z",
+   "unit": "教务处"
+  },
   {
    "id": "548d3d3482d498f9",
    "sourceId": "law-tzgg",
