@@ -3,18 +3,18 @@
  "name": "集美大学",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-22T02:40:46.649Z",
- "total": 42,
+ "generatedAt": "2026-12-22T04:40:44.052Z",
+ "total": 44,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机工程学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 5
   },
   {
    "sourceId": "sem-tzgg",
@@ -73,7 +73,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 5
+   "count": 7
   },
   {
    "id": "工商管理学院",
@@ -203,6 +203,37 @@
   }
  },
  "items": [
+  {
+   "id": "2fe4e41875c6daf6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "jmu",
+   "title": "关于做好2027年3月福建省全国计算机等级考试（NCRE）报考的通知",
+   "url": "https://jwc.jmu.edu.cn/info/1211/49615.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T04:31:45.850Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "c77ef53d6e8dbfb1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "jmu",
+   "title": "关于做好2027年全国大学生英语竞赛报名的通知",
+   "url": "https://jwc.jmu.edu.cn/info/1211/49605.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T04:31:45.850Z",
+   "unit": "教务处"
+  },
   {
    "id": "f84f34a3376833fa",
    "sourceId": "cs-tzgg",

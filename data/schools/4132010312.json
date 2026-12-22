@@ -3,9 +3,14 @@
  "name": "南京医科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-16T12:33:48.059Z",
- "total": 38,
+ "generatedAt": "2026-12-22T04:38:46.390Z",
+ "total": 42,
  "bySource": [
+  {
+   "sourceId": "silin-tzgg",
+   "sourceName": "第四临床医学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "kfyxy-tzgg",
    "sourceName": "康复医学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "med-tzgg",
    "sourceName": "基础医学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "silin-tzgg",
-   "sourceName": "第四临床医学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "marxism-tzgg",
@@ -60,6 +60,14 @@
    "count": 9
   },
   {
+   "id": "第四临床医学院",
+   "name": "第四临床医学院",
+   "sources": [
+    "第四临床医学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
@@ -74,14 +82,6 @@
     "马克思主义学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "第四临床医学院",
-   "name": "第四临床医学院",
-   "sources": [
-    "第四临床医学院·通知公告"
-   ],
-   "count": 3
   },
   {
    "id": "基础医学院",
@@ -103,6 +103,66 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "a02a1734d0e3b42b",
+   "sourceId": "silin-tzgg",
+   "sourceName": "第四临床医学院·通知公告",
+   "school": "4132010312",
+   "title": "第四临床医学院2026年“明德眼视光” 奖学金获奖名单公示",
+   "url": "https://silin.njmu.edu.cn/2026/1222/c11086a312719/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T04:24:25.269Z",
+   "unit": "第四临床医学院"
+  },
+  {
+   "id": "cc38a97e6f916c2b",
+   "sourceId": "silin-tzgg",
+   "sourceName": "第四临床医学院·通知公告",
+   "school": "4132010312",
+   "title": "第四临床医学院2026年“目立康”奖学金获奖名单公示",
+   "url": "https://silin.njmu.edu.cn/2026/1222/c11086a312721/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T04:24:25.269Z",
+   "unit": "第四临床医学院"
+  },
+  {
+   "id": "e3aeb91345ff020f",
+   "sourceId": "silin-tzgg",
+   "sourceName": "第四临床医学院·通知公告",
+   "school": "4132010312",
+   "title": "第四临床医学院2026年“晓园”精神医学奖学金获奖名单公示",
+   "url": "https://silin.njmu.edu.cn/2026/1222/c11086a312722/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T04:24:25.269Z",
+   "unit": "第四临床医学院"
+  },
+  {
+   "id": "fcd614c421363227",
+   "sourceId": "silin-tzgg",
+   "sourceName": "第四临床医学院·通知公告",
+   "school": "4132010312",
+   "title": "第四临床医学院2026年“江苏恩华”精神医学奖学金获奖名单公示",
+   "url": "https://silin.njmu.edu.cn/2026/1222/c11086a312720/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T04:24:25.269Z",
+   "unit": "第四临床医学院"
+  },
   {
    "id": "b73eb9c00eda1880",
    "sourceId": "kfyxy-tzgg",

@@ -3,9 +3,14 @@
  "name": "上海海洋大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-21T04:33:44.537Z",
- "total": 113,
+ "generatedAt": "2026-12-22T04:38:42.787Z",
+ "total": 114,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 25
+  },
   {
    "sourceId": "engineering-tzgg",
    "sourceName": "工程学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "海洋生物资源与管理学院·通知公告",
    "count": 15
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 24
   },
   {
    "sourceId": "marxism-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 24
+   "count": 25
   },
   {
    "id": "海洋生物资源与管理学院",
@@ -90,6 +90,22 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "d494397233f5237b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010264",
+   "title": "2026-2027学年春、夏季学期选课通知",
+   "url": "https://jwc.shou.edu.cn/2026/1222/c11212a372412/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-07",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T04:23:54.705Z",
+   "unit": "教务"
+  },
   {
    "id": "1d12be1a05d6174c",
    "sourceId": "engineering-tzgg",

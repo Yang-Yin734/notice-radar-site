@@ -3,8 +3,8 @@
  "name": "河北工业大学",
  "province": "河北省",
  "city": "天津市",
- "generatedAt": "2026-12-21T10:35:40.862Z",
- "total": 42,
+ "generatedAt": "2026-12-22T04:40:39.656Z",
+ "total": 43,
  "bySource": [
   {
    "sourceId": "env-tzgg",
@@ -17,14 +17,14 @@
    "count": 17
   },
   {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 11
+  },
+  {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与健康工程学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 10
   }
  ],
  "units": [
@@ -42,7 +42,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "能源与环境工程学院",
@@ -442,6 +442,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:12:15.823Z",
    "unit": "经济管理学院"
+  },
+  {
+   "id": "c62f3ce4de7d97ec",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hebut",
+   "title": "关于2026年秋季学期大学英语期末考试的通知",
+   "url": "https://ugs.hebut.edu.cn/tzgg/cdd6202a2ef24e0b8c791231d20d76af.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T04:31:39.673Z",
+   "unit": "教务处"
   },
   {
    "id": "4e06264c731f1ecd",

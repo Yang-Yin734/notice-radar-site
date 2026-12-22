@@ -3,9 +3,14 @@
  "name": "成都信息工程大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-22T02:40:09.553Z",
- "total": 79,
+ "generatedAt": "2026-12-22T04:40:06.957Z",
+ "total": 80,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "count": 25
+  },
   {
    "sourceId": "software-tzgg",
    "sourceName": "软件工程学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "math-tzgg",
    "sourceName": "应用数学学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "自动化学院·通知公告",
-   "count": 24
   },
   {
    "sourceId": "env-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "自动化学院·通知公告"
    ],
-   "count": 24
+   "count": 25
   },
   {
    "id": "网络空间安全学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "d9bae4491c4b0b3e",
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "4151010621",
+   "title": "自动化学院2024-2026年四川省高等教育人才培养质量和教学改革项目结题验收的公示",
+   "url": "https://kzgcxy.cuit.edu.cn/info/2047/5122.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T04:29:33.187Z",
+   "unit": "自动化学院"
+  },
   {
    "id": "b29603cfad358bda",
    "sourceId": "software-tzgg",
