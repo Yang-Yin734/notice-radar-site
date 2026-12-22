@@ -3,9 +3,14 @@
  "name": "合肥工业大学",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-21T02:35:38.869Z",
- "total": 68,
+ "generatedAt": "2026-12-22T06:35:41.275Z",
+ "total": 69,
  "bySource": [
+  {
+   "sourceId": "microelec-tzgg",
+   "sourceName": "微电子学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境工程学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "microelec-tzgg",
-   "sourceName": "微电子学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "materials-tzgg",
@@ -97,7 +97,7 @@
    "sources": [
     "微电子学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "98d3cdb1412925d8",
+   "sourceId": "microelec-tzgg",
+   "sourceName": "微电子学院·通知公告",
+   "school": "hfut",
+   "title": "关于2026年“挑战杯”大学生课外学术科技作品竞赛拟推荐校赛项目的公示",
+   "url": "https://wdzxy.hfut.edu.cn/2026/1222/c5630a325663/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T06:30:12.355Z",
+   "unit": "微电子学院"
+  },
   {
    "id": "ad1d030e8de78b1b",
    "sourceId": "jwc-tzgg",

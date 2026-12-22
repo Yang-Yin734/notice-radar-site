@@ -3,17 +3,17 @@
  "name": "宿州学院",
  "province": "安徽省",
  "city": "宿州市",
- "generatedAt": "2026-12-17T08:34:01.902Z",
- "total": 48,
+ "generatedAt": "2026-12-22T06:34:01.303Z",
+ "total": 49,
  "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 8
-  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "count": 8
   },
   {
@@ -50,18 +50,18 @@
    "count": 13
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 8
-  },
-  {
    "id": "数学与统计学院",
    "name": "数学与统计学院",
    "sources": [
     "数学与统计学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
    ],
    "count": 8
   },
@@ -77,6 +77,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "c9e6169de9c7aabe",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4134010379",
+   "title": "数学与统计学院2026级学生转专业拟转出学生名单公示",
+   "url": "https://stxy.ahszu.edu.cn/info/1013/11415.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T06:24:19.629Z",
+   "unit": "数学与统计学院"
+  },
   {
    "id": "f126d535296ae331",
    "sourceId": "jwc-tzgg",

@@ -3,13 +3,13 @@
  "name": "中国药科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-17T10:40:32.596Z",
- "total": 46,
+ "generatedAt": "2026-12-22T06:35:34.218Z",
+ "total": 48,
  "bySource": [
   {
    "sourceId": "zyxy-tzgg",
    "sourceName": "中药学院·通知公告",
-   "count": 6
+   "count": 8
   },
   {
    "sourceId": "mhc-tzgg",
@@ -55,6 +55,14 @@
    "count": 8
   },
   {
+   "id": "中药学院",
+   "name": "中药学院",
+   "sources": [
+    "中药学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
    "id": "工学院",
    "name": "工学院",
    "sources": [
@@ -75,14 +83,6 @@
    "name": "生物药物学院",
    "sources": [
     "生物药物学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
-   "id": "中药学院",
-   "name": "中药学院",
-   "sources": [
-    "中药学院·通知公告"
    ],
    "count": 6
   }
@@ -512,6 +512,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "孟目的学院"
+  },
+  {
+   "id": "61d6cef8e365e1db",
+   "sourceId": "zyxy-tzgg",
+   "sourceName": "中药学院·通知公告",
+   "school": "cpu",
+   "title": "中药学院2026年度“天江奖教金”评选结果公示",
+   "url": "http://zyxy.cpu.edu.cn/cf/59/c9040a249689/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T06:29:29.780Z",
+   "unit": "中药学院"
+  },
+  {
+   "id": "9cb4b59cf79f59db",
+   "sourceId": "zyxy-tzgg",
+   "sourceName": "中药学院·通知公告",
+   "school": "cpu",
+   "title": "中药学院2026年度“中山制药卓越奖教金”评选结果公示",
+   "url": "http://zyxy.cpu.edu.cn/cf/58/c9040a249688/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T06:29:29.780Z",
+   "unit": "中药学院"
   },
   {
    "id": "212829b59805cff2",

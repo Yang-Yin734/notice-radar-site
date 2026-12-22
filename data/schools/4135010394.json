@@ -3,13 +3,18 @@
  "name": "福建师范大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-18T18:34:05.136Z",
- "total": 48,
+ "generatedAt": "2026-12-22T06:34:05.439Z",
+ "total": 49,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 7
   },
   {
    "sourceId": "jsjyxy-tzgg",
@@ -20,11 +25,6 @@
    "sourceId": "info-tzgg",
    "sourceName": "光电与信息工程学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "math-tzgg",
@@ -68,18 +68,18 @@
    "count": 7
   },
   {
-   "id": "教育学院",
-   "name": "教育学院",
-   "sources": [
-    "教育学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
    "id": "经济学院",
    "name": "经济学院",
    "sources": [
     "经济学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "教育学院",
+   "name": "教育学院",
+   "sources": [
+    "教育学院·通知公告"
    ],
    "count": 6
   },
@@ -164,6 +164,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:19:40.053Z",
    "unit": "教务"
+  },
+  {
+   "id": "0f2c2e01c808cdbb",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "关于推荐张养明、白华参评福建师范大学第八届“十佳辅导员”、第六届“十佳班主任”的公示",
+   "url": "https://jjxy.fjnu.edu.cn/01/15/c3814a459029/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T06:24:28.752Z",
+   "unit": "经济学院"
   },
   {
    "id": "e269d42f296278e2",
