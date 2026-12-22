@@ -3,9 +3,14 @@
  "name": "华中科技大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-19T12:35:42.113Z",
- "total": 87,
+ "generatedAt": "2026-12-22T08:41:03.840Z",
+ "total": 88,
  "bySource": [
+  {
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "cs-bks-tzgg",
    "sourceName": "计算机科学与技术学院·本科生通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "chem-bks-tzgg",
    "sourceName": "化学与化工学院·本科生通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "aia-tzgg",
-   "sourceName": "人工智能与自动化学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "ugs-tzgg",
@@ -97,7 +97,7 @@
    "sources": [
     "人工智能与自动化学院·通知公告"
    ],
-   "count": 7
+   "count": 8
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "a7b3ba272b57b109",
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "school": "hust",
+   "title": "《人工智能数学基础》 课程考试安排（含主校区和军山校区）",
+   "url": "https://aia.hust.edu.cn/info/1177/11797.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T08:31:53.996Z",
+   "unit": "人工智能与自动化学院"
+  },
   {
    "id": "18739f011257d75b",
    "sourceId": "cs-bks-tzgg",

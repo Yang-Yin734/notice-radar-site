@@ -3,9 +3,19 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-21T06:35:42.452Z",
- "total": 77,
+ "generatedAt": "2026-12-22T08:41:01.581Z",
+ "total": 79,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 15
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 10
+  },
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化工与化学学院·通知公告",
@@ -22,19 +32,9 @@
    "count": 14
   },
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 14
-  },
-  {
    "sourceId": "sme-tzgg",
    "sourceName": "机电工程学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "count": 9
   },
   {
    "sourceId": "math-tzgg",
@@ -52,18 +52,18 @@
    "count": 16
   },
   {
-   "id": "电子与信息工程学院",
-   "name": "电子与信息工程学院",
-   "sources": [
-    "电子与信息工程学院·学院公告"
-   ],
-   "count": 14
-  },
-  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "电子与信息工程学院",
+   "name": "电子与信息工程学院",
+   "sources": [
+    "电子与信息工程学院·学院公告"
    ],
    "count": 14
   },
@@ -76,18 +76,18 @@
    "count": 11
   },
   {
-   "id": "计算学部",
-   "name": "计算学部",
-   "sources": [
-    "计算学部·通知公告"
-   ],
-   "count": 9
-  },
-  {
    "id": "物理学院",
    "name": "物理学院",
    "sources": [
     "物理学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "计算学部",
+   "name": "计算学部",
+   "sources": [
+    "计算学部·通知公告"
    ],
    "count": 9
   },
@@ -203,6 +203,36 @@
   }
  },
  "items": [
+  {
+   "id": "25c5e85ae1fe643a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hit",
+   "title": "哈尔滨工业大学2027年国际寒暑期学校立项结果公示",
+   "url": "https://hituc.hit.edu.cn/2026/1222/c17860a409692/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T08:31:43.413Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "bcb25c62efc5542d",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "hit",
+   "title": "物理学院2025-2026年度本科生“中俄菁英”奖学金获奖人选公示",
+   "url": "https://physics.hit.edu.cn/2026/1222/c12332a409689/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T08:31:33.565Z",
+   "unit": "物理学院"
+  },
   {
    "id": "578d4cdc461b97e4",
    "sourceId": "chemeng-tzgg",

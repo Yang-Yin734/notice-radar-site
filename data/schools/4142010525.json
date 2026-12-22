@@ -3,8 +3,8 @@
  "name": "湖北汽车工业学院",
  "province": "湖北省",
  "city": "十堰市",
- "generatedAt": "2026-12-18T10:34:37.236Z",
- "total": 32,
+ "generatedAt": "2026-12-22T08:39:38.026Z",
+ "total": 33,
  "bySource": [
   {
    "sourceId": "transport-tzgg",
@@ -17,14 +17,14 @@
    "count": 5
   },
   {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外语外贸学院·通知公告",
+   "count": 2
+  },
+  {
    "sourceId": "sem-tzgg",
    "sourceName": "汽车商学院·通知公告",
    "count": 17
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外语外贸学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
@@ -58,7 +58,7 @@
    "sources": [
     "外语外贸学院·通知公告"
    ],
-   "count": 1
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -289,6 +289,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:06:51.095Z",
    "unit": "教务"
+  },
+  {
+   "id": "1895badf27ea46a6",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外语外贸学院·通知公告",
+   "school": "4142010525",
+   "title": "关于举办2027年全国大学生英语竞赛湖北赛区初赛的通知",
+   "url": "https://sfl.huat.edu.cn/info/1238/5835.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T08:27:37.730Z",
+   "unit": "外语外贸学院"
   },
   {
    "id": "c0f8fc622ad4ca05",

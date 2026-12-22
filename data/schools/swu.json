@@ -3,9 +3,14 @@
  "name": "西南大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-17T08:35:55.893Z",
- "total": 52,
+ "generatedAt": "2026-12-22T08:41:20.475Z",
+ "total": 53,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机与信息科学学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "chem-tzgg",
@@ -84,7 +84,7 @@
    "sources": [
     "物理科学与技术学院·通知公告"
    ],
-   "count": 6
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "fc4fe1b388ec78dd",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "swu",
+   "title": "2026年秋季学期普通本科结业证换发毕业证、补授学士学位学生审核名册",
+   "url": "https://physics.swu.edu.cn/info/1059/6288.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T08:32:37.206Z",
+   "unit": "物理科学与技术学院"
+  },
   {
    "id": "8da7a38ca5d618e6",
    "sourceId": "cs-tzgg",

@@ -3,9 +3,14 @@
  "name": "中山大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-16T10:35:55.456Z",
- "total": 85,
+ "generatedAt": "2026-12-22T08:41:21.394Z",
+ "total": 86,
  "bySource": [
+  {
+   "sourceId": "ssa-tzgg",
+   "sourceName": "社会学与人类学学院·通知公告",
+   "count": 16
+  },
   {
    "sourceId": "phys-bks-tzgg",
    "sourceName": "物理学院·本科生通知",
@@ -20,11 +25,6 @@
    "sourceId": "jwb-tzgg",
    "sourceName": "教务部·通知通告",
    "count": 4
-  },
-  {
-   "sourceId": "ssa-tzgg",
-   "sourceName": "社会学与人类学学院·通知公告",
-   "count": 15
   },
   {
    "sourceId": "seit-xs-tzgg",
@@ -67,7 +67,7 @@
    "sources": [
     "社会学与人类学学院·通知公告"
    ],
-   "count": 15
+   "count": 16
   },
   {
    "id": "电子与信息工程学院",
@@ -257,6 +257,21 @@
   }
  },
  "items": [
+  {
+   "id": "edee02ea7f5250a6",
+   "sourceId": "ssa-tzgg",
+   "sourceName": "社会学与人类学学院·通知公告",
+   "school": "sysu",
+   "title": "关于社会学与人类学学院2025-2026学年度凯丰奖助学金评选结果公示的通知",
+   "url": "http://ssa.sysu.edu.cn/article/4141",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T08:32:25.880Z",
+   "unit": "社会学与人类学学院"
+  },
   {
    "id": "60b1021ec33dc5ff",
    "sourceId": "phys-bks-tzgg",

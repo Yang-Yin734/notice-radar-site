@@ -3,9 +3,14 @@
  "name": "四川轻化工大学",
  "province": "四川省",
  "city": "自贡市",
- "generatedAt": "2026-12-18T18:35:06.588Z",
- "total": 59,
+ "generatedAt": "2026-12-22T08:40:16.586Z",
+ "total": 60,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子工程学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "info-tzgg",
    "sourceName": "自动化与信息工程学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子工程学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "civil-tzgg",
@@ -52,18 +52,18 @@
    "count": 13
   },
   {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [
-    "经济学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
    "id": "物理与电子工程学院",
    "name": "物理与电子工程学院",
    "sources": [
     "物理与电子工程学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
    ],
    "count": 11
   },
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "47d31d0adc56463d",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子工程学院·通知公告",
+   "school": "4151010622",
+   "title": "关于2026年“优秀大学生志愿服务组织”及“优秀大学生志愿者”的公示",
+   "url": "https://wldzxy.suse.edu.cn/2026/1222/c980a220203/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T08:29:15.785Z",
+   "unit": "物理与电子工程学院"
+  },
   {
    "id": "7807db20aeff723c",
    "sourceId": "info-tzgg",

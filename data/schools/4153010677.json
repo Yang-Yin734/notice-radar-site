@@ -3,18 +3,18 @@
  "name": "西南林业大学",
  "province": "云南省",
  "city": "昆明市",
- "generatedAt": "2026-12-15T14:40:19.960Z",
- "total": 51,
+ "generatedAt": "2026-12-22T08:40:25.619Z",
+ "total": 52,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 2
   },
   {
    "sourceId": "me-tzgg",
@@ -84,25 +84,41 @@
    "count": 6
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "经济管理学院",
    "name": "经济管理学院",
    "sources": [
     "经济管理学院·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 2
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "fc8a164716c7c987",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4153010677",
+   "title": "【学科竞赛】关于第十二届全国大学生生命科学竞赛（科学探究类）报名的通知",
+   "url": "https://jwc.swfu.edu.cn/info/1461/11121.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-05-31",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T08:29:50.931Z",
+   "unit": "教务"
+  },
   {
    "id": "6b7fd872ea06c6cd",
    "sourceId": "econ-tzgg",

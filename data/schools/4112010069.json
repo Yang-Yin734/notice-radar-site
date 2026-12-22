@@ -3,9 +3,14 @@
  "name": "天津商业大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-15T14:38:14.677Z",
- "total": 40,
+ "generatedAt": "2026-12-22T08:38:12.606Z",
+ "total": 41,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "accounting-tzgg",
    "sourceName": "会计学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 5
   },
   {
    "sourceId": "spm-tzgg",
@@ -68,7 +68,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
+   "count": 6
   },
   {
    "id": "马克思主义学院",
@@ -106,6 +106,22 @@
   }
  },
  "items": [
+  {
+   "id": "661ade819699aef1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010069",
+   "title": "关于2026-2027学年第二学期课程选课安排的通知",
+   "url": "https://www.tjcu.edu.cn/info/1080/34489.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-28",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T08:20:49.050Z",
+   "unit": "教务"
+  },
   {
    "id": "2a27cae9a5166f21",
    "sourceId": "accounting-tzgg",

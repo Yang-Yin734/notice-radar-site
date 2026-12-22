@@ -3,18 +3,18 @@
  "name": "湖北恩施学院",
  "province": "湖北省",
  "city": "恩施土家族苗族自治州",
- "generatedAt": "2026-12-15T05:24:26.814Z",
- "total": 44,
+ "generatedAt": "2026-12-22T08:39:42.521Z",
+ "total": 45,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "财经政法学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "art-tzgg",
    "sourceName": "艺术与体育学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "财经政法学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "jwc-tzgg",
@@ -47,20 +47,20 @@
    "count": 10
   },
   {
+   "id": "财经政法学院",
+   "name": "财经政法学院",
+   "sources": [
+    "财经政法学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 9
-  },
-  {
-   "id": "财经政法学院",
-   "name": "财经政法学院",
-   "sources": [
-    "财经政法学院·通知公告"
-   ],
-   "count": 8
   },
   {
    "id": "医学部",
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "6554488281e96018",
+   "sourceId": "law-tzgg",
+   "sourceName": "财经政法学院·通知公告",
+   "school": "4142013250",
+   "title": "湖北恩施学院财经政法学院2025-2026学年学生学科竞赛奖励信息公示",
+   "url": "https://cjzf.hbesxy.edu.cn/info/1035/3025.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T08:27:52.070Z",
+   "unit": "财经政法学院"
+  },
   {
    "id": "48689b100e87d8a8",
    "sourceId": "art-tzgg",
