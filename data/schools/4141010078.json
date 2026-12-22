@@ -3,13 +3,13 @@
  "name": "华北水利水电大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-21T08:34:26.282Z",
- "total": 45,
+ "generatedAt": "2026-12-22T02:39:26.525Z",
+ "total": 46,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 4
+   "count": 5
   },
   {
    "sourceId": "electrical-tzgg",
@@ -68,6 +68,14 @@
    "count": 5
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "能源与动力工程学院",
    "name": "能源与动力工程学院",
    "sources": [
@@ -84,14 +92,6 @@
    "count": 5
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 4
-  },
-  {
    "id": "公共管理学院",
    "name": "公共管理学院",
    "sources": [
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "4980b5b43f1a2696",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010078",
+   "title": "关于报送我校2027年转专业实施细则的通知 12-22",
+   "url": "https://www2.ncwu.edu.cn/jiaowu/info/1008/3045.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T02:27:18.506Z",
+   "unit": "教务"
+  },
   {
    "id": "2581ef2f5c239a30",
    "sourceId": "jwc-tzgg",

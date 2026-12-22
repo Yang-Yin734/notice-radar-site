@@ -3,13 +3,13 @@
  "name": "山西师范大学",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2026-12-15T10:33:22.735Z",
- "total": 31,
+ "generatedAt": "2026-12-22T02:38:24.664Z",
+ "total": 32,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 1
+   "count": 2
   },
   {
    "sourceId": "life-tzgg",
@@ -84,18 +84,18 @@
    "count": 3
   },
   {
-   "id": "化学与化工学院",
-   "name": "化学与化工学院",
-   "sources": [
-    "化学与化工学院·通知公告"
-   ],
-   "count": 1
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "化学与化工学院",
+   "name": "化学与化工学院",
+   "sources": [
+    "化学与化工学院·通知公告"
    ],
    "count": 1
   }
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "3a3c96919feb9e79",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010118",
+   "title": "关于引进冯薇同志的公示",
+   "url": "https://www.sxnu.edu.cn/info/1034/35537.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T02:21:32.188Z",
+   "unit": "教务"
+  },
   {
    "id": "1797a787fa28ab8f",
    "sourceId": "jwc-tzgg",

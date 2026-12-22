@@ -3,9 +3,14 @@
  "name": "成都信息工程大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-18T12:35:08.770Z",
- "total": 78,
+ "generatedAt": "2026-12-22T02:40:09.553Z",
+ "total": 79,
  "bySource": [
+  {
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "count": 10
+  },
   {
    "sourceId": "wlxy-tzgg",
    "sourceName": "物流学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "自动化学院·通知公告",
    "count": 24
-  },
-  {
-   "sourceId": "software-tzgg",
-   "sourceName": "软件工程学院·通知公告",
-   "count": 9
   },
   {
    "sourceId": "env-tzgg",
@@ -68,20 +68,20 @@
    "count": 11
   },
   {
+   "id": "软件工程学院",
+   "name": "软件工程学院",
+   "sources": [
+    "软件工程学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "物流学院",
    "name": "物流学院",
    "sources": [
     "物流学院·通知公告"
    ],
    "count": 10
-  },
-  {
-   "id": "软件工程学院",
-   "name": "软件工程学院",
-   "sources": [
-    "软件工程学院·通知公告"
-   ],
-   "count": 9
   },
   {
    "id": "资源环境学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "b29603cfad358bda",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4151010621",
+   "title": "软件工程学院关于2024—2026年四川省高等教育人才培养质量和教学改革项目结题验收情况的公示",
+   "url": "https://rjgcxy.cuit.edu.cn/info/1039/4736.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T02:30:44.960Z",
+   "unit": "软件工程学院"
+  },
   {
    "id": "f18ace3ff699950a",
    "sourceId": "wlxy-tzgg",

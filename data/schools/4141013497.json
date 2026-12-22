@@ -3,8 +3,8 @@
  "name": "郑州财经学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-15T14:39:33.808Z",
- "total": 76,
+ "generatedAt": "2026-12-22T02:39:32.230Z",
+ "total": 77,
  "bySource": [
   {
    "sourceId": "education-tzgg",
@@ -22,6 +22,11 @@
    "count": 16
   },
   {
+   "sourceId": "data-tzgg",
+   "sourceName": "统计与大数据学院·通知公告",
+   "count": 14
+  },
+  {
    "sourceId": "engineering-tzgg",
    "sourceName": "智能工程学院·通知公告",
    "count": 19
@@ -30,11 +35,6 @@
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "data-tzgg",
-   "sourceName": "统计与大数据学院·通知公告",
-   "count": 13
   },
   {
    "sourceId": "finance-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "统计与大数据学院·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "文化与传媒学院",
@@ -179,6 +179,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T10:26:02.368Z",
    "unit": "文化与传媒学院"
+  },
+  {
+   "id": "3b872b33f165ad22",
+   "sourceId": "data-tzgg",
+   "sourceName": "统计与大数据学院·通知公告",
+   "school": "4141013497",
+   "title": "统计与大数据学院关于开展2026年普通本、专科学生转专业工作的通知",
+   "url": "http://tj.zzife.edu.cn/2026_11/20_10/content-83052.html",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T02:27:44.005Z",
+   "unit": "统计与大数据学院"
   },
   {
    "id": "b4cd5a13314a25bf",

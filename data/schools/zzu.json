@@ -3,18 +3,18 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-21T10:36:01.719Z",
- "total": 239,
+ "generatedAt": "2026-12-22T02:41:03.708Z",
+ "total": 240,
  "bySource": [
+  {
+   "sourceId": "rsc-tzgg",
+   "sourceName": "人事部·通知公告",
+   "count": 21
+  },
   {
    "sourceId": "newlaw-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "rsc-tzgg",
-   "sourceName": "人事部·通知公告",
-   "count": 20
   },
   {
    "sourceId": "news",
@@ -105,7 +105,7 @@
    "sources": [
     "人事部·通知公告"
    ],
-   "count": 20
+   "count": 21
   },
   {
    "id": "数学与统计学院",
@@ -351,6 +351,21 @@
   }
  },
  "items": [
+  {
+   "id": "617038095e36c481",
+   "sourceId": "rsc-tzgg",
+   "sourceName": "人事部·通知公告",
+   "school": "zzu",
+   "title": "关于做好2027年度高等学校教师资格考试有关事项的通知",
+   "url": "https://www.zzu.edu.cn/tzcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1481&wbnewsid=89728",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": "人事",
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T02:36:25.638Z",
+   "unit": "人事部"
+  },
   {
    "id": "fc49d7f21dd2712b",
    "sourceId": "newlaw-tzgg",

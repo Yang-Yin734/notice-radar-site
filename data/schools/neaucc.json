@@ -3,8 +3,8 @@
  "name": "东北师范大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-22T00:35:47.238Z",
- "total": 83,
+ "generatedAt": "2026-12-22T02:40:48.247Z",
+ "total": 84,
  "bySource": [
   {
    "sourceId": "law-tzgg",
@@ -27,6 +27,11 @@
    "count": 15
   },
   {
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "count": 9
+  },
+  {
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
    "count": 21
@@ -35,11 +40,6 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "geo-tzgg",
-   "sourceName": "地理科学学院·通知公告",
-   "count": 8
   }
  ],
  "units": [
@@ -89,7 +89,7 @@
    "sources": [
     "地理科学学院·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "教务处",
@@ -851,6 +851,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:12:16.092Z",
    "unit": "化学学院"
+  },
+  {
+   "id": "0792f3b7e874318c",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "neaucc",
+   "title": "地理科学学院关于2026年教师岗位评聘推荐人选的公示",
+   "url": "https://geo.nenu.edu.cn/info/1102/13975.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T02:36:37.239Z",
+   "unit": "地理科学学院"
   },
   {
    "id": "35f2dad9eb2078ea",

@@ -3,13 +3,13 @@
  "name": "山西农业大学",
  "province": "山西省",
  "city": "晋中市",
- "generatedAt": "2026-12-19T16:33:23.971Z",
- "total": 63,
+ "generatedAt": "2026-12-22T02:38:23.963Z",
+ "total": 64,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 11
+   "count": 12
   },
   {
    "sourceId": "cyxy-tzgg",
@@ -52,20 +52,20 @@
    "count": 13
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "林学院",
    "name": "林学院",
    "sources": [
     "林学院·通知公告"
    ],
    "count": 12
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 11
   },
   {
    "id": "公共管理学院",
@@ -784,6 +784,22 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:02:04.707Z",
    "unit": "创新创业学院"
+  },
+  {
+   "id": "55d5c3cb9f8ad41f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010113",
+   "title": "关于2027年3月全国计算机等级考试网上报名的通知",
+   "url": "https://jwc.sxau.edu.cn/info/1006/9726.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-13",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T02:21:28.236Z",
+   "unit": "教务"
   },
   {
    "id": "e10e7031c253df12",
