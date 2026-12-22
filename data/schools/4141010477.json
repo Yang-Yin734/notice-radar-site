@@ -3,9 +3,14 @@
  "name": "信阳师范大学",
  "province": "河南省",
  "city": "信阳市",
- "generatedAt": "2026-12-22T10:34:27.300Z",
- "total": 102,
+ "generatedAt": "2026-12-22T12:39:43.937Z",
+ "total": 104,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理电子工程学院·通知公告",
+   "count": 14
+  },
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学化工学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "历史文化学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理电子工程学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "literature-tzgg",
@@ -81,7 +81,7 @@
    "sources": [
     "物理电子工程学院·通知公告"
    ],
-   "count": 12
+   "count": 14
   },
   {
    "id": "历史文化学院",
@@ -103,6 +103,36 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "3cfebb596ab6b747",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理电子工程学院·通知公告",
+   "school": "4141010477",
+   "title": "2026年12月22日物理电子工程学院2026年转专业拟接收学生名单公示",
+   "url": "http://wdxy.xynu.edu.cn/info/1066/13438.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T12:27:15.145Z",
+   "unit": "物理电子工程学院"
+  },
+  {
+   "id": "a0b8d522361c371e",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理电子工程学院·通知公告",
+   "school": "4141010477",
+   "title": "2026年12月22日物理电子工程学院学生会主席团换届结果公示",
+   "url": "http://wdxy.xynu.edu.cn/info/1066/13437.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T12:27:15.145Z",
+   "unit": "物理电子工程学院"
+  },
   {
    "id": "da1d38539d68bd52",
    "sourceId": "chemeng-tzgg",
