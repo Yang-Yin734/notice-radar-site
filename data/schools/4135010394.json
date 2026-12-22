@@ -3,8 +3,8 @@
  "name": "福建师范大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-22T06:34:05.439Z",
- "total": 49,
+ "generatedAt": "2026-12-22T10:34:05.983Z",
+ "total": 50,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -14,7 +14,7 @@
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
-   "count": 7
+   "count": 8
   },
   {
    "sourceId": "jsjyxy-tzgg",
@@ -52,6 +52,14 @@
    "count": 13
   },
   {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
    "id": "光电与信息工程学院",
    "name": "光电与信息工程学院",
    "sources": [
@@ -64,14 +72,6 @@
    "name": "教师教育学院",
    "sources": [
     "教师教育学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [
-    "经济学院·通知公告"
    ],
    "count": 7
   },
@@ -164,6 +164,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:19:40.053Z",
    "unit": "教务"
+  },
+  {
+   "id": "7606e1f516e4366e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "经济学院教职工2026年度考核优秀名单公示",
+   "url": "https://jjxy.fjnu.edu.cn/01/2f/c3814a459055/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T10:24:06.676Z",
+   "unit": "经济学院"
   },
   {
    "id": "0f2c2e01c808cdbb",

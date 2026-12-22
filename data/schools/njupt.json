@@ -3,23 +3,23 @@
  "name": "南京邮电大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-21T04:36:16.312Z",
- "total": 32,
+ "generatedAt": "2026-12-22T10:35:47.939Z",
+ "total": 35,
  "bySource": [
+  {
+   "sourceId": "coa-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 17
+   "count": 19
   },
   {
    "sourceId": "psu-tzgg",
    "sourceName": "波特兰学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "coa-tzgg",
-   "sourceName": "自动化学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "ciot-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 17
+   "count": 19
   },
   {
    "id": "物联网学院",
@@ -63,7 +63,7 @@
    "sources": [
     "自动化学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "经济学院",
@@ -93,6 +93,51 @@
   }
  },
  "items": [
+  {
+   "id": "5b7281313a09bbf9",
+   "sourceId": "coa-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "njupt",
+   "title": "电子信息专业学位（智能控制方向）2027年申请考核制博士研究生招生实施细则",
+   "url": "http://coa.njupt.edu.cn/2026/1222/c2277a314331/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T10:31:31.258Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "01427b96bb0d572d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njupt",
+   "title": "【综合办公室】关于南京邮电大学2026年申请新增学士学位授权专业的公示",
+   "url": "https://jwc.njupt.edu.cn/2026/1222/c1594a314338/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T10:30:43.250Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "15f2b44432bad0f3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njupt",
+   "title": "【综合办公室】南京邮电大学2027年拟新增双学士学位复合型人才培养项目公示",
+   "url": "https://jwc.njupt.edu.cn/2026/1222/c1594a314339/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T10:30:43.250Z",
+   "unit": "教务处"
+  },
   {
    "id": "68cda264c8fb918f",
    "sourceId": "jwc-tzgg",

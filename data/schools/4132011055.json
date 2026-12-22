@@ -3,13 +3,13 @@
  "name": "常州工学院",
  "province": "江苏省",
  "city": "常州市",
- "generatedAt": "2026-12-18T02:33:49.084Z",
- "total": 12,
+ "generatedAt": "2026-12-22T10:33:49.168Z",
+ "total": 13,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 3
+   "count": 4
   },
   {
    "sourceId": "aero-tzgg",
@@ -39,18 +39,18 @@
  ],
  "units": [
   {
-   "id": "电气信息工程学院",
-   "name": "电气信息工程学院",
-   "sources": [
-    "电气信息工程学院·通知公告"
-   ],
-   "count": 3
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "电气信息工程学院",
+   "name": "电气信息工程学院",
+   "sources": [
+    "电气信息工程学院·通知公告"
    ],
    "count": 3
   },
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "d69211b681704041",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011055",
+   "title": "关于2026年专业学位硕士研究生指导教师、行业（企业）指导教师增列结果的公示",
+   "url": "https://www.czu.cn/2026/1222/c6a181871/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T10:23:04.952Z",
+   "unit": "教务"
+  },
   {
    "id": "8b6761ea7bab4235",
    "sourceId": "jwc-tzgg",

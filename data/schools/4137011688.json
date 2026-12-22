@@ -3,13 +3,13 @@
  "name": "山东工商学院",
  "province": "山东省",
  "city": "烟台市",
- "generatedAt": "2026-12-15T05:24:06.344Z",
- "total": 25,
+ "generatedAt": "2026-12-22T10:34:21.085Z",
+ "total": 26,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 6
   },
   {
    "sourceId": "sem-tzgg",
@@ -47,6 +47,14 @@
    "count": 7
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "工商管理学院",
    "name": "工商管理学院",
    "sources": [
@@ -59,14 +67,6 @@
    "name": "国际商学院",
    "sources": [
     "国际商学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
    ],
    "count": 5
   },
@@ -90,6 +90,22 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "48b9c0699c96eede",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011688",
+   "title": "关于2026-2027-2学期网上选课有关事项的通知",
+   "url": "https://jwc.sdtbu.edu.cn/info/1887/12232.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T10:25:10.827Z",
+   "unit": "教务"
+  },
   {
    "id": "e79cd299b3830627",
    "sourceId": "jwc-tzgg",
