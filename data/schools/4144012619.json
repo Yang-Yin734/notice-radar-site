@@ -3,18 +3,18 @@
  "name": "广州南方学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-15T05:24:40.255Z",
- "total": 43,
+ "generatedAt": "2026-12-22T16:35:12.009Z",
+ "total": 44,
  "bySource": [
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "设计学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "公共管理学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "art-tzgg",
-   "sourceName": "设计学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "math-tzgg",
@@ -68,18 +68,18 @@
    "count": 7
   },
   {
-   "id": "商学院",
-   "name": "商学院",
-   "sources": [
-    "商学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
    "id": "设计学院",
    "name": "设计学院",
    "sources": [
     "设计学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [
+    "商学院·通知公告"
    ],
    "count": 6
   },
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "367180c12bb07ad5",
+   "sourceId": "art-tzgg",
+   "sourceName": "设计学院·通知公告",
+   "school": "4144012619",
+   "title": "公示|关于设计学院“文化创意季”书法大赛获奖名单的公示",
+   "url": "https://art.nfu.edu.cn/info/1831/13521.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T16:27:12.193Z",
+   "unit": "设计学院"
+  },
   {
    "id": "4f7cd90bd33d3149",
    "sourceId": "sem-tzgg",
