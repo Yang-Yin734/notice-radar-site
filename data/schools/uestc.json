@@ -3,13 +3,18 @@
  "name": "电子科技大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-23T05:51:16.954Z",
- "total": 270,
+ "generatedAt": "2026-12-23T06:00:56.144Z",
+ "total": 271,
  "bySource": [
   {
    "sourceId": "smee-tzgg",
    "sourceName": "机械与电气工程学院·通知公告",
    "count": 14
+  },
+  {
+   "sourceId": "jwc-student",
+   "sourceName": "教务处·学生事务公告",
+   "count": 25
   },
   {
    "sourceId": "iaa-tzgg",
@@ -102,11 +107,6 @@
    "count": 2
   },
   {
-   "sourceId": "jwc-student",
-   "sourceName": "教务处·学生事务公告",
-   "count": 24
-  },
-  {
    "sourceId": "gla-tzgg",
    "sourceName": "格拉斯哥学院·通知公告",
    "count": 6
@@ -142,10 +142,10 @@
    "id": "教务处",
    "name": "教务处",
    "sources": [
-    "教务处·重要公告",
-    "教务处·学生事务公告"
+    "教务处·学生事务公告",
+    "教务处·重要公告"
    ],
-   "count": 48
+   "count": 49
   },
   {
    "id": "数学科学学院",
@@ -499,39 +499,39 @@
  "sourceChecks": {
   "jwc-important": {
    "name": "教务处·重要公告",
-   "checkedAt": "2026-12-23T05:43:54.745Z",
-   "lastSuccessAt": "2026-12-23T05:43:54.745Z",
+   "checkedAt": "2026-12-23T05:53:54.329Z",
+   "lastSuccessAt": "2026-12-23T05:53:54.329Z",
    "outcome": "ok",
    "status": 200,
    "items": 30
   },
   "jwc-student": {
    "name": "教务处·学生事务公告",
-   "checkedAt": "2026-12-23T05:43:54.745Z",
-   "lastSuccessAt": "2026-12-23T05:43:54.745Z",
+   "checkedAt": "2026-12-23T05:53:54.329Z",
+   "lastSuccessAt": "2026-12-23T05:53:54.329Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "news-notice": {
    "name": "新闻网·公告",
-   "checkedAt": "2026-12-23T05:43:54.745Z",
-   "lastSuccessAt": "2026-12-23T05:43:54.745Z",
+   "checkedAt": "2026-12-23T05:53:54.329Z",
+   "lastSuccessAt": "2026-12-23T05:53:54.329Z",
    "outcome": "ok",
    "status": 200,
    "items": 4
   },
   "news-academic": {
    "name": "新闻网·学术",
-   "checkedAt": "2026-12-23T05:43:54.745Z",
-   "lastSuccessAt": "2026-12-23T05:43:54.745Z",
+   "checkedAt": "2026-12-23T05:53:54.329Z",
+   "lastSuccessAt": "2026-12-23T05:53:54.329Z",
    "outcome": "ok",
    "status": 200,
    "items": 4
   },
   "gr-notice": {
    "name": "研究生院·通知",
-   "checkedAt": "2026-12-23T05:43:54.745Z",
+   "checkedAt": "2026-12-23T05:53:54.329Z",
    "lastSuccessAt": "2026-12-21T09:03:59.520Z",
    "outcome": "error",
    "status": null,
@@ -731,6 +731,21 @@
    "unit": "机械与电气工程学院"
   },
   {
+   "id": "964504c8bdcf7549",
+   "sourceId": "jwc-student",
+   "sourceName": "教务处·学生事务公告",
+   "school": "uestc",
+   "title": "2027年电子科技大学美赛模拟赛获奖公示",
+   "url": "https://www.jwc.uestc.edu.cn/info/1127/24636.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T05:53:54.531Z",
+   "unit": "教务处"
+  },
+  {
    "id": "bcbfe5f7b7d88355",
    "sourceId": "iaa-tzgg",
    "sourceName": "航空航天学院·通知公告",
@@ -815,7 +830,9 @@
    "date": "2026-12-17",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "教务处·重要公告"
+   ],
    "tier": "digest",
    "firstSeenAt": "2026-12-17T12:00:11.602Z",
    "unit": "数学科学学院"
