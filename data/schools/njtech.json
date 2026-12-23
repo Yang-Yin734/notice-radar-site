@@ -3,9 +3,14 @@
  "name": "南京工业大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-23T02:35:48.153Z",
- "total": 53,
+ "generatedAt": "2026-12-23T06:35:57.233Z",
+ "total": 54,
  "bySource": [
+  {
+   "sourceId": "tyxy-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "pharm-tzgg",
    "sourceName": "药学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·公告通知",
    "count": 16
-  },
-  {
-   "sourceId": "tyxy-tzgg",
-   "sourceName": "体育学院·通知公告",
-   "count": 14
   },
   {
    "sourceId": "2011college-tzgg",
@@ -47,7 +47,7 @@
    "sources": [
     "体育学院·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "语言文化学院",
@@ -93,6 +93,21 @@
   }
  },
  "items": [
+  {
+   "id": "3e1ba5fc5423d26d",
+   "sourceId": "tyxy-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "njtech",
+   "title": "我院课程教学案例首次入选全国体育专业学位研究生教育…",
+   "url": "https://tyxy.njtech.edu.cn/info/1176/11889.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T06:30:48.944Z",
+   "unit": "体育学院"
+  },
   {
    "id": "6e07a49ec6b19ff1",
    "sourceId": "pharm-tzgg",

@@ -3,9 +3,14 @@
  "name": "江南大学",
  "province": "江苏省",
  "city": "无锡市",
- "generatedAt": "2026-12-16T04:35:46.674Z",
- "total": 36,
+ "generatedAt": "2026-12-23T06:35:54.221Z",
+ "total": 37,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 10
+  },
   {
    "sourceId": "biotech-tzgg",
    "sourceName": "生物工程学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "renwen-tzgg",
    "sourceName": "人文学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 9
   },
   {
    "sourceId": "ai-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "环境与生态学院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "0ee92d1f2d8a7b33",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "jiangnan",
+   "title": "关于本科生核对2026—2027学年第二学期选课情况和补修选课的通知",
+   "url": "https://jwc.jiangnan.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1003&wbnewsid=8188",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T06:29:40.418Z",
+   "unit": "教务处"
+  },
   {
    "id": "5d33813964dcc2a4",
    "sourceId": "biotech-tzgg",

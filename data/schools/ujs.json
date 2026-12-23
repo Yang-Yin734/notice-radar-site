@@ -3,9 +3,14 @@
  "name": "江苏大学",
  "province": "江苏省",
  "city": "镇江市",
- "generatedAt": "2026-12-15T05:25:43.928Z",
- "total": 32,
+ "generatedAt": "2026-12-23T06:36:07.906Z",
+ "total": 33,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 17
+  },
   {
    "sourceId": "pharm-tzgg",
    "sourceName": "药学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "med-tzgg",
    "sourceName": "临床医学与医学检验学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 16
   }
  ],
  "units": [
@@ -34,7 +34,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "药学院",
@@ -122,6 +122,21 @@
   }
  },
  "items": [
+  {
+   "id": "9f67884b358080d3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "ujs",
+   "title": "关于做好2026-2027学年第二学期学生选课及教材预订工作的通知",
+   "url": "https://jwc.ujs.edu.cn/info/1331/31591.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T06:31:05.009Z",
+   "unit": "教务"
+  },
   {
    "id": "6e7e95753561399c",
    "sourceId": "pharm-tzgg",

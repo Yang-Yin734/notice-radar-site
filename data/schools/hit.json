@@ -3,9 +3,14 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-22T08:41:01.581Z",
- "total": 79,
+ "generatedAt": "2026-12-23T06:35:51.642Z",
+ "total": 82,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算学部·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "chemeng-tzgg",
    "sourceName": "化工与化学学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算学部·通知公告",
-   "count": 9
   },
   {
    "sourceId": "seie-xygg",
@@ -68,6 +68,14 @@
    "count": 14
   },
   {
+   "id": "计算学部",
+   "name": "计算学部",
+   "sources": [
+    "计算学部·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "机电工程学院",
    "name": "机电工程学院",
    "sources": [
@@ -82,14 +90,6 @@
     "物理学院·通知公告"
    ],
    "count": 10
-  },
-  {
-   "id": "计算学部",
-   "name": "计算学部",
-   "sources": [
-    "计算学部·通知公告"
-   ],
-   "count": 9
   },
   {
    "id": "化工与化学学院",
@@ -203,6 +203,51 @@
   }
  },
  "items": [
+  {
+   "id": "2f2e338cf26f3f18",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算学部·通知公告",
+   "school": "hit",
+   "title": "计算学部关于2026年第二批博士后副研究员及春雁英才计划推荐人选及申报材料公示的通知",
+   "url": "https://cs.hit.edu.cn/2026/1223/c11271a409845/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T06:30:19.493Z",
+   "unit": "计算学部"
+  },
+  {
+   "id": "8bebf0dc1038d650",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算学部·通知公告",
+   "school": "hit",
+   "title": "计算学部关于2026年“筑基策源”计划青年科学家工作室项目推荐人选及申报材料公示的通知",
+   "url": "https://cs.hit.edu.cn/2026/1223/c11271a409846/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T06:30:19.493Z",
+   "unit": "计算学部"
+  },
+  {
+   "id": "a0d84f508c84c4ff",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算学部·通知公告",
+   "school": "hit",
+   "title": "计算学部关于2026年人才引进推荐人选及材料公示的通知",
+   "url": "https://cs.hit.edu.cn/2026/1223/c11271a409844/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T06:30:19.493Z",
+   "unit": "计算学部"
+  },
   {
    "id": "25c5e85ae1fe643a",
    "sourceId": "jwc-tzgg",
