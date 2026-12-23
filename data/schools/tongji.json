@@ -3,13 +3,13 @@
  "name": "同济大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-18T14:36:18.351Z",
- "total": 56,
+ "generatedAt": "2026-12-23T16:35:56.621Z",
+ "total": 57,
  "bySource": [
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与技术学院·通知公告",
-   "count": 4
+   "count": 5
   },
   {
    "sourceId": "sfs-tzgg",
@@ -73,6 +73,14 @@
    "count": 7
   },
   {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "物理科学与工程学院",
    "name": "物理科学与工程学院",
    "sources": [
@@ -93,14 +101,6 @@
    "name": "环境科学与工程学院",
    "sources": [
     "环境科学与工程学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "计算机科学与技术学院",
-   "name": "计算机科学与技术学院",
-   "sources": [
-    "计算机科学与技术学院·通知公告"
    ],
    "count": 4
   },
@@ -536,6 +536,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:12:43.512Z",
    "unit": "建筑与城市规划学院"
+  },
+  {
+   "id": "506d705f58854f35",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "tongji",
+   "title": "计算机科学与技术学院2024级直博生资格考试考核安排",
+   "url": "https://cs.tongji.edu.cn/info/1051/3830.htm",
+   "date": "2026-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T16:32:11.086Z",
+   "unit": "计算机科学与技术学院"
   },
   {
    "id": "7bbefbc1c7a50c26",

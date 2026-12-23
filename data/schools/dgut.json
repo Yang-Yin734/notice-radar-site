@@ -3,8 +3,8 @@
  "name": "东莞理工学院",
  "province": "广东省",
  "city": "东莞市",
- "generatedAt": "2026-12-17T14:35:35.925Z",
- "total": 42,
+ "generatedAt": "2026-12-23T16:35:35.754Z",
+ "total": 43,
  "bySource": [
   {
    "sourceId": "life-tzgg",
@@ -17,13 +17,13 @@
    "count": 17
   },
   {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "count": 5
-  },
-  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务部·教务通知",
+   "count": 6
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
    "count": 5
   }
  ],
@@ -50,7 +50,7 @@
    "sources": [
     "教务部·教务通知"
    ],
-   "count": 5
+   "count": 6
   },
   {
    "id": "经济与管理学院",
@@ -544,6 +544,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:43.325Z",
    "unit": "电信工程与智能化学院"
+  },
+  {
+   "id": "297ff09bc0e5f470",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务部·教务通知",
+   "school": "dgut",
+   "title": "关于继续教育学院计算机应用专业新增拟选用境外原版教材的公示",
+   "url": "https://jwb.dgut.edu.cn/info/1071/33871.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T16:30:11.766Z",
+   "unit": "教务部"
   },
   {
    "id": "111f50108285b733",

@@ -3,9 +3,14 @@
  "name": "南通大学",
  "province": "江苏省",
  "city": "南通市",
- "generatedAt": "2026-12-22T06:33:46.988Z",
- "total": 91,
+ "generatedAt": "2026-12-23T16:33:47.531Z",
+ "total": 93,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 20
+  },
   {
    "sourceId": "pharm-tzgg",
    "sourceName": "药学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "count": 18
   },
   {
    "sourceId": "physics-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "数学与统计学院·通知公告"
    ],
-   "count": 18
+   "count": 20
   },
   {
    "id": "药学院",
@@ -90,6 +90,36 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "64a13a6ef8517d9d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4132010304",
+   "title": "2026-2027-1学期转专业（第二志愿）数学笔试成绩公示",
+   "url": "https://sms.ntu.edu.cn/2026/1223/c4024a305391/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T16:23:29.195Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "bcb0c59fcb6ed3f0",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4132010304",
+   "title": "2026-2027-1学期数学与统计学院转专业第二志愿拟录取名单公示",
+   "url": "https://sms.ntu.edu.cn/2026/1223/c4024a305401/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T16:23:29.195Z",
+   "unit": "数学与统计学院"
+  },
   {
    "id": "cbd7ef3f55db5aaa",
    "sourceId": "pharm-tzgg",
