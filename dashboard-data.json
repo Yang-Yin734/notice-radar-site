@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-23T11:36:21.119Z",
- "total": 22111,
+ "generatedAt": "2026-12-23T12:36:02.749Z",
+ "total": 22119,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 5624
+   "sourceName": "教务处·重要通知",
+   "count": 5628
   },
   {
    "sourceId": "foreign-tzgg",
@@ -65,17 +65,17 @@
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械与电子工程学院·通知公告",
-   "count": 430
+   "count": 431
   },
   {
    "sourceId": "materials-tzgg",
    "sourceName": "材料科学与工程学院·通知公告",
-   "count": 425
+   "count": 426
   },
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
-   "count": 414
+   "count": 415
   },
   {
    "sourceId": "env-tzgg",
@@ -109,8 +109,8 @@
   },
   {
    "sourceId": "med-tzgg",
-   "sourceName": "医学院·通知公告",
-   "count": 226
+   "sourceName": "医学部·通知公告",
+   "count": 227
   },
   {
    "sourceId": "chemeng-tzgg",
@@ -1849,6 +1849,63 @@
   }
  ],
  "items": [
+  {
+   "id": "10e9465706dff220",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·重要通知",
+   "school": "dlnu",
+   "title": "关于做好2027年3月全国计算机等级考试（NCRE）报名工作的通知",
+   "url": "https://jw.dlnu.edu.cn/info/1007/2223.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-08",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T12:29:37.892Z"
+  },
+  {
+   "id": "56f5dde58a58652a",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学部·通知公告",
+   "school": "hunnu",
+   "title": "2026-2027年度第一学期医学部对申请转入学生报名资格审查情况公示表",
+   "url": "https://med.hunnu.edu.cn/info/1069/17800.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T12:29:37.700Z"
+  },
+  {
+   "id": "0effd669b88b7f33",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165013558",
+   "title": "关于新疆理工学院2026年第二批拟授予学士学位学生名单的公示",
+   "url": "https://jwc.xjit.edu.cn/2026_12/23_13/content-37590.html",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T12:28:44.804Z"
+  },
+  {
+   "id": "4b956de45e1ecd89",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165013558",
+   "title": "新疆理工学院2024届永久结业学生及达到最长学习年限无学士学位学生名单公示",
+   "url": "https://jwc.xjit.edu.cn/2026_12/23_19/content-37591.html",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T12:28:44.804Z"
+  },
   {
    "id": "ee3f3123c266de1f",
    "sourceId": "jwc-tzgg",
@@ -238663,6 +238720,64 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T06:21:21.352Z"
+  },
+  {
+   "id": "8e96f43be3b7683e",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "sues",
+   "title": "上海工程技术大学材料科学与工程学院关于继续保留纳米材料及器件二级学科的公示",
+   "url": "https://cmateng.sues.edu.cn/a3/d5/c23264a304085/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T12:30:57.401Z"
+  },
+  {
+   "id": "b27cbb284bc5dcf1",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "snnu",
+   "title": "文学院学科交叉创新团队评审结果公示",
+   "url": "https://lit.snnu.edu.cn/info/3251/72501.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T12:30:15.379Z"
+  },
+  {
+   "id": "e0612bedf4a354f2",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "4134010375",
+   "title": "机电工程学院2026-2027学年转专业面试考核结果公示",
+   "url": "https://jdxy.hsu.edu.cn/5f/bc/c1693a221116/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T12:23:50.481Z"
+  },
+  {
+   "id": "66c571f06d15c733",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013637",
+   "title": "2027年全国大学生英语竞赛报名通知",
+   "url": "https://jw.wzbc.edu.cn/Art/Art_188/Art_188_142268.aspx",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-03-16",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T12:23:09.119Z"
   },
   {
    "id": "4150013589:9194e54a407345ba",
