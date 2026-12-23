@@ -3,9 +3,14 @@
  "name": "陕西师范大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-18T10:35:54.682Z",
- "total": 42,
+ "generatedAt": "2026-12-23T04:35:53.703Z",
+ "total": 43,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·学生公告",
@@ -20,11 +25,6 @@
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "literature-tzgg",
@@ -84,7 +84,7 @@
    "sources": [
     "数学与统计学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -176,6 +176,22 @@
   }
  },
  "items": [
+  {
+   "id": "db697a19866422c7",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "snnu",
+   "title": "数学与统计学院2026年拟具有中级专业技术职务参评资格人员公示",
+   "url": "https://maths.snnu.edu.cn/info/1041/21068.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T04:30:34.348Z",
+   "unit": "数学与统计学院"
+  },
   {
    "id": "8aa8b96977a8716a",
    "sourceId": "jwc-tzgg",

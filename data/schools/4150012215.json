@@ -3,8 +3,8 @@
  "name": "重庆工业职业技术大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-15T05:24:51.879Z",
- "total": 21,
+ "generatedAt": "2026-12-23T04:35:06.253Z",
+ "total": 22,
  "bySource": [
   {
    "sourceId": "arch-tzgg",
@@ -34,7 +34,7 @@
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 4
+   "count": 5
   }
  ],
  "units": [
@@ -47,18 +47,18 @@
    "count": 5
   },
   {
-   "id": "化学与制药工程学院",
-   "name": "化学与制药工程学院",
-   "sources": [
-    "化学与制药工程学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "化学与制药工程学院",
+   "name": "化学与制药工程学院",
+   "sources": [
+    "化学与制药工程学院·通知公告"
    ],
    "count": 4
   },
@@ -332,6 +332,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:09:55.573Z",
    "unit": "人工智能与大数据学院"
+  },
+  {
+   "id": "7c7e521700d30d5b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150012215",
+   "title": "关于2027年上半年全国计算机等级考试（NCRE）报考的通知（重庆工业职业技术大学两江校区、南川校区考点）",
+   "url": "https://jwc.cqipu.edu.cn/info/1072/4720.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T04:27:42.650Z",
+   "unit": "教务"
   },
   {
    "id": "84a7089541adcaf9",

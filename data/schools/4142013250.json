@@ -3,8 +3,8 @@
  "name": "湖北恩施学院",
  "province": "湖北省",
  "city": "恩施土家族苗族自治州",
- "generatedAt": "2026-12-22T08:39:42.521Z",
- "total": 45,
+ "generatedAt": "2026-12-23T04:34:42.063Z",
+ "total": 46,
  "bySource": [
   {
    "sourceId": "law-tzgg",
@@ -19,7 +19,7 @@
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 9
+   "count": 10
   },
   {
    "sourceId": "wcxy-tzgg",
@@ -39,6 +39,14 @@
  ],
  "units": [
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "文化与传媒学院",
    "name": "文化与传媒学院",
    "sources": [
@@ -51,14 +59,6 @@
    "name": "财经政法学院",
    "sources": [
     "财经政法学院·通知公告"
-   ],
-   "count": 9
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
    ],
    "count": 9
   },
@@ -299,6 +299,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:42.331Z",
    "unit": "艺术与体育学院"
+  },
+  {
+   "id": "4732af09b8849a33",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013250",
+   "title": "湖北恩施学院关于2027年春季学期教材选用清单的公示",
+   "url": "https://jwc.hbesxy.edu.cn/info/1083/3972.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T04:26:56.505Z",
+   "unit": "教务"
   },
   {
    "id": "38b0f271f116e949",

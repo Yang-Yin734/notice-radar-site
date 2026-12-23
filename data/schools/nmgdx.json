@@ -3,9 +3,14 @@
  "name": "内蒙古大学",
  "province": "内蒙古自治区",
  "city": "呼和浩特市",
- "generatedAt": "2026-12-23T02:35:49.314Z",
- "total": 18,
+ "generatedAt": "2026-12-23T04:35:48.010Z",
+ "total": 19,
  "bySource": [
+  {
+   "sourceId": "see-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "内蒙古大学化学化工学院·通知公告",
    "count": 1
-  },
-  {
-   "sourceId": "see-tzgg",
-   "sourceName": "生态与环境学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "tyxy-tzgg",
@@ -52,18 +52,18 @@
    "count": 7
   },
   {
-   "id": "内蒙古大学法学院",
-   "name": "内蒙古大学法学院",
-   "sources": [
-    "内蒙古大学法学院·通知公告"
-   ],
-   "count": 3
-  },
-  {
    "id": "生态与环境学院",
    "name": "生态与环境学院",
    "sources": [
     "生态与环境学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "内蒙古大学法学院",
+   "name": "内蒙古大学法学院",
+   "sources": [
+    "内蒙古大学法学院·通知公告"
    ],
    "count": 3
   },
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "164bcfb25b69aae4",
+   "sourceId": "see-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "nmgdx",
+   "title": "内蒙古大学生态与环境学院2027年本科生转专业工作实施细则",
+   "url": "https://see.imu.edu.cn/info/1042/2926.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T04:30:06.965Z",
+   "unit": "生态与环境学院"
+  },
   {
    "id": "da79a31b0f7b3027",
    "sourceId": "jwc-tzgg",

@@ -3,18 +3,18 @@
  "name": "宿州学院",
  "province": "安徽省",
  "city": "宿州市",
- "generatedAt": "2026-12-22T06:34:01.303Z",
- "total": 49,
+ "generatedAt": "2026-12-23T04:34:02.065Z",
+ "total": 50,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 8
   },
   {
    "sourceId": "env-tzgg",
@@ -50,20 +50,20 @@
    "count": 13
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 9
+  },
+  {
    "id": "数学与统计学院",
    "name": "数学与统计学院",
    "sources": [
     "数学与统计学院·通知公告"
    ],
    "count": 9
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 8
   },
   {
    "id": "体育学院",
@@ -77,6 +77,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "a88cb1e03794ab60",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010379",
+   "title": "关于2026年校级产学合作协同育人项目结题验收情况的公示",
+   "url": "http://jwc.ahszu.edu.cn/info/1482/24072.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T04:23:41.925Z",
+   "unit": "教务"
+  },
   {
    "id": "c9e6169de9c7aabe",
    "sourceId": "math-tzgg",

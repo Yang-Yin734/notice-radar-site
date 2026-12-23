@@ -3,9 +3,14 @@
  "name": "湖南师范大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-23T02:35:43.509Z",
- "total": 51,
+ "generatedAt": "2026-12-23T04:35:43.273Z",
+ "total": 52,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "fxy-tzgg",
    "sourceName": "法学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "sdwxy-tzgg",
    "sourceName": "文学院·通知公告",
    "count": 15
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 10
   },
   {
    "sourceId": "med-tzgg",
@@ -47,20 +47,20 @@
    "count": 15
   },
   {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 11
+  },
+  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
    ],
    "count": 11
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 10
   },
   {
    "id": "法学院",
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "cd1d111bc179faf4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hunnu",
+   "title": "湖南师范大学2026年校级规划教材立项结果的公示",
+   "url": "https://jwc.hunnu.edu.cn/info/1094/11084.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T04:30:30.062Z",
+   "unit": "教务处"
+  },
   {
    "id": "61785f52daa131d8",
    "sourceId": "fxy-tzgg",

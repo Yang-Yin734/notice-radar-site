@@ -3,8 +3,8 @@
  "name": "武昌工学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-22T02:39:41.930Z",
- "total": 58,
+ "generatedAt": "2026-12-23T04:34:41.374Z",
+ "total": 59,
  "bySource": [
   {
    "sourceId": "education-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "accounting-tzgg",
    "sourceName": "会计学院·通知公告",
    "count": 7
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "count": 12
   },
   {
    "sourceId": "jwc-tzgg",
@@ -35,11 +40,6 @@
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术设计学院·通知公告",
-   "count": 11
   }
  ],
  "units": [
@@ -57,7 +57,7 @@
    "sources": [
     "艺术设计学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "人文与教育学院",
@@ -327,6 +327,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:39.126Z",
    "unit": "会计学院"
+  },
+  {
+   "id": "7edd6197135eec47",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4142013241",
+   "title": "艺术设计学院2026—2027学年第一学期转专业转入实施方案",
+   "url": "https://ysx.wuit.cn/info/1095/34501.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T04:26:46.229Z",
+   "unit": "艺术设计学院"
   },
   {
    "id": "5c66a8dc1acc757c",
