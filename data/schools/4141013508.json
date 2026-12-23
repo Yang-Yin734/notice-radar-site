@@ -3,9 +3,14 @@
  "name": "郑州经贸学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-17T02:34:33.953Z",
- "total": 62,
+ "generatedAt": "2026-12-23T10:34:32.076Z",
+ "total": 63,
  "bySource": [
+  {
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "工程管理学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "sxy-tzgg",
    "sourceName": "商学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "count": 14
   },
   {
    "sourceId": "ai-tzgg",
@@ -44,18 +44,18 @@
  ],
  "units": [
   {
-   "id": "大数据与人工智能学院",
-   "name": "大数据与人工智能学院",
-   "sources": [
-    "大数据与人工智能学院·通知公告"
-   ],
-   "count": 14
-  },
-  {
    "id": "会计学院",
    "name": "会计学院",
    "sources": [
     "会计学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "大数据与人工智能学院",
+   "name": "大数据与人工智能学院",
+   "sources": [
+    "大数据与人工智能学院·通知公告"
    ],
    "count": 14
   },
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "63a62d353277bbe2",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4141013508",
+   "title": "会计学院关于2026年度考核结果的公示",
+   "url": "https://kjxy.zueb.edu.cn/info/1048/3795.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T10:26:22.151Z",
+   "unit": "会计学院"
+  },
   {
    "id": "7dcca2e22d22ff47",
    "sourceId": "sem-tzgg",

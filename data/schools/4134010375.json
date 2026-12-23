@@ -3,18 +3,18 @@
  "name": "黄山学院",
  "province": "安徽省",
  "city": "黄山市",
- "generatedAt": "2026-12-23T08:39:00.065Z",
- "total": 35,
+ "generatedAt": "2026-12-23T10:34:00.363Z",
+ "total": 36,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 3
   },
   {
    "sourceId": "education-tzgg",
@@ -58,12 +58,28 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 3
+   "count": 4
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "4cad574ce4285742",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2026-2027学年第二学期美育通识课选课测试通知",
+   "url": "https://www.hsu.edu.cn/5f/b5/c3718a221109/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-23",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T10:24:04.712Z",
+   "unit": "教务"
+  },
   {
    "id": "5136770339f57fb9",
    "sourceId": "foreign-tzgg",

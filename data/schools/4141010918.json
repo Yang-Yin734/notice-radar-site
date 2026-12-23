@@ -3,18 +3,18 @@
  "name": "黄淮学院",
  "province": "河南省",
  "city": "驻马店市",
- "generatedAt": "2026-12-23T08:39:27.645Z",
- "total": 100,
+ "generatedAt": "2026-12-23T10:34:27.622Z",
+ "total": 101,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "energy-tzgg",
@@ -84,12 +84,27 @@
    "sources": [
     "数学与统计学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "38d6ee441a92a386",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010918",
+   "title": "数学与统计学院星级志愿者认定信息公示",
+   "url": "https://math.huanghuai.edu.cn/tzggyp/143144f4df2e4ab1af78638281521246.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T10:26:01.802Z",
+   "unit": "数学与统计学院"
+  },
   {
    "id": "0bdbf7320852f394",
    "sourceId": "jwc-tzgg",

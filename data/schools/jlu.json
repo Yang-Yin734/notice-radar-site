@@ -3,9 +3,14 @@
  "name": "吉林大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-23T04:35:44.603Z",
- "total": 111,
+ "generatedAt": "2026-12-23T10:35:43.862Z",
+ "total": 112,
  "bySource": [
+  {
+   "sourceId": "auto-jxtz",
+   "sourceName": "汽车工程学院·教学通知",
+   "count": 13
+  },
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "math-xxgg",
    "sourceName": "数学学院·信息公告",
    "count": 24
-  },
-  {
-   "sourceId": "auto-jxtz",
-   "sourceName": "汽车工程学院·教学通知",
-   "count": 12
   },
   {
    "sourceId": "jwc-tzgg",
@@ -81,7 +81,7 @@
    "sources": [
     "汽车工程学院·教学通知"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "教务处",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "aff40a634cfbdcdf",
+   "sourceId": "auto-jxtz",
+   "sourceName": "汽车工程学院·教学通知",
+   "school": "jlu",
+   "title": "关于汽车工程学院2027年本科生集中考核转专业工作实施细则的公示",
+   "url": "https://auto.jlu.edu.cn/info/1568/8955.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T10:31:26.768Z",
+   "unit": "汽车工程学院"
+  },
   {
    "id": "a3743d899a54347b",
    "sourceId": "life-tzgg",

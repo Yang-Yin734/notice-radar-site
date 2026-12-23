@@ -3,9 +3,14 @@
  "name": "南开大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-23T08:40:44.297Z",
- "total": 80,
+ "generatedAt": "2026-12-23T10:35:45.020Z",
+ "total": 81,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 23
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 22
   },
   {
    "sourceId": "math-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 22
+   "count": 23
   },
   {
    "id": "法学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "78fa4acedd59e23f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nankai",
+   "title": "南开大学微专业建设示范案例申报情况公示",
+   "url": "https://jwc.nankai.edu.cn/2026/1223/c35436a609650/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T10:31:14.039Z",
+   "unit": "教务处"
+  },
   {
    "id": "1fc03fe8235a089a",
    "sourceId": "econ-tzgg",

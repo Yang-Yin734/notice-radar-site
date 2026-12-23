@@ -3,9 +3,19 @@
  "name": "河北工程大学",
  "province": "河北省",
  "city": "邯郸市",
- "generatedAt": "2026-12-22T02:38:16.722Z",
- "total": 313,
+ "generatedAt": "2026-12-23T10:33:15.862Z",
+ "total": 315,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "能源与环境工程学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "materials-tzgg",
    "sourceName": "材料科学与工程学院·通知公告",
@@ -17,11 +27,6 @@
    "count": 72
   },
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 7
-  },
-  {
    "sourceId": "info-tzgg",
    "sourceName": "信息与电气工程学院·通知公告",
    "count": 87
@@ -30,11 +35,6 @@
    "sourceId": "me-tzgg",
    "sourceName": "机械与装备工程学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "env-tzgg",
-   "sourceName": "能源与环境工程学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "civil-tzgg",
@@ -89,7 +89,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "能源与环境工程学院",
@@ -97,12 +97,42 @@
    "sources": [
     "能源与环境工程学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "f9890918aa28f755",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010076",
+   "title": "关于加强期末考试管理及巡查工作的通知",
+   "url": "https://jiaowu.hebeu.edu.cn/show.jsp?urltype=news.NewsContentUrl&wbtreeid=1026&wbnewsid=11593",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T10:21:01.186Z",
+   "unit": "教务"
+  },
+  {
+   "id": "35e1ae7ced159d7f",
+   "sourceId": "env-tzgg",
+   "sourceName": "能源与环境工程学院·通知公告",
+   "school": "4113010076",
+   "title": "关于王峥中级职称考核认定情况的公示",
+   "url": "https://nenghuan.hebeu.edu.cn/new_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1013&wbnewsid=27060",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T10:20:56.098Z",
+   "unit": "能源与环境工程学院"
+  },
   {
    "id": "7e8d79f7a3bac9fb",
    "sourceId": "materials-tzgg",

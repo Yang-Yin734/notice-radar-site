@@ -3,18 +3,18 @@
  "name": "赣东学院",
  "province": "江西省",
  "city": "抚州市",
- "generatedAt": "2026-12-17T02:34:16.008Z",
- "total": 46,
+ "generatedAt": "2026-12-23T10:34:14.098Z",
+ "total": 47,
  "bySource": [
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与电子工程学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "econ-tzgg",
@@ -47,7 +47,7 @@
    "sources": [
     "机械与电子工程学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "教务",
@@ -77,6 +77,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "9d16431b619ab464",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "school": "4136013432",
+   "title": "教材征订计划选用公示",
+   "url": "https://jxdzx.gdc.edu.cn/2026/1223/c324a20265/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T10:25:04.961Z",
+   "unit": "机械与电子工程学院"
+  },
   {
    "id": "2387c0625c82faf5",
    "sourceId": "jwc-tzgg",

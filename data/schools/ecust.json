@@ -3,18 +3,18 @@
  "name": "华东理工大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-21T04:35:59.491Z",
- "total": 31,
+ "generatedAt": "2026-12-23T10:35:35.740Z",
+ "total": 32,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "华东化工学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 14
   },
   {
    "sourceId": "clxy-tzgg",
@@ -29,7 +29,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "材料学院",
@@ -67,6 +67,21 @@
   }
  },
  "items": [
+  {
+   "id": "8a56394df115a6a2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "ecust",
+   "title": "2027年本科生双向选择转专业工作预告",
+   "url": "https://jwc.ecust.edu.cn/2026/1223/c3938a197362/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T10:30:21.942Z",
+   "unit": "教务处"
+  },
   {
    "id": "3a695bd29158da03",
    "sourceId": "chemeng-tzgg",
