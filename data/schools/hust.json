@@ -3,9 +3,14 @@
  "name": "华中科技大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-22T08:41:03.840Z",
- "total": 88,
+ "generatedAt": "2026-12-23T02:35:43.736Z",
+ "total": 89,
  "bySource": [
+  {
+   "sourceId": "ugs-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "count": 31
+  },
   {
    "sourceId": "aia-tzgg",
    "sourceName": "人工智能与自动化学院·通知公告",
@@ -27,11 +32,6 @@
    "count": 11
   },
   {
-   "sourceId": "ugs-tzgg",
-   "sourceName": "本科生院·通知公告",
-   "count": 30
-  },
-  {
    "sourceId": "eic-bkjy-tzgg",
    "sourceName": "电子信息与通信学院·本科教育通知公告",
    "count": 8
@@ -49,7 +49,7 @@
    "sources": [
     "本科生院·通知公告"
    ],
-   "count": 30
+   "count": 31
   },
   {
    "id": "生命科学与技术学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "36ee386a5a57c9ab",
+   "sourceId": "ugs-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "hust",
+   "title": "关于2026年度本科招生工作优秀院系和先进个人评选结果的公示",
+   "url": "https://ugs.hust.edu.cn/info/1142/7774.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T02:31:24.949Z",
+   "unit": "本科生院"
+  },
   {
    "id": "a7b3ba272b57b109",
    "sourceId": "aia-tzgg",

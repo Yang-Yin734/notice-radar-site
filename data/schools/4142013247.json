@@ -3,9 +3,14 @@
  "name": "湖北商贸学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-22T04:39:40.200Z",
- "total": 62,
+ "generatedAt": "2026-12-23T02:34:41.679Z",
+ "total": 64,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "法商学院·通知公告",
+   "count": 10
+  },
   {
    "sourceId": "art-tzgg",
    "sourceName": "艺术与传媒学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "法商学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "cy-tzgg",
@@ -73,7 +73,7 @@
    "sources": [
     "法商学院·通知公告"
    ],
-   "count": 8
+   "count": 10
   },
   {
    "id": "人工智能学院",
@@ -104,6 +104,21 @@
  "sourceChecks": {},
  "items": [
   {
+   "id": "148d7ec79d0192a6",
+   "sourceId": "sem-tzgg",
+   "sourceName": "法商学院·通知公告",
+   "school": "4142013247",
+   "title": "[通知公告] 法商学院2025-2026学年湖北商贸学院学生奖励名单公示",
+   "url": "https://jg.hbc.edu.cn/info/1036/8573.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T02:27:30.820Z",
+   "unit": "法商学院"
+  },
+  {
    "id": "932907024eb4b8da",
    "sourceId": "art-tzgg",
    "sourceName": "艺术与传媒学院·通知公告",
@@ -117,6 +132,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-22T04:28:13.201Z",
    "unit": "艺术与传媒学院"
+  },
+  {
+   "id": "4662cca199a7c54d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "法商学院·通知公告",
+   "school": "4142013247",
+   "title": "[通知公告] 法商学院2026年度“大学生年度人物”评选公示",
+   "url": "https://jg.hbc.edu.cn/info/1036/8574.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T02:27:30.820Z",
+   "unit": "法商学院"
   },
   {
    "id": "b071865f33a440c4",

@@ -3,9 +3,14 @@
  "name": "吉林工商学院",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-21T08:33:38.970Z",
- "total": 79,
+ "generatedAt": "2026-12-23T02:33:37.934Z",
+ "total": 81,
  "bySource": [
+  {
+   "sourceId": "znzbzz-tzgg",
+   "sourceName": "智能装备制造学院·通知公告",
+   "count": 10
+  },
   {
    "sourceId": "ai-tzgg",
    "sourceName": "大数据与人工智能学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "count": 20
-  },
-  {
-   "sourceId": "znzbzz-tzgg",
-   "sourceName": "智能装备制造学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "journalism-tzgg",
@@ -76,6 +76,14 @@
    "count": 11
   },
   {
+   "id": "智能装备制造学院",
+   "name": "智能装备制造学院",
+   "sources": [
+    "智能装备制造学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
@@ -90,19 +98,41 @@
     "旅游文化传播学院·通知公告"
    ],
    "count": 8
-  },
-  {
-   "id": "智能装备制造学院",
-   "name": "智能装备制造学院",
-   "sources": [
-    "智能装备制造学院·通知公告"
-   ],
-   "count": 8
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "afb69b5beac6ce8d",
+   "sourceId": "znzbzz-tzgg",
+   "sourceName": "智能装备制造学院·通知公告",
+   "school": "4122011261",
+   "title": "智能装备制造学院 26-27-1学期期末考试安排",
+   "url": "https://znzbzz.jlbtc.edu.cn/info/1529/26253.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T02:23:01.727Z",
+   "unit": "智能装备制造学院"
+  },
+  {
+   "id": "eada2c85e5721361",
+   "sourceId": "znzbzz-tzgg",
+   "sourceName": "智能装备制造学院·通知公告",
+   "school": "4122011261",
+   "title": "智能装备制造学院26-27-1学期重修考试安排",
+   "url": "https://znzbzz.jlbtc.edu.cn/info/1529/26263.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T02:23:01.727Z",
+   "unit": "智能装备制造学院"
+  },
   {
    "id": "6850ae746f67fff1",
    "sourceId": "ai-tzgg",

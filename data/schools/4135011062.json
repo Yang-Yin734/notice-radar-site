@@ -3,13 +3,13 @@
  "name": "厦门理工学院",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-21T10:34:07.431Z",
- "total": 69,
+ "generatedAt": "2026-12-23T02:34:06.999Z",
+ "total": 70,
  "bySource": [
   {
    "sourceId": "comm-eng-tzgg",
    "sourceName": "光电与通信工程学院·通知公告",
-   "count": 11
+   "count": 12
   },
   {
    "sourceId": "jwc-tzgg",
@@ -52,6 +52,14 @@
    "count": 15
   },
   {
+   "id": "光电与通信工程学院",
+   "name": "光电与通信工程学院",
+   "sources": [
+    "光电与通信工程学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "机械与汽车工程学院",
    "name": "机械与汽车工程学院",
    "sources": [
@@ -66,14 +74,6 @@
     "马克思主义学院·通知公告"
    ],
    "count": 12
-  },
-  {
-   "id": "光电与通信工程学院",
-   "name": "光电与通信工程学院",
-   "sources": [
-    "光电与通信工程学院·通知公告"
-   ],
-   "count": 11
   },
   {
    "id": "外国语学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "a45b00c245a007aa",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "光电与通信工程学院·通知公告",
+   "school": "4135011062",
+   "title": "2026年盈趣奖助学金评选结果公示",
+   "url": "https://oec.xmut.edu.cn/info/1014/6194.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T02:25:20.561Z",
+   "unit": "光电与通信工程学院"
+  },
   {
    "id": "f714b7ca5f343308",
    "sourceId": "comm-eng-tzgg",

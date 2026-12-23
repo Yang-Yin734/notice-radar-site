@@ -3,9 +3,14 @@
  "name": "沈阳化工大学",
  "province": "辽宁省",
  "city": "沈阳市",
- "generatedAt": "2026-12-21T14:33:33.641Z",
- "total": 46,
+ "generatedAt": "2026-12-23T02:33:30.838Z",
+ "total": 47,
  "bySource": [
+  {
+   "sourceId": "jwc-ksgl",
+   "sourceName": "教务·考试管理",
+   "count": 7
+  },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械与动力工程学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "jwc-ksgl",
-   "sourceName": "教务·考试管理",
-   "count": 6
   },
   {
    "sourceId": "jwc-tzgg",
@@ -45,7 +45,7 @@
     "教务·考试管理",
     "教务·教学运行管理"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "机械与动力工程学院",
@@ -113,6 +113,21 @@
   }
  },
  "items": [
+  {
+   "id": "12d98204f90d30b0",
+   "sourceId": "jwc-ksgl",
+   "sourceName": "教务·考试管理",
+   "school": "4121010149",
+   "title": "关于做好沈阳化工大学2027年上半年全国计算机等级考试报名工作的通知",
+   "url": "https://jiaowu.syuct.edu.cn/info/1090/3254.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T02:22:23.312Z",
+   "unit": "教务"
+  },
   {
    "id": "b3e3ec5b53f1a84a",
    "sourceId": "me-tzgg",

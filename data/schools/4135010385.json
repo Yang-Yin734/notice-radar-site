@@ -3,9 +3,14 @@
  "name": "华侨大学",
  "province": "福建省",
  "city": "泉州市",
- "generatedAt": "2026-12-22T08:39:05.238Z",
- "total": 19,
+ "generatedAt": "2026-12-23T02:34:05.073Z",
+ "total": 20,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "chemeng-tzgg",
    "sourceName": "化工学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 7
   }
  ],
  "units": [
@@ -37,7 +37,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "化工学院",
@@ -67,6 +67,21 @@
   }
  },
  "items": [
+  {
+   "id": "40a131499bc077a4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010385",
+   "title": "关于做好2026—2027学年秋季学期本科教学期末考试有关工作的通知",
+   "url": "https://jwc.hqu.edu.cn/info/1209/34654.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T02:25:16.135Z",
+   "unit": "教务"
+  },
   {
    "id": "e30c848c02fb4f70",
    "sourceId": "literature-tzgg",

@@ -3,8 +3,8 @@
  "name": "温州大学",
  "province": "浙江省",
  "city": "温州市",
- "generatedAt": "2026-12-22T10:35:59.092Z",
- "total": 29,
+ "generatedAt": "2026-12-23T02:36:06.334Z",
+ "total": 30,
  "bySource": [
   {
    "sourceId": "chem-tzgg",
@@ -12,14 +12,14 @@
    "count": 5
   },
   {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教师/学生公告",
+   "count": 16
+  },
+  {
    "sourceId": "ee-tzgg",
    "sourceName": "电气与电子工程学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教师/学生公告",
-   "count": 15
   },
   {
    "sourceId": "life-tzgg",
@@ -34,7 +34,7 @@
    "sources": [
     "教务处·教师/学生公告"
    ],
-   "count": 15
+   "count": 16
   },
   {
    "id": "化学与材料工程学院",
@@ -155,6 +155,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:13:14.129Z",
    "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "24c411147148a75b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教师/学生公告",
+   "school": "wzu",
+   "title": "关于2027年全国大学生英语竞赛（初赛）的报名通知",
+   "url": "https://jwc.wzu.edu.cn/new2021/xdetails.jsp?urltype=news.NewsContentUrl&wbtreeid=1177&wbnewsid=44684",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T02:32:41.104Z",
+   "unit": "教务处"
   },
   {
    "id": "49419aa41c66030c",

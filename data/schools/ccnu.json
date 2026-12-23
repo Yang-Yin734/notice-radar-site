@@ -3,9 +3,14 @@
  "name": "华中师范大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-22T02:40:34.984Z",
- "total": 48,
+ "generatedAt": "2026-12-23T02:35:33.523Z",
+ "total": 49,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "jwc-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "化学学院",
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "8b15ec1a2662e6db",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "ccnu",
+   "title": "法学院2026年跨学院转专业拟录取名单公示 2026-12-23 查看详情",
+   "url": "https://law.ccnu.edu.cn/info/1145/11294.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T02:30:26.913Z",
+   "unit": "法学院"
+  },
   {
    "id": "6008953491d6e221",
    "sourceId": "chem-tzgg",

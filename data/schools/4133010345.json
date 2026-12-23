@@ -3,9 +3,14 @@
  "name": "浙江师范大学",
  "province": "浙江省",
  "city": "金华市",
- "generatedAt": "2026-12-22T04:38:52.901Z",
- "total": 55,
+ "generatedAt": "2026-12-23T02:33:54.292Z",
+ "total": 56,
  "bySource": [
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "education-tzgg",
    "sourceName": "教育学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "physics-tzgg",
    "sourceName": "物理与电子信息工程学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "env-tzgg",
-   "sourceName": "地理与环境科学学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "math-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "地理与环境科学学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "教育学院",
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "ab84d21e19d6f491",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "4133010345",
+   "title": "浙江师范大学地环学院26-27-2学期本科生教材使用备案公示",
+   "url": "https://dlhj.zjnu.edu.cn/2026/1223/c17780a596748/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T02:24:27.701Z",
+   "unit": "地理与环境科学学院"
+  },
   {
    "id": "ac2fadada315c669",
    "sourceId": "education-tzgg",

@@ -3,13 +3,13 @@
  "name": "浙江财经大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-22T02:38:56.320Z",
- "total": 40,
+ "generatedAt": "2026-12-23T02:33:55.435Z",
+ "total": 41,
  "bySource": [
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 3
+   "count": 4
   },
   {
    "sourceId": "marxism-tzgg",
@@ -63,6 +63,14 @@
    "count": 7
   },
   {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "数据科学学院",
    "name": "数据科学学院",
    "sources": [
@@ -77,19 +85,26 @@
     "外国语学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 3
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "f7b2aeca88128c18",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4133011482",
+   "title": "关于2026年度本科生教学工作量及教学改革、建设工作量公示的通知",
+   "url": "https://law.zufe.edu.cn/info/1977/23733.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T02:24:36.035Z",
+   "unit": "法学院"
+  },
   {
    "id": "4c15b9e1520db402",
    "sourceId": "law-tzgg",
