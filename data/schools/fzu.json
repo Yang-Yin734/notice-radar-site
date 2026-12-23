@@ -3,9 +3,14 @@
  "name": "福州大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-18T04:35:39.126Z",
- "total": 93,
+ "generatedAt": "2026-12-23T08:40:35.997Z",
+ "total": 94,
  "bySource": [
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "count": 16
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "econ-tzgg",
    "sourceName": "经济与管理学院·通知公告",
    "count": 19
-  },
-  {
-   "sourceId": "med-tzgg",
-   "sourceName": "医学院·通知公告",
-   "count": 15
   },
   {
    "sourceId": "env-tzgg",
@@ -60,18 +60,18 @@
    "count": 19
   },
   {
-   "id": "土木工程学院",
-   "name": "土木工程学院",
-   "sources": [
-    "土木工程学院·通知公告"
-   ],
-   "count": 15
-  },
-  {
    "id": "医学院",
    "name": "医学院",
    "sources": [
     "医学院·通知公告"
+   ],
+   "count": 16
+  },
+  {
+   "id": "土木工程学院",
+   "name": "土木工程学院",
+   "sources": [
+    "土木工程学院·通知公告"
    ],
    "count": 15
   },
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "3cb78ce5d5846c6b",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "fzu",
+   "title": "共青团福州大学医学院委员会推荐团的发展对象的公示",
+   "url": "https://med.fzu.edu.cn/info/1137/2186.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:31:15.025Z",
+   "unit": "医学院"
+  },
   {
    "id": "63c0076074608d9a",
    "sourceId": "jwc-tzgg",

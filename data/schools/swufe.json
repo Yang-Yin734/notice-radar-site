@@ -3,8 +3,8 @@
  "name": "西南财经大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-22T08:41:20.712Z",
- "total": 63,
+ "generatedAt": "2026-12-23T08:40:53.705Z",
+ "total": 64,
  "bySource": [
   {
    "sourceId": "kj-tzgg",
@@ -34,7 +34,7 @@
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
-   "count": 12
+   "count": 13
   }
  ],
  "units": [
@@ -47,18 +47,18 @@
    "count": 20
   },
   {
-   "id": "会计学院",
-   "name": "会计学院",
-   "sources": [
-    "会计学院·通知公告"
-   ],
-   "count": 12
-  },
-  {
    "id": "经济学院",
    "name": "经济学院",
    "sources": [
     "经济学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "会计学院",
+   "name": "会计学院",
+   "sources": [
+    "会计学院·通知公告"
    ],
    "count": 12
   },
@@ -576,6 +576,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T06:31:55.051Z",
    "unit": "国际商学院"
+  },
+  {
+   "id": "74299f36f94befd5",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "swufe",
+   "title": "经济学院2025-2026学年部分校外奖学金推荐结果公示",
+   "url": "https://econ.swufe.edu.cn/info/1020/21731.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T08:32:24.796Z",
+   "unit": "经济学院"
   },
   {
    "id": "37afd513323d320d",

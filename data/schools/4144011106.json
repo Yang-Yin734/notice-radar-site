@@ -3,18 +3,18 @@
  "name": "广州航海学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-23T04:34:53.317Z",
- "total": 18,
+ "generatedAt": "2026-12-23T08:39:52.097Z",
+ "total": 19,
  "bySource": [
+  {
+   "sourceId": "transport-tzgg",
+   "sourceName": "未来交通学院·通知公告",
+   "count": 2
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "transport-tzgg",
-   "sourceName": "未来交通学院·通知公告",
-   "count": 1
   },
   {
    "sourceId": "hy-tzgg",
@@ -58,18 +58,18 @@
    "count": 2
   },
   {
-   "id": "低空装备与智能控制学院",
-   "name": "低空装备与智能控制学院",
-   "sources": [
-    "低空装备与智能控制学院·通知公告"
-   ],
-   "count": 1
-  },
-  {
    "id": "未来交通学院",
    "name": "未来交通学院",
    "sources": [
     "未来交通学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "低空装备与智能控制学院",
+   "name": "低空装备与智能控制学院",
+   "sources": [
+    "低空装备与智能控制学院·通知公告"
    ],
    "count": 1
   }
@@ -93,6 +93,21 @@
   }
  },
  "items": [
+  {
+   "id": "9a9ff35e7dcd2398",
+   "sourceId": "transport-tzgg",
+   "sourceName": "未来交通学院·通知公告",
+   "school": "4144011106",
+   "title": "未来交通学院 2027年上半年学生转专业（转入）考核方案和录取规则",
+   "url": "https://tmygcgl.gzmtu.edu.cn/info/1172/4764.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:29:01.713Z",
+   "unit": "未来交通学院"
+  },
   {
    "id": "303def7d0c44733c",
    "sourceId": "jwc-tzgg",

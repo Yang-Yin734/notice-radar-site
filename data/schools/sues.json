@@ -3,8 +3,8 @@
  "name": "上海工程技术大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-15T06:35:50.240Z",
- "total": 23,
+ "generatedAt": "2026-12-23T08:40:52.840Z",
+ "total": 24,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -12,14 +12,14 @@
    "count": 4
   },
   {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与汽车工程学院·通知公告",
+   "count": 5
+  },
+  {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学化工学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与汽车工程学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "materials-tzgg",
@@ -52,20 +52,20 @@
    "count": 5
   },
   {
+   "id": "机械与汽车工程学院",
+   "name": "机械与汽车工程学院",
+   "sources": [
+    "机械与汽车工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
    "sources": [
     "马克思主义学院·通知公告"
    ],
    "count": 5
-  },
-  {
-   "id": "机械与汽车工程学院",
-   "name": "机械与汽车工程学院",
-   "sources": [
-    "机械与汽车工程学院·通知公告"
-   ],
-   "count": 4
   },
   {
    "id": "教务处",
@@ -178,6 +178,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T23:36:12.419Z",
    "unit": "教务处"
+  },
+  {
+   "id": "4680d4ac6b78b9c0",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与汽车工程学院·通知公告",
+   "school": "sues",
+   "title": "关于机械与汽车工程学院自设二级学科调整的公示",
+   "url": "https://smae.sues.edu.cn/a3/cf/c18091a304079/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:33:03.985Z",
+   "unit": "机械与汽车工程学院"
   },
   {
    "id": "2f86f6cbdfc3f1e1",

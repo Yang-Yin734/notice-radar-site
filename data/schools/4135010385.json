@@ -3,13 +3,13 @@
  "name": "华侨大学",
  "province": "福建省",
  "city": "泉州市",
- "generatedAt": "2026-12-23T02:34:05.073Z",
- "total": 20,
+ "generatedAt": "2026-12-23T08:39:04.111Z",
+ "total": 21,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 8
+   "count": 9
   },
   {
    "sourceId": "literature-tzgg",
@@ -24,20 +24,20 @@
  ],
  "units": [
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 9
+  },
+  {
    "id": "文学院",
    "name": "文学院",
    "sources": [
     "文学院·通知公告"
    ],
    "count": 9
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 8
   },
   {
    "id": "化工学院",
@@ -67,6 +67,22 @@
   }
  },
  "items": [
+  {
+   "id": "4135010385:4f3b26fac05ab37c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010385",
+   "title": "关于开展2027年3月全国计算机等级考试报名工作的通知",
+   "url": "https://jwc.hqu.edu.cn/info/1209/34664.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T08:25:41.364Z",
+   "unit": "教务"
+  },
   {
    "id": "40a131499bc077a4",
    "sourceId": "jwc-tzgg",

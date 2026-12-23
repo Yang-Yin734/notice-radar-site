@@ -3,9 +3,14 @@
  "name": "成都大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-15T05:24:56.413Z",
- "total": 84,
+ "generatedAt": "2026-12-23T08:40:09.459Z",
+ "total": 85,
  "bySource": [
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "海外教育学院·通知公告",
+   "count": 20
+  },
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息与电气工程学院·通知公告",
@@ -32,11 +37,6 @@
    "count": 8
   },
   {
-   "sourceId": "education-tzgg",
-   "sourceName": "海外教育学院·通知公告",
-   "count": 19
-  },
-  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 2
@@ -57,7 +57,7 @@
    "sources": [
     "海外教育学院·通知公告"
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "电子信息与电气工程学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "9759701394e4dba9",
+   "sourceId": "education-tzgg",
+   "sourceName": "海外教育学院·通知公告",
+   "school": "4151011079",
+   "title": "海外教育学院2027年专升本报名资格拟推荐名单公示",
+   "url": "https://coe.cdu.edu.cn/info/1018/5200.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:29:25.834Z",
+   "unit": "海外教育学院"
+  },
   {
    "id": "22a48b4d8fd32d74",
    "sourceId": "ee-tzgg",

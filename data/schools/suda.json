@@ -3,13 +3,13 @@
  "name": "苏州大学",
  "province": "江苏省",
  "city": "苏州市",
- "generatedAt": "2026-12-18T08:35:56.103Z",
- "total": 44,
+ "generatedAt": "2026-12-23T08:40:52.611Z",
+ "total": 46,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 13
+   "count": 15
   },
   {
    "sourceId": "physics-tzgg",
@@ -34,20 +34,20 @@
  ],
  "units": [
   {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 15
+  },
+  {
    "id": "物理科学与技术学院",
    "name": "物理科学与技术学院",
    "sources": [
     "物理科学与技术学院·公示公告"
    ],
    "count": 15
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 13
   },
   {
    "id": "材料与化学化工学部",
@@ -149,6 +149,36 @@
   }
  },
  "items": [
+  {
+   "id": "a7fc192a894fb6a3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "suda",
+   "title": "公示",
+   "url": "https://jwc.suda.edu.cn/23/de/c8620a730078/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:32:19.136Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "ad8dc0b932613127",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "suda",
+   "title": "公示",
+   "url": "https://jwc.suda.edu.cn/23/cb/c8620a730059/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:32:19.136Z",
+   "unit": "教务处"
+  },
   {
    "id": "306f92760852f351",
    "sourceId": "jwc-tzgg",

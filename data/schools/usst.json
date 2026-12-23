@@ -3,9 +3,14 @@
  "name": "上海理工大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-21T10:35:57.922Z",
- "total": 46,
+ "generatedAt": "2026-12-23T08:40:56.438Z",
+ "total": 48,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "光电信息与计算机工程学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "env-tzgg",
    "sourceName": "环境与建筑学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "光电信息与计算机工程学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "jwc-tzgg",
@@ -63,20 +63,20 @@
    "count": 11
   },
   {
+   "id": "光电信息与计算机工程学院",
+   "name": "光电信息与计算机工程学院",
+   "sources": [
+    "光电信息与计算机工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
    "sources": [
     "马克思主义学院·通知公告"
    ],
    "count": 5
-  },
-  {
-   "id": "光电信息与计算机工程学院",
-   "name": "光电信息与计算机工程学院",
-   "sources": [
-    "光电信息与计算机工程学院·通知公告"
-   ],
-   "count": 3
   },
   {
    "id": "机械工程学院",
@@ -176,6 +176,36 @@
   }
  },
  "items": [
+  {
+   "id": "00c91dd0014809c7",
+   "sourceId": "cs-tzgg",
+   "sourceName": "光电信息与计算机工程学院·通知公告",
+   "school": "usst",
+   "title": "关于光电学院2026年度正高级专业技术职务聘任推荐、副高级专业技术职务聘任评议结果公示的通知",
+   "url": "http://oece.usst.edu.cn/2026/1223/c17593a377649/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:32:51.463Z",
+   "unit": "光电信息与计算机工程学院"
+  },
+  {
+   "id": "06b308dff6834807",
+   "sourceId": "cs-tzgg",
+   "sourceName": "光电信息与计算机工程学院·通知公告",
+   "school": "usst",
+   "title": "关于光电学院2026年度副高级岗位等级（六级）聘任评议结果公示的通知",
+   "url": "http://oece.usst.edu.cn/2026/1223/c17593a377648/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:32:51.463Z",
+   "unit": "光电信息与计算机工程学院"
+  },
   {
    "id": "8a8a7dd042726458",
    "sourceId": "me-tzgg",

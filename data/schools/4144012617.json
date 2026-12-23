@@ -3,9 +3,14 @@
  "name": "广州城市理工学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-15T14:39:57.346Z",
- "total": 77,
+ "generatedAt": "2026-12-23T08:39:53.451Z",
+ "total": 78,
  "bySource": [
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 18
+  },
   {
    "sourceId": "civil-tzgg",
    "sourceName": "土木工程学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "arch-tzgg",
    "sourceName": "建筑学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 17
   }
  ],
  "units": [
@@ -52,7 +52,7 @@
    "sources": [
     "马克思主义学院·通知公告"
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "建筑学院",
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "271951592cf2bd83",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4144012617",
+   "title": "马克思主义学院2026-2027学年第二学期教材选用公示",
+   "url": "https://sxzz.gcut.edu.cn/2026/1223/c820a216987/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:28:46.354Z",
+   "unit": "马克思主义学院"
+  },
   {
    "id": "eb724fed0ee1f24c",
    "sourceId": "civil-tzgg",

@@ -3,9 +3,14 @@
  "name": "南京晓庄学院",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-15T05:23:34.914Z",
- "total": 58,
+ "generatedAt": "2026-12-23T08:38:48.502Z",
+ "total": 59,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "journalism-tzgg",
    "sourceName": "新闻传播学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
   }
  ],
  "units": [
@@ -84,12 +84,27 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "840575856efd6f6a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011460",
+   "title": "关于2026年新增学士学位授权专业审核结果的公示",
+   "url": "https://jwc.njxzc.edu.cn/4a/89/c9179a150153/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T08:24:27.174Z",
+   "unit": "教务"
+  },
   {
    "id": "0404b8ba8fc86737",
    "sourceId": "foreign-tzgg",
