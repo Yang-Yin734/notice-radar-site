@@ -3,18 +3,18 @@
  "name": "西南财经大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-24T02:35:54.626Z",
- "total": 65,
+ "generatedAt": "2026-12-24T04:35:51.713Z",
+ "total": 66,
  "bySource": [
+  {
+   "sourceId": "sib-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "kj-tzgg",
    "sourceName": "会计学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "sib-tzgg",
-   "sourceName": "国际商学院·通知公告",
-   "count": 2
   },
   {
    "sourceId": "math-tzgg",
@@ -84,7 +84,7 @@
    "sources": [
     "国际商学院·通知公告"
    ],
-   "count": 2
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "f191cd1def0d5c2f",
+   "sourceId": "sib-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "swufe",
+   "title": "国际商学院2025-2026学年部分校外奖学金拟推荐...",
+   "url": "https://sib.swufe.edu.cn/info/1159/16514.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T04:30:54.361Z",
+   "unit": "国际商学院"
+  },
   {
    "id": "7e0cc65fa70eea83",
    "sourceId": "kj-tzgg",

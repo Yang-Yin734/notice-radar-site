@@ -3,28 +3,28 @@
  "name": "湖南工学院",
  "province": "湖南省",
  "city": "衡阳市",
- "generatedAt": "2026-12-23T08:39:45.730Z",
- "total": 60,
+ "generatedAt": "2026-12-24T04:34:44.138Z",
+ "total": 62,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与工程学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "count": 14
   },
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 10
-  },
-  {
    "sourceId": "foreign-tzgg",
    "sourceName": "语言与文化学院·通知公告",
    "count": 16
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机科学与工程学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "math-tzgg",
@@ -55,7 +55,7 @@
    "sources": [
     "计算机科学与工程学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "教务",
@@ -63,7 +63,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "理学院",
@@ -93,6 +93,36 @@
   }
  },
  "items": [
+  {
+   "id": "80ad3644e3a6e5f4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143011528",
+   "title": "【综合事务】教务处2026年度事业单位工作人员培训学时认定公示",
+   "url": "https://www.hnit.edu.cn/jwc/info/1056/12445.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T04:26:50.982Z",
+   "unit": "教务"
+  },
+  {
+   "id": "895377d91e7105b6",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与工程学院·通知公告",
+   "school": "4143011528",
+   "title": "计算机科学与工程学院2026-2027学年学生转专业工作方案",
+   "url": "https://www.hnit.edu.cn/jsjxy/info/1003/8048.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T04:26:26.759Z",
+   "unit": "计算机科学与工程学院"
+  },
   {
    "id": "501f031d765c4e78",
    "sourceId": "sem-tzgg",

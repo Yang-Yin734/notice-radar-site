@@ -3,8 +3,8 @@
  "name": "南京医科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-22T04:38:46.390Z",
- "total": 42,
+ "generatedAt": "2026-12-24T04:33:46.495Z",
+ "total": 43,
  "bySource": [
   {
    "sourceId": "silin-tzgg",
@@ -12,14 +12,14 @@
    "count": 7
   },
   {
+   "sourceId": "erlin-tzgg",
+   "sourceName": "第二临床医学院·通知公告",
+   "count": 10
+  },
+  {
    "sourceId": "kfyxy-tzgg",
    "sourceName": "康复医学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "erlin-tzgg",
-   "sourceName": "第二临床医学院·通知公告",
-   "count": 9
   },
   {
    "sourceId": "info-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "第二临床医学院·通知公告"
    ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "第四临床医学院",
@@ -162,6 +162,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-22T04:24:25.269Z",
    "unit": "第四临床医学院"
+  },
+  {
+   "id": "ee1ef0263e4eb22b",
+   "sourceId": "erlin-tzgg",
+   "sourceName": "第二临床医学院·通知公告",
+   "school": "4132010312",
+   "title": "临床技能训练周周练（23）报名通知",
+   "url": "https://erlin.njmu.edu.cn/2026/1224/c7225a312837/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T04:22:35.588Z",
+   "unit": "第二临床医学院"
   },
   {
    "id": "b73eb9c00eda1880",

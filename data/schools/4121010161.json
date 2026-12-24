@@ -3,13 +3,18 @@
  "name": "大连医科大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-23T02:33:32.175Z",
- "total": 123,
+ "generatedAt": "2026-12-24T04:33:31.031Z",
+ "total": 124,
  "bySource": [
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "imaging-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "count": 6
   },
   {
    "sourceId": "jwc-tzgg",
@@ -30,11 +35,6 @@
    "sourceId": "jianyan-tzgg",
    "sourceName": "检验医学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "imaging-tzgg",
-   "sourceName": "医学影像学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "pharm-tzgg",
@@ -89,7 +89,7 @@
    "sources": [
     "医学影像学院·通知公告"
    ],
-   "count": 5
+   "count": 6
   },
   {
    "id": "药学院",
@@ -238,6 +238,22 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:02:46.072Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "ea50b9bd7bf74ec9",
+   "sourceId": "imaging-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4121010161",
+   "title": "影像医学学位评定分委员会关于2026年博士研究生指导教师任职资格遴选的公示",
+   "url": "https://imaging.dmu.edu.cn/info/1033/1481.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-26",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T04:21:39.906Z",
+   "unit": "医学影像学院"
   },
   {
    "id": "31ddda6607f4df60",

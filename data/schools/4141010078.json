@@ -3,9 +3,14 @@
  "name": "华北水利水电大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-22T02:39:26.525Z",
- "total": 46,
+ "generatedAt": "2026-12-24T04:34:23.409Z",
+ "total": 47,
  "bySource": [
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子工程学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "materials-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "电子工程学院·通知公告"
    ],
-   "count": 5
+   "count": 6
   },
   {
    "id": "教务",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "a79762b13664ad34",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "4141010078",
+   "title": "关于我院人事代理人员聘期考核结果的公示",
+   "url": "https://www2.ncwu.edu.cn/wuli/info/1022/2842.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T04:24:51.645Z",
+   "unit": "电子工程学院"
+  },
   {
    "id": "4980b5b43f1a2696",
    "sourceId": "jwc-tzgg",

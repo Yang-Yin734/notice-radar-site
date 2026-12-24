@@ -3,9 +3,14 @@
  "name": "山东财经大学",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-21T10:34:20.198Z",
- "total": 33,
+ "generatedAt": "2026-12-24T04:34:17.876Z",
+ "total": 34,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "管理科学与工程学院·通知公告",
@@ -14,11 +19,6 @@
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
    "count": 2
   },
   {
@@ -84,18 +84,18 @@
    "count": 3
   },
   {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
    ],
    "count": 2
   }
@@ -119,6 +119,22 @@
   }
  },
  "items": [
+  {
+   "id": "93eb42115682e388",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010456",
+   "title": "关于2027年全国大学英语竞赛（NECCS)报名的通知",
+   "url": "https://www.sdufe.edu.cn/info/1068/35883.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T04:24:55.471Z",
+   "unit": "教务"
+  },
   {
    "id": "1abd371f46ee6ed1",
    "sourceId": "sem-tzgg",

@@ -3,9 +3,14 @@
  "name": "河北工程大学",
  "province": "河北省",
  "city": "邯郸市",
- "generatedAt": "2026-12-23T10:33:15.862Z",
- "total": 315,
+ "generatedAt": "2026-12-24T04:33:14.994Z",
+ "total": 316,
  "bySource": [
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息与电气工程学院·通知公告",
+   "count": 88
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与食品工程学院·通知公告",
    "count": 72
-  },
-  {
-   "sourceId": "info-tzgg",
-   "sourceName": "信息与电气工程学院·通知公告",
-   "count": 87
   },
   {
    "sourceId": "me-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "信息与电气工程学院·通知公告"
    ],
-   "count": 87
+   "count": 88
   },
   {
    "id": "生命科学与食品工程学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "46e267a57028ddc0",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息与电气工程学院·通知公告",
+   "school": "4113010076",
+   "title": "信电学院2026-2027-1学期第18、19周考试安排",
+   "url": "https://xindian.hebeu.edu.cn/info/1013/18143.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T04:20:39.306Z",
+   "unit": "信息与电气工程学院"
+  },
   {
    "id": "f9890918aa28f755",
    "sourceId": "jwc-tzgg",
