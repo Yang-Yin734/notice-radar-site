@@ -3,9 +3,14 @@
  "name": "江南大学",
  "province": "江苏省",
  "city": "无锡市",
- "generatedAt": "2026-12-23T06:35:54.221Z",
- "total": 37,
+ "generatedAt": "2026-12-24T02:35:43.683Z",
+ "total": 38,
  "bySource": [
+  {
+   "sourceId": "renwen-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "biotech-tzgg",
    "sourceName": "生物工程学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "renwen-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "ai-tzgg",
@@ -76,7 +76,7 @@
    "sources": [
     "人文学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "食品学院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "faf1e7634d271240",
+   "sourceId": "renwen-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "jiangnan",
+   "title": "江南大学人文学院 2027年王振彬出访新加坡信息公示",
+   "url": "https://renwen.jiangnan.edu.cn/info/1012/5150.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T02:29:46.546Z",
+   "unit": "人文学院"
+  },
   {
    "id": "0ee92d1f2d8a7b33",
    "sourceId": "jwc-tzgg",

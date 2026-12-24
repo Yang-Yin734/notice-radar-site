@@ -3,18 +3,18 @@
  "name": "黄山学院",
  "province": "安徽省",
  "city": "黄山市",
- "generatedAt": "2026-12-23T12:34:00.260Z",
- "total": 37,
+ "generatedAt": "2026-12-24T02:34:00.267Z",
+ "total": 39,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机电工程学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
   },
   {
    "sourceId": "foreign-tzgg",
@@ -58,12 +58,44 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 6
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "d06e83b0cc7bb324",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2026-2027学年第二学期美育通识课正式选课通知",
+   "url": "https://www.hsu.edu.cn/5f/cf/c3718a221135/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-03",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T02:23:28.272Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fcf7318c619106f9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2027年全国大学生英语竞赛黄山学院（初赛）报名通知",
+   "url": "https://www.hsu.edu.cn/5f/d0/c3718a221136/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T02:23:28.272Z",
+   "unit": "教务"
+  },
   {
    "id": "e0612bedf4a354f2",
    "sourceId": "me-tzgg",

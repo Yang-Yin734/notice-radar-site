@@ -3,9 +3,14 @@
  "name": "福建理工大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-23T02:34:05.305Z",
- "total": 67,
+ "generatedAt": "2026-12-24T02:34:04.536Z",
+ "total": 68,
  "bySource": [
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子电气与物理学院·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -35,11 +40,6 @@
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子电气与物理学院·通知公告",
-   "count": 14
   }
  ],
  "units": [
@@ -49,7 +49,7 @@
    "sources": [
     "电子电气与物理学院·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "管理学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "16ade17dc75176f7",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子电气与物理学院·通知公告",
+   "school": "4135010388",
+   "title": "2026届优秀毕业设计",
+   "url": "https://seie.fjut.edu.cn/2026/1224/c7140a275790/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T02:23:44.085Z",
+   "unit": "电子电气与物理学院"
+  },
   {
    "id": "ca8edcb358240143",
    "sourceId": "econ-tzgg",

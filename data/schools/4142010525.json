@@ -3,18 +3,18 @@
  "name": "湖北汽车工业学院",
  "province": "湖北省",
  "city": "十堰市",
- "generatedAt": "2026-12-23T08:39:36.505Z",
- "total": 34,
+ "generatedAt": "2026-12-24T02:34:36.639Z",
+ "total": 35,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "transport-tzgg",
    "sourceName": "汽车工程学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 5
   },
   {
    "sourceId": "foreign-tzgg",
@@ -50,7 +50,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
+   "count": 6
   },
   {
    "id": "外语外贸学院",
@@ -80,6 +80,22 @@
   }
  },
  "items": [
+  {
+   "id": "b7d9569bd5a71267",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010525",
+   "title": "【考试通知】2027年3月全国计算机等级考试（NCRE）网上报名通知",
+   "url": "https://jwc.huat.edu.cn/info/1075/11456.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-28",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T02:26:00.815Z",
+   "unit": "教务"
+  },
   {
    "id": "c4ed26da9a54bc4f",
    "sourceId": "transport-tzgg",

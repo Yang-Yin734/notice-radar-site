@@ -3,9 +3,14 @@
  "name": "华南农业大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-23T08:40:49.523Z",
- "total": 84,
+ "generatedAt": "2026-12-24T02:35:50.565Z",
+ "total": 85,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "count": 20
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "人文与法学学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "公共管理学院·通知公告",
-   "count": 19
   },
   {
    "sourceId": "life2-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "公共管理学院·通知公告"
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "人文与法学学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "4e338d561a160c36",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "scau",
+   "title": "公共管理学院2027年博士研究生初选成绩公示及复选安排",
+   "url": "https://ggglxy.scau.edu.cn/2026/1224/c13179a455051/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T02:30:17.427Z",
+   "unit": "公共管理学院"
+  },
   {
    "id": "0638ab47d0542450",
    "sourceId": "law-tzgg",

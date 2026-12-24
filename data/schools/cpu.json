@@ -3,13 +3,13 @@
  "name": "中国药科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-22T06:35:34.218Z",
- "total": 48,
+ "generatedAt": "2026-12-24T02:35:33.397Z",
+ "total": 49,
  "bySource": [
   {
    "sourceId": "zyxy-tzgg",
    "sourceName": "中药学院·通知公告",
-   "count": 8
+   "count": 9
   },
   {
    "sourceId": "mhc-tzgg",
@@ -47,18 +47,18 @@
    "count": 12
   },
   {
-   "id": "孟目的学院",
-   "name": "孟目的学院",
-   "sources": [
-    "孟目的学院·通知公告"
-   ],
-   "count": 8
-  },
-  {
    "id": "中药学院",
    "name": "中药学院",
    "sources": [
     "中药学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "孟目的学院",
+   "name": "孟目的学院",
+   "sources": [
+    "孟目的学院·通知公告"
    ],
    "count": 8
   },
@@ -512,6 +512,22 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "孟目的学院"
+  },
+  {
+   "id": "5b6ca6e8bfa76c8b",
+   "sourceId": "zyxy-tzgg",
+   "sourceName": "中药学院·通知公告",
+   "school": "cpu",
+   "title": "关于中药学院第八轮岗位聘用评审结果的公示（第二轮）",
+   "url": "http://zyxy.cpu.edu.cn/cf/9f/c9040a249759/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T02:29:21.340Z",
+   "unit": "中药学院"
   },
   {
    "id": "61d6cef8e365e1db",

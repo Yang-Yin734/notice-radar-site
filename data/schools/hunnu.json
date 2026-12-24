@@ -3,9 +3,14 @@
  "name": "湖南师范大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-23T12:35:43.687Z",
- "total": 53,
+ "generatedAt": "2026-12-24T02:35:42.795Z",
+ "total": 54,
  "bySource": [
+  {
+   "sourceId": "fsc-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "med-tzgg",
    "sourceName": "医学部·通知公告",
@@ -27,11 +32,6 @@
    "count": 15
   },
   {
-   "sourceId": "fsc-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 11
-  },
-  {
    "sourceId": "msxy-tzgg",
    "sourceName": "美术学院·通知公告",
    "count": 1
@@ -47,18 +47,18 @@
    "count": 15
   },
   {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 11
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
    ],
    "count": 11
   },
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "7d871df3cc0f072a",
+   "sourceId": "fsc-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hunnu",
+   "title": "外国语学院关于2026年转专业报名资格审查通过名单的公示",
+   "url": "https://fsc.hunnu.edu.cn/info/1026/16963.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T02:29:19.040Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "56f5dde58a58652a",
    "sourceId": "med-tzgg",
