@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T10:41:04.598Z",
+ "generatedAt": "2026-12-24T12:06:05.658Z",
  "source": "教育部《全国高等学校名单》（config/schools/directory.tsv，见 config/schools/README.md）",
  "note": "status=active 表示真抓过、能出通知；pending 只是目录条目，选中会提示尚未接入。接入方法见 docs/add-your-school.md",
  "counts": {
@@ -35707,6 +35707,11 @@
      "count": 2
     },
     {
+     "id": "马克思主义学院",
+     "name": "马克思主义学院",
+     "count": 2
+    },
+    {
      "id": "外国语学院",
      "name": "外国语学院",
      "count": 2
@@ -35727,11 +35732,6 @@
      "count": 1
     },
     {
-     "id": "马克思主义学院",
-     "name": "马克思主义学院",
-     "count": 1
-    },
-    {
      "id": "信息与软件工程学院",
      "name": "信息与软件工程学院",
      "count": 1
@@ -35742,7 +35742,7 @@
      "count": 0
     }
    ],
-   "total": 274
+   "total": 275
   },
   {
    "id": "swpu",
