@@ -3,8 +3,8 @@
  "name": "广州航海学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-24T02:34:52.396Z",
- "total": 21,
+ "generatedAt": "2026-12-24T08:34:56.151Z",
+ "total": 22,
  "bySource": [
   {
    "sourceId": "transport-tzgg",
@@ -17,6 +17,11 @@
    "count": 5
   },
   {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 3
+  },
+  {
    "sourceId": "hy-tzgg",
    "sourceName": "航运学院·通知公告",
    "count": 10
@@ -24,11 +29,6 @@
   {
    "sourceId": "dkxy-tzgg",
    "sourceName": "低空装备与智能控制学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
    "count": 2
   }
  ],
@@ -50,18 +50,18 @@
    "count": 5
   },
   {
-   "id": "低空装备与智能控制学院",
-   "name": "低空装备与智能控制学院",
-   "sources": [
-    "低空装备与智能控制学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "低空装备与智能控制学院",
+   "name": "低空装备与智能控制学院",
+   "sources": [
+    "低空装备与智能控制学院·通知公告"
    ],
    "count": 2
   },
@@ -197,6 +197,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:08:49.568Z",
    "unit": "未来交通学院"
+  },
+  {
+   "id": "2fbf114a646c4dc2",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144011106",
+   "title": "外国语学院2027年本科生转专业接收计划数和考核方案",
+   "url": "https://wy.gzmtu.edu.cn/info/1003/2601.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:28:03.905Z",
+   "unit": "外国语学院"
   },
   {
    "id": "32d67e67cd439794",

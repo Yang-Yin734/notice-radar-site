@@ -3,18 +3,18 @@
  "name": "华南师范大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-23T02:35:54.680Z",
- "total": 43,
+ "generatedAt": "2026-12-24T08:35:55.216Z",
+ "total": 44,
  "bySource": [
+  {
+   "sourceId": "em-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "jky-tzgg",
    "sourceName": "教育科学学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "em-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "maths-tzgg",
@@ -71,20 +71,20 @@
    "count": 5
   },
   {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "心理学院",
    "name": "心理学院",
    "sources": [
     "心理学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "经济与管理学院",
-   "name": "经济与管理学院",
-   "sources": [
-    "经济与管理学院·通知公告"
-   ],
-   "count": 3
   },
   {
    "id": "本科生院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "3975dd1ef4b312f9",
+   "sourceId": "em-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "scnu",
+   "title": "【转发本科生院通知】关于做好2026-2027（1）学期全日制本科课程成绩录入工作的通知",
+   "url": "https://module.scnu.edu.cn/article-3691-11313-1.html",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:31:05.123Z",
+   "unit": "经济与管理学院"
+  },
   {
    "id": "a48499e460bb7821",
    "sourceId": "jky-tzgg",

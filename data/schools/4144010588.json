@@ -3,9 +3,14 @@
  "name": "广东技术师范大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-22T08:39:55.093Z",
- "total": 125,
+ "generatedAt": "2026-12-24T08:34:55.016Z",
+ "total": 126,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学与知识产权学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -35,11 +40,6 @@
    "sourceId": "cjxy-tzgg",
    "sourceName": "财经学院·通知公告",
    "count": 16
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与知识产权学院·通知公告",
-   "count": 12
   }
  ],
  "units": [
@@ -76,6 +76,14 @@
    "count": 15
   },
   {
+   "id": "法学与知识产权学院",
+   "name": "法学与知识产权学院",
+   "sources": [
+    "法学与知识产权学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
@@ -90,19 +98,26 @@
     "马克思主义学院·通知公告"
    ],
    "count": 13
-  },
-  {
-   "id": "法学与知识产权学院",
-   "name": "法学与知识产权学院",
-   "sources": [
-    "法学与知识产权学院·通知公告"
-   ],
-   "count": 12
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "fa120b7dfd8f10a4",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学与知识产权学院·通知公告",
+   "school": "4144010588",
+   "title": "法学与知识产权学院关于2022-2025年第三聘期期满考核结果的公示",
+   "url": "https://fzxy.gpnu.edu.cn/info/1237/8551.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:27:37.712Z",
+   "unit": "法学与知识产权学院"
+  },
   {
    "id": "2d26349740b8bc55",
    "sourceId": "jwc-tzgg",

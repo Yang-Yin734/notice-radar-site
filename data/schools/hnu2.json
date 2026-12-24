@@ -3,9 +3,14 @@
  "name": "海南大学",
  "province": "海南省",
  "city": "海口市",
- "generatedAt": "2026-12-23T08:40:40.686Z",
- "total": 87,
+ "generatedAt": "2026-12-24T08:35:46.022Z",
+ "total": 88,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "本科生院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "国际商学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "life-tzgg",
@@ -76,6 +76,14 @@
    "count": 10
   },
   {
+   "id": "国际商学院",
+   "name": "国际商学院",
+   "sources": [
+    "国际商学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "计算机科学与技术学院",
    "name": "计算机科学与技术学院",
    "sources": [
@@ -90,14 +98,6 @@
     "教务·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "国际商学院",
-   "name": "国际商学院",
-   "sources": [
-    "国际商学院·通知公告"
-   ],
-   "count": 6
   },
   {
    "id": "本科生院",
@@ -211,6 +211,21 @@
   }
  },
  "items": [
+  {
+   "id": "895b6c61e0d15ec3",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学国际商学院关于尚子琦等25位老师的高层次人才届中届满或年度考核结果公示",
+   "url": "https://ibs.hainanu.edu.cn/info/1016/26011.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:30:28.916Z",
+   "unit": "国际商学院"
+  },
   {
    "id": "91d385fbf40a0ecf",
    "sourceId": "law-tzgg",

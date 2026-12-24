@@ -3,9 +3,14 @@
  "name": "杭州师范大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-21T04:36:10.940Z",
- "total": 61,
+ "generatedAt": "2026-12-24T08:35:47.654Z",
+ "total": 62,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·公示公告",
+   "count": 8
+  },
   {
    "sourceId": "wgyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "sxxy-tzgg",
    "sourceName": "数学学院·通知公告",
    "count": 22
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·公示公告",
-   "count": 7
   },
   {
    "sourceId": "rwxy-tzgg",
@@ -55,20 +55,20 @@
    "count": 14
   },
   {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·公示公告"
+   ],
+   "count": 8
+  },
+  {
    "id": "经济学院",
    "name": "经济学院",
    "sources": [
     "经济学院·通知公告"
    ],
    "count": 8
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·公示公告"
-   ],
-   "count": 7
   },
   {
    "id": "人文学院",
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "88b95cfb37970137",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·公示公告",
+   "school": "hznu",
+   "title": "关于2024年校级本科智慧课程项目结题验收结果的公示",
+   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3224490&platformID=pc",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:30:52.271Z",
+   "unit": "教务处"
+  },
   {
    "id": "b1cdd3883fb44249",
    "sourceId": "wgyxy-tzgg",

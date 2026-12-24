@@ -3,18 +3,18 @@
  "name": "广东财经大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-23T02:34:52.436Z",
- "total": 38,
+ "generatedAt": "2026-12-24T08:34:55.256Z",
+ "total": 39,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 11
   },
   {
    "sourceId": "art-tzgg",
@@ -44,20 +44,20 @@
  ],
  "units": [
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
    ],
    "count": 12
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 11
   },
   {
    "id": "艺术与设计学院",
@@ -119,6 +119,22 @@
   }
  },
  "items": [
+  {
+   "id": "6c9eca728adad328",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010592",
+   "title": "关于做好2027年全国大学生英语竞赛（NECCS）报名工作的通知",
+   "url": "https://jwc.gdufe.edu.cn/2026/1224/c4133a247753/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:27:21.192Z",
+   "unit": "教务"
+  },
   {
    "id": "e1d17b65ac4a1aa7",
    "sourceId": "foreign-tzgg",

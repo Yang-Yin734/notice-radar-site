@@ -3,9 +3,14 @@
  "name": "华中师范大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-23T02:35:33.523Z",
- "total": 49,
+ "generatedAt": "2026-12-24T08:35:37.132Z",
+ "total": 50,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "physics-tzgg",
    "sourceName": "物理科学与技术学院·通知公告",
    "count": 17
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "jwc-tzgg",
@@ -71,18 +71,18 @@
    "count": 7
   },
   {
-   "id": "计算机学院",
-   "name": "计算机学院",
-   "sources": [
-    "计算机学院·通知公告"
-   ],
-   "count": 3
-  },
-  {
    "id": "数学与统计学学院",
    "name": "数学与统计学学院",
    "sources": [
     "数学与统计学学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [
+    "计算机学院·通知公告"
    ],
    "count": 3
   }
@@ -176,6 +176,22 @@
   }
  },
  "items": [
+  {
+   "id": "3ff17bc4cc60cc73",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学学院·通知公告",
+   "school": "ccnu",
+   "title": "数学与统计学学院2027年博士研究生“申请-考核”制入围综合考核名单",
+   "url": "https://maths.ccnu.edu.cn/info/1751/59361.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T08:30:04.017Z",
+   "unit": "数学与统计学学院"
+  },
   {
    "id": "8b15ec1a2662e6db",
    "sourceId": "law-tzgg",

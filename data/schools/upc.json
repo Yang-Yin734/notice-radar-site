@@ -3,17 +3,17 @@
  "name": "中国石油大学（华东）",
  "province": "山东省",
  "city": "青岛市",
- "generatedAt": "2026-12-24T04:35:54.222Z",
- "total": 44,
+ "generatedAt": "2026-12-24T08:36:01.661Z",
+ "total": 45,
  "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 11
-  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "青岛软件学院、计算机科学与技术学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
    "count": 11
   },
   {
@@ -44,18 +44,18 @@
  ],
  "units": [
   {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 11
-  },
-  {
    "id": "青岛软件学院、计算机科学与技术学院",
    "name": "青岛软件学院、计算机科学与技术学院",
    "sources": [
     "青岛软件学院、计算机科学与技术学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
    ],
    "count": 11
   },
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "10ed1fa3eb783392",
+   "sourceId": "cs-tzgg",
+   "sourceName": "青岛软件学院、计算机科学与技术学院·通知公告",
+   "school": "upc",
+   "title": "2026-2027-2学期教材选用结果公示",
+   "url": "http://computer.upc.edu.cn/2026/1224/c21968a511964/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:31:41.961Z",
+   "unit": "青岛软件学院、计算机科学与技术学院"
+  },
   {
    "id": "2a86b634ac535ec8",
    "sourceId": "jwc-tzgg",

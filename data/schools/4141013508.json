@@ -3,9 +3,14 @@
  "name": "郑州经贸学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-23T10:34:32.076Z",
- "total": 63,
+ "generatedAt": "2026-12-24T08:34:35.971Z",
+ "total": 64,
  "bySource": [
+  {
+   "sourceId": "cxcy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "accounting-tzgg",
    "sourceName": "会计学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "ai-tzgg",
    "sourceName": "大数据与人工智能学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "cxcy-tzgg",
-   "sourceName": "创新创业学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "jwc-tzgg",
@@ -68,20 +68,20 @@
    "count": 13
   },
   {
+   "id": "创新创业学院",
+   "name": "创新创业学院",
+   "sources": [
+    "创新创业学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "法律与传媒学院",
    "name": "法律与传媒学院",
    "sources": [
     "法律与传媒学院·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "创新创业学院",
-   "name": "创新创业学院",
-   "sources": [
-    "创新创业学院·通知公告"
-   ],
-   "count": 6
   },
   {
    "id": "商学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "98e12884650f1ad1",
+   "sourceId": "cxcy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4141013508",
+   "title": "关于公布2026年“科云杯”全国大学生财会职业能力大赛河南赛区竞赛结果的通知",
+   "url": "https://cxcy.zueb.edu.cn/info/1079/2577.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:26:37.884Z",
+   "unit": "创新创业学院"
+  },
   {
    "id": "63a62d353277bbe2",
    "sourceId": "accounting-tzgg",

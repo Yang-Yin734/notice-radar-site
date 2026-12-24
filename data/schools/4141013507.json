@@ -3,9 +3,14 @@
  "name": "郑州工商学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-17T16:34:33.902Z",
- "total": 38,
+ "generatedAt": "2026-12-24T08:34:35.744Z",
+ "total": 39,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "文法学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 5
   },
   {
    "sourceId": "csxy-tzgg",
@@ -60,18 +60,18 @@
    "count": 8
   },
   {
-   "id": "工学院",
-   "name": "工学院",
-   "sources": [
-    "工学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "工学院",
+   "name": "工学院",
+   "sources": [
+    "工学院·通知公告"
    ],
    "count": 5
   },
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "75132416cf90dbf8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141013507",
+   "title": "关于2026-2027学年第一学期期末考试的通知",
+   "url": "http://jwc.ztbu.edu.cn/2026_12/24_10/content-79752.html",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T08:26:18.254Z",
+   "unit": "教务"
+  },
   {
    "id": "b2bc1c0d2f502395",
    "sourceId": "info-tzgg",

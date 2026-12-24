@@ -3,8 +3,8 @@
  "name": "武昌工学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-23T04:34:41.374Z",
- "total": 59,
+ "generatedAt": "2026-12-24T08:34:44.198Z",
+ "total": 61,
  "bySource": [
   {
    "sourceId": "education-tzgg",
@@ -17,14 +17,14 @@
    "count": 7
   },
   {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 9
+  },
+  {
    "sourceId": "art-tzgg",
    "sourceName": "艺术设计学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 7
   },
   {
    "sourceId": "ai-tzgg",
@@ -60,6 +60,14 @@
    "count": 12
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 9
+  },
+  {
    "id": "人文与教育学院",
    "name": "人文与教育学院",
    "sources": [
@@ -72,14 +80,6 @@
    "name": "会计学院",
    "sources": [
     "会计学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
    ],
    "count": 7
   },
@@ -327,6 +327,37 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:39.126Z",
    "unit": "会计学院"
+  },
+  {
+   "id": "1a70401c69211651",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013241",
+   "title": "关于开展2026-2027学年第二学期公共选修课网上选课的通知",
+   "url": "https://jwc.wuit.cn/info/1100/18670.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-31",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T08:27:08.029Z",
+   "unit": "教务"
+  },
+  {
+   "id": "926546374379e2f8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013241",
+   "title": "武昌工学院2025级辅修学士学位学生名单公示",
+   "url": "https://jwc.wuit.cn/info/1100/18660.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T08:27:08.029Z",
+   "unit": "教务"
   },
   {
    "id": "7edd6197135eec47",

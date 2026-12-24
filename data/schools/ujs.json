@@ -3,9 +3,14 @@
  "name": "江苏大学",
  "province": "江苏省",
  "city": "镇江市",
- "generatedAt": "2026-12-23T06:36:07.906Z",
- "total": 33,
+ "generatedAt": "2026-12-24T08:36:01.396Z",
+ "total": 34,
  "bySource": [
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "临床医学与医学检验学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -19,11 +24,6 @@
   {
    "sourceId": "energy-tzgg",
    "sourceName": "能源与动力工程学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "med-tzgg",
-   "sourceName": "临床医学与医学检验学院·通知公告",
    "count": 4
   }
  ],
@@ -50,7 +50,7 @@
    "sources": [
     "临床医学与医学检验学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "能源与动力工程学院",
@@ -122,6 +122,21 @@
   }
  },
  "items": [
+  {
+   "id": "849355ee045b479d",
+   "sourceId": "med-tzgg",
+   "sourceName": "临床医学与医学检验学院·通知公告",
+   "school": "ujs",
+   "title": "临床医学与医学检验学院自设二级学科对应调整公示",
+   "url": "https://lcjy.ujs.edu.cn/info/1021/10587.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:32:08.380Z",
+   "unit": "临床医学与医学检验学院"
+  },
   {
    "id": "9f67884b358080d3",
    "sourceId": "jwc-tzgg",

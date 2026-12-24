@@ -3,9 +3,14 @@
  "name": "中国药科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-24T02:35:33.397Z",
- "total": 49,
+ "generatedAt": "2026-12-24T08:35:37.859Z",
+ "total": 50,
  "bySource": [
+  {
+   "sourceId": "wywy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "zyxy-tzgg",
    "sourceName": "中药学院·通知公告",
@@ -19,11 +24,6 @@
   {
    "sourceId": "gxy-tzgg",
    "sourceName": "工学院·通知公告",
-   "count": 7
-  },
-  {
-   "sourceId": "wywy-tzgg",
-   "sourceName": "外国语学院·通知公告",
    "count": 7
   },
   {
@@ -63,18 +63,18 @@
    "count": 8
   },
   {
-   "id": "工学院",
-   "name": "工学院",
-   "sources": [
-    "工学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "工学院",
+   "name": "工学院",
+   "sources": [
+    "工学院·通知公告"
    ],
    "count": 7
   },
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "e02f8e482b093546",
+   "sourceId": "wywy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "cpu",
+   "title": "外国语学院召开英语专业2027版培养方案修订第二轮专家论证会",
+   "url": "http://wywy.cpu.edu.cn/cf/c9/c6015a249801/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:30:07.247Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "58df2e0decc7dfa9",
    "sourceId": "zyxy-tzgg",
