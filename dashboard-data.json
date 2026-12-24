@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-24T05:36:01.500Z",
- "total": 22213,
+ "generatedAt": "2026-12-24T06:36:31.493Z",
+ "total": 22227,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 5687
+   "count": 5690
   },
   {
    "sourceId": "foreign-tzgg",
@@ -50,7 +50,7 @@
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 526
+   "count": 528
   },
   {
    "sourceId": "physics-tzgg",
@@ -95,12 +95,12 @@
   {
    "sourceId": "art-tzgg",
    "sourceName": "设计学院·通知公告",
-   "count": 311
+   "count": 312
   },
   {
    "sourceId": "education-tzgg",
    "sourceName": "海外教育学院·通知公告",
-   "count": 291
+   "count": 292
   },
   {
    "sourceId": "electrical-tzgg",
@@ -113,14 +113,14 @@
    "count": 227
   },
   {
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "华东化工学院·通知公告",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
    "count": 208
   },
   {
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "count": 205
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "华东化工学院·通知公告",
+   "count": 208
   },
   {
    "sourceId": "ai-tzgg",
@@ -145,7 +145,7 @@
   {
    "sourceId": "journalism-tzgg",
    "sourceName": "新闻与文化传播学院·通知公告",
-   "count": 103
+   "count": 105
   },
   {
    "sourceId": "nursing-tzgg",
@@ -260,17 +260,17 @@
   {
    "sourceId": "tyxy-tzgg",
    "sourceName": "体育学院·通知公告",
-   "count": 36
+   "count": 37
+  },
+  {
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "count": 35
   },
   {
    "sourceId": "gs-xw",
    "sourceName": "研究生院·新闻",
    "count": 35
-  },
-  {
-   "sourceId": "math-xxgg",
-   "sourceName": "数学学院·信息公告",
-   "count": 34
   },
   {
    "sourceId": "public-health-tzgg",
@@ -1850,6 +1850,104 @@
  ],
  "items": [
   {
+   "id": "4633f48d01fbb981",
+   "sourceId": "tyxy-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "swufe",
+   "title": "体育学院关于2026年校外奖学金拟推荐候选人的公示",
+   "url": "https://tyxy.swufe.edu.cn/info/1082/10541.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T06:30:29.229Z"
+  },
+  {
+   "id": "330c174e0df4a756",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hdu",
+   "title": "关于2026-2027-2学期课表公示通知",
+   "url": "https://jwc.hdu.edu.cn/2026/1224/c13022a304057/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T06:29:10.094Z"
+  },
+  {
+   "id": "9f1f91d48baf41f1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013240",
+   "title": "2026-2027学年第一学期转专业名单公示",
+   "url": "https://jwc.whcibe.com/info/1055/10367.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T06:26:06.488Z"
+  },
+  {
+   "id": "58d6ecf9d246fd68",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "建筑学院2026-2027第2学期教材审核情况公示[2026-12-24]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2376.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T06:23:16.739Z"
+  },
+  {
+   "id": "4a1e111a11e36e39",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132010312",
+   "title": "关于2026年南京医科大学马克思主义学院红青椒青年教师科研专项课题立项的公示",
+   "url": "https://marx.njmu.edu.cn/2026/1224/c8252a312857/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T06:22:39.870Z"
+  },
+  {
+   "id": "78a2cbf035bf531d",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132010312",
+   "title": "2026年南京医科大学马克思主义学院中青年教师科研专项课题评审结果公示",
+   "url": "https://marx.njmu.edu.cn/2026/1224/c8252a312858/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T06:22:39.870Z"
+  },
+  {
+   "id": "d2968737c8c02f7e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010158",
+   "title": "关于公布2026-2027学年第一学期《毛泽东思想和中国特色社会主义理论体系概论》《马克思主义基本原理》和《大学计算机基础》机考考试安排的通知",
+   "url": "https://jwch.dlou.edu.cn/2026/1223/c8998a211621/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T06:21:37.875Z"
+  },
+  {
    "id": "ca9717fc4a34b751",
    "sourceId": "epe-tzgg",
    "sourceName": "能源与动力工程学院·通知公告",
@@ -2485,6 +2583,20 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-24T00:25:37.408Z"
+  },
+  {
+   "id": "1ad16cb54899290d",
+   "sourceId": "art-tzgg",
+   "sourceName": "设计学院·通知公告",
+   "school": "4144012619",
+   "title": "公示|设计学院关于2026年度学生学科竞赛获奖情况统计及奖励申报工作的公示",
+   "url": "https://art.nfu.edu.cn/info/1831/13531.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T06:26:35.730Z"
   },
   {
    "id": "f191cd1def0d5c2f",
@@ -4411,6 +4523,20 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-23T02:22:23.312Z"
+  },
+  {
+   "id": "46f468ed6964fa87",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4113010094",
+   "title": "关于吴艳梅教授赴加拿大参加2027年AERA年会的公示",
+   "url": "https://jsjyxy.hebtu.edu.cn/a/2026/12/24/3F72D247D4C44EEE809A8B387124A7E0.html",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T06:20:51.272Z"
   },
   {
    "id": "00de71ec508e3b79",
@@ -6655,6 +6781,20 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-22T00:31:23.719Z"
+  },
+  {
+   "id": "429e49b268aa948d",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "关于拟接收于子轩等5名同志为中共预备党员的公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17567.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T06:30:12.353Z"
   },
   {
    "id": "ee1ef0263e4eb22b",
@@ -152243,6 +152383,20 @@
    "firstSeenAt": "2026-12-13T07:38:28.144Z"
   },
   {
+   "id": "123cde9d19eabf7a",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "建筑学院2026-2027第1学期教材审核情况公示[2026-05-21]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2259.htm",
+   "date": "2026-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T06:23:16.739Z"
+  },
+  {
    "id": "5676198e97098b06",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -159156,6 +159310,20 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:13:32.079Z"
+  },
+  {
+   "id": "6eb600f22c7ec6df",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "建筑学院召开跨学科竞赛与科研专题研讨会[2026-05-01]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2244.htm",
+   "date": "2026-05-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T06:23:16.739Z"
   },
   {
    "id": "9841673f9e0f2aa2",
@@ -239599,6 +239767,34 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T06:21:21.352Z"
+  },
+  {
+   "id": "8e5bf60c9951d959",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "旅游文化传播学院·通知公告",
+   "school": "4122011261",
+   "title": "旅游文化传播学院2026-2027学年第一学期重修考试安排",
+   "url": "https://lyxy.jlbtc.edu.cn/info/1211/14051.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T06:22:05.624Z"
+  },
+  {
+   "id": "b3db96101d57ef33",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "旅游文化传播学院·通知公告",
+   "school": "4122011261",
+   "title": "旅游文化传播学院2026-2027学年第一学期期末考试安排",
+   "url": "https://lyxy.jlbtc.edu.cn/info/1211/14061.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T06:22:05.624Z"
   },
   {
    "id": "d169e9ade563099c",

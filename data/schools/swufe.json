@@ -3,9 +3,14 @@
  "name": "西南财经大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-24T04:35:51.713Z",
- "total": 66,
+ "generatedAt": "2026-12-24T06:36:24.493Z",
+ "total": 67,
  "bySource": [
+  {
+   "sourceId": "tyxy-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "count": 21
+  },
   {
    "sourceId": "sib-tzgg",
    "sourceName": "国际商学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "tyxy-tzgg",
-   "sourceName": "体育学院·通知公告",
-   "count": 20
   },
   {
    "sourceId": "jwc-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "体育学院·通知公告"
    ],
-   "count": 20
+   "count": 21
   },
   {
    "id": "经济学院",
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "4633f48d01fbb981",
+   "sourceId": "tyxy-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "swufe",
+   "title": "体育学院关于2026年校外奖学金拟推荐候选人的公示",
+   "url": "https://tyxy.swufe.edu.cn/info/1082/10541.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T06:30:29.229Z",
+   "unit": "体育学院"
+  },
   {
    "id": "f191cd1def0d5c2f",
    "sourceId": "sib-tzgg",
