@@ -3,8 +3,8 @@
  "name": "吉林农业大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-22T08:41:04.768Z",
- "total": 44,
+ "generatedAt": "2026-12-24T10:40:45.308Z",
+ "total": 45,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -27,30 +27,30 @@
    "count": 5
   },
   {
-   "sourceId": "education-tzgg",
-   "sourceName": "国际教育交流学院·通知公告",
-   "count": 10
-  },
-  {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "国际教育交流学院·通知公告",
    "count": 10
   }
  ],
  "units": [
   {
-   "id": "国际教育交流学院",
-   "name": "国际教育交流学院",
-   "sources": [
-    "国际教育交流学院·通知公告"
-   ],
-   "count": 10
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "国际教育交流学院",
+   "name": "国际教育交流学院",
+   "sources": [
+    "国际教育交流学院·通知公告"
    ],
    "count": 10
   },
@@ -537,6 +537,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:49.129Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "8cf6d516e2a8bfba",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jlau",
+   "title": "吉林农业大学外国语学院2025级学科教学（英语）专业学位硕士研究生开题公告",
+   "url": "http://waiyu.jlau.edu.cn/info/1037/2223.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T10:34:55.348Z",
+   "unit": "外国语学院"
   },
   {
    "id": "14192f52acbb7a91",

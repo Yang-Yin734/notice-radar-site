@@ -3,9 +3,14 @@
  "name": "哈尔滨工程大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-16T14:35:43.239Z",
- "total": 45,
+ "generatedAt": "2026-12-24T10:40:43.720Z",
+ "total": 46,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "经济管理学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 10
   },
   {
    "sourceId": "cnst-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "外国语学院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "63e9363fe5e446d2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hrbeu",
+   "title": "关于《大学物理A（二）》期末考试答疑的通知",
+   "url": "https://ugs.hrbeu.edu.cn/2026/1224/c2821a354912/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T10:35:03.626Z",
+   "unit": "教务处"
+  },
   {
    "id": "094f059937a28051",
    "sourceId": "math-tzgg",

@@ -3,13 +3,23 @@
  "name": "华中师范大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-24T08:35:37.132Z",
- "total": 50,
+ "generatedAt": "2026-12-24T10:40:33.623Z",
+ "total": 53,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "count": 18
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学学院·通知公告",
-   "count": 4
+   "count": 5
   },
   {
    "sourceId": "law-tzgg",
@@ -20,16 +30,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "count": 3
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·通知公告",
-   "count": 17
   },
   {
    "sourceId": "jwc-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "物理科学与技术学院·通知公告"
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "法学院",
@@ -76,7 +76,7 @@
    "sources": [
     "数学与统计学学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "计算机学院",
@@ -84,7 +84,7 @@
    "sources": [
     "计算机学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -176,6 +176,51 @@
   }
  },
  "items": [
+  {
+   "id": "117408032407e3a7",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "ccnu",
+   "title": "计算机学院2026年跨学院转专业拟录取结果公示",
+   "url": "https://cs.ccnu.edu.cn/info/1056/15726.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T10:34:05.694Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "6d47b90784ce0354",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "物理科学与技术学院2026年转专业拟录取名单公示",
+   "url": "https://phy.ccnu.edu.cn/info/1027/66521.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T10:34:05.694Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "8fed6a1e175d8b92",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学学院·通知公告",
+   "school": "ccnu",
+   "title": "数学与统计学学院2026年本科生跨学院转专业拟录取名单公示",
+   "url": "https://maths.ccnu.edu.cn/info/1751/59381.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T10:34:05.694Z",
+   "unit": "数学与统计学学院"
+  },
   {
    "id": "3ff17bc4cc60cc73",
    "sourceId": "math-tzgg",

@@ -3,13 +3,13 @@
  "name": "厦门理工学院",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-24T08:34:09.716Z",
- "total": 73,
+ "generatedAt": "2026-12-24T10:39:07.294Z",
+ "total": 75,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 11
+   "count": 13
   },
   {
    "sourceId": "comm-eng-tzgg",
@@ -52,6 +52,14 @@
    "count": 15
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 13
+  },
+  {
    "id": "光电与通信工程学院",
    "name": "光电与通信工程学院",
    "sources": [
@@ -76,14 +84,6 @@
    "count": 12
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 11
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
@@ -103,6 +103,36 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "4349d18e93d1a35b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135011062",
+   "title": "厦门理工学院关于申请新增2027年度学士学位授权专业的公示",
+   "url": "https://jwc.xmut.edu.cn/content2.jsp?urltype=news.NewsContentUrl&wbtreeid=1059&wbnewsid=10832",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T10:25:38.961Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9a6e8a2a92440ec2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135011062",
+   "title": "【转发】关于做好我校2027年03月全国计算机等级考试报考的通知",
+   "url": "https://cs.xmut.edu.cn/info/1077/6341.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T10:25:38.961Z",
+   "unit": "教务"
+  },
   {
    "id": "5d78a0f7625d3096",
    "sourceId": "jwc-tzgg",

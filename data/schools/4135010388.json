@@ -3,9 +3,14 @@
  "name": "福建理工大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-24T02:34:04.536Z",
- "total": 68,
+ "generatedAt": "2026-12-24T10:39:05.739Z",
+ "total": 69,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电子电气与物理学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 14
   },
   {
    "sourceId": "me-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "管理学院·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "马克思主义学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "9d7cae4c7914ca4c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4135010388",
+   "title": "2026年福建理工大学首届管理类专业学位研究生案例大赛活动方案",
+   "url": "https://glxy.fjut.edu.cn/2026/1224/c3133a275831/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T10:25:25.597Z",
+   "unit": "管理学院"
+  },
   {
    "id": "16ade17dc75176f7",
    "sourceId": "ee-tzgg",

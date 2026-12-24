@@ -3,18 +3,18 @@
  "name": "北京师范大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-23T04:35:32.319Z",
- "total": 85,
+ "generatedAt": "2026-12-24T10:40:32.687Z",
+ "total": 86,
  "bySource": [
+  {
+   "sourceId": "psych-tzgg",
+   "sourceName": "心理学部·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "jwb-tzgg",
    "sourceName": "教务部·通知公告",
    "count": 39
-  },
-  {
-   "sourceId": "psych-tzgg",
-   "sourceName": "心理学部·通知公告",
-   "count": 12
   },
   {
    "sourceId": "literature-tzgg",
@@ -55,18 +55,18 @@
    "count": 14
   },
   {
-   "id": "历史学院",
-   "name": "历史学院",
-   "sources": [
-    "历史学院·通知公告"
-   ],
-   "count": 12
-  },
-  {
    "id": "心理学部",
    "name": "心理学部",
    "sources": [
     "心理学部·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "历史学院",
+   "name": "历史学院",
+   "sources": [
+    "历史学院·通知公告"
    ],
    "count": 12
   },
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "05e5dd39eabca987",
+   "sourceId": "psych-tzgg",
+   "sourceName": "心理学部·通知公告",
+   "school": "bnu",
+   "title": "【公示】心理学部2026年“华为奖学金”拟推荐人选公示",
+   "url": "https://psych.bnu.edu.cn/xwzx/tzgg/6470945dac11429c950cbc6471aa7a0b.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T10:33:45.774Z",
+   "unit": "心理学部"
+  },
   {
    "id": "e9c04fa2662ab5bd",
    "sourceId": "jwb-tzgg",

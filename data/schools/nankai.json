@@ -3,18 +3,23 @@
  "name": "南开大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-23T10:35:45.020Z",
- "total": 81,
+ "generatedAt": "2026-12-24T10:40:46.658Z",
+ "total": 83,
  "bySource": [
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 23
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 7
   },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
-   "count": 13
+   "count": 14
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 23
   },
   {
    "sourceId": "chem-tzgg",
@@ -25,11 +30,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "physics-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "经济学院·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "商学院",
@@ -97,7 +97,7 @@
    "sources": [
     "数学学院·通知公告"
    ],
-   "count": 6
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,36 @@
   }
  },
  "items": [
+  {
+   "id": "106c2d974be6cb14",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "nankai",
+   "title": "数学学院2026-2027（1）期末缓考安排",
+   "url": "https://math.nankai.edu.cn/2026/1224/c34388a609697/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T10:35:01.184Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "29d4c9ca0f04d605",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "nankai",
+   "title": "【博士招生】经济学院2027年少数民族高层次骨干人才计划博士研究生综合考核结果公示",
+   "url": "https://economics.nankai.edu.cn/2026/1224/c16001a609691/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T10:35:01.184Z",
+   "unit": "经济学院"
+  },
   {
    "id": "78fa4acedd59e23f",
    "sourceId": "jwc-tzgg",
