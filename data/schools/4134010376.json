@@ -3,13 +3,13 @@
  "name": "皖西学院",
  "province": "安徽省",
  "city": "六安市",
- "generatedAt": "2026-12-25T02:34:00.033Z",
- "total": 30,
+ "generatedAt": "2026-12-25T10:34:15.613Z",
+ "total": 31,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 9
+   "count": 10
   },
   {
    "sourceId": "ee-tzgg",
@@ -29,18 +29,18 @@
  ],
  "units": [
   {
-   "id": "机械与车辆工程学院",
-   "name": "机械与车辆工程学院",
-   "sources": [
-    "机械与车辆工程学院·通知公告"
-   ],
-   "count": 9
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "机械与车辆工程学院",
+   "name": "机械与车辆工程学院",
+   "sources": [
+    "机械与车辆工程学院·通知公告"
    ],
    "count": 9
   },
@@ -64,6 +64,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "5498e9f3147240d5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010376",
+   "title": "关于2026年度皖西学院星火创咖众创空间在驻项目考核结果的公示",
+   "url": "https://jwc.wxc.edu.cn/2026/1225/c1518a220112/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:23:20.538Z",
+   "unit": "教务"
+  },
   {
    "id": "2345451f274a830e",
    "sourceId": "jwc-tzgg",

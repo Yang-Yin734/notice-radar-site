@@ -3,13 +3,13 @@
  "name": "河南理工大学",
  "province": "河南省",
  "city": "焦作市",
- "generatedAt": "2026-12-25T08:35:42.096Z",
- "total": 85,
+ "generatedAt": "2026-12-25T10:35:56.117Z",
+ "total": 86,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教务通知",
-   "count": 12
+   "count": 13
   },
   {
    "sourceId": "sem-tzgg",
@@ -58,18 +58,18 @@
    "count": 15
   },
   {
-   "id": "电气工程与自动化学院",
-   "name": "电气工程与自动化学院",
-   "sources": [
-    "电气工程与自动化学院·通知公告"
-   ],
-   "count": 12
-  },
-  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·教务通知"
+   ],
+   "count": 13
+  },
+  {
+   "id": "电气工程与自动化学院",
+   "name": "电气工程与自动化学院",
+   "sources": [
+    "电气工程与自动化学院·通知公告"
    ],
    "count": 12
   },
@@ -189,6 +189,21 @@
   }
  },
  "items": [
+  {
+   "id": "503a3bd31dfbf761",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "school": "hpu",
+   "title": "关于2026年“学生最喜爱的教师”评选结果的公示",
+   "url": "https://jwc.hpu.edu.cn/info/1034/3853.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:29:44.444Z",
+   "unit": "教务处"
+  },
   {
    "id": "4f53efc201604199",
    "sourceId": "jwc-tzgg",

@@ -3,13 +3,18 @@
  "name": "海南大学",
  "province": "海南省",
  "city": "海口市",
- "generatedAt": "2026-12-25T08:35:41.621Z",
- "total": 90,
+ "generatedAt": "2026-12-25T10:35:55.654Z",
+ "total": 92,
  "bySource": [
   {
    "sourceId": "sem-tzgg",
    "sourceName": "国际商学院·通知公告",
-   "count": 8
+   "count": 9
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 15
   },
   {
    "sourceId": "law-tzgg",
@@ -20,11 +25,6 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "count": 14
   },
   {
    "sourceId": "cs-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "材料科学与工程学院·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "生命健康学院",
@@ -81,7 +81,7 @@
    "sources": [
     "国际商学院·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "计算机科学与技术学院",
@@ -211,6 +211,37 @@
   }
  },
  "items": [
+  {
+   "id": "4c5f167c7b735742",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学国际商学院2026年度专业技术资格评审基层推荐委员会评议结果公示",
+   "url": "https://ibs.hainanu.edu.cn/info/1016/26051.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T10:29:27.999Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "d3b50225707c9c6d",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "材料科学与工程学院关于2026年度专业技术资格评审基层推荐委员会推荐结果公示",
+   "url": "https://mse.hainanu.edu.cn/info/1013/15693.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:29:27.999Z",
+   "unit": "材料科学与工程学院"
+  },
   {
    "id": "082683ac44932846",
    "sourceId": "sem-tzgg",

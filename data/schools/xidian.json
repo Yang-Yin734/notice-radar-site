@@ -3,18 +3,18 @@
  "name": "西安电子科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-23T04:35:59.635Z",
- "total": 64,
+ "generatedAt": "2026-12-25T10:36:13.461Z",
+ "total": 65,
  "bySource": [
+  {
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 18
+  },
   {
    "sourceId": "see-tzgg",
    "sourceName": "电子工程学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "phy-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "count": 17
   },
   {
    "sourceId": "jwc-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "物理学院·通知公告"
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "教务处",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "cfd1cf3167595703",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "物理学院关于2026年非教师准聘人员中期考核结果公示的通知",
+   "url": "https://phy.xidian.edu.cn/info/1012/13063.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:30:32.691Z",
+   "unit": "物理学院"
+  },
   {
    "id": "275de5d5c76b5954",
    "sourceId": "see-tzgg",

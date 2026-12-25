@@ -3,9 +3,14 @@
  "name": "南京审计大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-25T08:33:48.547Z",
- "total": 50,
+ "generatedAt": "2026-12-25T10:34:03.441Z",
+ "total": 51,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 14
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·纪检监察学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "count": 13
   },
   {
    "sourceId": "econ-tzgg",
@@ -37,20 +37,20 @@
    "count": 21
   },
   {
+   "id": "数学学院",
+   "name": "数学学院",
+   "sources": [
+    "数学学院·通知公告"
+   ],
+   "count": 14
+  },
+  {
    "id": "文学院",
    "name": "文学院",
    "sources": [
     "文学院·通知公告"
    ],
    "count": 14
-  },
-  {
-   "id": "数学学院",
-   "name": "数学学院",
-   "sources": [
-    "数学学院·通知公告"
-   ],
-   "count": 13
   },
   {
    "id": "经济学院",
@@ -64,6 +64,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "7f700eaa95d8ee78",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4132011287",
+   "title": "数学学院2027年春学期教材推荐公示",
+   "url": "https://sxxy.nau.edu.cn/2026/1225/c9263a165271/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:22:33.443Z",
+   "unit": "数学学院"
+  },
   {
    "id": "6b4b3d4407fd9536",
    "sourceId": "law-tzgg",

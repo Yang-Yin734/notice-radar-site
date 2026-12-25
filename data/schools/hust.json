@@ -3,18 +3,18 @@
  "name": "华中科技大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-23T04:35:43.501Z",
- "total": 92,
+ "generatedAt": "2026-12-25T10:35:57.051Z",
+ "total": 93,
  "bySource": [
+  {
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "count": 31
-  },
-  {
-   "sourceId": "aia-tzgg",
-   "sourceName": "人工智能与自动化学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "cs-bks-tzgg",
@@ -84,18 +84,18 @@
    "count": 10
   },
   {
-   "id": "计算机科学与技术学院",
-   "name": "计算机科学与技术学院",
-   "sources": [
-    "计算机科学与技术学院·本科生通知公告"
-   ],
-   "count": 8
-  },
-  {
    "id": "人工智能与自动化学院",
    "name": "人工智能与自动化学院",
    "sources": [
     "人工智能与自动化学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·本科生通知公告"
    ],
    "count": 8
   }
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "a53c22acc6309afe",
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "school": "hust",
+   "title": "人工智能与自动化学院2026级普通本科生转专业预录取名单公示",
+   "url": "https://aia.hust.edu.cn/info/1176/11813.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:30:21.792Z",
+   "unit": "人工智能与自动化学院"
+  },
   {
    "id": "36ee386a5a57c9ab",
    "sourceId": "ugs-tzgg",

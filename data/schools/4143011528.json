@@ -3,9 +3,14 @@
  "name": "湖南工学院",
  "province": "湖南省",
  "city": "衡阳市",
- "generatedAt": "2026-12-24T04:34:44.138Z",
- "total": 62,
+ "generatedAt": "2026-12-25T10:35:00.758Z",
+ "total": 63,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与工程学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "count": 14
   },
   {
    "sourceId": "foreign-tzgg",
@@ -47,7 +47,7 @@
    "sources": [
     "商学院·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "计算机科学与工程学院",
@@ -93,6 +93,21 @@
   }
  },
  "items": [
+  {
+   "id": "f11bafe4b6cb4e99",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4143011528",
+   "title": "商学院2026年度“思领奖教奖学助学基金”推荐名单公示",
+   "url": "https://www.hnit.edu.cn/jgxy/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1116&wbnewsid=15564",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:25:55.536Z",
+   "unit": "商学院"
+  },
   {
    "id": "80ad3644e3a6e5f4",
    "sourceId": "jwc-tzgg",

@@ -3,18 +3,18 @@
  "name": "西安交通大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-24T04:35:56.778Z",
- "total": 59,
+ "generatedAt": "2026-12-25T10:36:13.919Z",
+ "total": 60,
  "bySource": [
+  {
+   "sourceId": "jwc-jxtz",
+   "sourceName": "教务处·教学通知",
+   "count": 38
+  },
   {
    "sourceId": "epe-tzgg",
    "sourceName": "能源与动力工程学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "jwc-jxtz",
-   "sourceName": "教务处·教学通知",
-   "count": 37
   },
   {
    "sourceId": "phy-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "教务处·教学通知"
    ],
-   "count": 37
+   "count": 38
   },
   {
    "id": "物理学院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "ec69789f6c4e1bdf",
+   "sourceId": "jwc-jxtz",
+   "sourceName": "教务处·教学通知",
+   "school": "xjtu",
+   "title": "[教改项目]关于首批项目制教学改革专题研究项目立项结果的公示",
+   "url": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:30:54.205Z",
+   "unit": "教务处"
+  },
   {
    "id": "ca9717fc4a34b751",
    "sourceId": "epe-tzgg",

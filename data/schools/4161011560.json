@@ -3,9 +3,14 @@
  "name": "西安财经大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-24T02:35:22.640Z",
- "total": 63,
+ "generatedAt": "2026-12-25T10:35:36.740Z",
+ "total": 64,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "literature-tzgg",
@@ -68,7 +68,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "数学学院",
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "fb6d060923dd33ab",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161011560",
+   "title": "2027年春季本科教材选用公示",
+   "url": "https://wgyxy.xaufe.edu.cn/info/1098/9050.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:28:16.712Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "78e8ce820d016e38",
    "sourceId": "jwc-tzgg",

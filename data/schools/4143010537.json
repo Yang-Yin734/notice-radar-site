@@ -3,9 +3,14 @@
  "name": "湖南农业大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-24T10:39:44.820Z",
- "total": 74,
+ "generatedAt": "2026-12-25T10:34:58.521Z",
+ "total": 75,
  "bySource": [
+  {
+   "sourceId": "fisheries-tzgg",
+   "sourceName": "水产学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "food-tzgg",
    "sourceName": "食品科学技术学院·通知公告",
@@ -19,11 +24,6 @@
   {
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
-   "count": 11
-  },
-  {
-   "sourceId": "fisheries-tzgg",
-   "sourceName": "水产学院·通知公告",
    "count": 11
   },
   {
@@ -60,6 +60,14 @@
    "count": 14
   },
   {
+   "id": "水产学院",
+   "name": "水产学院",
+   "sources": [
+    "水产学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "水利与土木工程学院",
    "name": "水利与土木工程学院",
    "sources": [
@@ -72,14 +80,6 @@
    "name": "商学院",
    "sources": [
     "商学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
-   "id": "水产学院",
-   "name": "水产学院",
-   "sources": [
-    "水产学院·通知公告"
    ],
    "count": 11
   },
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "596466f31b614c5e",
+   "sourceId": "fisheries-tzgg",
+   "sourceName": "水产学院·通知公告",
+   "school": "4143010537",
+   "title": "水产学院2026年秋季学期转专业拟接收名单",
+   "url": "https://scxy.hunau.edu.cn/xydt_9216/tztg_9218/202612/t20261225_538560.html",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:26:17.712Z",
+   "unit": "水产学院"
+  },
   {
    "id": "26ad1fda114a774d",
    "sourceId": "food-tzgg",

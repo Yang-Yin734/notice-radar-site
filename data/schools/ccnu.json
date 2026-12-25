@@ -3,9 +3,14 @@
  "name": "华中师范大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-24T10:40:33.623Z",
- "total": 53,
+ "generatedAt": "2026-12-25T10:35:46.706Z",
+ "total": 54,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "jwc-tzgg",
@@ -60,7 +60,7 @@
    "sources": [
     "化学学院·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "教务处",
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "4965bc98d40b6ef9",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "ccnu",
+   "title": "化学学院—绿色农药全国重点实验室2027年博士研究生 “申请－考核”制招生入围综合考核名单公示",
+   "url": "https://chem.ccnu.edu.cn/info/1108/59101.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:29:19.346Z",
+   "unit": "化学学院"
+  },
   {
    "id": "117408032407e3a7",
    "sourceId": "cs-tzgg",
