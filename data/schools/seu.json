@@ -3,9 +3,14 @@
  "name": "东南大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-23T04:35:52.331Z",
- "total": 40,
+ "generatedAt": "2026-12-25T04:35:51.769Z",
+ "total": 41,
  "bySource": [
+  {
+   "sourceId": "me-jwtz",
+   "sourceName": "机械工程学院·教务通知",
+   "count": 7
+  },
   {
    "sourceId": "med-tzgg",
    "sourceName": "医学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "automation-zxtz",
    "sourceName": "自动化学院·最新通知",
    "count": 7
-  },
-  {
-   "sourceId": "me-jwtz",
-   "sourceName": "机械工程学院·教务通知",
-   "count": 6
   },
   {
    "sourceId": "em-rctz",
@@ -50,20 +50,20 @@
    "count": 11
   },
   {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·教务通知"
+   ],
+   "count": 7
+  },
+  {
    "id": "自动化学院",
    "name": "自动化学院",
    "sources": [
     "自动化学院·最新通知"
    ],
    "count": 7
-  },
-  {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [
-    "机械工程学院·教务通知"
-   ],
-   "count": 6
   },
   {
    "id": "经济管理学院",
@@ -189,6 +189,21 @@
   }
  },
  "items": [
+  {
+   "id": "d5cebd9bea84d8a6",
+   "sourceId": "me-jwtz",
+   "sourceName": "机械工程学院·教务通知",
+   "school": "seu",
+   "title": "【研】关于做好2027年东南大学优秀博士、硕士学位论文（实践成果）评选推荐工作的通知",
+   "url": "https://me.seu.edu.cn/2026/1225/c68736a595215/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T04:31:01.821Z",
+   "unit": "机械工程学院"
+  },
   {
    "id": "1ac7e57c97f2d769",
    "sourceId": "med-tzgg",

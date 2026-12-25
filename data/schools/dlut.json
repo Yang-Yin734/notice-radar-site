@@ -3,9 +3,14 @@
  "name": "大连理工大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-25T02:35:33.101Z",
- "total": 101,
+ "generatedAt": "2026-12-25T04:35:35.557Z",
+ "total": 102,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 25
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -32,11 +37,6 @@
    "count": 11
   },
   {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "count": 24
-  },
-  {
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "count": 5
@@ -49,7 +49,7 @@
    "sources": [
     "物理学院·通知公告"
    ],
-   "count": 24
+   "count": 25
   },
   {
    "id": "经济管理学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "7e200ad8497b3e3a",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "dlut",
+   "title": "关于开展2027届优秀毕业生评选工作的通知",
+   "url": "https://physics.dlut.edu.cn/info/1501/27461.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T04:29:35.783Z",
+   "unit": "物理学院"
+  },
   {
    "id": "36f29b400f36c659",
    "sourceId": "econ-tzgg",

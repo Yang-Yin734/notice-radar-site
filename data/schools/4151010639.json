@@ -3,9 +3,14 @@
  "name": "绵阳师范学院",
  "province": "四川省",
  "city": "绵阳市",
- "generatedAt": "2026-12-24T04:35:06.343Z",
- "total": 45,
+ "generatedAt": "2026-12-25T04:35:09.374Z",
+ "total": 46,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
    "count": 15
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 6
   },
   {
    "sourceId": "sem-tzgg",
@@ -63,7 +63,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "创新创业学院",
@@ -77,6 +77,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "a771a09500ed3f28",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010639",
+   "title": "关于转发《四川省2027年3月全国计算机等级考试（NCRE）报考简章》的通知",
+   "url": "https://jwc.mtc.edu.cn/info/1033/20874.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T04:28:28.754Z",
+   "unit": "教务"
+  },
   {
    "id": "86737ae9f1e19f0b",
    "sourceId": "life-tzgg",

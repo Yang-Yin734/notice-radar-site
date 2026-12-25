@@ -3,18 +3,18 @@
  "name": "常州工学院",
  "province": "江苏省",
  "city": "常州市",
- "generatedAt": "2026-12-23T10:33:48.584Z",
- "total": 15,
+ "generatedAt": "2026-12-25T04:33:49.209Z",
+ "total": 16,
  "bySource": [
+  {
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空与飞行学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "aero-tzgg",
-   "sourceName": "航空与飞行学院·通知公告",
-   "count": 2
   },
   {
    "sourceId": "foreign-tzgg",
@@ -60,7 +60,7 @@
    "sources": [
     "航空与飞行学院·通知公告"
    ],
-   "count": 2
+   "count": 3
   },
   {
    "id": "外国语学院",
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "adae1e6cd15a1f05",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空与飞行学院·通知公告",
+   "school": "4132011055",
+   "title": "关于2023级学生创新创业素质拓展学分认定的公示",
+   "url": "https://hfxy.czu.cn/2026/1225/c9644a181962/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T04:22:35.411Z",
+   "unit": "航空与飞行学院"
+  },
   {
    "id": "ef8c653782997ec0",
    "sourceId": "jwc-tzgg",

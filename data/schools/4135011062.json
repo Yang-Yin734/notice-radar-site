@@ -3,18 +3,18 @@
  "name": "厦门理工学院",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-24T10:39:07.294Z",
- "total": 75,
+ "generatedAt": "2026-12-25T04:34:06.914Z",
+ "total": 76,
  "bySource": [
+  {
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "光电与通信工程学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "comm-eng-tzgg",
-   "sourceName": "光电与通信工程学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "marxism-tzgg",
@@ -52,20 +52,20 @@
    "count": 15
   },
   {
+   "id": "光电与通信工程学院",
+   "name": "光电与通信工程学院",
+   "sources": [
+    "光电与通信工程学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 13
-  },
-  {
-   "id": "光电与通信工程学院",
-   "name": "光电与通信工程学院",
-   "sources": [
-    "光电与通信工程学院·通知公告"
-   ],
-   "count": 12
   },
   {
    "id": "机械与汽车工程学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "91f4131183dc5010",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "光电与通信工程学院·通知公告",
+   "school": "4135011062",
+   "title": "我院学子荣获2026年全国大学生数学建模竞赛二等奖",
+   "url": "https://oec.xmut.edu.cn/info/1042/6211.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T04:23:45.755Z",
+   "unit": "光电与通信工程学院"
+  },
   {
    "id": "4349d18e93d1a35b",
    "sourceId": "jwc-tzgg",

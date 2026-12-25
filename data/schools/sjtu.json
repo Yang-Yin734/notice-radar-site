@@ -3,9 +3,14 @@
  "name": "上海交通大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-24T08:35:57.517Z",
- "total": 58,
+ "generatedAt": "2026-12-25T04:35:52.869Z",
+ "total": 59,
  "bySource": [
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "life-tz",
    "sourceName": "生命科学技术学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "math-gonggao",
    "sourceName": "数学科学学院·公告信息",
    "count": 16
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与动力工程学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "see-bks-tzgg",
@@ -84,18 +84,18 @@
    "count": 8
   },
   {
-   "id": "电气工程学院",
-   "name": "电气工程学院",
-   "sources": [
-    "电气工程学院·本科生通知公告"
-   ],
-   "count": 3
-  },
-  {
    "id": "机械与动力工程学院",
    "name": "机械与动力工程学院",
    "sources": [
     "机械与动力工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "电气工程学院",
+   "name": "电气工程学院",
+   "sources": [
+    "电气工程学院·本科生通知公告"
    ],
    "count": 3
   }
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "229370b6cb63e263",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "school": "sjtu",
+   "title": "“亚洲校园+”能源环境科学与技术2027年春季釜山国立大学双硕士学位项目招募",
+   "url": "https://me.sjtu.edu.cn/tzgg/78279.html",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T04:31:03.122Z",
+   "unit": "机械与动力工程学院"
+  },
   {
    "id": "c1e64cf0a3ba800d",
    "sourceId": "life-tz",

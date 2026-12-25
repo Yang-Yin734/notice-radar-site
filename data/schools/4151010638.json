@@ -3,18 +3,18 @@
  "name": "西华师范大学",
  "province": "四川省",
  "city": "南充市",
- "generatedAt": "2026-12-22T10:35:08.964Z",
- "total": 105,
+ "generatedAt": "2026-12-25T04:35:09.149Z",
+ "total": 106,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 16
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 15
   },
   {
    "sourceId": "env-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "管理学院·通知公告"
    ],
-   "count": 15
+   "count": 16
   },
   {
    "id": "化学化工学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "4583b06e8adb868a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4151010638",
+   "title": "管理学院2026级全日制本科生转专业工作实施方案",
+   "url": "https://mng.cwnu.edu.cn/info/1066/20154.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T04:27:37.078Z",
+   "unit": "管理学院"
+  },
   {
    "id": "c4055c8c27ced687",
    "sourceId": "jwc-tzgg",

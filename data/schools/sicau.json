@@ -3,18 +3,18 @@
  "name": "四川农业大学",
  "province": "四川省",
  "city": "雅安市",
- "generatedAt": "2026-12-24T08:35:57.263Z",
- "total": 54,
+ "generatedAt": "2026-12-25T04:35:52.647Z",
+ "total": 55,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 25
+  },
   {
    "sourceId": "civil-tzgg",
    "sourceName": "土木工程学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 24
   },
   {
    "sourceId": "law-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 24
+   "count": 25
   },
   {
    "id": "环境学院",
@@ -149,6 +149,21 @@
   }
  },
  "items": [
+  {
+   "id": "671070ee3c3c4f5b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "sicau",
+   "title": "2027年上半年（第79次）全国计算机等级考试报名缴费通知",
+   "url": "https://jiaowu.sicau.edu.cn/web/web/web/gwshenshow_x_2019.asp?bianhao=7164",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T04:31:06.629Z",
+   "unit": "教务处"
+  },
   {
    "id": "daab73a22a42cc40",
    "sourceId": "civil-tzgg",

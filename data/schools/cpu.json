@@ -3,9 +3,14 @@
  "name": "中国药科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-24T08:35:37.859Z",
- "total": 50,
+ "generatedAt": "2026-12-25T04:35:33.505Z",
+ "total": 51,
  "bySource": [
+  {
+   "sourceId": "gxy-tzgg",
+   "sourceName": "工学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "wywy-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "mhc-tzgg",
    "sourceName": "孟目的学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "gxy-tzgg",
-   "sourceName": "工学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "lxy-tzgg",
@@ -55,6 +55,14 @@
    "count": 9
   },
   {
+   "id": "工学院",
+   "name": "工学院",
+   "sources": [
+    "工学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
    "id": "孟目的学院",
    "name": "孟目的学院",
    "sources": [
@@ -71,14 +79,6 @@
    "count": 8
   },
   {
-   "id": "工学院",
-   "name": "工学院",
-   "sources": [
-    "工学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
    "id": "生物药物学院",
    "name": "生物药物学院",
    "sources": [
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "8d749ac3a77664f2",
+   "sourceId": "gxy-tzgg",
+   "sourceName": "工学院·通知公告",
+   "school": "cpu",
+   "title": "工学院关于第八轮岗位聘用评审结果的公示",
+   "url": "http://gxy.cpu.edu.cn/cf/dd/c12276a249821/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T04:29:25.410Z",
+   "unit": "工学院"
+  },
   {
    "id": "e02f8e482b093546",
    "sourceId": "wywy-tzgg",

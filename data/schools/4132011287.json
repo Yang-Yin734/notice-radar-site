@@ -3,9 +3,14 @@
  "name": "南京审计大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-23T02:33:49.662Z",
- "total": 48,
+ "generatedAt": "2026-12-25T04:33:49.649Z",
+ "total": 49,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·纪检监察学院·通知公告",
+   "count": 20
+  },
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·纪检监察学院·通知公告",
-   "count": 19
   },
   {
    "sourceId": "econ-tzgg",
@@ -34,7 +34,7 @@
    "sources": [
     "法学院·纪检监察学院·通知公告"
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "文学院",
@@ -64,6 +64,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "77a72f8cc5f6e715",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·纪检监察学院·通知公告",
+   "school": "4132011287",
+   "title": "法学院关于推报2027年南京审计大学“挑战杯”大学生课外学术科技作品竞赛项目的公示",
+   "url": "https://law.nau.edu.cn/2026/1225/c1126a165279/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T04:22:36.419Z",
+   "unit": "法学院"
+  },
   {
    "id": "01695d2179e903d0",
    "sourceId": "literature-tzgg",
