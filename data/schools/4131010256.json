@@ -3,8 +3,8 @@
  "name": "上海电力大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-25T16:33:42.000Z",
- "total": 87,
+ "generatedAt": "2026-12-25T22:33:42.933Z",
+ "total": 88,
  "bySource": [
   {
    "sourceId": "ai-tzgg",
@@ -17,14 +17,14 @@
    "count": 3
   },
   {
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学部·通知公告",
+   "count": 29
+  },
+  {
    "sourceId": "chem-tzgg",
    "sourceName": "环境与化学工程学院·通知公告",
    "count": 30
-  },
-  {
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学部·通知公告",
-   "count": 28
   },
   {
    "sourceId": "econ-tzgg",
@@ -47,7 +47,7 @@
    "sources": [
     "电气工程学部·通知公告"
    ],
-   "count": 28
+   "count": 29
   },
   {
    "id": "人工智能学部",
@@ -363,6 +363,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:03:26.612Z",
    "unit": "人工智能学部"
+  },
+  {
+   "id": "114c0c3e4f31f482",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学部·通知公告",
+   "school": "4131010256",
+   "title": "电气工程学部2026年关于评选中天科技奖学金（研究生）的细则",
+   "url": "https://dqxb.shiep.edu.cn/5c/53/c6638a285779/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T22:22:26.413Z",
+   "unit": "电气工程学部"
   },
   {
    "id": "c25737efb0c4788d",
