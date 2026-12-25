@@ -3,9 +3,14 @@
  "name": "西南大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-23T02:36:00.841Z",
- "total": 60,
+ "generatedAt": "2026-12-25T02:35:51.776Z",
+ "total": 61,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理科学与技术学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "math-tzgg",
@@ -60,7 +60,7 @@
    "sources": [
     "化学化工学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "法学院",
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "56b9d4d88027fbec",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "swu",
+   "title": "西南大学化学化工学院2027年博士研究生招生参加综合考核考生名单公示表",
+   "url": "https://chemistry.swu.edu.cn/info/1082/3672.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T02:30:47.814Z",
+   "unit": "化学化工学院"
+  },
   {
    "id": "fc4fe1b388ec78dd",
    "sourceId": "physics-tzgg",

@@ -3,8 +3,8 @@
  "name": "延安大学",
  "province": "陕西省",
  "city": "延安市",
- "generatedAt": "2026-12-22T08:40:30.396Z",
- "total": 37,
+ "generatedAt": "2026-12-25T02:35:18.632Z",
+ "total": 38,
  "bySource": [
   {
    "sourceId": "education-tzgg",
@@ -22,6 +22,11 @@
    "count": 7
   },
   {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子信息学院·通知公告",
+   "count": 6
+  },
+  {
    "sourceId": "env-tzgg",
    "sourceName": "石油工程与环境工程学院·通知公告",
    "count": 3
@@ -30,11 +35,6 @@
    "sourceId": "literature-tzgg",
    "sourceName": "文学与新闻传播学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子信息学院·通知公告",
-   "count": 5
   }
  ],
  "units": [
@@ -68,7 +68,7 @@
    "sources": [
     "物理与电子信息学院·通知公告"
    ],
-   "count": 5
+   "count": 6
   },
   {
    "id": "石油工程与环境工程学院",
@@ -482,6 +482,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "历史文化学院"
+  },
+  {
+   "id": "012297c9bc3a0917",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子信息学院·通知公告",
+   "school": "4161010719",
+   "title": "关于物理与电子信息学院2027年春季学期本科教材选用情况的公示",
+   "url": "https://wdxy.yau.edu.cn/info/1129/14224.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T02:28:07.849Z",
+   "unit": "物理与电子信息学院"
   },
   {
    "id": "003f519b0fb01930",

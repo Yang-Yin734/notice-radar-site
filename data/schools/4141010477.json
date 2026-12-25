@@ -3,9 +3,14 @@
  "name": "信阳师范大学",
  "province": "河南省",
  "city": "信阳市",
- "generatedAt": "2026-12-23T00:34:26.159Z",
- "total": 105,
+ "generatedAt": "2026-12-25T02:34:25.739Z",
+ "total": 106,
  "bySource": [
+  {
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "count": 21
+  },
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
@@ -32,11 +37,6 @@
    "count": 7
   },
   {
-   "sourceId": "geo-tzgg",
-   "sourceName": "地理科学学院·通知公告",
-   "count": 20
-  },
-  {
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "count": 20
@@ -49,7 +49,7 @@
    "sources": [
     "地理科学学院·通知公告"
    ],
-   "count": 20
+   "count": 21
   },
   {
    "id": "商学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "1fc9eb9af5cdebb8",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "4141010477",
+   "title": "地理科学学院2026年第二十届“挑战杯”全国大学生课外学术作品竞赛拟推荐名单公示",
+   "url": "http://geo.xynu.edu.cn/info/1040/15287.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T02:24:55.027Z",
+   "unit": "地理科学学院"
+  },
   {
    "id": "30b0a361214d8da7",
    "sourceId": "literature-tzgg",

@@ -3,9 +3,14 @@
  "name": "长春师范大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-17T06:38:38.128Z",
- "total": 59,
+ "generatedAt": "2026-12-25T02:33:36.217Z",
+ "total": 61,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "physics-tzgg",
    "sourceName": "物理学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "jiaoke-tzgg",
@@ -89,7 +89,7 @@
    "sources": [
     "数学学院·通知公告"
    ],
-   "count": 3
+   "count": 5
   },
   {
    "id": "教务",
@@ -103,6 +103,36 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "12d04a2512a8b37e",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4122010205",
+   "title": "2026-2027学年第一学期研究生预答辩通过名单公示",
+   "url": "https://shuxue.ccsfu.edu.cn/info/1621/29390.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T02:22:09.903Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "8095a12f2dd31420",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4122010205",
+   "title": "2026-2027学年第一学期研究生开题报告通过名单公示",
+   "url": "https://shuxue.ccsfu.edu.cn/info/1621/29400.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T02:22:09.903Z",
+   "unit": "数学学院"
+  },
   {
    "id": "eb8c4060740eaa99",
    "sourceId": "chem-tzgg",

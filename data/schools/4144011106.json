@@ -3,9 +3,14 @@
  "name": "广州航海学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-24T08:34:56.151Z",
- "total": 22,
+ "generatedAt": "2026-12-25T02:34:50.982Z",
+ "total": 23,
  "bySource": [
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "transport-tzgg",
    "sourceName": "未来交通学院·通知公告",
@@ -72,6 +77,14 @@
     "未来交通学院·通知公告"
    ],
    "count": 2
+  },
+  {
+   "id": "人工智能学院",
+   "name": "人工智能学院",
+   "sources": [
+    "人工智能学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -93,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "793afb7ca00dfa0d",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4144011106",
+   "title": "人工智能学院2027年转专业工作方案",
+   "url": "https://xxytx.gzmtu.edu.cn/info/1163/3944.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T02:27:10.493Z",
+   "unit": "人工智能学院"
+  },
   {
    "id": "9a9ff35e7dcd2398",
    "sourceId": "transport-tzgg",

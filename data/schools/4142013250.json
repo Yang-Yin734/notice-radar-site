@@ -3,8 +3,8 @@
  "name": "湖北恩施学院",
  "province": "湖北省",
  "city": "恩施土家族苗族自治州",
- "generatedAt": "2026-12-23T04:34:42.063Z",
- "total": 46,
+ "generatedAt": "2026-12-25T02:34:39.883Z",
+ "total": 50,
  "bySource": [
   {
    "sourceId": "law-tzgg",
@@ -17,13 +17,13 @@
    "count": 5
   },
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 10
-  },
-  {
    "sourceId": "wcxy-tzgg",
    "sourceName": "文化与传媒学院·通知公告",
+   "count": 14
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "count": 10
   },
   {
@@ -39,18 +39,18 @@
  ],
  "units": [
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 10
-  },
-  {
    "id": "文化与传媒学院",
    "name": "文化与传媒学院",
    "sources": [
     "文化与传媒学院·通知公告"
+   ],
+   "count": 14
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
    ],
    "count": 10
   },
@@ -299,6 +299,67 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:42.331Z",
    "unit": "艺术与体育学院"
+  },
+  {
+   "id": "1501635d04d267cc",
+   "sourceId": "wcxy-tzgg",
+   "sourceName": "文化与传媒学院·通知公告",
+   "school": "4142013250",
+   "title": "关于文化与传媒学院2023-2024学年考研指导教师课时补贴的公示",
+   "url": "https://wcxy.hbesxy.edu.cn/info/1025/2934.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T02:25:50.129Z",
+   "unit": "文化与传媒学院"
+  },
+  {
+   "id": "551377f42bc65696",
+   "sourceId": "wcxy-tzgg",
+   "sourceName": "文化与传媒学院·通知公告",
+   "school": "4142013250",
+   "title": "2025年通识学院专业技术职务申报资格审查通过人员名单公示",
+   "url": "https://wcxy.hbesxy.edu.cn/info/1025/2958.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-28",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T02:25:50.129Z",
+   "unit": "文化与传媒学院"
+  },
+  {
+   "id": "7bc9f9455a7b9561",
+   "sourceId": "wcxy-tzgg",
+   "sourceName": "文化与传媒学院·通知公告",
+   "school": "4142013250",
+   "title": "关于文化与传媒学院2023-2024学年升学指导教师课时补贴的公示",
+   "url": "https://wcxy.hbesxy.edu.cn/info/1025/2933.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T02:25:50.129Z",
+   "unit": "文化与传媒学院"
+  },
+  {
+   "id": "9cb84fda84640d54",
+   "sourceId": "wcxy-tzgg",
+   "sourceName": "文化与传媒学院·通知公告",
+   "school": "4142013250",
+   "title": "文化与传媒学院关于评选2024届 “优秀毕业生”结果的公示",
+   "url": "https://wcxy.hbesxy.edu.cn/info/1025/2572.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T02:25:50.129Z",
+   "unit": "文化与传媒学院"
   },
   {
    "id": "4732af09b8849a33",

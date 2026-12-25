@@ -3,9 +3,14 @@
  "name": "湖南师范大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-24T02:35:42.795Z",
- "total": 54,
+ "generatedAt": "2026-12-25T02:35:40.294Z",
+ "total": 55,
  "bySource": [
+  {
+   "sourceId": "sdwxy-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 16
+  },
   {
    "sourceId": "fsc-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -27,11 +32,6 @@
    "count": 8
   },
   {
-   "sourceId": "sdwxy-tzgg",
-   "sourceName": "文学院·通知公告",
-   "count": 15
-  },
-  {
    "sourceId": "msxy-tzgg",
    "sourceName": "美术学院·通知公告",
    "count": 1
@@ -44,7 +44,7 @@
    "sources": [
     "文学院·通知公告"
    ],
-   "count": 15
+   "count": 16
   },
   {
    "id": "外国语学院",
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "5c3f8e7d244ad17e",
+   "sourceId": "sdwxy-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "hunnu",
+   "title": "2026-2027度第一学期文学院对申请转入学生面试入围名单",
+   "url": "http://sdwxy.hunnu.edu.cn/info/1051/7613.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T02:29:35.732Z",
+   "unit": "文学院"
+  },
   {
    "id": "7d871df3cc0f072a",
    "sourceId": "fsc-tzgg",

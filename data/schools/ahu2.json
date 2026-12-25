@@ -3,9 +3,14 @@
  "name": "安徽师范大学",
  "province": "安徽省",
  "city": "芜湖市",
- "generatedAt": "2026-12-24T02:35:30.622Z",
- "total": 56,
+ "generatedAt": "2026-12-25T02:35:28.433Z",
+ "total": 57,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "count": 14
+  },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理与光电学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "info-tzgg",
    "sourceName": "智能信息与先进制造学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "本科生院·通知公告",
-   "count": 13
   },
   {
    "sourceId": "math-tzgg",
@@ -44,20 +44,20 @@
  ],
  "units": [
   {
+   "id": "本科生院",
+   "name": "本科生院",
+   "sources": [
+    "本科生院·通知公告"
+   ],
+   "count": 14
+  },
+  {
    "id": "物理与光电学院",
    "name": "物理与光电学院",
    "sources": [
     "物理与光电学院·通知公告"
    ],
    "count": 14
-  },
-  {
-   "id": "本科生院",
-   "name": "本科生院",
-   "sources": [
-    "本科生院·通知公告"
-   ],
-   "count": 13
   },
   {
    "id": "数学与统计学院",
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "3a53be721ff233a9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "ahu2",
+   "title": "关于2026-2027学年第一学期期末考试监考人员校车班次安排的通知",
+   "url": "https://tao.ahnu.edu.cn/info/1047/20096.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T02:28:33.451Z",
+   "unit": "本科生院"
+  },
   {
    "id": "174aeb45e01244cb",
    "sourceId": "physics-tzgg",

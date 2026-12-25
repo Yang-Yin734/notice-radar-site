@@ -3,13 +3,18 @@
  "name": "福建师范大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-22T10:34:05.983Z",
- "total": 50,
+ "generatedAt": "2026-12-25T02:34:04.641Z",
+ "total": 51,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "count": 7
   },
   {
    "sourceId": "econ-tzgg",
@@ -29,11 +34,6 @@
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
-   "count": 6
-  },
-  {
-   "sourceId": "education-tzgg",
-   "sourceName": "教育学院·通知公告",
    "count": 6
   },
   {
@@ -81,7 +81,7 @@
    "sources": [
     "教育学院·通知公告"
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "数学与统计学院",
@@ -164,6 +164,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:19:40.053Z",
    "unit": "教务"
+  },
+  {
+   "id": "e76429f7edf4cfa8",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教育学院2027年学术学位博士研究生通过报考资格审核合格名单",
+   "url": "https://jyxy.fjnu.edu.cn/02/15/c10367a459285/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T02:23:35.667Z",
+   "unit": "教育学院"
   },
   {
    "id": "7606e1f516e4366e",
