@@ -3,9 +3,14 @@
  "name": "新乡学院",
  "province": "河南省",
  "city": "新乡市",
- "generatedAt": "2026-12-15T05:24:13.941Z",
- "total": 34,
+ "generatedAt": "2026-12-25T08:34:28.544Z",
+ "total": 35,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "econ-tzgg",
    "sourceName": "数智经济学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
   }
  ],
  "units": [
@@ -63,7 +63,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "人文学院",
@@ -77,6 +77,22 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "c1de2bb53f3e37ce",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011071",
+   "title": "2027年3月全国计算机等级考试(NCRE)报名工作的通知",
+   "url": "https://jwc.xxu.edu.cn/info/1037/4577.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-11",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T08:25:32.338Z",
+   "unit": "教务"
+  },
   {
    "id": "1bbaa48147495a74",
    "sourceId": "math-tzgg",

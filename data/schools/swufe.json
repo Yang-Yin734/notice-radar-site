@@ -3,9 +3,19 @@
  "name": "西南财经大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-24T08:35:59.131Z",
- "total": 67,
+ "generatedAt": "2026-12-25T08:35:54.303Z",
+ "total": 69,
  "bySource": [
+  {
+   "sourceId": "kj-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 13
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "tyxy-tzgg",
    "sourceName": "体育学院·通知公告",
@@ -15,16 +25,6 @@
    "sourceId": "sib-tzgg",
    "sourceName": "国际商学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "kj-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "count": 12
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "jwc-tzgg",
@@ -60,7 +60,7 @@
    "sources": [
     "会计学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "教务处",
@@ -76,7 +76,7 @@
    "sources": [
     "数学学院·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "国际商学院",
@@ -106,6 +106,36 @@
   }
  },
  "items": [
+  {
+   "id": "c9040547775a8ead",
+   "sourceId": "kj-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "swufe",
+   "title": "关于开展2026年第二轮本科生竞赛获奖学分及成绩认定工作的通知",
+   "url": "https://kj.swufe.edu.cn/info/1073/74272.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T08:30:43.874Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "e81d73778fcc2a39",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "swufe",
+   "title": "数学学院关于2025-2026学年部分校外奖学金拟推荐名单的公示根据《关于2025-2026学年部分校外奖学金评选工作的通知》，经学生申请、学院奖学金评审小组评审，现将拟推荐名单进行公示，名单如下。如有异议，请在公示期间实名反映。 铸信奖学金：钟毅杨慧雯乐佳杰曹倚帆燕宝奖学金：何蕊岑 ... 2026年12月25日",
+   "url": "https://math.swufe.edu.cn/info/1088/27351.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T08:30:43.874Z",
+   "unit": "数学学院"
+  },
   {
    "id": "4633f48d01fbb981",
    "sourceId": "tyxy-tzgg",

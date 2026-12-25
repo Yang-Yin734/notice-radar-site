@@ -3,9 +3,14 @@
  "name": "三峡大学",
  "province": "湖北省",
  "city": "宜昌市",
- "generatedAt": "2026-12-25T00:34:37.178Z",
- "total": 102,
+ "generatedAt": "2026-12-25T08:34:37.578Z",
+ "total": 103,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 27
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "math-tzgg",
@@ -81,7 +81,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "马克思主义学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "34822299eae0192f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142011075",
+   "title": "外国语学院2026级本科生第一次转专业名单公示",
+   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19759.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T08:26:07.551Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "ad6533c7d417dde0",
    "sourceId": "electrical-tzgg",

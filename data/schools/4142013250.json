@@ -3,8 +3,8 @@
  "name": "湖北恩施学院",
  "province": "湖北省",
  "city": "恩施土家族苗族自治州",
- "generatedAt": "2026-12-25T02:34:39.883Z",
- "total": 50,
+ "generatedAt": "2026-12-25T08:34:41.011Z",
+ "total": 51,
  "bySource": [
   {
    "sourceId": "law-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "art-tzgg",
    "sourceName": "艺术与体育学院·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能工程学院·通知公告",
+   "count": 7
   },
   {
    "sourceId": "wcxy-tzgg",
@@ -29,11 +34,6 @@
   {
    "sourceId": "med-tzgg",
    "sourceName": "医学部·通知公告",
-   "count": 6
-  },
-  {
-   "sourceId": "engineering-tzgg",
-   "sourceName": "智能工程学院·通知公告",
    "count": 6
   }
  ],
@@ -63,18 +63,18 @@
    "count": 9
   },
   {
-   "id": "医学部",
-   "name": "医学部",
-   "sources": [
-    "医学部·通知公告"
-   ],
-   "count": 6
-  },
-  {
    "id": "智能工程学院",
    "name": "智能工程学院",
    "sources": [
     "智能工程学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "医学部",
+   "name": "医学部",
+   "sources": [
+    "医学部·通知公告"
    ],
    "count": 6
   },
@@ -299,6 +299,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:42.331Z",
    "unit": "艺术与体育学院"
+  },
+  {
+   "id": "b84680c0b3caa0b6",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能工程学院·通知公告",
+   "school": "4142013250",
+   "title": "关于智能工程学院2023-2024学年考研指导教师课时补贴的公示",
+   "url": "https://xgxy.hbesxy.edu.cn/info/1025/2974.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T08:26:12.699Z",
+   "unit": "智能工程学院"
   },
   {
    "id": "1501635d04d267cc",

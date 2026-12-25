@@ -3,9 +3,14 @@
  "name": "湘潭大学",
  "province": "湖南省",
  "city": "湘潭市",
- "generatedAt": "2026-12-24T10:39:44.175Z",
- "total": 80,
+ "generatedAt": "2026-12-25T08:34:42.993Z",
+ "total": 81,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理与光电工程学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
    "count": 22
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "law-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "数学与计算科学学院",
@@ -119,6 +119,21 @@
   }
  },
  "items": [
+  {
+   "id": "3861525a7d6226d3",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4143010530",
+   "title": "湘潭大学2023级德语专业本科毕业论文开题报告会安排",
+   "url": "https://wgyxy.xtu.edu.cn/info/1025/13978.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T08:26:23.473Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "eb4c45565362734c",
    "sourceId": "physics-tzgg",

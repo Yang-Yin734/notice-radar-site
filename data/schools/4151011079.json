@@ -3,18 +3,18 @@
  "name": "成都大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-25T02:35:08.041Z",
- "total": 86,
+ "generatedAt": "2026-12-25T08:35:09.593Z",
+ "total": 87,
  "bySource": [
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "海外教育学院·通知公告",
+   "count": 21
+  },
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息与电气工程学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "education-tzgg",
-   "sourceName": "海外教育学院·通知公告",
-   "count": 20
   },
   {
    "sourceId": "med-tzgg",
@@ -44,20 +44,20 @@
  ],
  "units": [
   {
+   "id": "海外教育学院",
+   "name": "海外教育学院",
+   "sources": [
+    "海外教育学院·通知公告"
+   ],
+   "count": 21
+  },
+  {
    "id": "基础医学院",
    "name": "基础医学院",
    "sources": [
     "基础医学院·通知公告"
    ],
    "count": 21
-  },
-  {
-   "id": "海外教育学院",
-   "name": "海外教育学院",
-   "sources": [
-    "海外教育学院·通知公告"
-   ],
-   "count": 20
   },
   {
    "id": "电子信息与电气工程学院",
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "7b372e497e0285d6",
+   "sourceId": "education-tzgg",
+   "sourceName": "海外教育学院·通知公告",
+   "school": "4151011079",
+   "title": "2026-2027(2)语言课教材征订公示",
+   "url": "https://coe.cdu.edu.cn/info/1018/5201.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T08:27:47.344Z",
+   "unit": "海外教育学院"
+  },
   {
    "id": "15bafdd7daa25fcd",
    "sourceId": "ee-tzgg",

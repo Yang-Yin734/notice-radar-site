@@ -3,17 +3,22 @@
  "name": "安徽师范大学",
  "province": "安徽省",
  "city": "芜湖市",
- "generatedAt": "2026-12-25T02:35:28.433Z",
- "total": 57,
+ "generatedAt": "2026-12-25T08:35:30.544Z",
+ "total": 59,
  "bySource": [
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "本科生院·通知公告",
-   "count": 14
+   "sourceId": "materials-tzgg",
+   "sourceName": "智能材料与未来能源学院·通知公告",
+   "count": 6
   },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理与光电学院·通知公告",
+   "count": 15
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·通知公告",
    "count": 14
   },
   {
@@ -25,11 +30,6 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "materials-tzgg",
-   "sourceName": "智能材料与未来能源学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "sem-tzgg",
@@ -44,18 +44,18 @@
  ],
  "units": [
   {
-   "id": "本科生院",
-   "name": "本科生院",
-   "sources": [
-    "本科生院·通知公告"
-   ],
-   "count": 14
-  },
-  {
    "id": "物理与光电学院",
    "name": "物理与光电学院",
    "sources": [
     "物理与光电学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "本科生院",
+   "name": "本科生院",
+   "sources": [
+    "本科生院·通知公告"
    ],
    "count": 14
   },
@@ -76,18 +76,18 @@
    "count": 6
   },
   {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
-   "sources": [
-    "生命科学学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "智能材料与未来能源学院",
    "name": "智能材料与未来能源学院",
    "sources": [
     "智能材料与未来能源学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
    ],
    "count": 5
   },
@@ -119,6 +119,36 @@
   }
  },
  "items": [
+  {
+   "id": "3d425705249a26d7",
+   "sourceId": "materials-tzgg",
+   "sourceName": "智能材料与未来能源学院·通知公告",
+   "school": "ahu2",
+   "title": "2026年申请转入智能材料与未来能源学院各专业拟录取名单公示",
+   "url": "https://future.ahnu.edu.cn/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1261&wbnewsid=4961",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T08:29:32.576Z",
+   "unit": "智能材料与未来能源学院"
+  },
+  {
+   "id": "3fc3bb181cdcb5f6",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电学院·通知公告",
+   "school": "ahu2",
+   "title": "2026-12-252026年物理与光电学院本科生转专业拟录取名单公示",
+   "url": "https://physics.ahnu.edu.cn/info/1094/25337.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T08:29:32.576Z",
+   "unit": "物理与光电学院"
+  },
   {
    "id": "3a53be721ff233a9",
    "sourceId": "jwc-tzgg",

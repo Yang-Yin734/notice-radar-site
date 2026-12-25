@@ -3,18 +3,18 @@
  "name": "中国海洋大学",
  "province": "山东省",
  "city": "青岛市",
- "generatedAt": "2026-12-24T10:40:50.478Z",
- "total": 66,
+ "generatedAt": "2026-12-25T08:35:48.974Z",
+ "total": 67,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学与新闻传播学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "jwc-tzgg",
@@ -89,7 +89,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "文学与新闻传播学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "49e069e3aaa2f1b9",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ouc",
+   "title": "中国海洋大学外国语学院2027年春季学期本科专业教材选用结果公示",
+   "url": "https://flc.ouc.edu.cn/2026/1225/c12461a544306/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T08:31:01.762Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "3fe249b7738e0768",
    "sourceId": "literature-tzgg",

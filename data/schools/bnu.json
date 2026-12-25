@@ -3,18 +3,18 @@
  "name": "北京师范大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-24T10:40:32.687Z",
- "total": 86,
+ "generatedAt": "2026-12-25T08:35:31.715Z",
+ "total": 87,
  "bySource": [
+  {
+   "sourceId": "jwb-tzgg",
+   "sourceName": "教务部·通知公告",
+   "count": 40
+  },
   {
    "sourceId": "psych-tzgg",
    "sourceName": "心理学部·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "jwb-tzgg",
-   "sourceName": "教务部·通知公告",
-   "count": 39
   },
   {
    "sourceId": "literature-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "教务部·通知公告"
    ],
-   "count": 39
+   "count": 40
   },
   {
    "id": "哲学院",
@@ -196,6 +196,22 @@
   }
  },
  "items": [
+  {
+   "id": "04757f1fdef6e1df",
+   "sourceId": "jwb-tzgg",
+   "sourceName": "教务部·通知公告",
+   "school": "bnu",
+   "title": "【教师教育】 2027年上半年北京市中小学教师资格考试（笔试） 报名公告",
+   "url": "https://www.bjeea.cn/html/fxlks/shdjks/tzgg/2026/1225/88641.html",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-13",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T08:29:06.535Z",
+   "unit": "教务部"
+  },
   {
    "id": "05e5dd39eabca987",
    "sourceId": "psych-tzgg",

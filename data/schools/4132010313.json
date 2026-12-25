@@ -3,9 +3,14 @@
  "name": "徐州医科大学",
  "province": "江苏省",
  "city": "徐州市",
- "generatedAt": "2026-12-24T08:33:50.743Z",
- "total": 50,
+ "generatedAt": "2026-12-25T08:33:46.997Z",
+ "total": 51,
  "bySource": [
+  {
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "jsyx-tzgg",
    "sourceName": "精神医学学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "marxism-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "护理学院·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "教务",
@@ -106,6 +106,21 @@
   }
  },
  "items": [
+  {
+   "id": "35e012bebf67438d",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年护理学院行业研究生导师遴选结果公示",
+   "url": "https://xyhl.xzhmu.edu.cn/info/1004/2586.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T08:22:30.795Z",
+   "unit": "护理学院"
+  },
   {
    "id": "29dad197bde0201d",
    "sourceId": "jsyx-tzgg",

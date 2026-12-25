@@ -3,18 +3,18 @@
  "name": "南京工业大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-25T02:35:44.146Z",
- "total": 56,
+ "generatedAt": "2026-12-25T08:35:46.564Z",
+ "total": 57,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·公告通知",
+   "count": 18
+  },
   {
    "sourceId": "pharm-tzgg",
    "sourceName": "药学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·公告通知",
-   "count": 17
   },
   {
    "sourceId": "tyxy-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "教务处·公告通知"
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "体育学院",
@@ -93,6 +93,21 @@
   }
  },
  "items": [
+  {
+   "id": "5c919f493c8fe766",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·公告通知",
+   "school": "njtech",
+   "title": "关于做好2026-2027学年第1学期第19周期末考试巡考工作的通知",
+   "url": "https://jwc.njtech.edu.cn/info/1157/7117.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T08:30:52.533Z",
+   "unit": "教务处"
+  },
   {
    "id": "8e9c6e3a88847b4c",
    "sourceId": "pharm-tzgg",

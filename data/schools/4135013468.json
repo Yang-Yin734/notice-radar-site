@@ -3,9 +3,14 @@
  "name": "阳光学院",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-24T04:34:07.006Z",
- "total": 86,
+ "generatedAt": "2026-12-25T08:34:08.050Z",
+ "total": 87,
  "bySource": [
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "civil-tzgg",
    "sourceName": "智能建造学院·通知公告",
    "count": 19
-  },
-  {
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "econ-tzgg",
@@ -97,12 +97,27 @@
    "sources": [
     "艺术学院·通知公告"
    ],
-   "count": 5
+   "count": 6
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "27a21c190c7b50d0",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4135013468",
+   "title": "阳光学院艺术学院2026年度“温暖先进个人”拟推荐人选公示",
+   "url": "https://sjxy.ygu.edu.cn/info/1132/11250.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T08:23:57.562Z",
+   "unit": "艺术学院"
+  },
   {
    "id": "6f63ae0af8c69e89",
    "sourceId": "info-tzgg",

@@ -3,23 +3,23 @@
  "name": "广东海洋大学",
  "province": "广东省",
  "city": "湛江市",
- "generatedAt": "2026-12-23T02:34:50.418Z",
- "total": 59,
+ "generatedAt": "2026-12-25T08:34:49.374Z",
+ "total": 61,
  "bySource": [
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "count": 18
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 10
+   "count": 11
   },
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学与新闻传播学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "count": 17
   },
   {
    "sourceId": "econ-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "电子与信息工程学院·通知公告"
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "文学与新闻传播学院",
@@ -55,20 +55,20 @@
    "count": 14
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 11
+  },
+  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
    ],
    "count": 11
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 10
   },
   {
    "id": "材料科学与工程学院",
@@ -90,6 +90,36 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "3e3c8188310aec53",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "school": "4144010566",
+   "title": "电子与信息工程学院2025-2026学年第二学期班主任工作考评结果公示",
+   "url": "https://dxxy.gdou.edu.cn/info/1053/8912.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T08:26:44.555Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "3e9ae40336d82ba1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010566",
+   "title": "关于同意杨蕊荧等11名学生转专业的公示",
+   "url": "https://jwc.gdou.edu.cn/info/1151/13544.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T08:26:38.669Z",
+   "unit": "教务"
+  },
   {
    "id": "e0daf0b5c0c45078",
    "sourceId": "jwc-tzgg",
