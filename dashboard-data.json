@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25T08:36:01.492Z",
- "total": 22465,
+ "generatedAt": "2026-12-25T09:20:58.765Z",
+ "total": 22466,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -328,6 +328,11 @@
    "count": 27
   },
   {
+   "sourceId": "jwc-important",
+   "sourceName": "教务处·重要公告",
+   "count": 26
+  },
+  {
    "sourceId": "public-admin-tzgg",
    "sourceName": "公共管理学院·通知公告",
    "count": 26
@@ -341,11 +346,6 @@
    "sourceId": "sme-tzgg",
    "sourceName": "机电工程学院·通知公告",
    "count": 26
-  },
-  {
-   "sourceId": "jwc-important",
-   "sourceName": "教务处·重要公告",
-   "count": 25
   },
   {
    "sourceId": "jwc-student",
@@ -1849,6 +1849,20 @@
   }
  ],
  "items": [
+  {
+   "id": "38b8c8bd79114288",
+   "sourceId": "jwc-important",
+   "sourceName": "教务处·重要公告",
+   "school": "uestc",
+   "title": "电子科技大学2026年新增学士学位授予专业公示",
+   "url": "https://www.jwc.uestc.edu.cn/info/1121/24656.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T09:14:16.797Z"
+  },
   {
    "id": "7e682119d8f1d04c",
    "sourceId": "ems-tzgg",
