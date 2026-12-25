@@ -3,8 +3,8 @@
  "name": "沈阳化工大学",
  "province": "辽宁省",
  "city": "沈阳市",
- "generatedAt": "2026-12-23T02:33:30.838Z",
- "total": 47,
+ "generatedAt": "2026-12-25T06:33:30.167Z",
+ "total": 48,
  "bySource": [
   {
    "sourceId": "jwc-ksgl",
@@ -29,7 +29,7 @@
   {
    "sourceId": "env-tzgg",
    "sourceName": "环境与安全工程学院·通知公告",
-   "count": 7
+   "count": 8
   },
   {
    "sourceId": "foreign-tzgg",
@@ -64,20 +64,20 @@
    "count": 9
   },
   {
+   "id": "环境与安全工程学院",
+   "name": "环境与安全工程学院",
+   "sources": [
+    "环境与安全工程学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
    ],
    "count": 8
-  },
-  {
-   "id": "环境与安全工程学院",
-   "name": "环境与安全工程学院",
-   "sources": [
-    "环境与安全工程学院·通知公告"
-   ],
-   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -598,6 +598,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:02:39.377Z",
    "unit": "机械与动力工程学院"
+  },
+  {
+   "id": "53dd9b4001af4aea",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与安全工程学院·通知公告",
+   "school": "4121010149",
+   "title": "环境与安全工程学院2025-2026学年度希杰励志奖学金评审结果公示",
+   "url": "https://huanjing.syuct.edu.cn/info/1048/2098.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T06:21:34.970Z",
+   "unit": "环境与安全工程学院"
   },
   {
    "id": "147cc51999bc79e2",

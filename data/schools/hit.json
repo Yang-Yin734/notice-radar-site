@@ -3,18 +3,18 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-24T08:35:45.554Z",
- "total": 86,
+ "generatedAt": "2026-12-25T06:35:40.886Z",
+ "total": 87,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 16
+  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算学部·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 15
   },
   {
    "sourceId": "physics-tzgg",
@@ -44,6 +44,14 @@
  ],
  "units": [
   {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 16
+  },
+  {
    "id": "数学学院",
    "name": "数学学院",
    "sources": [
@@ -56,14 +64,6 @@
    "name": "机电工程学院",
    "sources": [
     "机电工程学院·通知公告"
-   ],
-   "count": 15
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
    ],
    "count": 15
   },
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "505820b866adb588",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hit",
+   "title": "关于2026年项目制教学改革课程群遴选评审结果的公示",
+   "url": "https://hituc.hit.edu.cn/2026/1225/c17860a409902/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T06:29:53.291Z",
+   "unit": "教务处"
+  },
   {
    "id": "2f2e338cf26f3f18",
    "sourceId": "cs-tzgg",

@@ -3,8 +3,8 @@
  "name": "湖北汽车工业学院",
  "province": "湖北省",
  "city": "十堰市",
- "generatedAt": "2026-12-24T02:34:36.639Z",
- "total": 35,
+ "generatedAt": "2026-12-25T06:34:36.432Z",
+ "total": 36,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -17,14 +17,14 @@
    "count": 9
   },
   {
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "count": 18
+  },
+  {
    "sourceId": "foreign-tzgg",
    "sourceName": "外语外贸学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "汽车商学院·通知公告",
-   "count": 17
   }
  ],
  "units": [
@@ -34,7 +34,7 @@
    "sources": [
     "汽车商学院·通知公告"
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "汽车工程学院",
@@ -305,6 +305,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:06:51.095Z",
    "unit": "教务"
+  },
+  {
+   "id": "8bbe1f776ffa5e66",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "2026年汽车商学院普通本科生转专业学生名单结果公示",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6522.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T06:25:43.714Z",
+   "unit": "汽车商学院"
   },
   {
    "id": "9b55e4beda7c984a",
