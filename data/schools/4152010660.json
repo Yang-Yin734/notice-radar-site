@@ -3,13 +3,13 @@
  "name": "贵州医科大学",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-15T10:35:11.483Z",
- "total": 43,
+ "generatedAt": "2026-12-25T12:35:12.531Z",
+ "total": 44,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 2
+   "count": 3
   },
   {
    "sourceId": "marxism-tzgg",
@@ -84,25 +84,40 @@
    "count": 6
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
    "sources": [
     "马克思主义学院·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 2
   }
  ],
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "ecec9004d99665af",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010660",
+   "title": "关于做好2027年上半年全国计算机等级考试报名工作的通知",
+   "url": "https://jwc.gmc.edu.cn/info/1050/3415.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T12:28:25.992Z",
+   "unit": "教务"
+  },
   {
    "id": "eeca3f7fe37f9422",
    "sourceId": "jwc-tzgg",

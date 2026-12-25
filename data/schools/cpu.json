@@ -3,9 +3,14 @@
  "name": "中国药科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-25T04:35:33.505Z",
- "total": 51,
+ "generatedAt": "2026-12-25T12:35:32.437Z",
+ "total": 52,
  "bySource": [
+  {
+   "sourceId": "mhc-tzgg",
+   "sourceName": "孟目的学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "gxy-tzgg",
    "sourceName": "工学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "zyxy-tzgg",
    "sourceName": "中药学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "mhc-tzgg",
-   "sourceName": "孟目的学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "lxy-tzgg",
@@ -47,6 +47,14 @@
    "count": 12
   },
   {
+   "id": "孟目的学院",
+   "name": "孟目的学院",
+   "sources": [
+    "孟目的学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
    "id": "中药学院",
    "name": "中药学院",
    "sources": [
@@ -59,14 +67,6 @@
    "name": "工学院",
    "sources": [
     "工学院·通知公告"
-   ],
-   "count": 8
-  },
-  {
-   "id": "孟目的学院",
-   "name": "孟目的学院",
-   "sources": [
-    "孟目的学院·通知公告"
    ],
    "count": 8
   },
@@ -90,6 +90,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "83787dda1d4c8776",
+   "sourceId": "mhc-tzgg",
+   "sourceName": "孟目的学院·通知公告",
+   "school": "cpu",
+   "title": "讲座报名|循迹先生兴药路，薪火药剂谱新篇——刘国杰先生事迹宣讲:从学科奠基到一流专业建设成效",
+   "url": "http://mhc.cpu.edu.cn/cf/f5/c10114a249845/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T12:29:13.627Z",
+   "unit": "孟目的学院"
+  },
   {
    "id": "8d749ac3a77664f2",
    "sourceId": "gxy-tzgg",

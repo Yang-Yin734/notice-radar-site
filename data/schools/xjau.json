@@ -3,13 +3,13 @@
  "name": "新疆大学",
  "province": "新疆维吾尔自治区",
  "city": "乌鲁木齐市",
- "generatedAt": "2026-12-24T10:41:00.631Z",
- "total": 86,
+ "generatedAt": "2026-12-25T12:35:57.890Z",
+ "total": 90,
  "bySource": [
   {
    "sourceId": "civil-tzgg",
    "sourceName": "建筑工程学院·通知公告",
-   "count": 12
+   "count": 16
   },
   {
    "sourceId": "electrical-tzgg",
@@ -52,6 +52,14 @@
    "count": 17
   },
   {
+   "id": "建筑工程学院",
+   "name": "建筑工程学院",
+   "sources": [
+    "建筑工程学院·通知公告"
+   ],
+   "count": 16
+  },
+  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
@@ -66,14 +74,6 @@
     "外国语学院·通知公告"
    ],
    "count": 14
-  },
-  {
-   "id": "建筑工程学院",
-   "name": "建筑工程学院",
-   "sources": [
-    "建筑工程学院·通知公告"
-   ],
-   "count": 12
   },
   {
    "id": "新闻与传播学院",
@@ -103,6 +103,66 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "70fa077fc1076b56",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "xjau",
+   "title": "新疆大学建筑工程学院2027年度土木工程专业硕博连读博士材料评审公示表",
+   "url": "https://jzgcxy.xju.edu.cn/info/1015/3168.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T12:31:11.837Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "a08a90c4c9708d7f",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "xjau",
+   "title": "新疆大学建筑工程学院2027年度土木工程专业申请考核博士材料评审公示表",
+   "url": "https://jzgcxy.xju.edu.cn/info/1015/3167.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T12:31:11.837Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "e2e9a2ac2eb5a9fc",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "xjau",
+   "title": "新疆大学建筑工程学院2027年度资源与环境专业硕博连读博士材料评审公示表",
+   "url": "https://jzgcxy.xju.edu.cn/info/1015/3169.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T12:31:11.837Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "ff67a080f160b2bc",
+   "sourceId": "civil-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "xjau",
+   "title": "新疆大学建筑工程学院2027年度资源与环境专业申请考核博士材料评审公示表",
+   "url": "https://jzgcxy.xju.edu.cn/info/1015/3171.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T12:31:11.837Z",
+   "unit": "建筑工程学院"
+  },
   {
    "id": "7b35570ec815b5b8",
    "sourceId": "civil-tzgg",
