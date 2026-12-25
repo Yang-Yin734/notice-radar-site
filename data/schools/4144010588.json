@@ -3,17 +3,17 @@
  "name": "广东技术师范大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-24T08:34:55.016Z",
- "total": 126,
+ "generatedAt": "2026-12-25T14:34:50.140Z",
+ "total": 127,
  "bySource": [
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与知识产权学院·通知公告",
-   "count": 13
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
+   "count": 14
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学与知识产权学院·通知公告",
    "count": 13
   },
   {
@@ -76,18 +76,18 @@
    "count": 15
   },
   {
-   "id": "法学与知识产权学院",
-   "name": "法学与知识产权学院",
-   "sources": [
-    "法学与知识产权学院·通知公告"
-   ],
-   "count": 13
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 14
+  },
+  {
+   "id": "法学与知识产权学院",
+   "name": "法学与知识产权学院",
+   "sources": [
+    "法学与知识产权学院·通知公告"
    ],
    "count": 13
   },
@@ -103,6 +103,21 @@
  "sourceCatalog": [],
  "sourceChecks": {},
  "items": [
+  {
+   "id": "2f63ede90d119094",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010588",
+   "title": "教务部（美育中心）关于2026-2027学年第二学期教材选用情况的公示",
+   "url": "https://jwc.gpnu.edu.cn/info/1165/13429.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T14:26:44.360Z",
+   "unit": "教务"
+  },
   {
    "id": "fa120b7dfd8f10a4",
    "sourceId": "law-tzgg",
