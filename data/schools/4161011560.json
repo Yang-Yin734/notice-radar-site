@@ -3,9 +3,14 @@
  "name": "西安财经大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-26T06:40:39.727Z",
- "total": 64,
+ "generatedAt": "2026-12-26T08:35:22.595Z",
+ "total": 65,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "econ-tzgg",
@@ -76,7 +76,7 @@
    "sources": [
     "数学学院·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "文学院",
@@ -136,6 +136,21 @@
   }
  },
  "items": [
+  {
+   "id": "e71f1ec7f8621cd9",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4161011560",
+   "title": "关于2026-2027学年第二学期本科教材选用情况的公示",
+   "url": "https://math.xaufe.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1008&wbnewsid=5309",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T08:28:32.197Z",
+   "unit": "数学学院"
+  },
   {
    "id": "fb6d060923dd33ab",
    "sourceId": "foreign-tzgg",
