@@ -3,23 +3,15 @@
  "name": "天津音乐学院",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-26T19:03:15.151Z",
- "total": 3,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 3
-  }
- ],
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 3
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -31,51 +23,5 @@
   }
  ],
  "sourceChecks": {},
- "items": [
-  {
-   "id": "0c02c6c313eee6ed",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4112010072",
-   "title": "喜报|人文学院毕业生论文荣获第十七届天津市普通高等学校本科生优秀毕业设计（论文）",
-   "url": "https://mp.weixin.qq.com/s/D8ly1_40r5tH_irneeXCqw",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T06:20:34.098Z",
-   "unit": "教务"
-  },
-  {
-   "id": "512cabbda5568244",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4112010072",
-   "title": "我校本科生毕业设计（论文）获评“第十六届天津市级本科生优秀毕业设计（论文）”",
-   "url": "https://mp.weixin.qq.com/s/wWzqabhxxAwT8iC6BMQZmg",
-   "date": "2026-06-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:12.656Z",
-   "unit": "教务"
-  },
-  {
-   "id": "6f73a16b841feb3b",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4112010072",
-   "title": "学生选课系统",
-   "url": "http://jwxk.tjcm.edu.cn:8080/tjyyjw/",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:12.656Z",
-   "unit": "教务"
-  }
- ]
+ "items": []
 }

@@ -3,38 +3,18 @@
  "name": "东北林业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-26T19:05:41.649Z",
- "total": 31,
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 11,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "本科生院·学生通知",
-   "count": 12
-  },
-  {
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工与资源利用学院·通知公告",
-   "count": 3
-  },
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "forestry-tzgg",
-   "sourceName": "林学院·通知公告",
-   "count": 2
+   "count": 10
   },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "文法学院·通知公告",
-   "count": 7
+   "count": 1
   }
  ],
  "units": [
@@ -44,31 +24,7 @@
    "sources": [
     "本科生院·学生通知"
    ],
-   "count": 12
-  },
-  {
-   "id": "文法学院",
-   "name": "文法学院",
-   "sources": [
-    "文法学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
-   "id": "化学化工与资源利用学院",
-   "name": "化学化工与资源利用学院",
-   "sources": [
-    "化学化工与资源利用学院·通知公告"
-   ],
-   "count": 3
+   "count": 10
   },
   {
    "id": "经济管理学院",
@@ -76,19 +32,35 @@
    "sources": [
     "经济管理学院·通知公告"
    ],
-   "count": 2
+   "count": 1
+  },
+  {
+   "id": "化学化工与资源利用学院",
+   "name": "化学化工与资源利用学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "林学院",
    "name": "林学院",
-   "sources": [
-    "林学院·通知公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "土木与交通学院",
    "name": "土木与交通学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "文法学院",
+   "name": "文法学院",
    "sources": [],
    "count": 0
   }
@@ -197,67 +169,6 @@
  },
  "items": [
   {
-   "id": "571a9639508aeced",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "本科生院·学生通知",
-   "school": "hrbeu2",
-   "title": "【选课中心】关于2026-2027学年第二学期第一轮普通选课的通知",
-   "url": "https://bksy.nefu.edu.cn/info/1022/8815.htm",
-   "date": "2026-12-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-25",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-22T04:31:57.391Z",
-   "unit": "本科生院"
-  },
-  {
-   "id": "c2d58c33bf3a3237",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "本科生院·学生通知",
-   "school": "hrbeu2",
-   "title": "【选课中心】2026-2027学年第二学期网络选课指南（面向校本部2026级本科生）",
-   "url": "https://bksy.nefu.edu.cn/info/1022/8785.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-21T08:30:38.070Z",
-   "unit": "本科生院"
-  },
-  {
-   "id": "30d3d3ca4e166ea9",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工与资源利用学院·通知公告",
-   "school": "hrbeu2",
-   "title": "东北林业大学第八届分析检测技能竞赛通知",
-   "url": "https://hzxy.nefu.edu.cn/info/1083/5662.htm",
-   "date": "2026-12-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "化学化工与资源利用学院"
-  },
-  {
-   "id": "7d3949f962b731f6",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工与资源利用学院·通知公告",
-   "school": "hrbeu2",
-   "title": "关于举办2026年实验室安全技能竞赛的通知",
-   "url": "https://hzxy.nefu.edu.cn/info/1083/5602.htm",
-   "date": "2026-11-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "化学化工与资源利用学院"
-  },
-  {
    "id": "0eb89847d8f125b0",
    "sourceId": "jwc-tzgg",
    "sourceName": "本科生院·学生通知",
@@ -320,12 +231,12 @@
    "unit": "本科生院"
   },
   {
-   "id": "2d3ca7ef1e857b75",
+   "id": "5eab4b81ec70bf44",
    "sourceId": "jwc-tzgg",
    "sourceName": "本科生院·学生通知",
    "school": "hrbeu2",
-   "title": "【考试中心】2026-2027学年第一学期通识教育网课学习须知",
-   "url": "https://bksy.nefu.edu.cn/info/1022/8125.htm",
+   "title": "【选课中心】关于2026-2027学年第一学期转专业课程补退选的通知",
+   "url": "https://bksy.nefu.edu.cn/info/1022/8135.htm",
    "date": "2026-09-11",
    "tag": null,
    "category": null,
@@ -335,12 +246,12 @@
    "unit": "本科生院"
   },
   {
-   "id": "5eab4b81ec70bf44",
+   "id": "2d3ca7ef1e857b75",
    "sourceId": "jwc-tzgg",
    "sourceName": "本科生院·学生通知",
    "school": "hrbeu2",
-   "title": "【选课中心】关于2026-2027学年第一学期转专业课程补退选的通知",
-   "url": "https://bksy.nefu.edu.cn/info/1022/8135.htm",
+   "title": "【考试中心】2026-2027学年第一学期通识教育网课学习须知",
+   "url": "https://bksy.nefu.edu.cn/info/1022/8125.htm",
    "date": "2026-09-11",
    "tag": null,
    "category": null,
@@ -364,21 +275,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:34:04.219Z",
    "unit": "本科生院"
-  },
-  {
-   "id": "83e5064f5b3c0bc0",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工与资源利用学院·通知公告",
-   "school": "hrbeu2",
-   "title": "化学化工与资源利用学院 2026年本科生转专业拟录取结果公示",
-   "url": "https://hzxy.nefu.edu.cn/info/1083/5242.htm",
-   "date": "2026-09-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "化学化工与资源利用学院"
   },
   {
    "id": "e808356cac9bc761",
@@ -427,51 +323,6 @@
    "unit": "本科生院"
   },
   {
-   "id": "85c14ea942f09d8e",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "hrbeu2",
-   "title": "马克思主义学院教学、管理助理岗位拟聘用人员公示",
-   "url": "https://mks.nefu.edu.cn/info/1029/3617.htm",
-   "date": "2026-07-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "13323b9945989385",
-   "sourceId": "forestry-tzgg",
-   "sourceName": "林学院·通知公告",
-   "school": "hrbeu2",
-   "title": "关于举办第五届“东林杯”环境监测技能竞赛的通知",
-   "url": "https://forestry.nefu.edu.cn/info/1032/13931.htm",
-   "date": "2026-06-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "林学院"
-  },
-  {
-   "id": "03f80f32f0dfaf6e",
-   "sourceId": "forestry-tzgg",
-   "sourceName": "林学院·通知公告",
-   "school": "hrbeu2",
-   "title": "林学院关于2026年创新型人才国际合作培养项目（第二批）人员的公示",
-   "url": "https://forestry.nefu.edu.cn/info/1032/13901.htm",
-   "date": "2026-05-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "林学院"
-  },
-  {
    "id": "16dcf768156a844a",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -485,186 +336,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:17:24.708Z",
    "unit": "经济管理学院"
-  },
-  {
-   "id": "4a44d7f9f3f45b2a",
-   "sourceId": "law-tzgg",
-   "sourceName": "文法学院·通知公告",
-   "school": "hrbeu2",
-   "title": "东北林业大学文法学院2026年硕士研究生招生考试复试及录取工作实施细则",
-   "url": "https://wenfa.nefu.edu.cn/info/1104/3986.htm",
-   "date": "2026-03-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "文法学院"
-  },
-  {
-   "id": "6738293189467e86",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "hrbeu2",
-   "title": "东北林业大学经济管理学院2025年教学、管理助理拟聘用人员名单公示",
-   "url": "https://cem.nefu.edu.cn/info/1047/5151.htm",
-   "date": "2025-08-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "经济管理学院"
-  },
-  {
-   "id": "64d3b1821d0ad400",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "hrbeu2",
-   "title": "【转发】《关于〈东北林业大学本科教育教学审核评估自评报告〉公示的通知》",
-   "url": "https://mks.nefu.edu.cn/info/1029/3255.htm",
-   "date": "2025-04-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "7d672048d7547a44",
-   "sourceId": "law-tzgg",
-   "sourceName": "文法学院·通知公告",
-   "school": "hrbeu2",
-   "title": "关于《东北林业大学本科教育教学审核评估自评报告》公示的通知",
-   "url": "https://wenfa.nefu.edu.cn/info/1104/3110.htm",
-   "date": "2025-04-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "文法学院"
-  },
-  {
-   "id": "9f6934b592c63a08",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "hrbeu2",
-   "title": "马克思主义学院派遣人才拟录用人员公示",
-   "url": "https://mks.nefu.edu.cn/info/1029/3251.htm",
-   "date": "2025-04-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "e748ad9d21c24ab4",
-   "sourceId": "law-tzgg",
-   "sourceName": "文法学院·通知公告",
-   "school": "hrbeu2",
-   "title": "东北林业大学文法学院2025年硕士研究生招生考试复试及录取工作实施细则",
-   "url": "https://wenfa.nefu.edu.cn/info/1104/3034.htm",
-   "date": "2025-03-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "文法学院"
-  },
-  {
-   "id": "08395ef691dde026",
-   "sourceId": "law-tzgg",
-   "sourceName": "文法学院·通知公告",
-   "school": "hrbeu2",
-   "title": "文法学院“助学圆梦，青春启航”主题征文视频大赛获奖公示",
-   "url": "https://wenfa.nefu.edu.cn/info/1104/1910.htm",
-   "date": "2023-04-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "文法学院"
-  },
-  {
-   "id": "df913dc998940f56",
-   "sourceId": "law-tzgg",
-   "sourceName": "文法学院·通知公告",
-   "school": "hrbeu2",
-   "title": "文法学院关于2022年度五四评比拟推荐情况公示",
-   "url": "https://wenfa.nefu.edu.cn/info/1104/1909.htm",
-   "date": "2023-04-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "文法学院"
-  },
-  {
-   "id": "8027613b6fcaae5c",
-   "sourceId": "law-tzgg",
-   "sourceName": "文法学院·通知公告",
-   "school": "hrbeu2",
-   "title": "文法学院2023年硕士研究生招生考试调剂公告",
-   "url": "https://wenfa.nefu.edu.cn/info/1104/1890.htm",
-   "date": "2023-04-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "文法学院"
-  },
-  {
-   "id": "091113ecb96b80a5",
-   "sourceId": "law-tzgg",
-   "sourceName": "文法学院·通知公告",
-   "school": "hrbeu2",
-   "title": "东北林业大学文法学院 2023 年硕士研究生招生考试复试录取工作实施细则",
-   "url": "https://wenfa.nefu.edu.cn/info/1104/1884.htm",
-   "date": "2023-03-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "文法学院"
-  },
-  {
-   "id": "439adab8958e37db",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "hrbeu2",
-   "title": "学位工作",
-   "url": "https://mks.nefu.edu.cn/yjsjy/xwgz.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "9e70e6dc9801d8fd",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "hrbeu2",
-   "title": "学位委员会",
-   "url": "https://mks.nefu.edu.cn/xygk/xwwyh.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:43.429Z",
-   "unit": "马克思主义学院"
   }
  ]
 }

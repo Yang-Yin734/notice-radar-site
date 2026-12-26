@@ -3,23 +3,15 @@
  "name": "武汉晴川学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-26T19:04:39.208Z",
- "total": 3,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 3
-  }
- ],
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 3
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -30,53 +22,15 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": [
-  {
-   "id": "c61ef1f826095121",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013188",
-   "title": "关于开展2027届本科毕业论文（设计）工作的通知",
-   "url": "http://jw.qcuwh.cn/info/1249/3101.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:33.596Z",
-   "unit": "教务"
-  },
-  {
-   "id": "34cba904e1dcf593",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013188",
-   "title": "关于开展课程考试成绩复查工作的通知",
-   "url": "http://jw.qcuwh.cn/info/1249/3033.htm",
-   "date": "2026-09-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:33.596Z",
-   "unit": "教务"
-  },
-  {
-   "id": "47bac643c0aed1c3",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013188",
-   "title": "关于2026年下半年全国大学英语四、六级考试报名的通知",
-   "url": "http://jw.qcuwh.cn/info/1249/3032.htm",
-   "date": "2026-09-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-09",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:33.596Z",
-   "unit": "教务"
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T22:52:10.403Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
- ]
+ },
+ "items": []
 }

@@ -3,53 +3,31 @@
  "name": "哈尔滨商业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-26T19:03:42.305Z",
- "total": 11,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 3
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 4
-  }
- ],
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "法学院",
    "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 4
+   "sources": [],
+   "count": 0
   },
   {
    "id": "管理学院",
    "name": "管理学院",
-   "sources": [
-    "管理学院·通知公告"
-   ],
-   "count": 3
+   "sources": [],
+   "count": 0
   },
   {
    "id": "计算机学院",
    "name": "计算机学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "教务",
+   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -102,171 +80,5 @@
    "items": 0
   }
  },
- "items": [
-  {
-   "id": "b9e4fd234defe47c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4123010240",
-   "title": "致哈商大参加全国大学英语四、六级考试考生的一封信",
-   "url": "https://jwc.hrbcu.edu.cn/info/1161/5049.htm",
-   "date": "2026-12-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:19.645Z",
-   "unit": "教务"
-  },
-  {
-   "id": "3617825a455d18cb",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4123010240",
-   "title": "2026-2027-1期末考试（校考部分）时间安排",
-   "url": "https://jwc.hrbcu.edu.cn/info/1161/5019.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:19.645Z",
-   "unit": "教务"
-  },
-  {
-   "id": "62089ad7de81f178",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4123010240",
-   "title": "哈尔滨商业大学2027年硕士研究生入学考试指南",
-   "url": "https://glxy.hrbcu.edu.cn/info/1109/4671.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:12.530Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "b2cb05695c197e08",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4123010240",
-   "title": "哈尔滨商业大学2027年（入学）推荐优秀应届本科毕业生免试攻读硕士研究生名单公示",
-   "url": "https://jwc.hrbcu.edu.cn/info/1161/4919.htm",
-   "date": "2026-09-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:19.645Z",
-   "unit": "教务"
-  },
-  {
-   "id": "2e30c27ed4ef6f35",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4123010240",
-   "title": "管理学院2027年（入学）推荐优秀应届本科毕业生免试攻读硕士研究生学术和竞赛加分项目公示",
-   "url": "https://glxy.hrbcu.edu.cn/info/1109/4651.htm",
-   "date": "2026-09-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:12.530Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "ba81039e0c4528a0",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4123010240",
-   "title": "2026年下半年全国大学英语四、六级考试通知",
-   "url": "https://jwc.hrbcu.edu.cn/info/1161/4889.htm",
-   "date": "2026-09-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:19.645Z",
-   "unit": "教务"
-  },
-  {
-   "id": "fd6cfb16ed34aacb",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4123010240",
-   "title": "2026年工商管理学学科“公开招考”博士研究生拟录取名单公示",
-   "url": "https://glxy.hrbcu.edu.cn/info/1109/4251.htm",
-   "date": "2026-05-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:12.530Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "8bbf18d5f841facd",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4123010240",
-   "title": "哈尔滨商业大学法学院2024届法学硕士研究生学位论文答辩公告",
-   "url": "https://fxy.hrbcu.edu.cn/info/1225/1876.htm",
-   "date": "2024-05-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:12.530Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "ad090d22da8e48b6",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4123010240",
-   "title": "哈尔滨商业大学法学院2024届法律硕士研究生学位论文答辩公告",
-   "url": "https://fxy.hrbcu.edu.cn/info/1225/1875.htm",
-   "date": "2024-05-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:12.530Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "2b0dd2a467ec1b75",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4123010240",
-   "title": "哈尔滨商业大学法学院2023届法学硕士研究生学位论文答辩公告",
-   "url": "https://fxy.hrbcu.edu.cn/info/1225/1874.htm",
-   "date": "2023-05-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:12.530Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "d4a1d2199b1cb03b",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4123010240",
-   "title": "哈尔滨商业大学法学院2023届法律硕士研究生学位论文答辩公告",
-   "url": "https://fxy.hrbcu.edu.cn/info/1225/1873.htm",
-   "date": "2023-05-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:12.530Z",
-   "unit": "法学院"
-  }
- ]
+ "items": []
 }

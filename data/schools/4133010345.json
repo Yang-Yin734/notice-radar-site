@@ -3,23 +3,18 @@
  "name": "浙江师范大学",
  "province": "浙江省",
  "city": "金华市",
- "generatedAt": "2026-12-26T19:03:54.409Z",
- "total": 56,
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 37,
  "bySource": [
   {
    "sourceId": "env-tzgg",
    "sourceName": "地理与环境科学学院·通知公告",
-   "count": 12
+   "count": 11
   },
   {
    "sourceId": "education-tzgg",
    "sourceName": "教育学院·通知公告",
-   "count": 10
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料科学学院·通知公告",
-   "count": 4
+   "count": 9
   },
   {
    "sourceId": "jwc-tzgg",
@@ -35,29 +30,16 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "count": 13
   }
  ],
  "units": [
-  {
-   "id": "人文学院",
-   "name": "人文学院",
-   "sources": [
-    "人文学院·通知公告"
-   ],
-   "count": 13
-  },
   {
    "id": "地理与环境科学学院",
    "name": "地理与环境科学学院",
    "sources": [
     "地理与环境科学学院·通知公告"
    ],
-   "count": 12
+   "count": 11
   },
   {
    "id": "教育学院",
@@ -65,7 +47,7 @@
    "sources": [
     "教育学院·通知公告"
    ],
-   "count": 10
+   "count": 9
   },
   {
    "id": "物理与电子信息工程学院",
@@ -84,20 +66,24 @@
    "count": 5
   },
   {
-   "id": "化学与材料科学学院",
-   "name": "化学与材料科学学院",
-   "sources": [
-    "化学与材料科学学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
    "id": "数学科学学院",
    "name": "数学科学学院",
    "sources": [
     "数学科学学院·通知公告"
    ],
    "count": 3
+  },
+  {
+   "id": "化学与材料科学学院",
+   "name": "化学与材料科学学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "人文学院",
+   "name": "人文学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -215,7 +201,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-23T02:24:27.701Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "地理与环境科学学院"
   },
   {
@@ -230,71 +216,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-22T04:24:59.578Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "教育学院"
-  },
-  {
-   "id": "634c10628670a767",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料科学学院·通知公告",
-   "school": "4133010345",
-   "title": "化学与材料科学学院内设机构岗位拟聘用名单公示",
-   "url": "https://hcxy.zjnu.edu.cn/2026/1207/c16657a595560/page.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-23",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-21T06:23:19.008Z",
-   "unit": "化学与材料科学学院"
-  },
-  {
-   "id": "709a7e79f1cc72fc",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料科学学院·通知公告",
-   "school": "4133010345",
-   "title": "化材学院“挑战杯”大学生课外学术科技作品竞赛获奖名单",
-   "url": "https://hcxy.zjnu.edu.cn/2026/1211/c16657a595936/page.htm",
-   "date": "2026-12-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "化学与材料科学学院"
-  },
-  {
-   "id": "4b605313cfc9b7c6",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料科学学院·通知公告",
-   "school": "4133010345",
-   "title": "化学与材料科学学院2027年度院级创新创业重点培育项目拟立项名单公示",
-   "url": "https://hcxy.zjnu.edu.cn/2026/1207/c16657a595484/page.htm",
-   "date": "2026-12-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-09",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "化学与材料科学学院"
-  },
-  {
-   "id": "f7ec9d6f0d45c41a",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料科学学院·通知公告",
-   "school": "4133010345",
-   "title": "化学与材料科学学院考核推荐小组推荐通过人员名单公示",
-   "url": "https://hcxy.zjnu.edu.cn/2026/1203/c16657a595344/page.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-09",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "化学与材料科学学院"
   },
   {
    "id": "f63c2564fc6cd787",
@@ -323,7 +246,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -338,8 +261,8 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-12-17",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:17.489Z",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:54:27.067Z",
    "unit": "教务"
   },
   {
@@ -354,7 +277,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "地理与环境科学学院"
   },
   {
@@ -385,23 +308,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "数学科学学院"
-  },
-  {
-   "id": "9615a136ca2262c8",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学科学学院·通知公告",
-   "school": "4133010345",
-   "title": "欢迎报考浙师大数学教育方向同等学力申请硕士学位项目",
-   "url": "https://mp.weixin.qq.com/s/wfkeSlIHuoLEinFYC0pH7Q",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-02-21",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "数学科学学院"
   },
   {
@@ -416,8 +323,24 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "物理与电子信息工程学院"
+  },
+  {
+   "id": "9615a136ca2262c8",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4133010345",
+   "title": "欢迎报考浙师大数学教育方向同等学力申请硕士学位项目",
+   "url": "https://mp.weixin.qq.com/s/wfkeSlIHuoLEinFYC0pH7Q",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-02-21",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
+   "unit": "数学科学学院"
   },
   {
    "id": "eaf6ffcc84368671",
@@ -432,7 +355,7 @@
    "alsoIn": [],
    "deadline": "2026-10-26",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:17.489Z",
+   "firstSeenAt": "2026-12-26T18:54:27.067Z",
    "unit": "教务"
   },
   {
@@ -448,7 +371,7 @@
    "alsoIn": [],
    "deadline": "2026-11-12",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -463,7 +386,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -478,7 +401,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -493,7 +416,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -508,7 +431,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "教育学院"
   },
   {
@@ -523,7 +446,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "地理与环境科学学院"
   },
   {
@@ -538,7 +461,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "地理与环境科学学院"
   },
   {
@@ -553,7 +476,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "地理与环境科学学院"
   },
   {
@@ -584,7 +507,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -599,7 +522,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "地理与环境科学学院"
   },
   {
@@ -614,7 +537,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "教育学院"
   },
   {
@@ -629,7 +552,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "地理与环境科学学院"
   },
   {
@@ -644,7 +567,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "地理与环境科学学院"
   },
   {
@@ -660,7 +583,7 @@
    "alsoIn": [],
    "deadline": "2026-09-09",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "地理与环境科学学院"
   },
   {
@@ -675,23 +598,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "物理与电子信息工程学院"
-  },
-  {
-   "id": "40f853c570e7fe8f",
-   "sourceId": "env-tzgg",
-   "sourceName": "地理与环境科学学院·通知公告",
-   "school": "4133010345",
-   "title": "浙江师范大学地环学院26-27-1学期本科生教材使用备案公示",
-   "url": "https://dlhj.zjnu.edu.cn/2026/0625/c17780a577805/page.htm",
-   "date": "2026-06-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "地理与环境科学学院"
   },
   {
    "id": "2a2cd4de9443ba01",
@@ -705,7 +613,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "教育学院"
   },
   {
@@ -720,7 +628,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "地理与环境科学学院"
   },
   {
@@ -735,7 +643,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "教育学院"
   },
   {
@@ -750,7 +658,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "教育学院"
   },
   {
@@ -765,7 +673,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "教育学院"
   },
   {
@@ -780,7 +688,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "地理与环境科学学院"
   },
   {
@@ -795,7 +703,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "教育学院"
   },
   {
@@ -810,22 +718,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "教育学院"
-  },
-  {
-   "id": "e4744dc4a2b16bf7",
-   "sourceId": "education-tzgg",
-   "sourceName": "教育学院·通知公告",
-   "school": "4133010345",
-   "title": "教育学院2025-2026学年第一学期期末考试工作安排",
-   "url": "https://jky.zjnu.edu.cn/2025/1217/c17272a541099/page.htm",
-   "date": "2025-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "教育学院"
   },
   {
@@ -840,7 +733,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "数学科学学院"
   },
   {
@@ -855,203 +748,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
+   "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "物理与电子信息工程学院"
-  },
-  {
-   "id": "5c3da874d58f48e3",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4133010345",
-   "title": "人文学院2017-2018学年第一学期入党积极分子名单公示",
-   "url": "https://rw.zjnu.edu.cn/2017/1202/c2052a223908/page.htm",
-   "date": "2017-12-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "bc98cb97e4446c93",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4133010345",
-   "title": "人文学院2016年度党员考评优秀名单公示",
-   "url": "https://rw.zjnu.edu.cn/2017/0510/c2052a172701/page.htm",
-   "date": "2017-05-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "bbc63ce785880d3e",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4133010345",
-   "title": "2016-2017第二学期发展对象公示",
-   "url": "https://rw.zjnu.edu.cn/2017/0426/c2052a161588/page.htm",
-   "date": "2017-04-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "4e3832fea9748096",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4133010345",
-   "title": "人文学院2016—2017学年第二学期入党积极分子名单公示",
-   "url": "https://rw.zjnu.edu.cn/2017/0418/c2052a154931/page.htm",
-   "date": "2017-04-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "64fe9766cfe12ea1",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4133010345",
-   "title": "浙江师范大学第十九期人文分党校录取名单公示",
-   "url": "https://rw.zjnu.edu.cn/2016/1010/c2052a70918/page.htm",
-   "date": "2016-10-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "a7720acf630872c1",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4133010345",
-   "title": "2015-2016第二学期拟发展学生党员公示",
-   "url": "https://rw.zjnu.edu.cn/2016/0429/c2052a47732/page.htm",
-   "date": "2016-04-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "b8e96995547a095c",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4133010345",
-   "title": "人文学院2015—2016学年第二学期入党积极分子名单公示",
-   "url": "https://rw.zjnu.edu.cn/2016/0425/c2052a47731/page.htm",
-   "date": "2016-04-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "3c5382909b95ff6b",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4133010345",
-   "title": "人文学院2015-2016学年第二学期推荐优秀团员成为入党积极分子名单公示",
-   "url": "https://rw.zjnu.edu.cn/2016/0421/c2052a47730/page.htm",
-   "date": "2016-04-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "271922525892e40f",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4133010345",
-   "title": "人文学院2015年度党员考评优秀名单公示",
-   "url": "https://rw.zjnu.edu.cn/2016/0321/c2052a47728/page.htm",
-   "date": "2016-03-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "12b0e07d22c7bc26",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4133010345",
-   "title": "2015-2016第一学期拟发展学生党员公示",
-   "url": "https://rw.zjnu.edu.cn/2015/1118/c2052a47727/page.htm",
-   "date": "2015-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "a08e29d4d2c263ec",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4133010345",
-   "title": "人文学院2015—2016学年第一学期入党积极分子名单公示",
-   "url": "https://rw.zjnu.edu.cn/2015/1116/c2052a47726/page.htm",
-   "date": "2015-11-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "3caeb4f415986690",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4133010345",
-   "title": "人文学院2015-2016学年第一学期推荐优秀团员成为入党积极分子名单公示",
-   "url": "https://rw.zjnu.edu.cn/2015/1112/c2052a47725/page.htm",
-   "date": "2015-11-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "2760cb7810bf4826",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4133010345",
-   "title": "浙江师范大学第十八期人文分党校录取名单公示",
-   "url": "https://rw.zjnu.edu.cn/2015/0930/c2052a47724/page.htm",
-   "date": "2015-09-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:13.953Z",
-   "unit": "人文学院"
   }
  ]
 }

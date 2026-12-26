@@ -3,18 +3,18 @@
  "name": "广州大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-26T19:05:37.579Z",
- "total": 44,
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 38,
  "bySource": [
-  {
-   "sourceId": "rw-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "count": 7
-  },
   {
    "sourceId": "fs-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 11
+  },
+  {
+   "sourceId": "rw-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 7
   },
   {
    "sourceId": "lifesciences-tzgg",
@@ -35,11 +35,6 @@
    "sourceId": "ai-tzgg",
    "sourceName": "人工智能学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "count": 6
   }
  ],
  "units": [
@@ -58,14 +53,6 @@
     "人文学院·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·教学通知"
-   ],
-   "count": 6
   },
   {
    "id": "生命科学学院",
@@ -98,6 +85,12 @@
     "人工智能学院·通知公告"
    ],
    "count": 4
+  },
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -204,21 +197,6 @@
  },
  "items": [
   {
-   "id": "3db5522209728ba8",
-   "sourceId": "rw-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "gzhu",
-   "title": "人文学院2025级本科第三轮转专业拟录取结果公示",
-   "url": "http://rw.gzhu.edu.cn/info/1340/14982.htm",
-   "date": "2026-11-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
-   "unit": "人文学院"
-  },
-  {
    "id": "4456c0b1f677460d",
    "sourceId": "fs-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -230,8 +208,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "3db5522209728ba8",
+   "sourceId": "rw-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "gzhu",
+   "title": "人文学院2025级本科第三轮转专业拟录取结果公示",
+   "url": "http://rw.gzhu.edu.cn/info/1340/14982.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
+   "unit": "人文学院"
   },
   {
    "id": "bc5a55d71c66ced4",
@@ -245,7 +238,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人文学院"
   },
   {
@@ -260,7 +253,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "生命科学学院"
   },
   {
@@ -275,7 +268,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "体育学院"
   },
   {
@@ -290,7 +283,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "生命科学学院"
   },
   {
@@ -305,7 +298,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "体育学院"
   },
   {
@@ -320,7 +313,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
@@ -335,7 +328,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "生命科学学院"
   },
   {
@@ -350,7 +343,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "公共管理学院"
   },
   {
@@ -365,7 +358,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "体育学院"
   },
   {
@@ -380,7 +373,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
@@ -395,7 +388,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "生命科学学院"
   },
   {
@@ -410,7 +403,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人工智能学院"
   },
   {
@@ -425,7 +418,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "体育学院"
   },
   {
@@ -440,7 +433,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "体育学院"
   },
   {
@@ -456,7 +449,7 @@
    "alsoIn": [],
    "deadline": "2026-05-29",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "公共管理学院"
   },
   {
@@ -471,7 +464,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "生命科学学院"
   },
   {
@@ -486,7 +479,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
@@ -501,7 +494,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人工智能学院"
   },
   {
@@ -516,7 +509,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "生命科学学院"
   },
   {
@@ -531,7 +524,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
@@ -546,7 +539,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人工智能学院"
   },
   {
@@ -561,7 +554,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
@@ -576,7 +569,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人工智能学院"
   },
   {
@@ -591,7 +584,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "公共管理学院"
   },
   {
@@ -606,22 +599,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "3881522fe5ba08bf",
-   "sourceId": "rw-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "gzhu",
-   "title": "人文学院2024级本科第三轮转专业拟录取结果公示",
-   "url": "http://rw.gzhu.edu.cn/info/1340/12192.htm",
-   "date": "2025-11-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人文学院"
   },
   {
@@ -636,8 +614,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "3881522fe5ba08bf",
+   "sourceId": "rw-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "gzhu",
+   "title": "人文学院2024级本科第三轮转专业拟录取结果公示",
+   "url": "http://rw.gzhu.edu.cn/info/1340/12192.htm",
+   "date": "2025-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
+   "unit": "人文学院"
   },
   {
    "id": "fb71e5c42b55675d",
@@ -651,7 +644,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人文学院"
   },
   {
@@ -666,7 +659,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
@@ -681,7 +674,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人文学院"
   },
   {
@@ -696,7 +689,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "公共管理学院"
   },
   {
@@ -711,7 +704,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
@@ -726,7 +719,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "公共管理学院"
   },
   {
@@ -741,7 +734,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
@@ -756,7 +749,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人文学院"
   },
   {
@@ -771,102 +764,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "0214d82ecf1869c7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于做好2025-2026学年第一学期结业生重修选课工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/4815.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-12",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:44.430Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "1179cbb96d11b038",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于做好2025-2026学年第二学期结业生重修选课工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/5085.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-03-13",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:44.430Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "1c67c05a437523db",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于推荐毕业班同学参加国家智慧高教平台“人工智能综合能力提升” 专题培训学习的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/4765.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:44.430Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "7622fad3f878500f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于做好2026级本科生选课工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/5205.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-15",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:44.430Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "91fb49e610adceff",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于做好2026年下半年结业生重修选课与换证工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/2026/show.jsp?urltype=news.NewsContentUrl&wbtreeid=1014&wbnewsid=5195",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:44.430Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "d8f8e96b304786ac",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于2025级本科新生网上选课工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/4825.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-09-08",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:44.430Z",
-   "unit": "教务处"
   }
  ]
 }

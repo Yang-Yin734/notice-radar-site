@@ -3,33 +3,33 @@
  "name": "浙江财经大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-26T19:03:55.531Z",
- "total": 44,
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 35,
  "bySource": [
   {
    "sourceId": "finance-tzgg",
    "sourceName": "盈阳金融科技学院·通知公告",
-   "count": 12
+   "count": 10
   },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 5
+   "count": 1
   },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 7
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 4
+   "count": 6
   },
   {
    "sourceId": "accounting-tzgg",
    "sourceName": "会计学院·通知公告",
-   "count": 12
+   "count": 11
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 3
   },
   {
    "sourceId": "data-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "会计学院·通知公告"
    ],
-   "count": 12
+   "count": 11
   },
   {
    "id": "盈阳金融科技学院",
@@ -52,7 +52,7 @@
    "sources": [
     "盈阳金融科技学院·通知公告"
    ],
-   "count": 12
+   "count": 10
   },
   {
    "id": "马克思主义学院",
@@ -60,15 +60,7 @@
    "sources": [
     "马克思主义学院·通知公告"
    ],
-   "count": 7
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 5
+   "count": 6
   },
   {
    "id": "数据科学学院",
@@ -84,7 +76,15 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 4
+   "count": 3
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "教务",
@@ -208,7 +208,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-25T10:23:00.120Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -223,7 +223,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-25T08:23:02.834Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -238,37 +238,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T10:24:35.901Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "f7b2aeca88128c18",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4133011482",
-   "title": "关于2026年度本科生教学工作量及教学改革、建设工作量公示的通知",
-   "url": "https://law.zufe.edu.cn/info/1977/23733.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T02:24:36.035Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "4c15b9e1520db402",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4133011482",
-   "title": "2026年度法学院科研工作量公示",
-   "url": "https://law.zufe.edu.cn/info/1977/23731.htm",
-   "date": "2026-12-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-22T02:24:22.937Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "法学院"
   },
   {
@@ -283,38 +253,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-18T08:23:08.579Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "马克思主义学院"
-  },
-  {
-   "id": "3485708b193598e6",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4133011482",
-   "title": "外国语学院关于2026年中级专业技术职务评聘结果的公示",
-   "url": "https://wgy.zufe.edu.cn/2020nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1123&wbnewsid=20461",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T06:24:35.183Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "ad0cd856750e1702",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4133011482",
-   "title": "会计学院关于拟推荐2025-2026学年“天健奖学金”候选人的公示",
-   "url": "https://zjacc.zufe.edu.cn/info/1334/18602.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-17T04:23:03.666Z",
-   "unit": "会计学院"
   },
   {
    "id": "72fa6447d1c0e1dd",
@@ -328,7 +268,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "马克思主义学院"
   },
   {
@@ -343,7 +283,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -358,7 +298,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -373,7 +313,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "马克思主义学院"
   },
   {
@@ -388,7 +328,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -403,7 +343,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -418,7 +358,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -433,7 +373,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -448,7 +388,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -463,37 +403,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
-   "unit": "盈阳金融科技学院"
-  },
-  {
-   "id": "6e0b4645edbf0110",
-   "sourceId": "finance-tzgg",
-   "sourceName": "盈阳金融科技学院·通知公告",
-   "school": "4133011482",
-   "title": "关于2026-2027学年盈阳金融科技学院资助对象认定名单的补充公示",
-   "url": "https://yyxy.zufe.edu.cn/info/1058/2268.htm",
-   "date": "2026-11-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
-   "unit": "盈阳金融科技学院"
-  },
-  {
-   "id": "0ad5458bf2eecc1a",
-   "sourceId": "finance-tzgg",
-   "sourceName": "盈阳金融科技学院·通知公告",
-   "school": "4133011482",
-   "title": "盈阳金融科技学院关于2026年国家助学金初评结果的公示",
-   "url": "https://yyxy.zufe.edu.cn/info/1058/2267.htm",
-   "date": "2026-11-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -508,7 +418,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "会计学院"
   },
   {
@@ -523,7 +433,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "会计学院"
   },
   {
@@ -538,7 +448,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "马克思主义学院"
   },
   {
@@ -553,7 +463,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "马克思主义学院"
   },
   {
@@ -568,22 +478,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "5d5d7f86f89e3d48",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4133011482",
-   "title": "关于马克思主义学院2026年研究生国家奖学金初评名单的公示",
-   "url": "https://marx.zufe.edu.cn/info/1045/7211.htm",
-   "date": "2026-10-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "马克思主义学院"
   },
   {
@@ -598,7 +493,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "会计学院"
   },
   {
@@ -613,23 +508,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "78e8387551f097b9",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4133011482",
-   "title": "关于做好2026年国家社会科学基金后期资助暨优秀博士学位论文出版、优秀学术著作再版项目申报工作的通知",
-   "url": "https://kyc.zufe.edu.cn/gbContent2020.jsp?urltype=news.NewsContentUrl&wbtreeid=1044&wbnewsid=9299",
-   "date": "2026-07-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
-   "unit": "法学院"
   },
   {
    "id": "e35c61a400de0eb5",
@@ -643,7 +523,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "数据科学学院"
   },
   {
@@ -658,23 +538,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "数据科学学院"
-  },
-  {
-   "id": "5598ad34f7d2d718",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4133011482",
-   "title": "2025-2026第2学期期末考试试卷印刷、期末试卷装订通知",
-   "url": "https://law.zufe.edu.cn/info/1977/23298.htm",
-   "date": "2026-06-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
-   "unit": "法学院"
   },
   {
    "id": "ce37307e898e5372",
@@ -688,7 +553,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "会计学院"
   },
   {
@@ -704,7 +569,7 @@
    "alsoIn": [],
    "deadline": "2026-03-30",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "数据科学学院"
   },
   {
@@ -719,7 +584,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "会计学院"
   },
   {
@@ -734,7 +599,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "外国语学院"
   },
   {
@@ -749,7 +614,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "外国语学院"
   },
   {
@@ -765,7 +630,7 @@
    "alsoIn": [],
    "deadline": "2025-11-06",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "数据科学学院"
   },
   {
@@ -780,7 +645,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "会计学院"
   },
   {
@@ -796,7 +661,7 @@
    "alsoIn": [],
    "deadline": "2024-11-11",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "会计学院"
   },
   {
@@ -811,7 +676,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "会计学院"
   },
   {
@@ -827,7 +692,7 @@
    "alsoIn": [],
    "deadline": "2024-03-18",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "会计学院"
   },
   {
@@ -843,7 +708,7 @@
    "alsoIn": [],
    "deadline": "2023-10-10",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "firstSeenAt": "2026-12-26T18:54:55.428Z",
    "unit": "会计学院"
   },
   {

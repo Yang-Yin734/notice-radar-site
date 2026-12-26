@@ -3,23 +3,15 @@
  "name": "河南医药大学",
  "province": "河南省",
  "city": "新乡市",
- "generatedAt": "2026-12-26T19:04:26.322Z",
- "total": 2,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 2
-  }
- ],
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -33,43 +25,12 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:25:45.479Z",
+   "checkedAt": "2026-12-26T22:44:58.635Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
   }
  },
- "items": [
-  {
-   "id": "a0c4c4c48be41400",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141010472",
-   "title": "关于2027年度高等学校教师资格考试有关事项通知",
-   "url": "https://www.xxmu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1697&wbnewsid=28023",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-23T10:25:52.573Z",
-   "unit": "教务"
-  },
-  {
-   "id": "fd3384c13dc880b6",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141010472",
-   "title": "关于全国大学英语四、六级和硕士研究生招生考试期间临时关闭校园无线网络的通知",
-   "url": "https://www.xxmu.edu.cn/info/1697/27970.htm",
-   "date": "2026-12-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-21T10:25:45.280Z",
-   "unit": "教务"
-  }
- ]
+ "items": []
 }

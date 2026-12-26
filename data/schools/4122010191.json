@@ -3,75 +3,39 @@
  "name": "吉林建筑大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-26T19:03:37.248Z",
- "total": 23,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 8
-  },
-  {
-   "sourceId": "surveying-tzgg",
-   "sourceName": "测绘与勘查工程学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "电气与计算机学院·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑与规划学院·通知公告",
-   "count": 3
-  },
-  {
-   "sourceId": "gjjlxy-tzgg",
-   "sourceName": "国际交流学院·通知公告",
-   "count": 3
-  }
- ],
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 8
+   "id": "测绘与勘查工程学院",
+   "name": "测绘与勘查工程学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "电气与计算机学院",
    "name": "电气与计算机学院",
-   "sources": [
-    "电气与计算机学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
-   "id": "测绘与勘查工程学院",
-   "name": "测绘与勘查工程学院",
-   "sources": [
-    "测绘与勘查工程学院·通知公告"
-   ],
-   "count": 4
+   "sources": [],
+   "count": 0
   },
   {
    "id": "国际交流学院",
    "name": "国际交流学院",
-   "sources": [
-    "国际交流学院·通知公告"
-   ],
-   "count": 3
+   "sources": [],
+   "count": 0
   },
   {
    "id": "建筑与规划学院",
    "name": "建筑与规划学院",
-   "sources": [
-    "建筑与规划学院·通知公告"
-   ],
-   "count": 3
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "马克思主义学院",
@@ -188,355 +152,5 @@
    "items": 0
   }
  },
- "items": [
-  {
-   "id": "75b93c0bc4384a20",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4122010191",
-   "title": "关于2027年上半年（第79次）全国计算机等级考试报名工作的通知",
-   "url": "https://jwc.jlju.edu.cn/info/1551/15581.htm",
-   "date": "2026-12-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-03-28",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-25T02:21:52.876Z",
-   "unit": "教务"
-  },
-  {
-   "id": "b331e156629cda6c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4122010191",
-   "title": "关于2026年度吉林建筑大学教育科学规划课题立项名单公示的通知",
-   "url": "https://jwc.jlju.edu.cn/info/1551/15551.htm",
-   "date": "2026-12-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-18T08:21:56.413Z",
-   "unit": "教务"
-  },
-  {
-   "id": "9a9e198e020c3126",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4122010191",
-   "title": "关于2026-2027学年第二学期学科基础选修课和专业教育选修课选课的通知",
-   "url": "https://jwc.jlju.edu.cn/info/1551/15441.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-23",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:55.444Z",
-   "unit": "教务"
-  },
-  {
-   "id": "7e3a07e36b330ca8",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4122010191",
-   "title": "关于对学校第三批产业教授拟聘任名单的公示",
-   "url": "https://jwc.jlju.edu.cn/info/1551/15421.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:55.444Z",
-   "unit": "教务"
-  },
-  {
-   "id": "86e51c50cf358ea7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4122010191",
-   "title": "关于第三批校级校外实践教学基地拟立项建设名单的公示",
-   "url": "https://jwc.jlju.edu.cn/info/1551/15431.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:55.444Z",
-   "unit": "教务"
-  },
-  {
-   "id": "d2575f28404f92e3",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4122010191",
-   "title": "关于2026-2027学年第一学期开放实验课程选课的通知",
-   "url": "https://jwc.jlju.edu.cn/info/1551/15321.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:55.444Z",
-   "unit": "教务"
-  },
-  {
-   "id": "b05279841e226eda",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4122010191",
-   "title": "关于推荐申报吉林省高等教育“科技+人文” 教学典型案例公示的通知",
-   "url": "https://jwc.jlju.edu.cn/info/1551/15271.htm",
-   "date": "2026-09-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:55.444Z",
-   "unit": "教务"
-  },
-  {
-   "id": "9fd7ae9e734be648",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4122010191",
-   "title": "关于2026年下半年吉林省全国大学英语四、六级考试报名工作的通知",
-   "url": "https://jwc.jlju.edu.cn/info/1551/15231.htm",
-   "date": "2026-09-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-09-28",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:55.444Z",
-   "unit": "教务"
-  },
-  {
-   "id": "4208fd671e1b4c47",
-   "sourceId": "surveying-tzgg",
-   "sourceName": "测绘与勘查工程学院·通知公告",
-   "school": "4122010191",
-   "title": "关于测绘与勘查工程学院考评组2026年职称评聘初评推荐情况的公示公告",
-   "url": "https://ckxy.jlju.edu.cn/info/1521/10751.htm",
-   "date": "2026-07-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "测绘与勘查工程学院"
-  },
-  {
-   "id": "91512e10769a077c",
-   "sourceId": "cs-tzgg",
-   "sourceName": "电气与计算机学院·通知公告",
-   "school": "4122010191",
-   "title": "关于电气与计算机学院考评组2026年职称评聘初评推荐情况的公示公告",
-   "url": "https://dq.jlju.edu.cn/info/1019/7961.htm",
-   "date": "2026-07-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "电气与计算机学院"
-  },
-  {
-   "id": "6980ffab3b231db1",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑与规划学院·通知公告",
-   "school": "4122010191",
-   "title": "关于建筑与规划学院考评组2026年职称评聘初评推荐情况的公示公告",
-   "url": "https://jzxy.jlju.edu.cn/info/1047/16591.htm",
-   "date": "2026-07-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "建筑与规划学院"
-  },
-  {
-   "id": "e1fe3a664ea67f66",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑与规划学院·通知公告",
-   "school": "4122010191",
-   "title": "关于建筑与规划学院考评组2025年职称评聘初评推荐情况的公示公告",
-   "url": "https://jzxy.jlju.edu.cn/info/1047/12271.htm",
-   "date": "2026-06-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "建筑与规划学院"
-  },
-  {
-   "id": "1e3ef6c9cb24dc14",
-   "sourceId": "surveying-tzgg",
-   "sourceName": "测绘与勘查工程学院·通知公告",
-   "school": "4122010191",
-   "title": "测绘与勘查工程学院校内公开选聘工作人员拟聘人选公示",
-   "url": "https://ckxy.jlju.edu.cn/info/1521/10361.htm",
-   "date": "2026-05-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "测绘与勘查工程学院"
-  },
-  {
-   "id": "f08e4bd13d45335c",
-   "sourceId": "cs-tzgg",
-   "sourceName": "电气与计算机学院·通知公告",
-   "school": "4122010191",
-   "title": "学院2025级计算机科学拔尖基地班拟录取名单公示",
-   "url": "https://dq.jlju.edu.cn/info/1019/7761.htm",
-   "date": "2026-04-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "电气与计算机学院"
-  },
-  {
-   "id": "8c4514e6318bfabc",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑与规划学院·通知公告",
-   "school": "4122010191",
-   "title": "2026年一志愿报考我校硕士研究生初复试成绩及拟录取名单公示",
-   "url": "https://jzxy.jlju.edu.cn/info/1047/14351.htm",
-   "date": "2026-04-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "建筑与规划学院"
-  },
-  {
-   "id": "86f4e5d739505af5",
-   "sourceId": "surveying-tzgg",
-   "sourceName": "测绘与勘查工程学院·通知公告",
-   "school": "4122010191",
-   "title": "关于测绘与勘查工程学院 2025年度考核优秀等次的公示",
-   "url": "https://ckxy.jlju.edu.cn/info/1521/9721.htm",
-   "date": "2025-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "测绘与勘查工程学院"
-  },
-  {
-   "id": "f71de5f5f74544ae",
-   "sourceId": "surveying-tzgg",
-   "sourceName": "测绘与勘查工程学院·通知公告",
-   "school": "4122010191",
-   "title": "关于测绘与勘查工程学院推荐常虹同志申报吉林省优秀教师的公示",
-   "url": "https://ckxy.jlju.edu.cn/info/1521/8741.htm",
-   "date": "2025-07-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-07-25",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "测绘与勘查工程学院"
-  },
-  {
-   "id": "da4931faa1f08b3b",
-   "sourceId": "cs-tzgg",
-   "sourceName": "电气与计算机学院·通知公告",
-   "school": "4122010191",
-   "title": "关于电气与计算机学院考评组2025年职称评聘初评推荐情况的公示公告",
-   "url": "https://dq.jlju.edu.cn/info/1019/6871.htm",
-   "date": "2025-06-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "电气与计算机学院"
-  },
-  {
-   "id": "828315c954926555",
-   "sourceId": "cs-tzgg",
-   "sourceName": "电气与计算机学院·通知公告",
-   "school": "4122010191",
-   "title": "学院2024年计算机科学拔尖基地班拟录取名单公示",
-   "url": "https://dq.jlju.edu.cn/info/1019/4031.htm",
-   "date": "2024-11-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "电气与计算机学院"
-  },
-  {
-   "id": "71e52e0738fb453e",
-   "sourceId": "cs-tzgg",
-   "sourceName": "电气与计算机学院·通知公告",
-   "school": "4122010191",
-   "title": "关于电气与计算机学院2024年度职称评聘考评组2024年职称评聘初评推荐情况的公示公告",
-   "url": "https://dq.jlju.edu.cn/info/1019/3851.htm",
-   "date": "2024-07-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "电气与计算机学院"
-  },
-  {
-   "id": "cb21311ace47e213",
-   "sourceId": "gjjlxy-tzgg",
-   "sourceName": "国际交流学院·通知公告",
-   "school": "4122010191",
-   "title": "吉林建筑大学2022届毕业生“奋斗有我 ‘就’在吉林”留省就业网络视频双选会（第三场）邀请函",
-   "url": "https://gjjlxy.jlju.edu.cn/info/1015/1163.htm",
-   "date": "2022-05-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "国际交流学院"
-  },
-  {
-   "id": "dc467ae42c5bd2b0",
-   "sourceId": "gjjlxy-tzgg",
-   "sourceName": "国际交流学院·通知公告",
-   "school": "4122010191",
-   "title": "吉林建筑大学2022届毕业生“奋斗有我 ‘就’在吉林”留省就业网络视频双选会邀请函",
-   "url": "https://gjjlxy.jlju.edu.cn/info/1015/1168.htm",
-   "date": "2022-03-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "国际交流学院"
-  },
-  {
-   "id": "026801ebf6b5410a",
-   "sourceId": "gjjlxy-tzgg",
-   "sourceName": "国际交流学院·通知公告",
-   "school": "4122010191",
-   "title": "奖助学金",
-   "url": "https://gjjlxy.jlju.edu.cn/info/1015/1156.htm",
-   "date": "2022-03-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:02.597Z",
-   "unit": "国际交流学院"
-  }
- ]
+ "items": []
 }

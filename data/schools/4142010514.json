@@ -3,75 +3,39 @@
  "name": "黄冈师范学院",
  "province": "湖北省",
  "city": "黄冈市",
- "generatedAt": "2026-12-26T19:04:35.717Z",
- "total": 24,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与人工智能学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 8
-  },
-  {
-   "sourceId": "pharm-tzgg",
-   "sourceName": "李时珍中医药学院·通知公告",
-   "count": 5
-  }
- ],
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 8
+   "id": "计算机与人工智能学院",
+   "name": "计算机与人工智能学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 5
+   "sources": [],
+   "count": 0
   },
   {
    "id": "李时珍中医药学院",
    "name": "李时珍中医药学院",
-   "sources": [
-    "李时珍中医药学院·通知公告"
-   ],
-   "count": 5
+   "sources": [],
+   "count": 0
   },
   {
-   "id": "计算机与人工智能学院",
-   "name": "计算机与人工智能学院",
-   "sources": [
-    "计算机与人工智能学院·通知公告"
-   ],
-   "count": 4
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -109,7 +73,7 @@
  "sourceChecks": {
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:36.387Z",
+   "checkedAt": "2026-12-26T22:50:31.653Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -117,7 +81,7 @@
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:36.387Z",
+   "checkedAt": "2026-12-26T22:50:31.653Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -125,7 +89,7 @@
   },
   "pharm-tzgg": {
    "name": "李时珍中医药学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:36.387Z",
+   "checkedAt": "2026-12-26T22:50:31.653Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -133,7 +97,7 @@
   },
   "cs-tzgg": {
    "name": "计算机与人工智能学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:36.387Z",
+   "checkedAt": "2026-12-26T22:50:31.653Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -141,374 +105,12 @@
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:31:37.998Z",
+   "checkedAt": "2026-12-26T22:50:32.562Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
   }
  },
- "items": [
-  {
-   "id": "b67c6eb5a0484bf4",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142010514",
-   "title": "黄冈师范学院2026级本科生转专业考试资格审核结果及笔试安排公示",
-   "url": "https://jwc.hgnu.edu.cn/2026/1223/c444a132012/page.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-23T02:27:06.215Z",
-   "unit": "教务"
-  },
-  {
-   "id": "05c80cdba75b6786",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4142010514",
-   "title": "2026年黄冈师范学院外国语学院转专业工作方案",
-   "url": "https://waiyu.hgnu.edu.cn/2026/1217/c1480a131879/page.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T06:27:43.886Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "2f7b426307347333",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与人工智能学院·通知公告",
-   "school": "4142010514",
-   "title": "2026年黄冈师范学院计算机与人工智能学院转专业工作方案",
-   "url": "https://computer.hgnu.edu.cn/2026/1217/c2229a131860/page.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T04:25:50.455Z",
-   "unit": "计算机与人工智能学院"
-  },
-  {
-   "id": "a6bf403ef2389af8",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142010514",
-   "title": "马克思主义学院关于接受2026级本科生转专业的工作方案",
-   "url": "https://marx.hgnu.edu.cn/2026/1217/c59a131865/page.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T04:25:50.455Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "1a89dfa5fc33e97d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142010514",
-   "title": "黄冈师范学院关于做好2026级本科生转专业工作的通知",
-   "url": "https://jwc.hgnu.edu.cn/2026/1215/c444a131790/page.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:26:29.388Z",
-   "unit": "教务"
-  },
-  {
-   "id": "8927ccecd61aae9a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142010514",
-   "title": "关于黄冈师范学院2026年校级数字教材拟推荐出版名单的公示（已结束）",
-   "url": "https://jwc.hgnu.edu.cn/2026/1125/c444a131252/page.htm",
-   "date": "2026-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.514Z",
-   "unit": "教务"
-  },
-  {
-   "id": "bc6acc397f6b6fb6",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142010514",
-   "title": "关于黄冈师范学院2026年“双千”计划“微专业”典型案例拟推荐名单的公示（已结束）",
-   "url": "https://jwc.hgnu.edu.cn/2026/1116/c444a130934/page.htm",
-   "date": "2026-11-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.514Z",
-   "unit": "教务"
-  },
-  {
-   "id": "74c56bc156e20ed3",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142010514",
-   "title": "关于黄冈师范学院2026年校级数字教材（第三批）拟认定名单的公示（已结束）",
-   "url": "https://jwc.hgnu.edu.cn/2026/1113/c444a130883/page.htm",
-   "date": "2026-11-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.514Z",
-   "unit": "教务"
-  },
-  {
-   "id": "75029419a1369745",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142010514",
-   "title": "马克思主义学院2026年职称评审评议推荐通过人员的公示",
-   "url": "https://marx.hgnu.edu.cn/2026/1104/c59a130674/page.htm",
-   "date": "2026-11-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:03.869Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "a6f12c18c9d1bf94",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与人工智能学院·通知公告",
-   "school": "4142010514",
-   "title": "计算机与人工智能学院2026年职称评审评议推荐通过人员的公示",
-   "url": "https://computer.hgnu.edu.cn/2026/1030/c2229a130522/page.htm",
-   "date": "2026-10-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:03.869Z",
-   "unit": "计算机与人工智能学院"
-  },
-  {
-   "id": "7ee3916006401410",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142010514",
-   "title": "黄冈师范学院2027年硕士研究生入学考试自命题考试大纲",
-   "url": "https://marx.hgnu.edu.cn/2026/0921/c59a129627/page.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:03.869Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "cb3c1fe6bb5157d1",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4142010514",
-   "title": "2027年学科教学（英语）硕士研究生入学考试自命题考试大纲",
-   "url": "https://waiyu.hgnu.edu.cn/2026/0921/c1480a129636/page.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:03.869Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "1789aa6afc885982",
-   "sourceId": "pharm-tzgg",
-   "sourceName": "李时珍中医药学院·通知公告",
-   "school": "4142010514",
-   "title": "黄冈师范学院李时珍中医药学院优秀毕业论文（设计）推荐结果公示",
-   "url": "https://lszzyy.hgnu.edu.cn/2026/0529/c4965a126060/page.htm",
-   "date": "2026-05-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T20:27:47.972Z",
-   "unit": "李时珍中医药学院"
-  },
-  {
-   "id": "90b20965cccef601",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142010514",
-   "title": "黄冈师范学院马克思主义学院2026年教师资格免试认定校考成绩与考核结果公示",
-   "url": "https://marx.hgnu.edu.cn/2026/0429/c59a124869/page.htm",
-   "date": "2026-04-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:03.869Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "c496453464f8f033",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与人工智能学院·通知公告",
-   "school": "4142010514",
-   "title": "黄冈师范学院计算机与人工智能学院2026年教师资格免试认定校考成绩与考核结果公示",
-   "url": "https://computer.hgnu.edu.cn/2026/0429/c2229a124859/page.htm",
-   "date": "2026-04-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:03.869Z",
-   "unit": "计算机与人工智能学院"
-  },
-  {
-   "id": "c87c862e7c51bc2d",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142010514",
-   "title": "马克思主义学院2025年优秀实习生、优秀实习带队老师名单公示",
-   "url": "https://marx.hgnu.edu.cn/2026/0318/c59a123614/page.htm",
-   "date": "2026-03-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:03.869Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "a2a5f99bebcd4bd4",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142010514",
-   "title": "2025年黄冈师范学院马克思主义学院转专业学生考试成绩公示",
-   "url": "https://marx.hgnu.edu.cn/2026/0104/c59a122325/page.htm",
-   "date": "2026-01-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:03.869Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "d6b7c55ec7332f9a",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与人工智能学院·通知公告",
-   "school": "4142010514",
-   "title": "2025年黄冈师范学院计算机与人工智能学院转专业工作方案",
-   "url": "https://computer.hgnu.edu.cn/2025/1229/c2229a122068/page.htm",
-   "date": "2025-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:03.869Z",
-   "unit": "计算机与人工智能学院"
-  },
-  {
-   "id": "be5daf7948237c80",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142010514",
-   "title": "马克思主义学院关于接受2025级本科生转专业的工作方案",
-   "url": "https://marx.hgnu.edu.cn/2025/1210/c59a121201/page.htm",
-   "date": "2025-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:03.869Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "b6aa8e6f70dfa9e3",
-   "sourceId": "pharm-tzgg",
-   "sourceName": "李时珍中医药学院·通知公告",
-   "school": "4142010514",
-   "title": "李时珍中医药学院2025年度申报专业技术职务资格审查结果公示",
-   "url": "https://lszzyy.hgnu.edu.cn/2025/1015/c4965a118947/page.htm",
-   "date": "2025-10-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-10-20",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T20:27:47.972Z",
-   "unit": "李时珍中医药学院"
-  },
-  {
-   "id": "de4841fd2b8a666e",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142010514",
-   "title": "黄冈师范学院2026年硕士研究生入学考试自命题考试大纲",
-   "url": "https://marx.hgnu.edu.cn/2025/1009/c59a118425/page.htm",
-   "date": "2025-10-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:03.869Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "08213dbcbc86ce52",
-   "sourceId": "pharm-tzgg",
-   "sourceName": "李时珍中医药学院·通知公告",
-   "school": "4142010514",
-   "title": "2024年黄冈师范学院李时珍中医药学院转专业工作方案",
-   "url": "https://lszzyy.hgnu.edu.cn/2024/1227/c4965a110679/page.htm",
-   "date": "2024-12-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T20:27:47.972Z",
-   "unit": "李时珍中医药学院"
-  },
-  {
-   "id": "48b87f7dac3afd1a",
-   "sourceId": "pharm-tzgg",
-   "sourceName": "李时珍中医药学院·通知公告",
-   "school": "4142010514",
-   "title": "李时珍中医药学院丹参育种种植基地建设项目评标结果公示",
-   "url": "https://lszzyy.hgnu.edu.cn/2024/0624/c4965a103353/page.htm",
-   "date": "2024-06-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T20:27:47.972Z",
-   "unit": "李时珍中医药学院"
-  },
-  {
-   "id": "28dbc37ca39a79c6",
-   "sourceId": "pharm-tzgg",
-   "sourceName": "李时珍中医药学院·通知公告",
-   "school": "4142010514",
-   "title": "2023年黄冈师范学院李时珍中医药学院转专业工作方案",
-   "url": "https://lszzyy.hgnu.edu.cn/2024/0102/c4965a98427/page.htm",
-   "date": "2024-01-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T20:27:47.972Z",
-   "unit": "李时珍中医药学院"
-  }
- ]
+ "items": []
 }

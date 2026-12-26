@@ -3,8 +3,8 @@
  "name": "对外经济贸易大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-26T19:05:55.779Z",
- "total": 31,
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 13,
  "bySource": [
   {
    "sourceId": "econ-tzgg",
@@ -12,35 +12,12 @@
    "count": 12
   },
   {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "count": 13
-  },
-  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 1
-  },
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
    "count": 1
   }
  ],
  "units": [
-  {
-   "id": "政府管理学院",
-   "name": "政府管理学院",
-   "sources": [
-    "政府管理学院·通知公告"
-   ],
-   "count": 13
-  },
   {
    "id": "经济学院",
    "name": "经济学院",
@@ -48,14 +25,6 @@
     "经济学院·通知公告"
    ],
    "count": 12
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 4
   },
   {
    "id": "教务处",
@@ -66,12 +35,22 @@
    "count": 1
   },
   {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "政府管理学院",
+   "name": "政府管理学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -161,54 +140,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-24T10:36:17.190Z",
+   "firstSeenAt": "2026-12-26T13:49:12.637Z",
    "unit": "经济学院"
-  },
-  {
-   "id": "44c6e08230f09f36",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "uibe",
-   "title": "贸大法学院2027年申请考核制法律博士招生简章（2027年1月15日截止报名）",
-   "url": "http://law.uibe.edu.cn/xwzx/tzgg/335ce752f20b4adeb424fc9436dbc86e.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "deadline": "2027-01-15",
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "dc2cc479fc5787e8",
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "school": "uibe",
-   "title": "关于博士、硕士学位信息采集工作的通知",
-   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/546ca6b1a20144e89b85ab48a36e1447.htm",
-   "date": "2026-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "政府管理学院"
-  },
-  {
-   "id": "9f545e3a73ae025d",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "uibe",
-   "title": "“贸大法学院学生法律沙龙”第53期征文获奖名单",
-   "url": "http://law.uibe.edu.cn/xwzx/tzgg/4ef4eacd852c4512a142073880aa3575.htm",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "法学院"
   },
   {
    "id": "9ea2dbee92ccf6fd",
@@ -224,112 +157,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:38:04.531Z",
    "unit": "教务处"
-  },
-  {
-   "id": "c16ec38c1d0ee3d9",
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "school": "uibe",
-   "title": "2026年下半年同等学力申请硕士学位专业知识水平认定通过人员名单公布",
-   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/2eac952769f644b295e1d5c285674e05.htm",
-   "date": "2026-10-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "政府管理学院"
-  },
-  {
-   "id": "50f944790ebfa37e",
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "school": "uibe",
-   "title": "2026年下半年学位答辩及论文提交注意事项",
-   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/527117960082497c803137157feabd19.htm",
-   "date": "2026-10-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "政府管理学院"
-  },
-  {
-   "id": "57d73b8ad814775a",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "uibe",
-   "title": "“贸大法学院学生法律沙龙”第52期征文获奖名单",
-   "url": "http://law.uibe.edu.cn/xwzx/tzgg/f9854b68acb84c8b9162d8f335391351.htm",
-   "date": "2026-10-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "5598552af40ee794",
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "school": "uibe",
-   "title": "2026年下半年学位论文双盲评审送审公示",
-   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/5bcbad0aaa274934b2fdefdace4c4993.htm",
-   "date": "2026-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "政府管理学院"
-  },
-  {
-   "id": "67e3a158750307d8",
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "school": "uibe",
-   "title": "关于公布2026年下半年学位论文相似性初检结果的通知",
-   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/f5cecbc23eec41aab32b43198fca6eee.htm",
-   "date": "2026-09-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "政府管理学院"
-  },
-  {
-   "id": "94ddf0073164f73f",
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "school": "uibe",
-   "title": "关于2026年下半年同等学力学位论文水平认定缴费的通知",
-   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/84a6e9eb836b44ca80e398b5f24ae0a5.htm",
-   "date": "2026-09-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "政府管理学院"
-  },
-  {
-   "id": "9744cd4c86797cc5",
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "school": "uibe",
-   "title": "【专业知识水平认定】关于2026年下半年同等学力申请硕士学位专业知识水平认定工作办理安排的通知",
-   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/1a7590a8c1fe4a2db1c81c8f905716b1.htm",
-   "date": "2026-09-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2008-09-01",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "政府管理学院"
   },
   {
    "id": "20ff227b20b08a02",
@@ -363,96 +190,6 @@
    "unit": "经济学院"
   },
   {
-   "id": "39d01de742ba9b07",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "uibe",
-   "title": "第十一届贸大法学研究生学术论坛获奖名单",
-   "url": "http://law.uibe.edu.cn/xwzx/tzgg/350eea0101074163928064539b8a74a6.htm",
-   "date": "2026-07-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "a4d3ae8fbbb0b7ee",
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "school": "uibe",
-   "title": "【同等学力】2026年下半年同等学力学位论文水平认定工作安排通知",
-   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/63d1cdc8d5744b22bbbb104482a9bbbd.htm",
-   "date": "2026-07-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "政府管理学院"
-  },
-  {
-   "id": "b2d44969f71edc52",
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "school": "uibe",
-   "title": "2026年上半年同等学力人员获学位公示及证书发放安排",
-   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/ba9351ac732040d7bd138246ba1fe8bb.htm",
-   "date": "2026-06-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "政府管理学院"
-  },
-  {
-   "id": "0868d7bca220a8b3",
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "school": "uibe",
-   "title": "关于组织毕业生参加2026年学位授予仪式的通知",
-   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/75927bda0906418e98f86e27b25f809c.htm",
-   "date": "2026-06-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "政府管理学院"
-  },
-  {
-   "id": "216f044965d29129",
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "school": "uibe",
-   "title": "关于各学院组织毕业生参加2026年毕业典礼的通知",
-   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/a36f29a9ef6a4009bd4a6c81082f5da2.htm",
-   "date": "2026-06-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "政府管理学院"
-  },
-  {
-   "id": "b87c3a2e05fb098b",
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "school": "uibe",
-   "title": "关于博士、硕士学位信息采集工作的通知",
-   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/50e675791c374a12999b2e599c1919de.htm",
-   "date": "2026-05-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "政府管理学院"
-  },
-  {
    "id": "3c7f6ee8b5e5d969",
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -466,21 +203,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:23:19.229Z",
    "unit": "经济学院"
-  },
-  {
-   "id": "e0a4d65d4ef2a9f2",
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "school": "uibe",
-   "title": "2026年上半年同等学力申请硕士学位专业知识水平认定通过人员名单公布",
-   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/45f9c649fead4be79278c0cda4bc5b25.htm",
-   "date": "2026-05-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "政府管理学院"
   },
   {
    "id": "82f126844862e1a3",
@@ -584,7 +306,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
+   "firstSeenAt": "2026-12-26T13:49:12.637Z",
    "unit": "经济学院"
   },
   {
@@ -599,23 +321,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
+   "firstSeenAt": "2026-12-26T13:49:12.637Z",
    "unit": "经济学院"
-  },
-  {
-   "id": "66362294849fa244",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "uibe",
-   "title": "关于《形势与政策》成绩公示及重修/补修/双培/ 毕业清课的通知",
-   "url": "http://mkszyxy.uibe.edu.cn/tzgg/jxky/565b09371df0491f850da501fcda4f38.htm",
-   "date": "2024-03-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:05.471Z",
-   "unit": "马克思主义学院"
   }
  ]
 }

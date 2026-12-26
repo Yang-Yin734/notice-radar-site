@@ -3,23 +3,15 @@
  "name": "武汉城市学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-26T19:04:39.657Z",
- "total": 4,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
-  }
- ],
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 4
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -30,69 +22,15 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": [
-  {
-   "id": "9e2a80a243a48278",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013235",
-   "title": "2026年武汉城市学院服务性收费项目公示",
-   "url": "https://wic.edu.cn/view_30051.html",
-   "date": "2026-09-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:34.438Z",
-   "unit": "教务"
-  },
-  {
-   "id": "c1fcaf17dd949a72",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013235",
-   "title": "关于2026年省级本科智慧课程建设项目拟推荐申报课程的公示",
-   "url": "https://wic.edu.cn/view_28877.html",
-   "date": "2026-09-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-23",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:34.438Z",
-   "unit": "教务"
-  },
-  {
-   "id": "f788e54510352de3",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013235",
-   "title": "2026年9月12-13日一级建造师资格考试武汉城市学院考点考生须知",
-   "url": "https://wic.edu.cn/view_28607.html",
-   "date": "2026-09-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-13",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:34.438Z",
-   "unit": "教务"
-  },
-  {
-   "id": "5aecbbe67e31f4c0",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013235",
-   "title": "武汉城市学院关于开展2026届毕业生&用人单位评价的通知",
-   "url": "https://wic.edu.cn/view_27859.html",
-   "date": "2026-06-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:34.438Z",
-   "unit": "教务"
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T22:52:53.869Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
- ]
+ },
+ "items": []
 }

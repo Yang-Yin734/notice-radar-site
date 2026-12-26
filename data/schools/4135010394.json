@@ -3,75 +3,47 @@
  "name": "福建师范大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-26T19:04:05.726Z",
- "total": 15,
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 1,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 3
-  },
-  {
-   "sourceId": "education-tzgg",
-   "sourceName": "教育学院·通知公告",
    "count": 1
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "count": 8
-  },
-  {
-   "sourceId": "jsjyxy-tzgg",
-   "sourceName": "教师教育学院·通知公告",
-   "count": 1
-  },
-  {
-   "sourceId": "info-tzgg",
-   "sourceName": "光电与信息工程学院·通知公告",
-   "count": 2
   }
  ],
  "units": [
-  {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [
-    "经济学院·通知公告"
-   ],
-   "count": 8
-  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 3
+   "count": 1
   },
   {
    "id": "光电与信息工程学院",
    "name": "光电与信息工程学院",
-   "sources": [
-    "光电与信息工程学院·通知公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
   },
   {
    "id": "教师教育学院",
    "name": "教师教育学院",
-   "sources": [
-    "教师教育学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
   },
   {
    "id": "教育学院",
    "name": "教育学院",
-   "sources": [
-    "教育学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "数学与统计学院",
@@ -142,37 +114,6 @@
  },
  "items": [
   {
-   "id": "f3abe3b23e79d461",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135010394",
-   "title": "关于开展2026-2027学年第二学期全校通识教育选修课选课工作的通知",
-   "url": "https://jwc.fjnu.edu.cn/ff/f1/c9107a458737/page.htm",
-   "date": "2026-12-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-31",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-18T02:24:20.132Z",
-   "unit": "教务"
-  },
-  {
-   "id": "c2c1c60c976eb29c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135010394",
-   "title": "旗山校区2027年硕士研究生考试期间考生休息室安排",
-   "url": "https://jwc.fjnu.edu.cn/fe/75/c9107a458357/page.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:56.488Z",
-   "unit": "教务"
-  },
-  {
    "id": "5bbbc5ef96adeb1c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -186,188 +127,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:19:40.053Z",
    "unit": "教务"
-  },
-  {
-   "id": "e76429f7edf4cfa8",
-   "sourceId": "education-tzgg",
-   "sourceName": "教育学院·通知公告",
-   "school": "4135010394",
-   "title": "教育学院2027年学术学位博士研究生通过报考资格审核合格名单",
-   "url": "https://jyxy.fjnu.edu.cn/02/15/c10367a459285/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-25T02:23:35.667Z",
-   "unit": "教育学院"
-  },
-  {
-   "id": "7606e1f516e4366e",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4135010394",
-   "title": "经济学院教职工2026年度考核优秀名单公示",
-   "url": "https://jjxy.fjnu.edu.cn/01/2f/c3814a459055/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-22T10:24:06.676Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "0f2c2e01c808cdbb",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4135010394",
-   "title": "关于推荐张养明、白华参评福建师范大学第八届“十佳辅导员”、第六届“十佳班主任”的公示",
-   "url": "https://jjxy.fjnu.edu.cn/01/15/c3814a459029/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-22T06:24:28.752Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "e269d42f296278e2",
-   "sourceId": "jsjyxy-tzgg",
-   "sourceName": "教师教育学院·通知公告",
-   "school": "4135010394",
-   "title": "教师教育学院关于做好2023年冬季各类研究生学位论文答辩和学位授予工作的通知",
-   "url": "https://jsjyxy.fjnu.edu.cn/9b/6e/c16005a367470/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-18T18:23:56.997Z",
-   "unit": "教师教育学院"
-  },
-  {
-   "id": "a4f16eae0d185fae",
-   "sourceId": "info-tzgg",
-   "sourceName": "光电与信息工程学院·通知公告",
-   "school": "4135010394",
-   "title": "光电与信息工程学院2025-2026学年本科学生拟减免学费名单公示",
-   "url": "https://paee.fjnu.edu.cn/c3/b3/c3133a443315/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-18T14:23:49.348Z",
-   "unit": "光电与信息工程学院"
-  },
-  {
-   "id": "24767261c3f5d2f3",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4135010394",
-   "title": "关于经济学院家庭经济困难毕业生就业补助金资助人选推荐的公示",
-   "url": "https://jjxy.fjnu.edu.cn/ff/ec/c3814a458732/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T16:23:30.604Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "f3d1b64b66d5467d",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4135010394",
-   "title": "关于经济学院寒假返乡路费临时困难补助对象名单的公示",
-   "url": "https://jjxy.fjnu.edu.cn/ff/ed/c3814a458733/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T16:23:30.604Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "a7ee44320224fbf2",
-   "sourceId": "info-tzgg",
-   "sourceName": "光电与信息工程学院·通知公告",
-   "school": "4135010394",
-   "title": "光电与信息工程学院关于招募中国青年志愿者第29届（2027-2028年度）福建师范大学研究生支教团候选人拟推荐名单的公示",
-   "url": "https://paee.fjnu.edu.cn/e0/69/c3133a450665/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T06:25:23.016Z",
-   "unit": "光电与信息工程学院"
-  },
-  {
-   "id": "800d86f437d4355c",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4135010394",
-   "title": "关于举办（2026）福建师范大学企业竞争模拟竞赛的通知",
-   "url": "https://jjxy.fjnu.edu.cn/eb/39/c3814a453433/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:24:15.722Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "9b9ee0bde1c29a64",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4135010394",
-   "title": "关于开展经济学院2026年本科生国家奖学金和国家励志奖学金评审工作的通知",
-   "url": "https://jjxy.fjnu.edu.cn/e3/40/c3814a451392/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-16",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:24:15.722Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "a531b9ec2e3827ba",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4135010394",
-   "title": "关于公布2026年福建师范大学企业竞争模拟大赛获奖名单的通知",
-   "url": "https://jjxy.fjnu.edu.cn/f4/35/c3814a455733/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:24:15.722Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "fae7e463685d0092",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4135010394",
-   "title": "关于开展经济学院2026年研究生国家奖学金评审工作的通知",
-   "url": "https://jjxy.fjnu.edu.cn/e3/5b/c3814a451419/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-09-15",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:24:15.722Z",
-   "unit": "经济学院"
   }
  ]
 }
