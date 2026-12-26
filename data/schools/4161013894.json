@@ -3,15 +3,23 @@
  "name": "西安明德理工学院",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T13:55:40.288Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -23,5 +31,51 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "4d7e376932cc0f37",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161013894",
+   "title": "关于2026年优秀教案评选结果的公示",
+   "url": "http://www.mdit.edu.cn/jwkynew/content.jsp?urltype=news.NewsContentUrl&wbtreeid=4794&wbnewsid=128195",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:13.178Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8701e1bb59c59ade",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161013894",
+   "title": "关于2026届校级优秀本科毕业设计（论文...",
+   "url": "http://www.mdit.edu.cn/jwkynew/content.jsp?urltype=news.NewsContentUrl&wbtreeid=4794&wbnewsid=128211",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:13.178Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a5d31ac61fead413",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161013894",
+   "title": "关于2026年多媒体课件评比结果的公示",
+   "url": "http://www.mdit.edu.cn/jwkynew/content.jsp?urltype=news.NewsContentUrl&wbtreeid=4794&wbnewsid=132027",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:13.178Z",
+   "unit": "教务"
+  }
+ ]
 }

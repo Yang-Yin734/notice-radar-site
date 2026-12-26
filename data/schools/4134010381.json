@@ -3,45 +3,88 @@
  "name": "淮南师范学院",
  "province": "安徽省",
  "city": "淮南市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-26T13:54:18.866Z",
+ "total": 31,
+ "bySource": [
   {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 4
   },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 4
+  }
+ ],
+ "units": [
   {
    "id": "化学与材料工程学院",
    "name": "化学与材料工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "化学与材料工程学院·通知公告"
+   ],
+   "count": 8
   },
   {
-   "id": "计算机学院",
-   "name": "计算机学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济与管理学院",
-   "name": "经济与管理学院",
-   "sources": [],
-   "count": 0
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [
+    "计算机学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "校级",
    "name": "校级",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -83,5 +126,477 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "57b5360654f1c622",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4134010381",
+   "title": "公示",
+   "url": "https://jsjxy.hnnu.edu.cn/2026/1221/c3694a178880/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T10:23:47.794Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "19f5d86e44f1f3e1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4134010381",
+   "title": "2026年其他辅系列专业技术职务（未聘）聘任评审的情况公示",
+   "url": "https://www.hnnu.edu.cn/2026/1218/c119a178789/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:23:47.408Z",
+   "unit": "校级"
+  },
+  {
+   "id": "724f25abfa9675aa",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4134010381",
+   "title": "公示",
+   "url": "https://www.hnnu.edu.cn/2026/1218/c119a178783/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:23:47.408Z",
+   "unit": "校级"
+  },
+  {
+   "id": "7f168dac9f6a7348",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4134010381",
+   "title": "2026-2027学年第一学期重修单开班课程考试期间封闭教学楼D、E区的通知",
+   "url": "https://www.hnnu.edu.cn/2026/1202/c119a178104/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:18.261Z",
+   "unit": "校级"
+  },
+  {
+   "id": "8e52a14cc2839c12",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4134010381",
+   "title": "计算机学院2025-2026学年第二学期转专业工作实施方案",
+   "url": "https://jsjxy.hnnu.edu.cn/2026/0629/c3694a172567/page.htm",
+   "date": "2026-06-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "ebd54a5c7529e9c0",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4134010381",
+   "title": "给法学院2026届毕业生党员的一封信",
+   "url": "https://fxy.hnnu.edu.cn/2026/0520/c5014a169833/page.htm",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "86409e79e0d4623a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4134010381",
+   "title": "外国语学院2026届毕业生职业技能人才评价实施公告",
+   "url": "https://wgyxy.hnnu.edu.cn/2026/0424/c4054a168702/page.htm",
+   "date": "2026-04-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0688abf492478634",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010381",
+   "title": "淮南师范学院化学与材料工程学院2026届师范生教育教学能力考核合格名单公示",
+   "url": "https://hxxy.hnnu.edu.cn/2026/0421/c1122a168431/page.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-26",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:56.304Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "e9c707bd05cc451a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4134010381",
+   "title": "外国语学院 2026 届师范生教育教学能力考核合格名单公示",
+   "url": "https://wgyxy.hnnu.edu.cn/2026/0421/c4054a168463/page.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "d2e9be04d1f77524",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4134010381",
+   "title": "法学院2026届毕业生职业技能人才评价实施公告",
+   "url": "https://fxy.hnnu.edu.cn/2026/0413/c5014a167953/page.htm",
+   "date": "2026-04-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "cbd4500aebe77e48",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010381",
+   "title": "化学与材料工程学院2026届毕业生职业技能人才评价实施公告",
+   "url": "https://hxxy.hnnu.edu.cn/2026/0409/c1122a167831/page.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-27",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:56.304Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "41f537b267790400",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4134010381",
+   "title": "经济与管理学院2026届毕业生职业技能人才评价实施公告",
+   "url": "https://jgxy.hnnu.edu.cn/2026/0410/c4640a167864/page.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "6bdc6f25dacbf4d8",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4134010381",
+   "title": "淮南师范学院法学院2025级学生转专业审批结果",
+   "url": "https://fxy.hnnu.edu.cn/2026/0120/c5014a165480/page.htm",
+   "date": "2026-01-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "ec69ec396ced7022",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4134010381",
+   "title": "关于经济与管理学院2025级转专业面试结果的公示",
+   "url": "https://jgxy.hnnu.edu.cn/2026/0115/c4640a165274/page.htm",
+   "date": "2026-01-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "09e9fb28e6c1e26e",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4134010381",
+   "title": "淮南师范学院2025-2026学年第二学期教材选用审核结果公示",
+   "url": "https://fxy.hnnu.edu.cn/2026/0106/c5014a165058/page.htm",
+   "date": "2026-01-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "11b7df3013a06caa",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4134010381",
+   "title": "淮南师范学院2025级学生转专业实施方案",
+   "url": "https://fxy.hnnu.edu.cn/2025/1223/c5014a164476/page.htm",
+   "date": "2025-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "aa449e6b1bc28a2b",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010381",
+   "title": "关于2026年“挑战杯”中国大学生创业计划竞赛院内选拔赛结果的公示",
+   "url": "https://hxxy.hnnu.edu.cn/2025/1212/c1122a164044/page.htm",
+   "date": "2025-12-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:56.304Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "0fe97905181fc40b",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010381",
+   "title": "学籍清理公示",
+   "url": "https://hxxy.hnnu.edu.cn/2025/1209/c1122a163860/page.htm",
+   "date": "2025-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:23:56.304Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "daf464abf465545d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010381",
+   "title": "关于开展超学制与超休学年限学生学籍清理工作的通知",
+   "url": "https://hxxy.hnnu.edu.cn/2025/1209/c1122a163855/page.htm",
+   "date": "2025-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:23:56.304Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "498c52bc32730461",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4134010381",
+   "title": "外国语学院关于超学制与超休学年限学生退学通知送达的公示",
+   "url": "https://wgyxy.hnnu.edu.cn/2025/1205/c4054a163779/page.htm",
+   "date": "2025-12-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "1516a7265b46dbaf",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4134010381",
+   "title": "关于对薛圣东等同学拟作退学处理的公示",
+   "url": "https://jgxy.hnnu.edu.cn/2025/1204/c4640a163617/page.htm",
+   "date": "2025-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "5188a3122e192756",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4134010381",
+   "title": "关于心哲新时代社会治理创新人才实验班拟录取学生名单的公示",
+   "url": "https://fxy.hnnu.edu.cn/2025/1202/c5014a163504/page.htm",
+   "date": "2025-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "30ef1b37f351ba02",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4134010381",
+   "title": "经济与管理学院关于开展超学制与超休学年限学生学籍清理工作通知的公示",
+   "url": "https://jgxy.hnnu.edu.cn/2025/1121/c4640a162965/page.htm",
+   "date": "2025-11-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "d5c57bc85faaa2f0",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010381",
+   "title": "2025年安徽省低温共烧材料重点实验室开放课题项目获批公示",
+   "url": "https://hxxy.hnnu.edu.cn/2025/1114/c1122a162597/page.htm",
+   "date": "2025-11-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-11-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:56.304Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "ab55d059ef0368a0",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4134010381",
+   "title": "淮南师范学院外国语学院非2024级转专业申请公示",
+   "url": "https://wgyxy.hnnu.edu.cn/2025/0704/c4054a157437/page.htm",
+   "date": "2025-07-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-07-06",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "14ff4cad606272a7",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010381",
+   "title": "化学与材料工程学院2024-2025学年第二学期转专业名单公示",
+   "url": "https://hxxy.hnnu.edu.cn/2025/0702/c1122a157323/page.htm",
+   "date": "2025-07-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-07-04",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:56.304Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "463c6d182efa22ac",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4134010381",
+   "title": "淮南师范学院外国语学院2024级转专业申请公示",
+   "url": "https://wgyxy.hnnu.edu.cn/2025/0702/c4054a157353/page.htm",
+   "date": "2025-07-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-07-04",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "a9658faded09997b",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010381",
+   "title": "关于2025年大学生创新大赛推荐项目的公示",
+   "url": "https://hxxy.hnnu.edu.cn/2025/0604/c1122a155789/page.htm",
+   "date": "2025-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:56.304Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "17630909cec3a3eb",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4134010381",
+   "title": "关于外国语学院大学生创新大赛（2025）重点推荐项目的公示",
+   "url": "https://wgyxy.hnnu.edu.cn/2025/0604/c4054a155794/page.htm",
+   "date": "2025-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "15e3d09a3c6855b0",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4134010381",
+   "title": "计算机学院2025届毕业生职业技能人才评价实施公告",
+   "url": "https://jsjxy.hnnu.edu.cn/2025/0408/c3694a143701/page.htm",
+   "date": "2025-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "e3c0883e71dabc62",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4134010381",
+   "title": "国家公务员考试临考冲刺阶段系列讲座",
+   "url": "https://jsjxy.hnnu.edu.cn/2024/1212/c3694a139948/page.htm",
+   "date": "2024-12-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:47.698Z",
+   "unit": "计算机学院"
+  }
+ ]
 }

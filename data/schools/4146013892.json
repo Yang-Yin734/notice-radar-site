@@ -3,15 +3,23 @@
  "name": "三亚学院",
  "province": "海南省",
  "city": "三亚市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T13:55:19.048Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -23,5 +31,66 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "a23377169ac7d5fe",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4146013892",
+   "title": "三亚学院2026-2027学年大学外语类教材收费标准公示",
+   "url": "https://jw.sanyau.edu.cn/2026/0826/c1971a458400/page.htm",
+   "date": "2026-08-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:45.831Z",
+   "unit": "教务"
+  },
+  {
+   "id": "18f4abf8241dc444",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4146013892",
+   "title": "三亚学院2026年度拟申报本科专业、预备案专业公示",
+   "url": "https://jw.sanyau.edu.cn/2026/0824/c1971a458347/page.htm",
+   "date": "2026-08-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:45.831Z",
+   "unit": "教务"
+  },
+  {
+   "id": "aaed80c29685c3d8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4146013892",
+   "title": "三亚学院课程缓考申请表",
+   "url": "https://jw.sanyau.edu.cn/2024/1007/c1978a346540/page.htm",
+   "date": "2024-10-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:45.831Z",
+   "unit": "教务"
+  },
+  {
+   "id": "745f5c7909aaf062",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4146013892",
+   "title": "三亚学院保留学籍审批表（2023版）",
+   "url": "https://jw.sanyau.edu.cn/2024/0929/c1975a320177/page.htm",
+   "date": "2024-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:45.831Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,15 +3,23 @@
  "name": "大连东软信息学院",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T13:53:52.863Z",
+ "total": 8,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 8
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 8
   }
  ],
  "sourceCatalog": [
@@ -23,5 +31,126 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "00145ad804ac61a7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013631",
+   "title": "大连东软信息学院课程重修管理办法",
+   "url": "http://jw.neusoft.edu.cn/2026_08/31_13/content-50854.html",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:51.862Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0daa8df307ba1c93",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013631",
+   "title": "2026级创新实验班拟录取考生结果公示",
+   "url": "https://scmanager.neusoft.edu.cn/s.php/jwb/item-view-id-50671.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:51.862Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2bf71f31771fb1f0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013631",
+   "title": "大连东软信息学院学生学籍异动实施细则",
+   "url": "https://scmanager.neusoft.edu.cn/s.php/jwb/item-view-id-50596.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:51.862Z",
+   "unit": "教务"
+  },
+  {
+   "id": "35c982f6f3877139",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013631",
+   "title": "关于2026年下半年高等学校英语应用能力A级考试报名工作的通知",
+   "url": "https://scmanager.neusoft.edu.cn/s.php/jwb/item-view-id-50566.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:51.862Z",
+   "unit": "教务"
+  },
+  {
+   "id": "44fd9db7b70d95b8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013631",
+   "title": "关于齐鑫宇等4名学生转专业情况公示的通知",
+   "url": "https://scmanager.neusoft.edu.cn/s.php/jwb/item-view-id-51018.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:51.862Z",
+   "unit": "教务"
+  },
+  {
+   "id": "92ff93e48e71a3ad",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013631",
+   "title": "关于发布2026-2027学年第一学期8-11周结课课程考试成绩的通知",
+   "url": "https://scmanager.neusoft.edu.cn/s.php/jwb/item-view-id-52133.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:51.862Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b16f736591ed2668",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013631",
+   "title": "2026级创新实验班考试样题",
+   "url": "https://scmanager.neusoft.edu.cn/s.php/jwb/item-view-id-50572.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:51.862Z",
+   "unit": "教务"
+  },
+  {
+   "id": "df9b61b2a062ef6d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013631",
+   "title": "关于杨麒琛等59名学生转专业情况公示的通知",
+   "url": "https://scmanager.neusoft.edu.cn/s.php/jwb/item-view-id-50574.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:51.862Z",
+   "unit": "教务"
+  }
+ ]
 }

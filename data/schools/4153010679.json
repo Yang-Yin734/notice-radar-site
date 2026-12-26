@@ -3,33 +3,62 @@
  "name": "大理大学",
  "province": "云南省",
  "city": "大理白族自治州",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T13:55:31.816Z",
+ "total": 8,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "文学院",
    "name": "文学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "文学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -68,5 +97,128 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "2cffcad258fed38d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4153010679",
+   "title": "关于组织2027年教师教学创新大赛训练营报名的通知",
+   "url": "https://www.dali.edu.cn/jwc/tzgg/7ea5118a04ba4ff1ad842ec4ad614bbd.htm",
+   "date": "2026-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-06-03",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:46.555Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d71c7e52f1abc603",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4153010679",
+   "title": "大理大学2024年度“五四红旗团委”评审结果公示",
+   "url": "https://www.dali.edu.cn/wxy/ggtz/dd6896223ff64a16a2ec575a6516680a.htm",
+   "date": "2025-05-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-05-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:19.274Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "800548506dfc94e6",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4153010679",
+   "title": "马克思主义学院2025届硕士研究生学位论文答辩安排",
+   "url": "https://www.dali.edu.cn/mksxy/notice/024a8e7579c34415bcf129ef450738e7.htm",
+   "date": "2025-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:19.274Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "1e5a4b5aabf402ec",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4153010679",
+   "title": "欢迎报考大理大学外国语学院翻译硕士（MTI）专业学位研究生",
+   "url": "https://www.dali.edu.cn/wgyxy/ggtz/6e4afbf3615142509a8790879d38a5bf.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:19.274Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "7a91a05014c766f1",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4153010679",
+   "title": "关于公布中国英汉语比较研究会外语学科发展研究专业委员会2026年年会本科生成果展示活动入选名单的通知",
+   "url": "https://www.dali.edu.cn/wgyxy/ggtz/110b600da83d4f3f9516bf712d9066b4.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:19.274Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "7d75730c46eec563",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4153010679",
+   "title": "大理大学2026年翻译硕士专业学位研究生招生宣传 （英语笔译、泰语笔译）",
+   "url": "https://www.dali.edu.cn/wgyxy/ggtz/9e897cfc48b44d1aba46adcb8303e194.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:19.274Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "842e5ce6f6cccb57",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4153010679",
+   "title": "大理大学泰语笔译硕士（MTI）学位点介绍",
+   "url": "https://www.dali.edu.cn/wgyxy/ggtz/c73c2640527b40e6ac20d65ef8ab13c2.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:19.274Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e5529bdca780bfcb",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4153010679",
+   "title": "大理大学 2024 年自命题科目考试大纲",
+   "url": "https://www.dali.edu.cn/wgyxy/ggtz/aa3658d7736149469107a82e3e452ee2.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:19.274Z",
+   "unit": "外国语学院"
+  }
+ ]
 }

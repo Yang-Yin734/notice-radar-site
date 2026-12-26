@@ -3,15 +3,23 @@
  "name": "浙江理工大学科技与艺术学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T13:54:14.322Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -23,5 +31,51 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "a0fc6f574fa05c26",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013280",
+   "title": "2027年全国硕士研究生招生考试浙江理工大学科技与艺术学院考点考生须知",
+   "url": "https://ky.zstu.edu.cn/info/1034/13508.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:24:02.377Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a324cb914cee8eba",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013280",
+   "title": "关于新增学士学位授予专业的公示",
+   "url": "https://ky.zstu.edu.cn/info/1034/13357.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:25.067Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e64db20d10e5bda9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013280",
+   "title": "关于2025-2026学年第二学期学生转专业结果的公示",
+   "url": "https://ky.zstu.edu.cn/info/1034/12557.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:25.067Z",
+   "unit": "教务"
+  }
+ ]
 }

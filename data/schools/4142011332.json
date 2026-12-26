@@ -3,15 +3,23 @@
  "name": "湖北警官学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T13:54:54.080Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -32,5 +40,21 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "d4464f92e19ea2ca",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142011332",
+   "title": "关于做好2027届本科学生毕业论文（设计）相关工作的通知",
+   "url": "https://www.hbpa.edu.cn/qscontentce.jsp?urltype=news.NewsContentUrl&wbtreeid=1009&wbnewsid=31691",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:29.866Z",
+   "unit": "教务"
+  }
+ ]
 }

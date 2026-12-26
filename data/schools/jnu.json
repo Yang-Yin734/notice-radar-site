@@ -3,8 +3,8 @@
  "name": "暨南大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 15,
+ "generatedAt": "2026-12-26T13:55:59.563Z",
+ "total": 19,
  "bySource": [
   {
    "sourceId": "law-tzgg",
@@ -19,12 +19,12 @@
   {
    "sourceId": "notice-list",
    "sourceName": "官网·学校公告",
-   "count": 2
+   "count": 5
   },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理与光电工程学院·通知公告",
-   "count": 3
+   "count": 4
   }
  ],
  "units": [
@@ -35,6 +35,14 @@
     "法学院·通知公告"
    ],
    "count": 6
+  },
+  {
+   "id": "官网",
+   "name": "官网",
+   "sources": [
+    "官网·学校公告"
+   ],
+   "count": 5
   },
   {
    "id": "管理学院",
@@ -50,15 +58,7 @@
    "sources": [
     "物理与光电工程学院·通知公告"
    ],
-   "count": 3
-  },
-  {
-   "id": "官网",
-   "name": "官网",
-   "sources": [
-    "官网·学校公告"
-   ],
-   "count": 2
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -123,12 +123,27 @@
  },
  "items": [
   {
-   "id": "f564f80b62c99109",
+   "id": "1d2fe8b5cf0a75fd",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "school": "jnu",
-   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(二十二) | 巴西:知识产权、创新与对华商业机遇",
-   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868226/page.htm",
+   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(十九) | 知识产权(1P)法律与管理系列演讲",
+   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868223/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "2c21b6813e9e15c2",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jnu",
+   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(十七) | 欧洲统一专利法院:成立三年以来的实践回顾",
+   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868221/page.htm",
    "date": "2026-12-02",
    "tag": null,
    "category": null,
@@ -168,21 +183,6 @@
    "unit": "法学院"
   },
   {
-   "id": "1d2fe8b5cf0a75fd",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "jnu",
-   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(十九) | 知识产权(1P)法律与管理系列演讲",
-   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868223/page.htm",
-   "date": "2026-12-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T03:17:40.364Z",
-   "unit": "法学院"
-  },
-  {
    "id": "a18ba0e5c68125d9",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -198,12 +198,12 @@
    "unit": "法学院"
   },
   {
-   "id": "2c21b6813e9e15c2",
+   "id": "f564f80b62c99109",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "school": "jnu",
-   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(十七) | 欧洲统一专利法院:成立三年以来的实践回顾",
-   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868221/page.htm",
+   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(二十二) | 巴西:知识产权、创新与对华商业机遇",
+   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868226/page.htm",
    "date": "2026-12-02",
    "tag": null,
    "category": null,
@@ -346,6 +346,66 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-08T12:03:32.137Z",
    "unit": "官网"
+  },
+  {
+   "id": "b7182c7623d8b3ad",
+   "sourceId": "notice-list",
+   "sourceName": "官网·学校公告",
+   "school": "jnu",
+   "title": "关于暨南大学省级“教学质量与教学改革工程”建设项目2024年度校内验收结果的公示",
+   "url": "https://jwc.jnu.edu.cn/2024/1230/c8320a828874/page.htm",
+   "date": "2024-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:07.575Z",
+   "unit": "官网"
+  },
+  {
+   "id": "562c2c6e7cb42295",
+   "sourceId": "notice-list",
+   "sourceName": "官网·学校公告",
+   "school": "jnu",
+   "title": "暨南大学关于2024年新增学士学位授予专业的公示",
+   "url": "https://jwc.jnu.edu.cn/2024/0328/c8320a809466/page.htm",
+   "date": "2024-03-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:07.575Z",
+   "unit": "官网"
+  },
+  {
+   "id": "153948915c6ed5c4",
+   "sourceId": "notice-list",
+   "sourceName": "官网·学校公告",
+   "school": "jnu",
+   "title": "关于暨南大学省级“教学质量与教学改革工程”建设项目2023年度校内验收结果的公示",
+   "url": "https://jwc.jnu.edu.cn/2024/0305/c8320a807761/page.htm",
+   "date": "2024-03-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:07.575Z",
+   "unit": "官网"
+  },
+  {
+   "id": "a728bb1fcedb4f93",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "jnu",
+   "title": "精业笃行夯实学工队伍建设，守正创新提升思政工作水平——广东高校大学生思想理论教育骨干辅导员工作室/暨南大学网络思政教育名辅导员工作室举办学术研究能力提升专题讲座",
+   "url": "https://lgxy.jnu.edu.cn/2022/0414/c15011a690381/page.htm",
+   "date": "2022-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:38.232Z",
+   "unit": "物理与光电工程学院"
   }
  ]
 }

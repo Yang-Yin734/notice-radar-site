@@ -3,51 +3,79 @@
  "name": "嘉兴大学",
  "province": "浙江省",
  "city": "嘉兴市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 5,
+ "generatedAt": "2026-12-26T13:54:11.688Z",
+ "total": 35,
  "bySource": [
+  {
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "count": 14
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 7
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "count": 11
   }
  ],
  "units": [
+  {
+   "id": "建筑工程学院",
+   "name": "建筑工程学院",
+   "sources": [
+    "建筑工程学院·通知公告"
+   ],
+   "count": 14
+  },
+  {
+   "id": "文法学院",
+   "name": "文法学院",
+   "sources": [
+    "文法学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
-  },
-  {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "建筑工程学院",
-   "name": "建筑工程学院",
-   "sources": [],
-   "count": 0
+   "count": 7
   },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "商学院",
    "name": "商学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "商学院·通知公告"
+   ],
+   "count": 1
   },
   {
-   "id": "文法学院",
-   "name": "文法学院",
+   "id": "机械工程学院",
+   "name": "机械工程学院",
    "sources": [],
    "count": 0
   },
@@ -114,6 +142,82 @@
  },
  "items": [
   {
+   "id": "c717c770a7d38f76",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4133010354",
+   "title": "建筑工程学院2026-2027-2学期本科生教材选用公示",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/8264.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T04:23:00.120Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "6afa3e5f611d34dc",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4133010354",
+   "title": "建筑工程学院关于2026年智慧课程建设项目申报评审公示",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/8210.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "613c8041b66378bc",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4133010354",
+   "title": "建筑工程学院关于2026年校级课程思政示范课程建设项目申报评审公示",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/8205.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "41be9c6e663459a6",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4133010354",
+   "title": "建筑工程学院关于2026年教学改革项目推荐评审公示",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/8187.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "3a6b7110985867fc",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4133010354",
+   "title": "建工学院关于“五芳斋芳心教学奖”申报评审公示",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/8136.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-21",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "建筑工程学院"
+  },
+  {
    "id": "280d4587f12b00fe",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -127,6 +231,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T03:05:03.823Z",
    "unit": "教务"
+  },
+  {
+   "id": "f5cc6edb014043cb",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4133010354",
+   "title": "建筑工程学院2026-2027-1学期教材选用公示",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/8086.htm",
+   "date": "2026-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "61343efa892c7454",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4133010354",
+   "title": "建筑工程学院2026届毕业生毕业与学士学位（第一批）拟授予名单、荣誉学士学位拟授予名单公示",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/8049.htm",
+   "date": "2026-06-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "建筑工程学院"
   },
   {
    "id": "564262f37484b0b3",
@@ -159,6 +293,21 @@
    "unit": "教务"
   },
   {
+   "id": "2c6595884ddf977a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133010354",
+   "title": "关于印发《嘉兴大学学士学位授予工作实施办法》的通知",
+   "url": "https://jwc.zjxu.edu.cn/info/1043/9578.htm",
+   "date": "2026-03-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:05:03.823Z",
+   "unit": "教务"
+  },
+  {
    "id": "5a7e6e63a313ca09",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -174,19 +323,350 @@
    "unit": "教务"
   },
   {
-   "id": "2c6595884ddf977a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "4b12357ba38f700f",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
    "school": "4133010354",
-   "title": "关于印发《嘉兴大学学士学位授予工作实施办法》的通知",
-   "url": "https://jwc.zjxu.edu.cn/info/1043/9578.htm",
-   "date": "2026-03-18",
+   "title": "建筑工程学院2026年新苗项目立项评审公示",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/7927.htm",
+   "date": "2026-03-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "048facce8579a83c",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4133010354",
+   "title": "建工学院关于2025-2026学年第一学期转专业拟录取名单的公示",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/7851.htm",
+   "date": "2025-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "6216f2346657b1f6",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4133010354",
+   "title": "建筑工程学院关于2025年本科省级教学改革项目暨2025年校级教学改革项目推荐评审公示",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/7834.htm",
+   "date": "2025-11-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-11-16",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "b0c8e743ab9fd420",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4133010354",
+   "title": "建筑工程学院2024年国创、新苗、SRT项目结项验收公示",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/7823.htm",
+   "date": "2025-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "8783f48e9613c37a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133010354",
+   "title": "（时间节点：7月18日）2025年国家社会科学基金后期资助暨优秀博士学位论文出版、优秀学术著作再版项目申报公告",
+   "url": "https://skc.zjxu.edu.cn/yxy-article.jsp?urltype=news.NewsContentUrl&wbtreeid=1010&wbnewsid=12270",
+   "date": "2025-06-17",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-14T03:05:03.823Z",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "8fef8d2c1e12b96f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133010354",
+   "title": "嘉兴大学学生放弃转专业申请表",
+   "url": "https://jwc.zjxu.edu.cn/info/1048/9661.htm",
+   "date": "2025-03-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:18.252Z",
    "unit": "教务"
+  },
+  {
+   "id": "c0c32e1ac1d23db6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133010354",
+   "title": "嘉兴大学退伍学生转专业申请表",
+   "url": "https://jwc.zjxu.edu.cn/info/1048/9660.htm",
+   "date": "2025-03-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:18.252Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4129849fbc1dd6b4",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4133010354",
+   "title": "土木工程（留）专业人才培养方案（全英文授课） (专业代码：081001)",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/7977.htm",
+   "date": "2024-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "b059e9031c60f61f",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4133010354",
+   "title": "工程管理专业人才培养方案（专业代码：120103）",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/7974.htm",
+   "date": "2023-11-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "04591641b79707ff",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4133010354",
+   "title": "建筑学专业人才培养方案（专业代码：082801）",
+   "url": "https://ccea.zjxu.edu.cn/info/1223/7976.htm",
+   "date": "2022-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:09.456Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "951e2a2ccdcc996c",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133010354",
+   "title": "马克思主义学院2026-2027学年第二学期思政公共课教材选用结果公示",
+   "url": "https://mkszyxy.zjxu.edu.cn/info/1126/3503.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:22:57.761Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "dcdd9aed08abdbed",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133010354",
+   "title": "马克思主义学院2026-2027学年第二学期中国共产党历史（本）专业教材选用结果公示",
+   "url": "https://mkszyxy.zjxu.edu.cn/info/1126/3504.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:22:57.761Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "386a3c389ae18383",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4133010354",
+   "title": "文法学院2025年大学生科技竞赛项目拟推荐立项项目的公示",
+   "url": "https://wfxy.zjxu.edu.cn/info/1068/5235.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:35.826Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "528249dbb6b9fdb0",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4133010354",
+   "title": "文法学院关于举办嘉兴大学第五届教师教学创新竞赛院内选拔赛的通知",
+   "url": "https://wfxy.zjxu.edu.cn/info/1068/5084.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:35.826Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "595e46858cb53919",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4133010354",
+   "title": "文法学院关于2025届毕业设计（论文）相关事项的通知",
+   "url": "https://wfxy.zjxu.edu.cn/info/1068/5090.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:35.826Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "8143cfc30cefb87b",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4133010354",
+   "title": "文法学院意见建议信箱公示",
+   "url": "https://wfxy.zjxu.edu.cn/info/1068/5247.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:35.826Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "9c6ebbb154f53e6a",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4133010354",
+   "title": "2026年嘉兴大学“诗说廉洁”诗歌作品大赛获奖名单公示",
+   "url": "https://wfxy.zjxu.edu.cn/info/1068/5635.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:35.826Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "a68c7fef7b44b256",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4133010354",
+   "title": "关于开展2024-2025学年第一学期学生校内转专业面试工作的通知",
+   "url": "https://wfxy.zjxu.edu.cn/info/1068/5114.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:35.826Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "a9a6617391f60133",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4133010354",
+   "title": "关于文法学院2026届毕业设计（论文）相关事项的通知",
+   "url": "https://wfxy.zjxu.edu.cn/info/1068/5382.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:35.826Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "cfe8f96980496540",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4133010354",
+   "title": "关于开展2025-2026学年第一学期学生校内转专业面试工作的通知",
+   "url": "https://wfxy.zjxu.edu.cn/info/1068/5409.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:35.826Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "da359ee8d1b1effe",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4133010354",
+   "title": "关于开展2024-2025学年第二学期学生校内转专业面试工作的通知",
+   "url": "https://wfxy.zjxu.edu.cn/info/1068/5286.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:35.826Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "eb5f3928ccac43bc",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4133010354",
+   "title": "关于开展2023-2024学年第二学期学生校内转专业面试工作的通知",
+   "url": "https://wfxy.zjxu.edu.cn/info/1068/4984.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:35.826Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "f28bf6925937ba5e",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4133010354",
+   "title": "文法学院关于举办嘉兴大学第一届青年教师教学设计与技能竞赛选拔赛的通知",
+   "url": "https://wfxy.zjxu.edu.cn/info/1068/5191.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:23:35.826Z",
+   "unit": "文法学院"
   }
  ]
 }

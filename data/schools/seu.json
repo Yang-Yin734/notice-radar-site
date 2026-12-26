@@ -3,18 +3,33 @@
  "name": "东南大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 18,
+ "generatedAt": "2026-12-26T13:56:06.798Z",
+ "total": 41,
  "bySource": [
+  {
+   "sourceId": "me-jwtz",
+   "sourceName": "机械工程学院·教务通知",
+   "count": 7
+  },
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "notice-list",
    "sourceName": "教务处·教务信息",
-   "count": 11
+   "count": 15
   },
   {
    "sourceId": "automation-zxtz",
    "sourceName": "自动化学院·最新通知",
    "count": 7
+  },
+  {
+   "sourceId": "em-rctz",
+   "sourceName": "经济管理学院·日常通知",
+   "count": 1
   }
  ],
  "units": [
@@ -24,7 +39,23 @@
    "sources": [
     "教务处·教务信息"
    ],
+   "count": 15
+  },
+  {
+   "id": "医学院",
+   "name": "医学院",
+   "sources": [
+    "医学院·通知公告"
+   ],
    "count": 11
+  },
+  {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·教务通知"
+   ],
+   "count": 7
   },
   {
    "id": "自动化学院",
@@ -35,32 +66,22 @@
    "count": 7
   },
   {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [
+    "经济管理学院·日常通知"
+   ],
+   "count": 1
+  },
+  {
    "id": "材料科学与工程学院",
    "name": "材料科学与工程学院",
    "sources": [],
    "count": 0
   },
   {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "计算机科学与工程学院",
    "name": "计算机科学与工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济管理学院",
-   "name": "经济管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "医学院",
-   "name": "医学院",
    "sources": [],
    "count": 0
   }
@@ -169,6 +190,111 @@
  },
  "items": [
   {
+   "id": "d5cebd9bea84d8a6",
+   "sourceId": "me-jwtz",
+   "sourceName": "机械工程学院·教务通知",
+   "school": "seu",
+   "title": "【研】关于做好2027年东南大学优秀博士、硕士学位论文（实践成果）评选推荐工作的通知",
+   "url": "https://me.seu.edu.cn/2026/1225/c68736a595215/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T04:31:01.821Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "1ac7e57c97f2d769",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "seu",
+   "title": "《核医学（双语）》期末考试通知",
+   "url": "https://med.seu.edu.cn/2026/1223/c8756a595045/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T04:31:14.619Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "562937e13295f01b",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "seu",
+   "title": "《临床医学综合2（外科学）》期末考试通知",
+   "url": "https://med.seu.edu.cn/2026/1223/c8756a595046/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T04:31:14.619Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "a021e707c78fb5ad",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "seu",
+   "title": "《妇产科学》期末考试通知",
+   "url": "https://med.seu.edu.cn/2026/1223/c8756a595044/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T04:31:14.619Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "939bab73fc5f02b6",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "seu",
+   "title": "《传染病学》期末考试通知",
+   "url": "https://med.seu.edu.cn/2026/1223/c8756a595035/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T02:32:06.043Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "8b4ff58888b964d9",
+   "sourceId": "notice-list",
+   "sourceName": "教务处·教务信息",
+   "school": "seu",
+   "title": "2026-2027学年春季学期课程（含辅修）预选及重修（含及格重修）选课通知",
+   "url": "https://jwc.seu.edu.cn/2026/1216/c21678a594538/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:32:18.024Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "a5e06e683f327173",
+   "sourceId": "notice-list",
+   "sourceName": "教务处·教务信息",
+   "school": "seu",
+   "title": "2026-2027学年秋季学期智慧树平台MOOC《走进故宫》《创新创业与管理基础》课程学习及考试进度核对（更新至1...",
+   "url": "https://jwc.seu.edu.cn/2026/1202/c21678a591601/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:22.931Z",
+   "unit": "教务处"
+  },
+  {
    "id": "69ae37c6f6be5183",
    "sourceId": "notice-list",
    "sourceName": "教务处·教务信息",
@@ -200,18 +326,48 @@
    "unit": "自动化学院"
   },
   {
-   "id": "ebb098ff3b994687",
-   "sourceId": "notice-list",
-   "sourceName": "教务处·教务信息",
+   "id": "7413c82b4be8de6d",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
    "school": "seu",
-   "title": "关于查询2026-2027学年秋季学期期末考试安排的通知",
-   "url": "https://jwc.seu.edu.cn/2026/1124/c21678a590662/page.htm",
-   "date": "2026-12-01",
+   "title": "《临床医学综合1（内科学）》考试通知",
+   "url": "https://med.seu.edu.cn/2026/1204/c8756a591769/page.htm",
+   "date": "2026-12-04",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-06T00:26:33.169Z",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "0b5863eae989bf4d",
+   "sourceId": "notice-list",
+   "sourceName": "教务处·教务信息",
+   "school": "seu",
+   "title": "2026-2027学年秋季学期超星平台MOOC《创新创业》《大学生创业基础》等课程学习及考试进度核对（更新至12月1...",
+   "url": "https://jwc.seu.edu.cn/2026/1202/c21678a591600/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:22.931Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "9ecf8b0c8066bbf4",
+   "sourceId": "notice-list",
+   "sourceName": "教务处·教务信息",
+   "school": "seu",
+   "title": "2026-2027学年秋季学期“中国大学MOOC”平台MOOC《聆听中国》《英语电影的艺术与科学》等课程学习及考试进...",
+   "url": "https://jwc.seu.edu.cn/2026/1202/c21678a591606/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:22.931Z",
    "unit": "教务处"
   },
   {
@@ -230,6 +386,36 @@
    "unit": "教务处"
   },
   {
+   "id": "ebb098ff3b994687",
+   "sourceId": "notice-list",
+   "sourceName": "教务处·教务信息",
+   "school": "seu",
+   "title": "关于查询2026-2027学年秋季学期期末考试安排的通知",
+   "url": "https://jwc.seu.edu.cn/2026/1124/c21678a590662/page.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-06T00:26:33.169Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "6ba7aaa489f58d86",
+   "sourceId": "me-jwtz",
+   "sourceName": "机械工程学院·教务通知",
+   "school": "seu",
+   "title": "【本】关于启动2026-2027学年 2023级本科毕业设计（论文）工作的通知",
+   "url": "https://me.seu.edu.cn/2026/1127/c68736a591073/page.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "机械工程学院"
+  },
+  {
    "id": "46cb82c312b7f5a2",
    "sourceId": "automation-zxtz",
    "sourceName": "自动化学院·最新通知",
@@ -241,9 +427,39 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-12-14",
-   "tier": "urgent",
+   "tier": "digest",
    "firstSeenAt": "2026-12-13T23:35:48.352Z",
    "unit": "自动化学院"
+  },
+  {
+   "id": "7700e373890a3fe3",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "seu",
+   "title": "《系统解剖学II、人体解剖与生理功能II》期末考试通知",
+   "url": "https://med.seu.edu.cn/2026/1116/c8756a589663/page.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "60fccf410fbe265f",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "seu",
+   "title": "《药理学》期末考试通知",
+   "url": "https://med.seu.edu.cn/2026/1113/c8756a589532/page.htm",
+   "date": "2026-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "医学院"
   },
   {
    "id": "4c2fef88278665e6",
@@ -261,6 +477,52 @@
    "unit": "教务处"
   },
   {
+   "id": "ba00b0a3b2bc541f",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "seu",
+   "title": "《形态实验学I（全英文）》考试通知",
+   "url": "https://med.seu.edu.cn/2026/1103/c8756a588542/page.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "a7da11bc6089406e",
+   "sourceId": "me-jwtz",
+   "sourceName": "机械工程学院·教务通知",
+   "school": "seu",
+   "title": "【研】2026年第四次机械工程学科学位分委会提交材料截止日期",
+   "url": "https://me.seu.edu.cn/2026/1102/c68736a588328/page.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "4d2d6fb24940b788",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "seu",
+   "title": "医学院关于 2026 届毕业生“至善奋斗奖”评选工作的通知",
+   "url": "https://med.seu.edu.cn/2026/1030/c8756a588166/page.htm",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "医学院"
+  },
+  {
    "id": "d36b5314f9714146",
    "sourceId": "notice-list",
    "sourceName": "教务处·教务信息",
@@ -274,6 +536,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T14:29:21.278Z",
    "unit": "教务处"
+  },
+  {
+   "id": "6b64fd9e899d621b",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "seu",
+   "title": "《组织胚胎学与病理学》考试通知",
+   "url": "https://med.seu.edu.cn/2026/1023/c8756a587288/page.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "医学院"
   },
   {
    "id": "83d90a293df89512",
@@ -304,6 +581,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T14:29:21.278Z",
    "unit": "教务处"
+  },
+  {
+   "id": "c7ece15df25b3272",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "seu",
+   "title": "《人体解剖与生理功能I》考试通知",
+   "url": "https://med.seu.edu.cn/2026/0916/c8756a583383/page.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "医学院"
   },
   {
    "id": "c060a90f68a43f64",
@@ -428,6 +720,67 @@
    "unit": "自动化学院"
   },
   {
+   "id": "4c447586b8e4b140",
+   "sourceId": "me-jwtz",
+   "sourceName": "机械工程学院·教务通知",
+   "school": "seu",
+   "title": "【研】2026年第三次机械工程学科学位分委会提交材料截止日期",
+   "url": "https://me.seu.edu.cn/2026/0816/c68736a579287/page.htm",
+   "date": "2026-08-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-08-19",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "cf8a2241e997ed86",
+   "sourceId": "me-jwtz",
+   "sourceName": "机械工程学院·教务通知",
+   "school": "seu",
+   "title": "【本】关于2026届毕业生领取毕业证书和学位证书的通知（第二批次）",
+   "url": "https://me.seu.edu.cn/2025/0616/c68736a574340/page.htm",
+   "date": "2026-07-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "b5e527655d44a91a",
+   "sourceId": "me-jwtz",
+   "sourceName": "机械工程学院·教务通知",
+   "school": "seu",
+   "title": "【研】关于暑假期间办理学位论文盲审的通知",
+   "url": "https://me.seu.edu.cn/2026/0710/c68736a576401/page.htm",
+   "date": "2026-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "fc9e7d3142ae0df1",
+   "sourceId": "me-jwtz",
+   "sourceName": "机械工程学院·教务通知",
+   "school": "seu",
+   "title": "【研】东南大学机械工程学院 2027 年接收推荐免试研究生报名通知",
+   "url": "https://me.seu.edu.cn/2026/0708/c68736a576021/page.htm",
+   "date": "2026-07-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "机械工程学院"
+  },
+  {
    "id": "44292844401cbec0",
    "sourceId": "automation-zxtz",
    "sourceName": "自动化学院·最新通知",
@@ -441,6 +794,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T23:35:48.352Z",
    "unit": "自动化学院"
+  },
+  {
+   "id": "c6df9789c890412a",
+   "sourceId": "em-rctz",
+   "sourceName": "经济管理学院·日常通知",
+   "school": "seu",
+   "title": "关于做好2026年东南大学本科毕业生基层就业学费补偿国家助学贷款代偿工作的通知",
+   "url": "https://em.seu.edu.cn/2026/0515/c57508a567774/page.htm",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:18.522Z",
+   "unit": "经济管理学院"
   }
  ]
 }

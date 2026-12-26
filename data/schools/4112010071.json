@@ -3,21 +3,36 @@
  "name": "天津体育学院",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-26T13:53:31.383Z",
+ "total": 8,
+ "bySource": [
   {
-   "id": "传媒与艺术学院",
-   "name": "传媒与艺术学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "art-tzgg",
+   "sourceName": "传媒与艺术学院·通知公告",
+   "count": 2
   },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "传媒与艺术学院",
+   "name": "传媒与艺术学院",
+   "sources": [
+    "传媒与艺术学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "马克思主义学院",
@@ -59,5 +74,126 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "d81787f14f8aa697",
+   "sourceId": "art-tzgg",
+   "sourceName": "传媒与艺术学院·通知公告",
+   "school": "4112010071",
+   "title": "学籍证明模板(适用于在校应届毕业生，包含预计毕业时间)",
+   "url": "https://tywhxy.tjus.edu.cn/info/1111/1631.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:44.696Z",
+   "unit": "传媒与艺术学院"
+  },
+  {
+   "id": "2bce5143a972f2df",
+   "sourceId": "art-tzgg",
+   "sourceName": "传媒与艺术学院·通知公告",
+   "school": "4112010071",
+   "title": "我院舞蹈学（国际标准舞）专业2024-2025年第二学期实践周校内竞赛圆满落幕",
+   "url": "https://tywhxy.tjus.edu.cn/info/1082/2411.htm",
+   "date": "2026-05-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:44.696Z",
+   "unit": "传媒与艺术学院"
+  },
+  {
+   "id": "678fd326f8b4c41d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010071",
+   "title": "2024年全国大学英语四六级考试温馨提示",
+   "url": "https://mp.weixin.qq.com/s/y_EslvybBA9OA6eH9SQ1Ug",
+   "date": "2024-12-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:37.144Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9db821fd49783e67",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010071",
+   "title": "关于天津市普通高等学校大学英语课程思政教学竞赛初赛结果的公示",
+   "url": "https://jwc.tjus.edu.cn/info/1003/1118.htm",
+   "date": "2024-06-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:37.144Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8166d81037707317",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010071",
+   "title": "关于2024年上半年全国大学英语四、六级考试报名的通知",
+   "url": "https://jwc.tjus.edu.cn/info/1003/1102.htm",
+   "date": "2024-03-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:37.144Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f492263d3c4dd9ff",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010071",
+   "title": "关于2023年入学新生学籍信息自查的通知",
+   "url": "https://jwc.tjus.edu.cn/info/1003/1041.htm",
+   "date": "2023-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:37.144Z",
+   "unit": "教务"
+  },
+  {
+   "id": "84b5c1ff02fe8d56",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010071",
+   "title": "关于2023级在校生“四史”课程选课的通知",
+   "url": "https://jwc.tjus.edu.cn/info/1003/1039.htm",
+   "date": "2023-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:37.144Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e570803737537065",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010071",
+   "title": "关于开展2024年推荐优秀应届本科毕业生免试攻读硕士研究生工作的通知",
+   "url": "https://jwc.tjus.edu.cn/info/1003/1040.htm",
+   "date": "2023-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:37.144Z",
+   "unit": "教务"
+  }
+ ]
 }

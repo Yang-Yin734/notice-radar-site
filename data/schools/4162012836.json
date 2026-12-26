@@ -3,15 +3,23 @@
  "name": "甘肃工业职业技术大学",
  "province": "甘肃省",
  "city": "天水市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T13:55:41.380Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -23,5 +31,22 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "55bebc8951a91872",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4162012836",
+   "title": "甘肃工业职业技术大学2027届毕业生一次性求职补贴审核通过名单公示",
+   "url": "https://www.gipc.edu.cn/info/1038/30063.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-24",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:17.570Z",
+   "unit": "教务"
+  }
+ ]
 }
