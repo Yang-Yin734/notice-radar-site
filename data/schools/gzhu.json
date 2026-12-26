@@ -3,8 +3,8 @@
  "name": "广州大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-26T06:41:01.081Z",
- "total": 44,
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 38,
  "bySource": [
   {
    "sourceId": "fs-tzgg",
@@ -35,11 +35,6 @@
    "sourceId": "ai-tzgg",
    "sourceName": "人工智能学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "count": 6
   }
  ],
  "units": [
@@ -58,14 +53,6 @@
     "人文学院·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·教学通知"
-   ],
-   "count": 6
   },
   {
    "id": "生命科学学院",
@@ -98,6 +85,12 @@
     "人工智能学院·通知公告"
    ],
    "count": 4
+  },
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -147,8 +140,56 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·教学通知",
-   "checkedAt": "2026-12-14T04:15:33.857Z",
-   "lastSuccessAt": "2026-12-14T04:15:33.857Z",
+   "checkedAt": "2026-12-26T13:40:24.365Z",
+   "lastSuccessAt": "2026-12-26T13:40:24.365Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "gupa-tzgg": {
+   "name": "公共管理学院·通知公告",
+   "checkedAt": "2026-12-26T13:40:21.115Z",
+   "lastSuccessAt": "2026-12-26T13:40:21.115Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
+  },
+  "fs-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-26T13:40:21.115Z",
+   "lastSuccessAt": "2026-12-26T13:40:21.115Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "pess-tzgg": {
+   "name": "体育学院·通知公告",
+   "checkedAt": "2026-12-26T13:40:21.115Z",
+   "lastSuccessAt": "2026-12-26T13:40:21.115Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
+  },
+  "lifesciences-tzgg": {
+   "name": "生命科学学院·通知公告",
+   "checkedAt": "2026-12-26T13:40:21.115Z",
+   "lastSuccessAt": "2026-12-26T13:40:21.115Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
+  },
+  "rw-tzgg": {
+   "name": "人文学院·通知公告",
+   "checkedAt": "2026-12-26T13:40:21.115Z",
+   "lastSuccessAt": "2026-12-26T13:40:21.115Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "ai-tzgg": {
+   "name": "人工智能学院·通知公告",
+   "checkedAt": "2026-12-26T13:40:21.115Z",
+   "lastSuccessAt": "2026-12-26T13:40:21.115Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
@@ -167,11 +208,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
-   "id": "d8c7993df4d033df",
+   "id": "3db5522209728ba8",
    "sourceId": "rw-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "gzhu",
@@ -182,11 +223,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人文学院"
   },
   {
-   "id": "f1deec9d980887a5",
+   "id": "bc5a55d71c66ced4",
    "sourceId": "rw-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "gzhu",
@@ -197,7 +238,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人文学院"
   },
   {
@@ -212,7 +253,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "生命科学学院"
   },
   {
@@ -227,7 +268,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "体育学院"
   },
   {
@@ -242,7 +283,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "生命科学学院"
   },
   {
@@ -257,7 +298,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "体育学院"
   },
   {
@@ -272,7 +313,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
@@ -287,11 +328,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "生命科学学院"
   },
   {
-   "id": "22294ac56878566c",
+   "id": "087c6cc388955d0d",
    "sourceId": "gupa-tzgg",
    "sourceName": "公共管理学院·通知公告",
    "school": "gzhu",
@@ -302,7 +343,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "公共管理学院"
   },
   {
@@ -317,7 +358,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "体育学院"
   },
   {
@@ -332,7 +373,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
@@ -347,7 +388,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "生命科学学院"
   },
   {
@@ -362,7 +403,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人工智能学院"
   },
   {
@@ -377,7 +418,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "体育学院"
   },
   {
@@ -392,11 +433,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "体育学院"
   },
   {
-   "id": "4200c49e9e6d1141",
+   "id": "6a6f9d905c41d4b0",
    "sourceId": "gupa-tzgg",
    "sourceName": "公共管理学院·通知公告",
    "school": "gzhu",
@@ -408,7 +449,7 @@
    "alsoIn": [],
    "deadline": "2026-05-29",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "公共管理学院"
   },
   {
@@ -423,7 +464,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "生命科学学院"
   },
   {
@@ -438,7 +479,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
@@ -453,7 +494,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人工智能学院"
   },
   {
@@ -468,7 +509,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "生命科学学院"
   },
   {
@@ -483,7 +524,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
@@ -498,7 +539,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人工智能学院"
   },
   {
@@ -513,7 +554,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
@@ -528,11 +569,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人工智能学院"
   },
   {
-   "id": "41cbf3a5fee74472",
+   "id": "f35b70067123e3e3",
    "sourceId": "gupa-tzgg",
    "sourceName": "公共管理学院·通知公告",
    "school": "gzhu",
@@ -543,11 +584,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "公共管理学院"
   },
   {
-   "id": "ea7568bbea11f559",
+   "id": "10271d127ce6350f",
    "sourceId": "rw-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "gzhu",
@@ -558,7 +599,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人文学院"
   },
   {
@@ -573,11 +614,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
-   "id": "f27a7b1a9832038a",
+   "id": "3881522fe5ba08bf",
    "sourceId": "rw-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "gzhu",
@@ -588,11 +629,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人文学院"
   },
   {
-   "id": "a1bb8238e4a47fb6",
+   "id": "fb71e5c42b55675d",
    "sourceId": "rw-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "gzhu",
@@ -603,7 +644,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人文学院"
   },
   {
@@ -618,11 +659,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
-   "id": "5c83e02259c8f9cf",
+   "id": "df5a9ec7fa4920b5",
    "sourceId": "rw-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "gzhu",
@@ -633,11 +674,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人文学院"
   },
   {
-   "id": "857eef3b856c0509",
+   "id": "40ac1ef58073ab96",
    "sourceId": "gupa-tzgg",
    "sourceName": "公共管理学院·通知公告",
    "school": "gzhu",
@@ -648,7 +689,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "公共管理学院"
   },
   {
@@ -663,11 +704,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
-   "id": "c65a7fae82e55dfa",
+   "id": "6748e21313ae3fd6",
    "sourceId": "gupa-tzgg",
    "sourceName": "公共管理学院·通知公告",
    "school": "gzhu",
@@ -678,7 +719,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "公共管理学院"
   },
   {
@@ -693,11 +734,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
   },
   {
-   "id": "d020d9c55c1f0823",
+   "id": "3a485cfc2a3f060f",
    "sourceId": "rw-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "gzhu",
@@ -708,7 +749,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "人文学院"
   },
   {
@@ -723,102 +764,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-26T13:40:21.125Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "0214d82ecf1869c7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于做好2025-2026学年第一学期结业生重修选课工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/4815.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-12",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:44.430Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "1179cbb96d11b038",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于做好2025-2026学年第二学期结业生重修选课工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/5085.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-03-13",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:44.430Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "1c67c05a437523db",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于推荐毕业班同学参加国家智慧高教平台“人工智能综合能力提升” 专题培训学习的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/4765.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:44.430Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "7622fad3f878500f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于做好2026级本科生选课工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/5205.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-15",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:44.430Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "91fb49e610adceff",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于做好2026年下半年结业生重修选课与换证工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/2026/show.jsp?urltype=news.NewsContentUrl&wbtreeid=1014&wbnewsid=5195",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:44.430Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "d8f8e96b304786ac",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于2025级本科新生网上选课工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/4825.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-09-08",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:44.430Z",
-   "unit": "教务处"
   }
  ]
 }

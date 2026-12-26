@@ -3,37 +3,10 @@
  "name": "南京晓庄学院",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-26T06:38:47.897Z",
- "total": 8,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 1
-  },
-  {
-   "sourceId": "food-tzgg",
-   "sourceName": "食品科学学院·通知公告",
-   "count": 7
-  }
- ],
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 0,
+ "bySource": [],
  "units": [
-  {
-   "id": "食品科学学院",
-   "name": "食品科学学院",
-   "sources": [
-    "食品科学学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 1
-  },
   {
    "id": "电子工程学院",
    "name": "电子工程学院",
@@ -41,8 +14,20 @@
    "count": 0
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "商学院",
    "name": "商学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "食品科学学院",
+   "name": "食品科学学院",
    "sources": [],
    "count": 0
   },
@@ -119,126 +104,5 @@
    "items": 0
   }
  },
- "items": [
-  {
-   "id": "840575856efd6f6a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132011460",
-   "title": "关于2026年新增学士学位授权专业审核结果的公示",
-   "url": "https://jwc.njxzc.edu.cn/4a/89/c9179a150153/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-23T08:24:27.174Z",
-   "unit": "教务"
-  },
-  {
-   "id": "157ae3a8fbcb8538",
-   "sourceId": "food-tzgg",
-   "sourceName": "食品科学学院·通知公告",
-   "school": "4132011460",
-   "title": "关于进行2026-2027学年第一学期通识人文素养课（含线上通识选修课重修）及美育课选课通知",
-   "url": "https://jwc.njxzc.edu.cn/40/51/c9179a147537/page.psp",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:00.822Z",
-   "unit": "食品科学学院"
-  },
-  {
-   "id": "255d80d7d32718b1",
-   "sourceId": "food-tzgg",
-   "sourceName": "食品科学学院·通知公告",
-   "school": "4132011460",
-   "title": "关于进行2026-2027学年第一学期26级新生选课通知",
-   "url": "https://jwc.njxzc.edu.cn/3e/70/c9179a147056/page.psp",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:00.822Z",
-   "unit": "食品科学学院"
-  },
-  {
-   "id": "35e17ca9183cb80e",
-   "sourceId": "food-tzgg",
-   "sourceName": "食品科学学院·通知公告",
-   "school": "4132011460",
-   "title": "关于做好2025-2026学年第二学期课程重修工作的通知",
-   "url": "https://jwc.njxzc.edu.cn/25/0c/c9179a140556/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:00.822Z",
-   "unit": "食品科学学院"
-  },
-  {
-   "id": "6a47630f938bf730",
-   "sourceId": "food-tzgg",
-   "sourceName": "食品科学学院·通知公告",
-   "school": "4132011460",
-   "title": "关于进行2025-2026学年第二学期选课通知",
-   "url": "https://jwc.njxzc.edu.cn/25/22/c9179a140578/page.psp",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:00.822Z",
-   "unit": "食品科学学院"
-  },
-  {
-   "id": "723107de583a4489",
-   "sourceId": "food-tzgg",
-   "sourceName": "食品科学学院·通知公告",
-   "school": "4132011460",
-   "title": "关于开展2026年下半年学科竞赛获奖申报工作的通知",
-   "url": "https://jwc.njxzc.edu.cn/44/c8/c9179a148680/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:00.822Z",
-   "unit": "食品科学学院"
-  },
-  {
-   "id": "a188ab1b8c7b78c5",
-   "sourceId": "food-tzgg",
-   "sourceName": "食品科学学院·通知公告",
-   "school": "4132011460",
-   "title": "关于组织开展2025-2026学年寒假学期微专业报名工作的通知",
-   "url": "https://jwc.njxzc.edu.cn/23/43/c9179a140099/page.psp",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:00.822Z",
-   "unit": "食品科学学院"
-  },
-  {
-   "id": "e4bacf51c413d691",
-   "sourceId": "food-tzgg",
-   "sourceName": "食品科学学院·通知公告",
-   "school": "4132011460",
-   "title": "关于做好2025-2026-1学期期末考试补（缓）考工作的通知",
-   "url": "https://jwc.njxzc.edu.cn/24/f1/c9179a140529/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:00.822Z",
-   "unit": "食品科学学院"
-  }
- ]
+ "items": []
 }

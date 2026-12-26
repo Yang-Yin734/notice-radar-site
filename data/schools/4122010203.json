@@ -3,36 +3,15 @@
  "name": "吉林师范大学",
  "province": "吉林省",
  "city": "四平市",
- "generatedAt": "2026-12-26T06:38:35.088Z",
- "total": 8,
- "bySource": [
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "count": 4
-  }
- ],
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "化学学院",
    "name": "化学学院",
-   "sources": [
-    "化学学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "物理学院",
-   "name": "物理学院",
-   "sources": [
-    "物理学院·通知公告"
-   ],
-   "count": 4
+   "sources": [],
+   "count": 0
   },
   {
    "id": "教务",
@@ -49,6 +28,12 @@
   {
    "id": "外国语学院",
    "name": "外国语学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "物理学院",
+   "name": "物理学院",
    "sources": [],
    "count": 0
   }
@@ -95,126 +80,5 @@
    "items": 0
   }
  },
- "items": [
-  {
-   "id": "5260d15cac58fc44",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4122010203",
-   "title": "关于研究生招生考试期间严格学生请假工作的通知",
-   "url": "https://www.jlnu.edu.cn/hxxy/info/1016/1344.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:51.786Z",
-   "unit": "化学学院"
-  },
-  {
-   "id": "578bea1c9bc1584d",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "school": "4122010203",
-   "title": "吉林师范大学物理学院2022年硕士研究生进入复试的第一志愿考生名单",
-   "url": "https://www.jlnu.edu.cn/wlxy/info/1041/2478.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:51.786Z",
-   "unit": "物理学院"
-  },
-  {
-   "id": "7c353fffa7069fcb",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4122010203",
-   "title": "吉林师范大学化学学院2022年硕士研究生进入复试的第一志愿考生名单",
-   "url": "https://www.jlnu.edu.cn/hxxy/info/1016/1906.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:51.786Z",
-   "unit": "化学学院"
-  },
-  {
-   "id": "a542864bab532c9d",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4122010203",
-   "title": "关于公布化学学科博士后科研流动站博士后合作导师名单的通知",
-   "url": "https://www.jlnu.edu.cn/hxxy/info/1016/2119.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:51.786Z",
-   "unit": "化学学院"
-  },
-  {
-   "id": "c50c9b3e89368b87",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "school": "4122010203",
-   "title": "吉林省2019年度专业技术资格（职务）评审综合情况（公示）表",
-   "url": "https://www.jlnu.edu.cn/wlxy/info/1041/1741.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:51.786Z",
-   "unit": "物理学院"
-  },
-  {
-   "id": "ddc47ef61bcd74a3",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "school": "4122010203",
-   "title": "吉林师范大学物理学院2019年专业技术职务院内评审通过人员公示",
-   "url": "https://www.jlnu.edu.cn/wlxy/info/1041/1061.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:51.786Z",
-   "unit": "物理学院"
-  },
-  {
-   "id": "debf71cfeee15603",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4122010203",
-   "title": "化学学科第二批博士后合作导师认定名单公示",
-   "url": "https://www.jlnu.edu.cn/hxxy/info/1016/2288.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:51.786Z",
-   "unit": "化学学院"
-  },
-  {
-   "id": "e1ee821d4cad16ea",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "school": "4122010203",
-   "title": "物理学——2023年度学位授权点建设年度报告",
-   "url": "https://www.jlnu.edu.cn/wlxy/info/1041/2666.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:51.786Z",
-   "unit": "物理学院"
-  }
- ]
+ "items": []
 }

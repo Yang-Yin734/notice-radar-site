@@ -3,8 +3,8 @@
  "name": "天津大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-26T06:41:17.898Z",
- "total": 28,
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 7,
  "bySource": [
   {
    "sourceId": "law-tzgg",
@@ -15,40 +15,9 @@
    "sourceId": "oaa-tzgg",
    "sourceName": "本科生院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "count": 13
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "count": 3
   }
  ],
  "units": [
-  {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [
-    "机械工程学院·通知公告"
-   ],
-   "count": 13
-  },
-  {
-   "id": "计算机学院",
-   "name": "计算机学院",
-   "sources": [
-    "计算机学院·通知公告"
-   ],
-   "count": 5
-  },
   {
    "id": "本科生院",
    "name": "本科生院",
@@ -66,12 +35,22 @@
    "count": 3
   },
   {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "数学学院",
    "name": "数学学院",
-   "sources": [
-    "数学学院·通知公告"
-   ],
-   "count": 3
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -109,31 +88,31 @@
  "sourceChecks": {
   "oaa-tzgg": {
    "name": "本科生院·通知公告",
-   "checkedAt": "2026-12-14T04:22:52.172Z",
+   "checkedAt": "2026-12-26T13:48:29.124Z",
    "lastSuccessAt": "2026-12-14T04:22:52.172Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 20
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T04:22:50.642Z",
+   "checkedAt": "2026-12-26T13:48:28.193Z",
    "lastSuccessAt": "2026-12-14T04:22:50.642Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 8
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-14T04:22:50.642Z",
+   "checkedAt": "2026-12-26T13:48:28.193Z",
    "lastSuccessAt": "2026-12-14T04:22:50.642Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 7
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "cs-tzgg": {
    "name": "计算机学院·通知公告",
-   "checkedAt": "2026-12-14T04:22:50.642Z",
+   "checkedAt": "2026-12-26T13:48:28.193Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -141,7 +120,7 @@
   },
   "me-tzgg": {
    "name": "机械工程学院·通知公告",
-   "checkedAt": "2026-12-14T04:22:50.642Z",
+   "checkedAt": "2026-12-26T13:48:28.193Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -176,8 +155,7 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-03T17:07:59.243Z",
    "deadline": "2026-09-24",
-   "unit": "本科生院",
-   "tier": "urgent"
+   "unit": "本科生院"
   },
   {
    "id": "defad59292f8363a",
@@ -205,8 +183,7 @@
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-03T17:07:59.243Z",
-   "unit": "本科生院",
-   "tier": "digest"
+   "unit": "本科生院"
   },
   {
    "id": "fb3ad4654705eaa8",
@@ -220,8 +197,7 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-03T17:07:59.243Z",
    "deadline": "2026-03-25",
-   "unit": "本科生院",
-   "tier": "urgent"
+   "unit": "本科生院"
   },
   {
    "id": "c2aafd7e96c11507",
@@ -234,8 +210,7 @@
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-03T17:07:59.243Z",
-   "unit": "本科生院",
-   "tier": "urgent"
+   "unit": "本科生院"
   },
   {
    "id": "0b3697e8f0a63f11",
@@ -251,321 +226,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:22:50.652Z",
    "unit": "法学院"
-  },
-  {
-   "id": "0400a97442dd36ea",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "tju",
-   "title": "“2026年全国大学生先进成图技术与产品信息建模创新大赛天津赛区竞赛”获奖通知",
-   "url": "https://me.tju.edu.cn/info/1041/52491.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "15afa288228b5e16",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "school": "tju",
-   "title": "天津大学计算机科学与技术学院2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生和直接攻读博士学位研究生招生录取工作办法",
-   "url": "https://cs.tju.edu.cn/info/1171/6261.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "计算机学院"
-  },
-  {
-   "id": "1c6f25a8a734c6fa",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "school": "tju",
-   "title": "关于公布天津大学计算机科学与技术学院2027年优秀应届本科毕业生免试攻读研究生拟推荐及候补人选的通知（公示已结束）",
-   "url": "https://cs.tju.edu.cn/info/1171/6281.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "计算机学院"
-  },
-  {
-   "id": "2609e873718c196f",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "tju",
-   "title": "天津大学数学学院2027年推荐优秀应届本科毕业 09-17 推荐优秀应届本科毕业生免试攻读研究生是研究生多元招生体系的重",
-   "url": "https://math.tju.edu.cn/info/1072/9766.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "2ab7d0048fbf94b9",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "tju",
-   "title": "天津大学机械工程学院2026年专业学位博士研究生拟录取名单公示（第二批）",
-   "url": "https://me.tju.edu.cn/info/1041/51621.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "3bd5efa71c7420df",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "tju",
-   "title": "数学学院2027年推荐优秀应届本科生免试攻读研 09-14 公示期：2026年9月14日—9月21日公示地点：北洋园校区58楼208办",
-   "url": "https://math.tju.edu.cn/info/1072/9736.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "42dcbe8978549ac6",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "tju",
-   "title": "天津大学数学学院2027级推免生拟录取名单公示 10-19 根据教育部和天津大学关于招收2027级推荐优秀应届本科毕业生免试",
-   "url": "https://math.tju.edu.cn/info/1072/9806.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "5273959a77389228",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "tju",
-   "title": "天津市2026—2027学年青少年科技创新计划入选学员名单公示（物理组）",
-   "url": "https://me.tju.edu.cn/info/1041/54721.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "5a19636bf2951fbe",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "tju",
-   "title": "天津大学机械工程学院2026年专业学位博士研究生拟录取名单公示（“三年一万人”专项）",
-   "url": "https://me.tju.edu.cn/info/1041/52071.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "6d05803958327fc6",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "tju",
-   "title": "天津大学机械工程学院2026年专业学位博士研究生拟录取名单公示（ZY专项）",
-   "url": "https://me.tju.edu.cn/info/1041/52381.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "7302ad72ac0c8d07",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "tju",
-   "title": "天津大学机械工程学院2026年专业学位博士研究生拟录取名单公示（第三批）",
-   "url": "https://me.tju.edu.cn/info/1041/51911.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "914a304aac62f080",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "tju",
-   "title": "天津大学机械工程学院2026年普通招考类博士研究生及部分专项拟录取名单公示（全日制）",
-   "url": "https://me.tju.edu.cn/info/1041/51451.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "96406221237a10bf",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "tju",
-   "title": "天津大学机械工程学院2026年联合培养博士研究生拟录取名单公示（崂山实验室专项）",
-   "url": "https://me.tju.edu.cn/info/1041/51371.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "99a1bf3e62603444",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "school": "tju",
-   "title": "2026级计算机科学与技术（拔尖班）选拔面试通知（公示已结束）",
-   "url": "https://cs.tju.edu.cn/info/1171/6271.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "计算机学院"
-  },
-  {
-   "id": "a6879367370c89e1",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "tju",
-   "title": "机械工程学院2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生和直接攻读博士学位研究生招生录取工作办法",
-   "url": "https://me.tju.edu.cn/info/1041/53861.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "a88afcf156190185",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "tju",
-   "title": "天津大学机械工程学院2026年专业学位博士研究生拟录取名单公示（第四批）",
-   "url": "https://me.tju.edu.cn/info/1041/51951.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "ba2fff06615ea82c",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "school": "tju",
-   "title": "2026级计算机科学与技术（拔尖班）选拔考试安排",
-   "url": "https://cs.tju.edu.cn/info/1171/6221.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "计算机学院"
-  },
-  {
-   "id": "bb043307e0b01d05",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "school": "tju",
-   "title": "天津大学计算机科学与技术学院2027级推免生拟录取名单公示（公示结束）",
-   "url": "https://cs.tju.edu.cn/info/1171/6341.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "计算机学院"
-  },
-  {
-   "id": "c8c3b4772486a9d1",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "tju",
-   "title": "天津大学机械工程学院2026年专业学位博士研究生拟录取名单公示（第五批）",
-   "url": "https://me.tju.edu.cn/info/1041/52341.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "cd6ddbfdf5f5d588",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "tju",
-   "title": "天津大学机械工程学院2026年专业学位博士研究生拟录取名单公示（第六批）",
-   "url": "https://me.tju.edu.cn/info/1041/52461.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "d634a765db1b75d9",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "tju",
-   "title": "机械工程学院2026年本科生转专业结果补充公示",
-   "url": "https://me.tju.edu.cn/info/1041/51721.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:00.715Z",
-   "unit": "机械工程学院"
   }
  ]
 }

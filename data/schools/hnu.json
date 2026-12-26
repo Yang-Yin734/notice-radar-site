@@ -3,23 +3,13 @@
  "name": "湖南大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-26T06:41:04.019Z",
- "total": 72,
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 35,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 22
-  },
-  {
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
    "count": 16
-  },
-  {
-   "sourceId": "cet-xygg",
-   "sourceName": "经济与贸易学院·学院公告",
-   "count": 2
   },
   {
    "sourceId": "math-tzgg",
@@ -27,14 +17,9 @@
    "count": 12
   },
   {
-   "sourceId": "ibschool-bksgg",
-   "sourceName": "工商管理学院·本科生公告",
-   "count": 4
-  },
-  {
    "sourceId": "law-xgtz",
    "sourceName": "法学院·学工通知",
-   "count": 12
+   "count": 3
   },
   {
    "sourceId": "arch-tzgg",
@@ -49,23 +34,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 22
-  },
-  {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [
-    "材料科学与工程学院·通知公告"
-   ],
    "count": 16
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·学工通知"
-   ],
-   "count": 12
   },
   {
    "id": "数学学院",
@@ -76,14 +45,6 @@
    "count": 12
   },
   {
-   "id": "工商管理学院",
-   "name": "工商管理学院",
-   "sources": [
-    "工商管理学院·本科生公告"
-   ],
-   "count": 4
-  },
-  {
    "id": "建筑与规划学院",
    "name": "建筑与规划学院",
    "sources": [
@@ -92,12 +53,30 @@
    "count": 4
   },
   {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·学工通知"
+   ],
+   "count": 3
+  },
+  {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "工商管理学院",
+   "name": "工商管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "经济与贸易学院",
    "name": "经济与贸易学院",
-   "sources": [
-    "经济与贸易学院·学院公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -147,7 +126,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:16:40.096Z",
+   "checkedAt": "2026-12-26T13:41:42.318Z",
    "lastSuccessAt": "2026-12-13T23:33:53.914Z",
    "outcome": "network",
    "status": null,
@@ -155,7 +134,7 @@
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-14T04:16:39.397Z",
+   "checkedAt": "2026-12-26T13:41:39.453Z",
    "lastSuccessAt": "2026-12-13T23:33:52.499Z",
    "outcome": "network",
    "status": null,
@@ -163,7 +142,7 @@
   },
   "cet-xygg": {
    "name": "经济与贸易学院·学院公告",
-   "checkedAt": "2026-12-14T04:16:39.397Z",
+   "checkedAt": "2026-12-26T13:41:39.453Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -171,7 +150,7 @@
   },
   "law-xgtz": {
    "name": "法学院·学工通知",
-   "checkedAt": "2026-12-14T04:16:39.397Z",
+   "checkedAt": "2026-12-26T13:41:39.453Z",
    "lastSuccessAt": "2026-12-13T23:33:52.499Z",
    "outcome": "network",
    "status": null,
@@ -179,7 +158,7 @@
   },
   "arch-tzgg": {
    "name": "建筑与规划学院·通知公告",
-   "checkedAt": "2026-12-14T04:16:39.397Z",
+   "checkedAt": "2026-12-26T13:41:39.453Z",
    "lastSuccessAt": "2026-12-13T23:33:52.499Z",
    "outcome": "network",
    "status": null,
@@ -187,7 +166,7 @@
   },
   "ibschool-bksgg": {
    "name": "工商管理学院·本科生公告",
-   "checkedAt": "2026-12-14T04:16:39.397Z",
+   "checkedAt": "2026-12-26T13:41:39.453Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -195,7 +174,7 @@
   },
   "clxy-tzgg": {
    "name": "材料科学与工程学院·通知公告",
-   "checkedAt": "2026-12-14T04:16:39.397Z",
+   "checkedAt": "2026-12-26T13:41:39.453Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -203,97 +182,6 @@
   }
  },
  "items": [
-  {
-   "id": "d90a7b6ffc7a5292",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hnu",
-   "title": "关于2028届本科毕业生推荐免试攻读研究生工作安排调整的通知",
-   "url": "https://jwc.hnu.edu.cn/info/1022/14901.htm",
-   "date": "2026-12-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-25T10:29:19.069Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "e67be464e59d1c1b",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hnu",
-   "title": "2026-2027学年春季学期本科生选课通知",
-   "url": "https://jwc.hnu.edu.cn/info/1022/14898.htm",
-   "date": "2026-12-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-01-14",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-25T00:29:17.490Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "691a83490b1f1ed9",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hnu",
-   "title": "关于2027年元旦假期本科教学安排的通知",
-   "url": "https://jwc.hnu.edu.cn/info/1021/14893.htm",
-   "date": "2026-12-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-22T06:30:19.199Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "9330d55606be85e3",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hnu",
-   "title": "公示2026年12月22日学士学位授予名单",
-   "url": "https://jwc.hnu.edu.cn/info/1022/14895.htm",
-   "date": "2026-12-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-22T06:30:19.199Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "9e07f2554f68a4f1",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hnu",
-   "title": "湖南大学 2028届（2024级）本科专业毕业标准",
-   "url": "https://jwc.hnu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1021&wbnewsid=14890",
-   "date": "2026-12-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-18T02:30:11.423Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "d6bad05c1d28bb90",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hnu",
-   "title": "关于公布2026-2027-1学期期末考试周课程考试安排的通知",
-   "url": "https://jwc.hnu.edu.cn/info/1021/14887.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T08:31:17.629Z",
-   "unit": "教务处"
-  },
   {
    "id": "bb66903496e273a8",
    "sourceId": "jwc-tzgg",
@@ -339,70 +227,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-25T05:29:40.174Z",
    "unit": "教务处"
-  },
-  {
-   "id": "4f31e722247e21fa",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "湖南大学材料科学与工程学院第二十六次研究生代表大会代表团名单公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/7428.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-24",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "70aed78b230b8fcf",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "材料科学与工程学院2026-2027学年团委、学生会、研究生会工作人员名单公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/7430.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-24",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "d014abd7cfcff754",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "材料科学与工程学院关于2025-2026学年本科生综合奖学金评审推荐人选的公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/7415.htm",
-   "date": "2026-11-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-19",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "d189e0f24de4163a",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "材料科学与工程学院关于2026年中国科学院上海硅酸盐研究所大学生奖学金推荐人选的公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/7416.htm",
-   "date": "2026-11-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-19",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
   },
   {
    "id": "bf8f037de2bc462e",
@@ -463,20 +287,6 @@
    "unit": "教务处"
   },
   {
-   "id": "dc3503ac428a810c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hnu",
-   "title": "关于公布第二十三届湖南大学力学竞赛获奖名单的通知",
-   "url": "https://jwc.hnu.edu.cn/info/1022/14833.htm",
-   "date": "2026-10-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "firstSeenAt": "2026-10-22T10:04:26.685Z",
-   "unit": "教务处"
-  },
-  {
    "id": "f53ca5dc80b2e3ca",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -491,36 +301,18 @@
    "unit": "教务处"
   },
   {
-   "id": "a01539cf93386966",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
+   "id": "dc3503ac428a810c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
    "school": "hnu",
-   "title": "湖南大学2025-2026年度优秀研究生（标兵、干部）材料学院拟推荐人选公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/7386.htm",
-   "date": "2026-10-20",
+   "title": "关于公布第二十三届湖南大学力学竞赛获奖名单的通知",
+   "url": "https://jwc.hnu.edu.cn/info/1022/14833.htm",
+   "date": "2026-10-22",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-10-22",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "f05b4b6c1cfdb3b6",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "湖南大学材料科学与工程学院关于2025—2026学年度本科生评优及优秀班主任、优秀班集体拟推荐名单的公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/7385.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-10-22",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
+   "firstSeenAt": "2026-10-22T10:04:26.685Z",
+   "unit": "教务处"
   },
   {
    "id": "a76a386d324d57cd",
@@ -533,8 +325,7 @@
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-21T10:26:18.771Z",
-   "unit": "教务处",
-   "tier": "digest"
+   "unit": "教务处"
   },
   {
    "id": "770e5d79f0e279ce",
@@ -573,23 +364,7 @@
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-12T02:02:11.310Z",
-   "unit": "教务处",
-   "tier": "urgent"
-  },
-  {
-   "id": "fd572cd903b3a367",
-   "sourceId": "cet-xygg",
-   "sourceName": "经济与贸易学院·学院公告",
-   "school": "hnu",
-   "title": "中国（湖南）自由贸易试验区创新发展研究院2026-2027年第一批制度创新研究项目立项名单公告",
-   "url": "https://cet.hnu.edu.cn/info/1125/20297.htm",
-   "date": "2026-09-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "经济与贸易学院"
+   "unit": "教务处"
   },
   {
    "id": "2782d18da7de7776",
@@ -648,21 +423,6 @@
    "unit": "教务处"
   },
   {
-   "id": "6d28d68238ad57e7",
-   "sourceId": "cet-xygg",
-   "sourceName": "经济与贸易学院·学院公告",
-   "school": "hnu",
-   "title": "经济与贸易学院2027年接收推免生（含直博生）复试公告（第二批）",
-   "url": "https://cet.hnu.edu.cn/info/1125/20267.htm",
-   "date": "2026-09-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "经济与贸易学院"
-  },
-  {
    "id": "33dba2a0108c4f04",
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
@@ -678,12 +438,12 @@
    "unit": "数学学院"
   },
   {
-   "id": "474286a84afab5cd",
+   "id": "8b0908bd9e87894e",
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "school": "hnu",
-   "title": "数学学院2026年“国优计划”和“支教团”选拔结果名单公示",
-   "url": "https://math.hnu.edu.cn/info/1071/6983.htm",
+   "title": "湖南大学2026年理科试验班入校选拔面试名单公示",
+   "url": "https://math.hnu.edu.cn/info/1071/6984.htm",
    "date": "2026-09-14",
    "tag": null,
    "category": null,
@@ -693,12 +453,12 @@
    "unit": "数学学院"
   },
   {
-   "id": "8b0908bd9e87894e",
+   "id": "474286a84afab5cd",
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "school": "hnu",
-   "title": "湖南大学2026年理科试验班入校选拔面试名单公示",
-   "url": "https://math.hnu.edu.cn/info/1071/6984.htm",
+   "title": "数学学院2026年“国优计划”和“支教团”选拔结果名单公示",
+   "url": "https://math.hnu.edu.cn/info/1071/6983.htm",
    "date": "2026-09-14",
    "tag": null,
    "category": null,
@@ -753,36 +513,6 @@
    "unit": "数学学院"
   },
   {
-   "id": "92b3de3289fce7f3",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "湖南省2026年度芙蓉计划青年人才项目（一线创业类）拟推荐人选公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/7299.htm",
-   "date": "2026-06-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "27b132e25f631795",
-   "sourceId": "ibschool-bksgg",
-   "sourceName": "工商管理学院·本科生公告",
-   "school": "hnu",
-   "title": "湖南大学工商管理学院推荐2027年优秀应届本科毕业生免试攻读硕士学位研究生工作细则",
-   "url": "https://ibschool.hnu.edu.cn/info/11201/98965.htm",
-   "date": "2026-06-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "工商管理学院"
-  },
-  {
    "id": "a4a91b70716b2362",
    "sourceId": "law-xgtz",
    "sourceName": "法学院·学工通知",
@@ -798,20 +528,19 @@
    "unit": "法学院"
   },
   {
-   "id": "da7495fbc459f6f8",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
+   "id": "e167adbafdc07542",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
    "school": "hnu",
-   "title": "材料科学与工程学院关于2026年度“中国茅台·国之栋梁”本硕博优才计划（研究生）评选推荐人选结果的公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/7285.htm",
-   "date": "2026-06-02",
+   "title": "关于调整我院学科教学（数学）专业2027年硕士研究生招生考试初试科目的通知",
+   "url": "https://math.hnu.edu.cn/info/1071/6948.htm",
+   "date": "2026-05-22",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-06-04",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T23:33:52.507Z",
+   "unit": "数学学院"
   },
   {
    "id": "76cb62196ee19b25",
@@ -827,21 +556,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:33:52.507Z",
    "unit": "建筑与规划学院"
-  },
-  {
-   "id": "e167adbafdc07542",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "hnu",
-   "title": "关于调整我院学科教学（数学）专业2027年硕士研究生招生考试初试科目的通知",
-   "url": "https://math.hnu.edu.cn/info/1071/6948.htm",
-   "date": "2026-05-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T23:33:52.507Z",
-   "unit": "数学学院"
   },
   {
    "id": "f90ea9bf1cbd614a",
@@ -964,113 +678,6 @@
    "unit": "建筑与规划学院"
   },
   {
-   "id": "806d228ad0ffaa81",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "材料科学与工程学院关于2025年度长沙银行奖助学金评选推荐人选结果的公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/7176.htm",
-   "date": "2026-01-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-01-14",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "e4bc0905b701d95f",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "湖南大学材料科学与工程学院2025年度第二批社会捐助奖学金拟推荐名单公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/7096.htm",
-   "date": "2025-11-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-11-17",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "14e8c0d1c47858e9",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "材料科学与工程学院2025-2026学年团委、学生会、研究生会工作人员名单公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/7090.htm",
-   "date": "2025-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "1c1e3a2c10b650bb",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "湖南大学材料科学与工程学院第十六次学生代表大会代表团名单公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/7091.htm",
-   "date": "2025-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "2f99fc10336ed35c",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "湖南大学材料科学与工程学院第二十五次研究生代表大会代表团名单公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/7092.htm",
-   "date": "2025-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "9da99362420be22e",
-   "sourceId": "ibschool-bksgg",
-   "sourceName": "工商管理学院·本科生公告",
-   "school": "hnu",
-   "title": "工商管理学院2025-2026学年家庭经济困难学生认定结果公示",
-   "url": "https://ibschool.hnu.edu.cn/info/11201/98677.htm",
-   "date": "2025-10-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "工商管理学院"
-  },
-  {
-   "id": "fedb7cbeef777ef6",
-   "sourceId": "ibschool-bksgg",
-   "sourceName": "工商管理学院·本科生公告",
-   "school": "hnu",
-   "title": "2025年度“宝钢优秀学生奖”拟推荐名单公示",
-   "url": "https://ibschool.hnu.edu.cn/info/11201/98667.htm",
-   "date": "2025-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "工商管理学院"
-  },
-  {
    "id": "2b6c4e231b3a88e2",
    "sourceId": "law-xgtz",
    "sourceName": "法学院·学工通知",
@@ -1083,201 +690,6 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:33:52.507Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "b70e5493fa9f675e",
-   "sourceId": "ibschool-bksgg",
-   "sourceName": "工商管理学院·本科生公告",
-   "school": "hnu",
-   "title": "关于《湖南大学本科教育教学审核评估自评报告》的公示",
-   "url": "https://ibschool.hnu.edu.cn/info/11201/98654.htm",
-   "date": "2025-09-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "工商管理学院"
-  },
-  {
-   "id": "6c7af739d24aded1",
-   "sourceId": "law-xgtz",
-   "sourceName": "法学院·学工通知",
-   "school": "hnu",
-   "title": "关于公布2025年暑期“三下乡”院级团队名单的通知",
-   "url": "https://law.hnu.edu.cn/info/1218/19320.htm",
-   "date": "2025-06-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "a8ba09f898d6cbd9",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "材料科学与工程学院2025级本科迎新宣传队员、资助队员选拔结果公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/6946.htm",
-   "date": "2025-06-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "6f5f413e33d4ecf6",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "材料科学与工程学院2025级本科迎新团队选拔结果公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/6943.htm",
-   "date": "2025-05-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "7c8d385610637edc",
-   "sourceId": "law-xgtz",
-   "sourceName": "法学院·学工通知",
-   "school": "hnu",
-   "title": "第十九届“挑战杯”大学生课外学术科技作品竞赛法学院拟推荐作品公示",
-   "url": "https://law.hnu.edu.cn/info/1218/19136.htm",
-   "date": "2025-04-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "e9154c158511d741",
-   "sourceId": "clxy-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "hnu",
-   "title": "材料科学与工程学院2024-2025-1学期本科生出国（境）专项奖学金评审结果公示",
-   "url": "https://clxy.hnu.edu.cn/info/1035/6788.htm",
-   "date": "2024-12-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "f3e13c6c8b583338",
-   "sourceId": "law-xgtz",
-   "sourceName": "法学院·学工通知",
-   "school": "hnu",
-   "title": "关于湖南大学法学院举办第二届全国大学生职业规划大赛初赛结果的公示",
-   "url": "https://law.hnu.edu.cn/info/1218/18886.htm",
-   "date": "2024-12-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "37854e1581b7fa34",
-   "sourceId": "law-xgtz",
-   "sourceName": "法学院·学工通知",
-   "school": "hnu",
-   "title": "湖南大学法学院第十一届青年志愿者协会换届公示",
-   "url": "https://law.hnu.edu.cn/info/1218/17808.htm",
-   "date": "2024-04-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "dcd5e1c0fcd628f0",
-   "sourceId": "law-xgtz",
-   "sourceName": "法学院·学工通知",
-   "school": "hnu",
-   "title": "湖南大学法学院第十届青年志愿者协会换届公示",
-   "url": "https://law.hnu.edu.cn/info/1218/16228.htm",
-   "date": "2022-10-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "8d1dca237e5894bf",
-   "sourceId": "law-xgtz",
-   "sourceName": "法学院·学工通知",
-   "school": "hnu",
-   "title": "湖南大学2021-2022学年优秀班集体创建活动学年考核及评优结果公示",
-   "url": "https://law.hnu.edu.cn/info/1218/16208.htm",
-   "date": "2022-10-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "8c2a49974f3195fa",
-   "sourceId": "law-xgtz",
-   "sourceName": "法学院·学工通知",
-   "school": "hnu",
-   "title": "法学院2021-2022学年度本科生校级评优拟推荐名单公示",
-   "url": "https://law.hnu.edu.cn/info/1218/16199.htm",
-   "date": "2022-10-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "cc746624cf8c188f",
-   "sourceId": "law-xgtz",
-   "sourceName": "法学院·学工通知",
-   "school": "hnu",
-   "title": "关于湖南大学2021-2022学年度优秀班集体创建活动中期考查结果的公示",
-   "url": "https://law.hnu.edu.cn/info/1218/15655.htm",
-   "date": "2022-05-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "d9e536bc3e49021d",
-   "sourceId": "law-xgtz",
-   "sourceName": "法学院·学工通知",
-   "school": "hnu",
-   "title": "关于法学院本科生学风建设各项奖励的公示",
-   "url": "https://law.hnu.edu.cn/info/1218/14972.htm",
-   "date": "2021-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:17.777Z",
    "unit": "法学院"
   }
  ]
