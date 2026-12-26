@@ -3,9 +3,14 @@
  "name": "南昌大学",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-26T13:56:00.446Z",
- "total": 48,
+ "generatedAt": "2026-12-26T14:36:06.965Z",
+ "total": 49,
  "bySource": [
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "cs-tzgg",
@@ -68,18 +68,18 @@
    "count": 7
   },
   {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
    "id": "信息工程学院",
    "name": "信息工程学院",
    "sources": [
     "信息工程学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
    ],
    "count": 6
   },
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "3a241d53e37a65cb",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "ncu",
+   "title": "南昌大学信息工程学院电子信息类 2025级硕士研究生开题论证公示",
+   "url": "https://ie.ncu.edu.cn/info/1028/22841.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T14:29:29.824Z",
+   "unit": "信息工程学院"
+  },
   {
    "id": "ca9922cf9f9eb746",
    "sourceId": "jwc-tzgg",

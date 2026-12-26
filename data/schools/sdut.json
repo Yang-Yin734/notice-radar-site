@@ -3,18 +3,18 @@
  "name": "山东理工大学",
  "province": "山东省",
  "city": "淄博市",
- "generatedAt": "2026-12-26T13:56:06.586Z",
- "total": 17,
+ "generatedAt": "2026-12-26T14:36:13.650Z",
+ "total": 18,
  "bySource": [
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与技术学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "jwc-tzgg",
@@ -42,20 +42,20 @@
    "count": 6
   },
   {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "经济学院",
    "name": "经济学院",
    "sources": [
     "经济学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [
-    "机械工程学院·通知公告"
-   ],
-   "count": 3
   },
   {
    "id": "计算机科学与技术学院",
@@ -149,6 +149,22 @@
   }
  },
  "items": [
+  {
+   "id": "9e0df9f398fbde51",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "sdut",
+   "title": "关于做好2026-2027学年第一学期选课学分核对工作的通知",
+   "url": "https://jxxy.sdut.edu.cn/2026/1226/c4356a580840/page.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T14:29:55.898Z",
+   "unit": "机械工程学院"
+  },
   {
    "id": "f00c8de99017ff54",
    "sourceId": "cs-tzgg",

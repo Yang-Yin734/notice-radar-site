@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-26T14:01:01.742Z",
- "total": 20654,
+ "generatedAt": "2026-12-26T14:36:23.524Z",
+ "total": 20659,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5522
+   "count": 5523
   },
   {
    "sourceId": "sem-tzgg",
@@ -29,8 +29,8 @@
   },
   {
    "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 668
+   "sourceName": "文法学院·通知公告",
+   "count": 669
   },
   {
    "sourceId": "chem-tzgg",
@@ -70,12 +70,12 @@
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
-   "count": 357
+   "count": 358
   },
   {
    "sourceId": "info-tzgg",
-   "sourceName": "智能信息与先进制造学院·通知公告",
-   "count": 351
+   "sourceName": "信息工程学院·通知公告",
+   "count": 352
   },
   {
    "sourceId": "env-tzgg",
@@ -1123,6 +1123,11 @@
    "count": 7
   },
   {
+   "sourceId": "swywxy-tzgg",
+   "sourceName": "生物药物学院·通知公告",
+   "count": 7
+  },
+  {
    "sourceId": "sp-tzgg",
    "sourceName": "物理学院·通知公告",
    "count": 7
@@ -1220,11 +1225,6 @@
   {
    "sourceId": "geo-yjs-tzgg",
    "sourceName": "地理科学学院·研究生通知公告",
-   "count": 6
-  },
-  {
-   "sourceId": "swywxy-tzgg",
-   "sourceName": "生物药物学院·通知公告",
    "count": 6
   },
   {
@@ -1769,6 +1769,63 @@
   }
  ],
  "items": [
+  {
+   "id": "9e0df9f398fbde51",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "sdut",
+   "title": "关于做好2026-2027学年第一学期选课学分核对工作的通知",
+   "url": "https://jxxy.sdut.edu.cn/2026/1226/c4356a580840/page.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T14:29:55.898Z"
+  },
+  {
+   "id": "3a241d53e37a65cb",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "ncu",
+   "title": "南昌大学信息工程学院电子信息类 2025级硕士研究生开题论证公示",
+   "url": "https://ie.ncu.edu.cn/info/1028/22841.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T14:29:29.824Z"
+  },
+  {
+   "id": "e98e67eaed0c9043",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010573",
+   "title": "关于做好2027年新增学士学位授予专业备案工作的通知",
+   "url": "https://jwc.gdpu.edu.cn/info/1059/3971.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T14:26:38.798Z"
+  },
+  {
+   "id": "ee9ebaaa8edfaee3",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4142010504",
+   "title": "2026年文法学院法学转专业进面名单公示",
+   "url": "https://wf.hzau.edu.cn/info/1098/22278.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T14:25:44.211Z"
+  },
   {
    "id": "68de6af0f89c29fd",
    "sourceId": "physics-tzgg",
@@ -243031,6 +243088,20 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T06:21:21.352Z"
+  },
+  {
+   "id": "22a18090ced7eaa0",
+   "sourceId": "swywxy-tzgg",
+   "sourceName": "生物药物学院·通知公告",
+   "school": "cpu",
+   "title": "生物药物学院关于第八轮岗位聘用评审结果的公示",
+   "url": "http://swywxy.cpu.edu.cn/d0/01/c9879a249857/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T14:28:55.486Z"
   },
   {
    "id": "0139ad7b52da2f2c",
