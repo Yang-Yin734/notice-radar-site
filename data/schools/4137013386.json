@@ -3,42 +3,34 @@
  "name": "山东石油化工学院",
  "province": "山东省",
  "city": "东营市",
- "generatedAt": "2026-12-15T05:24:08.496Z",
- "total": 1,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 1
-  }
- ],
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
   }
  ],
- "sourceCatalog": [],
- "sourceChecks": {},
- "items": [
+ "sourceCatalog": [
   {
-   "id": "4137013386:b63e50fc140b5ea7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4137013386",
-   "title": "学籍管理",
-   "url": "https://jwc.sdipct.edu.cn/xjgl.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:17.580Z",
+   "id": "jwc-tzgg",
+   "name": "教务·通知公告",
+   "url": "https://jwc.sdipct.edu.cn/index/tzgg/jxyj.htm",
    "unit": "教务"
   }
- ]
+ ],
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T06:24:15.945Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  }
+ },
+ "items": []
 }

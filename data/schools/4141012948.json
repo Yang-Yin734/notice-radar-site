@@ -3,90 +3,34 @@
  "name": "郑州健康学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-15T05:24:15.998Z",
- "total": 4,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
-  }
- ],
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 4
+   "sources": [],
+   "count": 0
   }
  ],
- "sourceCatalog": [],
- "sourceChecks": {},
- "items": [
+ "sourceCatalog": [
   {
-   "id": "6ed99a855cafbb3a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141012948",
-   "title": "关于2026年秋季学期重修报名的通知",
-   "url": "https://www.zzhc.edu.cn/jwc/info/1032/11046.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:25.553Z",
-   "unit": "教务"
-  },
-  {
-   "id": "8956c3dc3dca9953",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141012948",
-   "title": "关于2025年秋季学期重修报名的通知",
-   "url": "https://www.zzhc.edu.cn/jwc/info/1032/7046.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-10-16",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:25.553Z",
-   "unit": "教务"
-  },
-  {
-   "id": "b1a6e7f7c62ebca6",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141012948",
-   "title": "关于2024级学生（专科）选课的通知",
-   "url": "https://www.zzhc.edu.cn/jwc/info/1032/6696.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-09-16",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:25.553Z",
-   "unit": "教务"
-  },
-  {
-   "id": "d9aa18c901860ffc",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141012948",
-   "title": "关于2025级新生选课的通知",
-   "url": "https://www.zzhc.edu.cn/jwc/info/1032/6966.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-10-09",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:25.553Z",
+   "id": "jwc-tzgg",
+   "name": "教务·通知公告",
+   "url": "https://www.zzhc.edu.cn/jwc/jxgl/jxap.htm",
    "unit": "教务"
   }
- ]
+ ],
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T06:27:58.020Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  }
+ },
+ "items": []
 }

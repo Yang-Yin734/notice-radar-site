@@ -3,7 +3,7 @@
  "name": "抚州医药学院",
  "province": "江西省",
  "city": "抚州市",
- "generatedAt": "2026-12-15T05:24:01.525Z",
+ "generatedAt": "2026-12-26T06:33:38.216Z",
  "total": 10,
  "bySource": [
   {
@@ -22,84 +22,25 @@
    "count": 10
   }
  ],
- "sourceCatalog": [],
- "sourceChecks": {},
+ "sourceCatalog": [
+  {
+   "id": "jwc-tzgg",
+   "name": "教务·通知公告",
+   "url": "https://www.fzmu.edu.cn/jwc/tzgg.htm",
+   "unit": "教务"
+  }
+ ],
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T06:21:21.903Z",
+   "lastSuccessAt": "2026-12-26T06:21:21.903Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  }
+ },
  "items": [
-  {
-   "id": "09ebd49d6f1642dc",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4136013775",
-   "title": "关于2025届本科毕业生毕业考核工作的通知",
-   "url": "https://www.fzmu.edu.cn/jwc/info/1008/1513.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:44.775Z",
-   "unit": "教务"
-  },
-  {
-   "id": "2176328cfbfd6927",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4136013775",
-   "title": "关于 2024 届本科毕业生考试的通知",
-   "url": "https://www.fzmu.edu.cn/jwc/info/1008/1459.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:44.775Z",
-   "unit": "教务"
-  },
-  {
-   "id": "37f88d61e1c36d01",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4136013775",
-   "title": "关于2025届毕业生返校考试有关事宜的通知",
-   "url": "https://www.fzmu.edu.cn/jwc/info/1008/1501.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:44.775Z",
-   "unit": "教务"
-  },
-  {
-   "id": "39fbddf423b4fe16",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4136013775",
-   "title": "2025年下半年全国大学英语四、六级考试考前温馨提示",
-   "url": "https://www.fzmu.edu.cn/jwc/info/1008/1597.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:44.775Z",
-   "unit": "教务"
-  },
-  {
-   "id": "5ef4c960c7449984",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4136013775",
-   "title": "英语四、六级考试考生须知",
-   "url": "https://www.fzmu.edu.cn/jwc/info/1008/1432.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:44.775Z",
-   "unit": "教务"
-  },
   {
    "id": "7fabc1a3e4c4faf7",
    "sourceId": "jwc-tzgg",
@@ -112,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:44.775Z",
+   "firstSeenAt": "2026-12-26T06:21:21.918Z",
    "unit": "教务"
   },
   {
@@ -127,7 +68,52 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:44.775Z",
+   "firstSeenAt": "2026-12-26T06:21:21.918Z",
+   "unit": "教务"
+  },
+  {
+   "id": "39fbddf423b4fe16",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013775",
+   "title": "2025年下半年全国大学英语四、六级考试考前温馨提示",
+   "url": "https://www.fzmu.edu.cn/jwc/info/1008/1597.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:21:21.918Z",
+   "unit": "教务"
+  },
+  {
+   "id": "09ebd49d6f1642dc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013775",
+   "title": "关于2025届本科毕业生毕业考核工作的通知",
+   "url": "https://www.fzmu.edu.cn/jwc/info/1008/1513.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:21:21.918Z",
+   "unit": "教务"
+  },
+  {
+   "id": "37f88d61e1c36d01",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013775",
+   "title": "关于2025届毕业生返校考试有关事宜的通知",
+   "url": "https://www.fzmu.edu.cn/jwc/info/1008/1501.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:21:21.918Z",
    "unit": "教务"
   },
   {
@@ -142,7 +128,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:44.775Z",
+   "firstSeenAt": "2026-12-26T06:21:21.918Z",
    "unit": "教务"
   },
   {
@@ -157,7 +143,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:44.775Z",
+   "firstSeenAt": "2026-12-26T06:21:21.918Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2176328cfbfd6927",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013775",
+   "title": "关于 2024 届本科毕业生考试的通知",
+   "url": "https://www.fzmu.edu.cn/jwc/info/1008/1459.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:21:21.918Z",
    "unit": "教务"
   },
   {
@@ -172,7 +173,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:44.775Z",
+   "firstSeenAt": "2026-12-26T06:21:21.918Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5ef4c960c7449984",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013775",
+   "title": "英语四、六级考试考生须知",
+   "url": "https://www.fzmu.edu.cn/jwc/info/1008/1432.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:21:21.918Z",
    "unit": "教务"
   }
  ]

@@ -3,72 +3,25 @@
  "name": "湖北文理学院理工学院",
  "province": "湖北省",
  "city": "襄阳市",
- "generatedAt": "2026-12-15T05:24:27.534Z",
- "total": 3,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 3
-  }
- ],
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 3
+   "sources": [],
+   "count": 0
   }
  ],
- "sourceCatalog": [],
- "sourceChecks": {},
- "items": [
+ "sourceCatalog": [
   {
-   "id": "2d05e731e2ad6ebb",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013257",
-   "title": "关于开展2026年12月毕业生毕业资格审核...",
-   "url": "https://www.hbasstu.net/jwc/info/1018/3839.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:16.028Z",
-   "unit": "教务"
-  },
-  {
-   "id": "6520edf57093dab2",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013257",
-   "title": "关于开展2026级学生转专业工作通知",
-   "url": "https://www.hbasstu.net/jwc/info/1018/3838.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:16.028Z",
-   "unit": "教务"
-  },
-  {
-   "id": "e09dae14571959b1",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013257",
-   "title": "关于开展2027届本科毕业论文（设计）文...",
-   "url": "https://www.hbasstu.net/jwc/info/1018/3842.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:16.028Z",
+   "id": "jwc-tzgg",
+   "name": "教务·通知公告",
+   "url": "https://www.hbasstu.net/jwc/index.htm",
    "unit": "教务"
   }
- ]
+ ],
+ "sourceChecks": {},
+ "items": []
 }

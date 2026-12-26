@@ -3,88 +3,34 @@
  "name": "山西中医药大学",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2026-12-15T05:23:09.282Z",
- "total": 4,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
-  }
- ],
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 4
+   "sources": [],
+   "count": 0
   }
  ],
- "sourceCatalog": [],
- "sourceChecks": {},
- "items": [
+ "sourceCatalog": [
   {
-   "id": "c038115442f0f725",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4114010809",
-   "title": "2025年各专业可接收转专业学生名额公示",
-   "url": "https://jwc.sxtcm.edu.cn/info/1041/3545.htm",
-   "date": "2025-07-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:10.451Z",
-   "unit": "教务"
-  },
-  {
-   "id": "c5dbc3bece7dc6a9",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4114010809",
-   "title": "关于开展2024-2025学年第一学期期末考试安排的通知",
-   "url": "https://jwc.sxtcm.edu.cn/info/1041/3535.htm",
-   "date": "2025-02-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:10.451Z",
-   "unit": "教务"
-  },
-  {
-   "id": "2c5bf269f0c110b8",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4114010809",
-   "title": "关于2024年下半年全国中医药经典能力等级考试报名的通知",
-   "url": "https://jwc.sxtcm.edu.cn/info/1041/3468.htm",
-   "date": "2024-11-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2024-11-15",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:10.451Z",
-   "unit": "教务"
-  },
-  {
-   "id": "43faa26b47a4f5a7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4114010809",
-   "title": "关于开展 2024 年微专业、辅修学士学位报名工作的通知",
-   "url": "https://jwc.sxtcm.edu.cn/info/1041/3469.htm",
-   "date": "2024-11-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:10.451Z",
+   "id": "jwc-tzgg",
+   "name": "教务·通知公告",
+   "url": "https://jwc.sxtcm.edu.cn/index/tzgg.htm",
    "unit": "教务"
   }
- ]
+ ],
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-14T03:58:10.748Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  }
+ },
+ "items": []
 }

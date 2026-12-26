@@ -3,8 +3,8 @@
  "name": "平顶山学院",
  "province": "河南省",
  "city": "平顶山市",
- "generatedAt": "2026-12-15T05:24:13.494Z",
- "total": 26,
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 25,
  "bySource": [
   {
    "sourceId": "electrical-tzgg",
@@ -14,7 +14,7 @@
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
-   "count": 2
+   "count": 1
   },
   {
    "sourceId": "me-tzgg",
@@ -45,24 +45,122 @@
    "count": 7
   },
   {
-   "id": "文学院",
-   "name": "文学院",
-   "sources": [
-    "文学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
    "id": "教师教育学院",
    "name": "教师教育学院",
    "sources": [
     "教师教育学院·通知公告"
    ],
    "count": 1
+  },
+  {
+   "id": "文学院",
+   "name": "文学院",
+   "sources": [
+    "文学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "地理与环境工程学院",
+   "name": "地理与环境工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [],
+   "count": 0
   }
  ],
- "sourceCatalog": [],
- "sourceChecks": {},
+ "sourceCatalog": [
+  {
+   "id": "jwc-tzgg",
+   "name": "教务·通知公告",
+   "url": "https://jwc.pdsu.edu.cn/index/tzgg.htm",
+   "unit": "教务"
+  },
+  {
+   "id": "education-tzgg",
+   "name": "教师教育学院·通知公告",
+   "url": "https://sfjyxy.pdsu.edu.cn/index/tzgg.htm",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "electrical-tzgg",
+   "name": "能源与电气工程学院·通知公告",
+   "url": "https://dxy.pdsu.edu.cn/txgz/gsgg.htm",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "me-tzgg",
+   "name": "机械工程学院·通知公告",
+   "url": "https://jxgcxy.pdsu.edu.cn/yjsjy/tzgg.htm",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "literature-tzgg",
+   "name": "文学院·通知公告",
+   "url": "https://wxy.pdsu.edu.cn/index/tzgg.htm",
+   "unit": "文学院"
+  },
+  {
+   "id": "env-tzgg",
+   "name": "地理与环境工程学院·通知公告",
+   "url": "https://lygh.pdsu.edu.cn/index/tzgg.htm",
+   "unit": "地理与环境工程学院"
+  }
+ ],
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T06:26:33.443Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "education-tzgg": {
+   "name": "教师教育学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:30.010Z",
+   "lastSuccessAt": "2026-12-26T06:26:30.010Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "electrical-tzgg": {
+   "name": "能源与电气工程学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:30.010Z",
+   "lastSuccessAt": "2026-12-26T06:26:30.010Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 40
+  },
+  "me-tzgg": {
+   "name": "机械工程学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:30.010Z",
+   "lastSuccessAt": "2026-12-26T06:26:30.010Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 40
+  },
+  "literature-tzgg": {
+   "name": "文学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:30.010Z",
+   "lastSuccessAt": "2026-12-26T06:26:30.010Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "env-tzgg": {
+   "name": "地理与环境工程学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:30.010Z",
+   "lastSuccessAt": "2026-12-26T06:26:30.010Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
+  }
+ },
  "items": [
   {
    "id": "e6db83f91cc4b5cd",
@@ -76,7 +174,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
   },
   {
@@ -91,7 +189,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "文学院"
   },
   {
@@ -106,7 +204,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
   },
   {
@@ -121,7 +219,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
   },
   {
@@ -136,22 +234,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
-   "unit": "能源与电气工程学院"
-  },
-  {
-   "id": "377c2618cd008d54",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "能源与电气工程学院·通知公告",
-   "school": "4141010919",
-   "title": "2025-2026学院国家励志奖学金公示名单",
-   "url": "https://dxy.pdsu.edu.cn/info/1198/3523.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
   },
   {
@@ -166,7 +249,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "377c2618cd008d54",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "2025-2026学院国家励志奖学金公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3523.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
   },
   {
@@ -181,22 +279,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
-   "unit": "能源与电气工程学院"
-  },
-  {
-   "id": "58e9aeeabd66dbf9",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "能源与电气工程学院·通知公告",
-   "school": "4141010919",
-   "title": "能源与电气工程学院2025-2026学年国家奖学金拟定公示名单",
-   "url": "https://dxy.pdsu.edu.cn/info/1198/3538.htm",
-   "date": "2026-09-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
   },
   {
@@ -211,7 +294,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "58e9aeeabd66dbf9",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "能源与电气工程学院2025-2026学年国家奖学金拟定公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3538.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
   },
   {
@@ -226,23 +324,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
-  },
-  {
-   "id": "7d38abb7bccae258",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4141010919",
-   "title": "通知 | 文学院2027年研究生招生考试自命题科目、参考书、考试大纲及专业招生群",
-   "url": "https://wxy.pdsu.edu.cn/info/1088/7749.htm",
-   "date": "2026-09-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
-   "unit": "文学院"
   },
   {
    "id": "96c5d52b1fa3ee32",
@@ -256,7 +339,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "机械工程学院"
   },
   {
@@ -272,7 +355,7 @@
    "alsoIn": [],
    "deadline": "2026-06-10",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "教师教育学院"
   },
   {
@@ -287,7 +370,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
   },
   {
@@ -302,7 +385,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
   },
   {
@@ -317,7 +400,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "机械工程学院"
   },
   {
@@ -332,7 +415,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "机械工程学院"
   },
   {
@@ -347,7 +430,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "机械工程学院"
   },
   {
@@ -362,7 +445,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "机械工程学院"
   },
   {
@@ -377,7 +460,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "机械工程学院"
   },
   {
@@ -392,7 +475,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
   },
   {
@@ -407,7 +490,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
   },
   {
@@ -422,11 +505,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
   },
   {
-   "id": "4141010919:ff5ad5e6ff68bd27",
+   "id": "ff5ad5e6ff68bd27",
    "sourceId": "electrical-tzgg",
    "sourceName": "能源与电气工程学院·通知公告",
    "school": "4141010919",
@@ -437,7 +520,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "能源与电气工程学院"
   },
   {
@@ -452,7 +535,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:44.919Z",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
    "unit": "机械工程学院"
   }
  ]

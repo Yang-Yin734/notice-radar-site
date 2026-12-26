@@ -3,8 +3,8 @@
  "name": "青岛恒星科技学院",
  "province": "山东省",
  "city": "青岛市",
- "generatedAt": "2026-12-17T02:34:23.230Z",
- "total": 19,
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 14,
  "bySource": [
   {
    "sourceId": "education-tzgg",
@@ -14,12 +14,7 @@
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 11
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "count": 4
+   "count": 10
   }
  ],
  "units": [
@@ -29,15 +24,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 11
-  },
-  {
-   "id": "人文学院",
-   "name": "人文学院",
-   "sources": [
-    "人文学院·通知公告"
-   ],
-   "count": 4
+   "count": 10
   },
   {
    "id": "未来教育学院",
@@ -46,10 +33,80 @@
     "未来教育学院·通知公告"
    ],
    "count": 4
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "人文学院",
+   "name": "人文学院",
+   "sources": [],
+   "count": 0
   }
  ],
- "sourceCatalog": [],
- "sourceChecks": {},
+ "sourceCatalog": [
+  {
+   "id": "jwc-tzgg",
+   "name": "教务·通知公告",
+   "url": "https://jw.hx.cn/channel/jwctzgg",
+   "unit": "教务"
+  },
+  {
+   "id": "education-tzgg",
+   "name": "未来教育学院·通知公告",
+   "url": "https://ys.hx.cn/channel/tzgg",
+   "unit": "未来教育学院"
+  },
+  {
+   "id": "marxism-tzgg",
+   "name": "马克思主义学院·通知公告",
+   "url": "https://mks.hx.cn/channel/tzgg",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "literature-tzgg",
+   "name": "人文学院·通知公告",
+   "url": "https://wen.hx.cn/channel/tzgg",
+   "unit": "人文学院"
+  }
+ ],
+ "sourceChecks": {
+  "education-tzgg": {
+   "name": "未来教育学院·通知公告",
+   "checkedAt": "2026-12-26T06:23:26.724Z",
+   "lastSuccessAt": "2026-12-26T06:23:26.724Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-26T06:23:26.724Z",
+   "lastSuccessAt": "2026-12-26T06:23:26.724Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "literature-tzgg": {
+   "name": "人文学院·通知公告",
+   "checkedAt": "2026-12-26T06:23:26.724Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T06:23:33.453Z",
+   "lastSuccessAt": "2026-12-26T06:23:33.453Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
  "items": [
   {
    "id": "ae6d435c5adb5f6f",
@@ -63,7 +120,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:12.926Z",
+   "firstSeenAt": "2026-12-26T06:23:26.736Z",
    "unit": "未来教育学院"
   },
   {
@@ -78,7 +135,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:12.926Z",
+   "firstSeenAt": "2026-12-26T06:23:26.736Z",
    "unit": "未来教育学院"
   },
   {
@@ -93,7 +150,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:12.926Z",
+   "firstSeenAt": "2026-12-26T06:23:26.736Z",
    "unit": "未来教育学院"
   },
   {
@@ -108,7 +165,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:12.926Z",
+   "firstSeenAt": "2026-12-26T06:23:26.736Z",
    "unit": "未来教育学院"
   },
   {
@@ -123,97 +180,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-17T02:25:13.441Z",
-   "unit": "教务"
-  },
-  {
-   "id": "32985c754e74eefe",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4137013015",
-   "title": "致2025年上半年全国大学英语四六级考试（笔试） 考生的一封信",
-   "url": "https://jw.hx.cn/content/jwctzgg/db714d2bf3a64986bb6263856b117b4b",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:45.905Z",
-   "unit": "教务"
-  },
-  {
-   "id": "402da5486698aa05",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4137013015",
-   "title": "2025年下半年全国大学英语四六级考试（笔试）青岛恒星科技学院（李沧）考",
-   "url": "https://jw.hx.cn/content/jwctzgg/7f76fa9ced794857a0770869c8b3932f",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:45.905Z",
-   "unit": "教务"
-  },
-  {
-   "id": "64c27c30205de85f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4137013015",
-   "title": "青岛恒星科技学院 2025年师范生教育教学能力考核成绩查询的公告",
-   "url": "https://jw.hx.cn/content/jwctzgg/e2425ff4c01940f3820c2d23447280b1",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:45.905Z",
-   "unit": "教务"
-  },
-  {
-   "id": "67c73a4ebe6dc22b",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4137013015",
-   "title": "青岛恒星科技学院关于做好2025年下半年全国大学英语四、六级考试报名工",
-   "url": "https://jw.hx.cn/content/jwctzgg/55edb819dd3849379163ce9a0074e741",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:45.905Z",
-   "unit": "教务"
-  },
-  {
-   "id": "78bd2375e6a8ceb4",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4137013015",
-   "title": "致2025年下半年全国大学英语四六级考试（笔试）考生的一封信",
-   "url": "https://jw.hx.cn/content/jwctzgg/7b449ce23ecc407e80f48bd99aa11d89",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:45.905Z",
-   "unit": "教务"
-  },
-  {
-   "id": "800ad9b31f9db72c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4137013015",
-   "title": "2025年上半年全国大学英语四六级考试（笔试） 青岛恒星科技学院考点考生",
-   "url": "https://jw.hx.cn/content/jwctzgg/94dc0e72930346df999529be67751828",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:45.905Z",
+   "firstSeenAt": "2026-12-26T06:23:33.468Z",
    "unit": "教务"
   },
   {
@@ -228,7 +195,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:45.905Z",
+   "firstSeenAt": "2026-12-26T06:23:33.468Z",
    "unit": "教务"
   },
   {
@@ -243,7 +210,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:45.905Z",
+   "firstSeenAt": "2026-12-26T06:23:33.468Z",
    "unit": "教务"
   },
   {
@@ -258,84 +225,98 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:45.905Z",
+   "firstSeenAt": "2026-12-26T06:23:33.468Z",
    "unit": "教务"
   },
   {
-   "id": "f1d5a08684c2f06d",
+   "id": "78bd2375e6a8ceb4",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4137013015",
-   "title": "关于2024年度青岛恒星科技学院课程考试改革项目结果的公示",
-   "url": "https://jw.hx.cn/content/jwctzgg/4ef53d4fae614497aa92d3b911e5dc16",
+   "title": "致2025年下半年全国大学英语四六级考试（笔试）考生的一封信",
+   "url": "https://jw.hx.cn/content/jwctzgg/7b449ce23ecc407e80f48bd99aa11d89",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:45.905Z",
+   "firstSeenAt": "2026-12-26T06:23:33.468Z",
    "unit": "教务"
   },
   {
-   "id": "0c556642f2df468c",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
+   "id": "402da5486698aa05",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4137013015",
-   "title": "青春筑梦“三下乡” | 2025年度暑期“三下乡”社会实践评优公示",
-   "url": "https://wen.hx.cn/content/tzgg/adf39456030340229ee72eae5f877777",
+   "title": "2025年下半年全国大学英语四六级考试（笔试）青岛恒星科技学院（李沧）考",
+   "url": "https://jw.hx.cn/content/jwctzgg/7f76fa9ced794857a0770869c8b3932f",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:12.926Z",
-   "unit": "人文学院"
+   "firstSeenAt": "2026-12-26T06:23:33.468Z",
+   "unit": "教务"
   },
   {
-   "id": "1e25fbae70653d5e",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
+   "id": "800ad9b31f9db72c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4137013015",
-   "title": "青春筑梦“三下乡”|2026年度暑期“三下乡”社会实践评优公示",
-   "url": "https://wen.hx.cn/content/tzgg/5f44be9ff04947d184d60030f6a4a6ac",
+   "title": "2025年上半年全国大学英语四六级考试（笔试） 青岛恒星科技学院考点考生",
+   "url": "https://jw.hx.cn/content/jwctzgg/94dc0e72930346df999529be67751828",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:12.926Z",
-   "unit": "人文学院"
+   "firstSeenAt": "2026-12-26T06:23:33.468Z",
+   "unit": "教务"
   },
   {
-   "id": "4743681dcf83478a",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
+   "id": "32985c754e74eefe",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4137013015",
-   "title": "8月16日查成绩！全国大学英语四、六级考试",
-   "url": "https://wen.hx.cn/content/tzgg/45b2685728e244c5a6769ef80953b1ac",
+   "title": "致2025年上半年全国大学英语四六级考试（笔试） 考生的一封信",
+   "url": "https://jw.hx.cn/content/jwctzgg/db714d2bf3a64986bb6263856b117b4b",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:12.926Z",
-   "unit": "人文学院"
+   "firstSeenAt": "2026-12-26T06:23:33.468Z",
+   "unit": "教务"
   },
   {
-   "id": "92af8b68473d6cb2",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
+   "id": "64c27c30205de85f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4137013015",
-   "title": "考研人看过来！2026考研预报名时间确定",
-   "url": "https://wen.hx.cn/content/tzgg/531e34d02ea84aa19af2246e956db2d6",
+   "title": "青岛恒星科技学院 2025年师范生教育教学能力考核成绩查询的公告",
+   "url": "https://jw.hx.cn/content/jwctzgg/e2425ff4c01940f3820c2d23447280b1",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2027-10-13",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:12.926Z",
-   "unit": "人文学院"
+   "firstSeenAt": "2026-12-26T06:23:33.468Z",
+   "unit": "教务"
+  },
+  {
+   "id": "67c73a4ebe6dc22b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137013015",
+   "title": "青岛恒星科技学院关于做好2025年下半年全国大学英语四、六级考试报名工",
+   "url": "https://jw.hx.cn/content/jwctzgg/55edb819dd3849379163ce9a0074e741",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:23:33.468Z",
+   "unit": "教务"
   }
  ]
 }

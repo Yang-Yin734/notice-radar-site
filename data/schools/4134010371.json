@@ -3,43 +3,34 @@
  "name": "阜阳师范大学",
  "province": "安徽省",
  "city": "阜阳市",
- "generatedAt": "2026-12-15T05:23:46.140Z",
- "total": 1,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 1
-  }
- ],
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
   }
  ],
- "sourceCatalog": [],
- "sourceChecks": {},
- "items": [
+ "sourceCatalog": [
   {
-   "id": "c66f568cfcf1166c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134010371",
-   "title": "2027年全国硕士研究生招生考试阜阳师范大学报考点网上报名公告",
-   "url": "https://www.fynu.edu.cn/info/1053/67614.htm",
-   "date": "2026-10-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-10-24",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:42.933Z",
+   "id": "jwc-tzgg",
+   "name": "教务·通知公告",
+   "url": "https://www.fynu.edu.cn/xwzx/tzgg.htm",
    "unit": "教务"
   }
- ]
+ ],
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-14T04:02:44.638Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  }
+ },
+ "items": []
 }

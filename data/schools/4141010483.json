@@ -3,7 +3,7 @@
  "name": "商丘师范学院",
  "province": "河南省",
  "city": "商丘市",
- "generatedAt": "2026-12-15T05:24:13.010Z",
+ "generatedAt": "2026-12-26T06:33:38.216Z",
  "total": 21,
  "bySource": [
   {
@@ -61,8 +61,66 @@
    "count": 1
   }
  ],
- "sourceCatalog": [],
- "sourceChecks": {},
+ "sourceCatalog": [
+  {
+   "id": "jwc-tzgg",
+   "name": "教务·通知公告",
+   "url": "https://jwc.sqnu.edu.cn/",
+   "unit": "教务"
+  },
+  {
+   "id": "info-tzgg",
+   "name": "低空技术与空间信息学院·通知公告",
+   "url": "https://kxxy.sqnu.edu.cn/index/tzgg.htm",
+   "unit": "低空技术与空间信息学院"
+  },
+  {
+   "id": "life-tzgg",
+   "name": "生物与食品学院·通知公告",
+   "url": "https://smkxxy.sqnu.edu.cn/liebiao.jsp?urltype=tree.TreeTempUrl&wbtreeid=1158",
+   "unit": "生物与食品学院"
+  },
+  {
+   "id": "education-tzgg",
+   "name": "教师教育学部·通知公告",
+   "url": "https://jsjyxb.sqnu.edu.cn/list_art.jsp?urltype=tree.TreeTempUrl&wbtreeid=1039",
+   "unit": "教师教育学部"
+  }
+ ],
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T06:26:16.308Z",
+   "lastSuccessAt": "2026-12-26T06:26:16.308Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 37
+  },
+  "info-tzgg": {
+   "name": "低空技术与空间信息学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:13.638Z",
+   "lastSuccessAt": "2026-12-26T06:26:13.638Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "life-tzgg": {
+   "name": "生物与食品学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:13.638Z",
+   "lastSuccessAt": "2026-12-26T06:26:13.638Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
+  },
+  "education-tzgg": {
+   "name": "教师教育学部·通知公告",
+   "checkedAt": "2026-12-26T06:26:13.638Z",
+   "lastSuccessAt": "2026-12-26T06:26:13.638Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
  "items": [
   {
    "id": "64b8f3ef3c97d86b",
@@ -76,22 +134,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:41.942Z",
-   "unit": "教务"
-  },
-  {
-   "id": "33a3f073a2e9325d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141010483",
-   "title": "2026年下半年全国大学英语四、六级考试报考通知",
-   "url": "https://jwc.sqnu.edu.cn/info/1030/10940.htm",
-   "date": "2026-09-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:41.942Z",
+   "firstSeenAt": "2026-12-26T06:26:16.320Z",
    "unit": "教务"
   },
   {
@@ -107,7 +150,22 @@
    "alsoIn": [],
    "deadline": "2026-09-14",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:41.942Z",
+   "firstSeenAt": "2026-12-26T06:26:16.320Z",
+   "unit": "教务"
+  },
+  {
+   "id": "33a3f073a2e9325d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010483",
+   "title": "2026年下半年全国大学英语四、六级考试报考通知",
+   "url": "https://jwc.sqnu.edu.cn/info/1030/10940.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:16.320Z",
    "unit": "教务"
   },
   {
@@ -123,7 +181,7 @@
    "alsoIn": [],
    "deadline": "2026-03-24",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:41.942Z",
+   "firstSeenAt": "2026-12-26T06:26:16.320Z",
    "unit": "教务"
   },
   {
@@ -139,7 +197,7 @@
    "alsoIn": [],
    "deadline": "2026-03-27",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:41.942Z",
+   "firstSeenAt": "2026-12-26T06:26:16.320Z",
    "unit": "教务"
   },
   {
@@ -154,7 +212,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "生物与食品学院"
   },
   {
@@ -169,7 +227,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "低空技术与空间信息学院"
   },
   {
@@ -184,7 +242,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "低空技术与空间信息学院"
   },
   {
@@ -199,7 +257,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "教师教育学部"
   },
   {
@@ -214,7 +272,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "教师教育学部"
   },
   {
@@ -229,7 +287,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "教师教育学部"
   },
   {
@@ -244,7 +302,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "低空技术与空间信息学院"
   },
   {
@@ -259,7 +317,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "低空技术与空间信息学院"
   },
   {
@@ -274,7 +332,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "低空技术与空间信息学院"
   },
   {
@@ -289,7 +347,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "教师教育学部"
   },
   {
@@ -304,7 +362,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "教师教育学部"
   },
   {
@@ -319,7 +377,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "教师教育学部"
   },
   {
@@ -334,7 +392,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "低空技术与空间信息学院"
   },
   {
@@ -349,7 +407,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "低空技术与空间信息学院"
   },
   {
@@ -364,7 +422,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:34.895Z",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
    "unit": "低空技术与空间信息学院"
   },
   {
@@ -380,7 +438,7 @@
    "alsoIn": [],
    "deadline": "2013-10-08",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:41.942Z",
+   "firstSeenAt": "2026-12-26T06:26:16.320Z",
    "unit": "教务"
   }
  ]

@@ -3,33 +3,33 @@
  "name": "郑州财经学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-22T02:39:32.230Z",
- "total": 77,
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 72,
  "bySource": [
   {
-   "sourceId": "education-tzgg",
-   "sourceName": "文化与传媒学院·通知公告",
-   "count": 8
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能工程学院·通知公告",
+   "count": 18
   },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 6
+   "count": 4
   },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
-   "count": 16
+   "count": 15
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "文化与传媒学院·通知公告",
+   "count": 7
   },
   {
    "sourceId": "data-tzgg",
    "sourceName": "统计与大数据学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "engineering-tzgg",
-   "sourceName": "智能工程学院·通知公告",
-   "count": 19
   },
   {
    "sourceId": "marxism-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "智能工程学院·通知公告"
    ],
-   "count": 19
+   "count": 18
   },
   {
    "id": "外国语学院",
@@ -57,7 +57,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 16
+   "count": 15
   },
   {
    "id": "统计与大数据学院",
@@ -66,14 +66,6 @@
     "统计与大数据学院·通知公告"
    ],
    "count": 14
-  },
-  {
-   "id": "文化与传媒学院",
-   "name": "文化与传媒学院",
-   "sources": [
-    "文化与传媒学院·通知公告"
-   ],
-   "count": 8
   },
   {
    "id": "会计金融学院",
@@ -92,12 +84,20 @@
    "count": 7
   },
   {
+   "id": "文化与传媒学院",
+   "name": "文化与传媒学院",
+   "sources": [
+    "文化与传媒学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 6
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -106,33 +106,121 @@
    "name": "教务·通知公告",
    "url": "https://jwc.zzife.edu.cn/",
    "unit": "教务"
+  },
+  {
+   "id": "engineering-tzgg",
+   "name": "智能工程学院·通知公告",
+   "url": "https://jdgc.zzife.edu.cn/29042/",
+   "unit": "智能工程学院"
+  },
+  {
+   "id": "marxism-tzgg",
+   "name": "马克思主义学院·通知公告",
+   "url": "https://shkx.zzife.edu.cn/30086/",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "foreign-tzgg",
+   "name": "外国语学院·通知公告",
+   "url": "https://sfl.zzife.edu.cn/27658/",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "finance-tzgg",
+   "name": "会计金融学院·通知公告",
+   "url": "https://kjxy.zzife.edu.cn/",
+   "unit": "会计金融学院"
+  },
+  {
+   "id": "data-tzgg",
+   "name": "统计与大数据学院·通知公告",
+   "url": "https://tj.zzife.edu.cn/27998/",
+   "unit": "统计与大数据学院"
+  },
+  {
+   "id": "education-tzgg",
+   "name": "文化与传媒学院·通知公告",
+   "url": "https://media.zzife.edu.cn/30514/",
+   "unit": "文化与传媒学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:06:03.213Z",
-   "lastSuccessAt": "2026-12-14T04:06:03.213Z",
+   "checkedAt": "2026-12-26T06:28:16.888Z",
+   "lastSuccessAt": "2026-12-26T06:28:16.888Z",
    "outcome": "ok",
    "status": 200,
    "items": 28
+  },
+  "engineering-tzgg": {
+   "name": "智能工程学院·通知公告",
+   "checkedAt": "2026-12-26T06:28:12.227Z",
+   "lastSuccessAt": "2026-12-26T06:28:12.227Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-26T06:28:12.227Z",
+   "lastSuccessAt": "2026-12-26T06:28:12.227Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-26T06:28:12.227Z",
+   "lastSuccessAt": "2026-12-26T06:28:12.227Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
+  },
+  "finance-tzgg": {
+   "name": "会计金融学院·通知公告",
+   "checkedAt": "2026-12-26T06:28:12.227Z",
+   "lastSuccessAt": "2026-12-26T06:28:12.227Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "data-tzgg": {
+   "name": "统计与大数据学院·通知公告",
+   "checkedAt": "2026-12-26T06:28:12.227Z",
+   "lastSuccessAt": "2026-12-26T06:28:12.227Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
+  },
+  "education-tzgg": {
+   "name": "文化与传媒学院·通知公告",
+   "checkedAt": "2026-12-26T06:28:12.227Z",
+   "lastSuccessAt": "2026-12-26T06:28:12.227Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   }
  },
  "items": [
   {
-   "id": "badda464b0c5ade9",
-   "sourceId": "education-tzgg",
-   "sourceName": "文化与传媒学院·通知公告",
+   "id": "96819d7b920fd975",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能工程学院·通知公告",
    "school": "4141013497",
    "title": "关于2026年本专科学生转专业选拔考试安排的通知",
-   "url": "http://media.zzife.edu.cn/2026_12/15_17/content-83044.html",
+   "url": "http://jdgc.zzife.edu.cn/2026_12/15_19/content-83047.html",
    "date": "2026-12-15",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "外国语学院·通知公告",
+    "统计与大数据学院·通知公告",
+    "文化与传媒学院·通知公告"
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:26:02.368Z",
-   "unit": "文化与传媒学院"
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
+   "unit": "智能工程学院"
   },
   {
    "id": "815610590006c0a8",
@@ -162,7 +250,7 @@
    "alsoIn": [],
    "deadline": "2026-11-30",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T12:27:12.656Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -177,23 +265,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:26:02.368Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "文化与传媒学院"
-  },
-  {
-   "id": "3b872b33f165ad22",
-   "sourceId": "data-tzgg",
-   "sourceName": "统计与大数据学院·通知公告",
-   "school": "4141013497",
-   "title": "统计与大数据学院关于开展2026年普通本、专科学生转专业工作的通知",
-   "url": "http://tj.zzife.edu.cn/2026_11/20_10/content-83052.html",
-   "date": "2026-11-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-22T02:27:44.005Z",
-   "unit": "统计与大数据学院"
   },
   {
    "id": "b4cd5a13314a25bf",
@@ -207,8 +280,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:27:12.656Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
+  },
+  {
+   "id": "3b872b33f165ad22",
+   "sourceId": "data-tzgg",
+   "sourceName": "统计与大数据学院·通知公告",
+   "school": "4141013497",
+   "title": "统计与大数据学院关于开展2026年普通本、专科学生转专业工作的通知",
+   "url": "http://tj.zzife.edu.cn/2026_11/20_10/content-83052.html",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
+   "unit": "统计与大数据学院"
   },
   {
    "id": "1a34d0680c0bdc4f",
@@ -222,7 +310,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:27:12.656Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -237,7 +325,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -253,7 +341,7 @@
    "alsoIn": [],
    "deadline": "2026-11-04",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -270,21 +358,6 @@
    "deadline": "2026-09-17",
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:36:23.464Z",
-   "unit": "教务"
-  },
-  {
-   "id": "910e0520e3b43373",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141013497",
-   "title": "郑州财经学院2025年省级优秀学士学位论文获评率位居全省高校前列",
-   "url": "http://jwc.zzife.edu.cn/2026_09/10_16/content-82873.html",
-   "date": "2026-09-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:53.062Z",
    "unit": "教务"
   },
   {
@@ -318,21 +391,6 @@
    "unit": "教务"
   },
   {
-   "id": "16a2b4e837be5d2b",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141013497",
-   "title": "严抓考务规范筑牢学风根基 | 我校圆满完成2026年上半年全国大学英语四六级考试考点工作",
-   "url": "http://jwc.zzife.edu.cn/2026_06/13_21/content-82763.html",
-   "date": "2026-06-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:53.062Z",
-   "unit": "教务"
-  },
-  {
    "id": "8baae00ddea3e80c",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -344,7 +402,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "马克思主义学院"
   },
   {
@@ -359,23 +417,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "统计与大数据学院"
-  },
-  {
-   "id": "62f4d7869ed06183",
-   "sourceId": "education-tzgg",
-   "sourceName": "文化与传媒学院·通知公告",
-   "school": "4141013497",
-   "title": "文化与传媒学院关于开展2025级普通本科学生转专业工作的安排",
-   "url": "http://media.zzife.edu.cn/2026_05/14_20/content-82512.html",
-   "date": "2026-05-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:26:19.449Z",
-   "unit": "文化与传媒学院"
   },
   {
    "id": "629e11abe8837a51",
@@ -389,7 +432,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -404,8 +447,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "62f4d7869ed06183",
+   "sourceId": "education-tzgg",
+   "sourceName": "文化与传媒学院·通知公告",
+   "school": "4141013497",
+   "title": "文化与传媒学院关于开展2025级普通本科学生转专业工作的安排",
+   "url": "http://media.zzife.edu.cn/2026_05/14_20/content-82512.html",
+   "date": "2026-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
+   "unit": "文化与传媒学院"
   },
   {
    "id": "b32a3653a1201798",
@@ -419,7 +477,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -434,7 +492,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "会计金融学院"
   },
   {
@@ -449,7 +507,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "会计金融学院"
   },
   {
@@ -464,7 +522,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -479,7 +537,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "会计金融学院"
   },
   {
@@ -494,7 +552,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -509,7 +567,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -524,7 +582,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "会计金融学院"
   },
   {
@@ -539,7 +597,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "会计金融学院"
   },
   {
@@ -554,7 +612,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "会计金融学院"
   },
   {
@@ -569,7 +627,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "会计金融学院"
   },
   {
@@ -584,7 +642,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "马克思主义学院"
   },
   {
@@ -600,7 +658,7 @@
    "alsoIn": [],
    "deadline": "2024-11-13",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -615,7 +673,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -631,7 +689,7 @@
    "alsoIn": [],
    "deadline": "2023-11-23",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -646,7 +704,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -661,7 +719,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "马克思主义学院"
   },
   {
@@ -676,7 +734,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -691,7 +749,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -706,22 +764,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "c7f806723b7928a1",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4141013497",
-   "title": "关于2022 下半年全国大学英语四、六级考试（CET）加考（3 月）的通知",
-   "url": "http://sfl.zzife.edu.cn/2023_02/20_18/content-68772.html",
-   "date": "2023-02-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "外国语学院"
   },
   {
@@ -737,7 +780,7 @@
    "alsoIn": [],
    "deadline": "2022-12-16",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:26:19.449Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "文化与传媒学院"
   },
   {
@@ -752,7 +795,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "马克思主义学院"
   },
   {
@@ -767,23 +810,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:26:19.449Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "文化与传媒学院"
-  },
-  {
-   "id": "024ea9ce420477fe",
-   "sourceId": "data-tzgg",
-   "sourceName": "统计与大数据学院·通知公告",
-   "school": "4141013497",
-   "title": "关于举办第十四届全国大学生数学竞赛的通知",
-   "url": "http://tj.zzife.edu.cn/2022_07/08_10/content-64633.html",
-   "date": "2022-07-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
-   "unit": "统计与大数据学院"
   },
   {
    "id": "d23e694b3a1f6e3a",
@@ -797,7 +825,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
+   "unit": "统计与大数据学院"
+  },
+  {
+   "id": "024ea9ce420477fe",
+   "sourceId": "data-tzgg",
+   "sourceName": "统计与大数据学院·通知公告",
+   "school": "4141013497",
+   "title": "关于举办第十四届全国大学生数学竞赛的通知",
+   "url": "http://tj.zzife.edu.cn/2022_07/08_10/content-64633.html",
+   "date": "2022-07-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "统计与大数据学院"
   },
   {
@@ -813,7 +856,7 @@
    "alsoIn": [],
    "deadline": "2022-06-08",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "马克思主义学院"
   },
   {
@@ -828,7 +871,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "马克思主义学院"
   },
   {
@@ -843,7 +886,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "马克思主义学院"
   },
   {
@@ -858,7 +901,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "统计与大数据学院"
   },
   {
@@ -873,7 +916,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "统计与大数据学院"
   },
   {
@@ -888,7 +931,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "统计与大数据学院"
   },
   {
@@ -903,7 +946,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "统计与大数据学院"
   },
   {
@@ -918,7 +961,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -933,7 +976,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "统计与大数据学院"
   },
   {
@@ -948,23 +991,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
-  },
-  {
-   "id": "713c63878c6fc474",
-   "sourceId": "data-tzgg",
-   "sourceName": "统计与大数据学院·通知公告",
-   "school": "4141013497",
-   "title": "2021 年 APMCM 亚太地区大学生数学建模竞赛报名通知",
-   "url": "http://tj.zzife.edu.cn/2021_11/05_14/content-56750.html",
-   "date": "2021-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
-   "unit": "统计与大数据学院"
   },
   {
    "id": "aecb75a327da0efc",
@@ -978,7 +1006,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
+   "unit": "统计与大数据学院"
+  },
+  {
+   "id": "713c63878c6fc474",
+   "sourceId": "data-tzgg",
+   "sourceName": "统计与大数据学院·通知公告",
+   "school": "4141013497",
+   "title": "2021 年 APMCM 亚太地区大学生数学建模竞赛报名通知",
+   "url": "http://tj.zzife.edu.cn/2021_11/05_14/content-56750.html",
+   "date": "2021-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "统计与大数据学院"
   },
   {
@@ -993,7 +1036,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -1008,7 +1051,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "统计与大数据学院"
   },
   {
@@ -1023,7 +1066,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "统计与大数据学院"
   },
   {
@@ -1038,7 +1081,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "统计与大数据学院"
   },
   {
@@ -1053,7 +1096,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -1068,7 +1111,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:26:19.449Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "文化与传媒学院"
   },
   {
@@ -1083,7 +1126,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:26:19.449Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "文化与传媒学院"
   },
   {
@@ -1098,7 +1141,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:26:19.449Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "文化与传媒学院"
   },
   {
@@ -1113,7 +1156,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -1128,7 +1171,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -1143,7 +1186,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -1158,7 +1201,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -1173,7 +1216,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -1188,7 +1231,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -1203,7 +1246,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -1218,7 +1261,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -1233,7 +1276,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   },
   {
@@ -1248,37 +1291,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
-   "unit": "智能工程学院"
-  },
-  {
-   "id": "243adcc168a5a301",
-   "sourceId": "engineering-tzgg",
-   "sourceName": "智能工程学院·通知公告",
-   "school": "4141013497",
-   "title": "机电与汽车工程学院“优秀共青团员”“优秀共青团干部”“五四红旗团支部”公示",
-   "url": "http://jdgc.zzife.edu.cn/2020_04/07_00/content-24537.html",
-   "date": "2020-04-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
-   "unit": "智能工程学院"
-  },
-  {
-   "id": "0cdc03933198de43",
-   "sourceId": "engineering-tzgg",
-   "sourceName": "智能工程学院·通知公告",
-   "school": "4141013497",
-   "title": "公示",
-   "url": "http://jdgc.zzife.edu.cn/2019_09/25_00/content-24538.html",
-   "date": "2019-09-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:37.191Z",
+   "firstSeenAt": "2026-12-26T06:28:12.264Z",
    "unit": "智能工程学院"
   }
  ]

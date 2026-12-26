@@ -3,89 +3,34 @@
  "name": "西昌学院",
  "province": "四川省",
  "city": "凉山彝族自治州",
- "generatedAt": "2026-12-21T08:35:08.939Z",
- "total": 4,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
-  }
- ],
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 4
+   "sources": [],
+   "count": 0
   }
  ],
- "sourceCatalog": [],
- "sourceChecks": {},
- "items": [
+ "sourceCatalog": [
   {
-   "id": "05c54de582998720",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4151010628",
-   "title": "参加（过）顶岗实习凉山支教的2027年毕业生四川省优秀大学生名单",
-   "url": "https://www.xcc.edu.cn/jwc/sy47/gsgg/893393/index.html",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-21T08:28:09.545Z",
-   "unit": "教务"
-  },
-  {
-   "id": "4245e263d1b83f68",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4151010628",
-   "title": "西昌学院2026年秋季学期 《国际化拔尖创新人才培养计划》预选课通知",
-   "url": "https://www.xcc.edu.cn/jwc/sy47/gsgg/888111/index.html",
-   "date": "2026-11-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-07",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:25.325Z",
-   "unit": "教务"
-  },
-  {
-   "id": "5ba9153d89ee240b",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4151010628",
-   "title": "西昌学院教务处2026年助学助管员和科研助理面试成绩公示",
-   "url": "https://www.xcc.edu.cn/jwc/sy47/gsgg/859096/index.html",
-   "date": "2026-06-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:25.325Z",
-   "unit": "教务"
-  },
-  {
-   "id": "bdc6da1e4ad00550",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4151010628",
-   "title": "西昌学院2026年“专升本”考试报名预审合格学生名单公示",
-   "url": "https://www.xcc.edu.cn/jwc/sy47/gsgg/836157/index.html",
-   "date": "2025-12-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-12-31",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:25.325Z",
+   "id": "jwc-tzgg",
+   "name": "教务·通知公告",
+   "url": "https://www.xcc.edu.cn/jwc/sy47/gsgg/index.html",
    "unit": "教务"
   }
- ]
+ ],
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-14T04:10:17.642Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  }
+ },
+ "items": []
 }

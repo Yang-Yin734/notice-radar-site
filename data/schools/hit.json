@@ -3,69 +3,61 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-25T12:35:40.010Z",
- "total": 88,
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 63,
  "bySource": [
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 16
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算学部·通知公告",
-   "count": 12
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "count": 10
+   "sourceId": "seie-xygg",
+   "sourceName": "电子与信息工程学院·学院公告",
+   "count": 11
   },
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化工与化学学院·通知公告",
-   "count": 5
+   "count": 2
   },
   {
-   "sourceId": "seie-xygg",
-   "sourceName": "电子与信息工程学院·学院公告",
-   "count": 14
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算学部·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 12
   },
   {
    "sourceId": "sme-tzgg",
    "sourceName": "机电工程学院·通知公告",
-   "count": 15
+   "count": 9
   },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
-   "count": 16
+   "count": 14
   }
  ],
  "units": [
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 16
-  },
   {
    "id": "数学学院",
    "name": "数学学院",
    "sources": [
     "数学学院·通知公告"
    ],
-   "count": 16
+   "count": 14
   },
   {
-   "id": "机电工程学院",
-   "name": "机电工程学院",
+   "id": "教务处",
+   "name": "教务处",
    "sources": [
-    "机电工程学院·通知公告"
+    "教务处·通知公告"
    ],
-   "count": 15
+   "count": 12
   },
   {
    "id": "电子与信息工程学院",
@@ -73,7 +65,15 @@
    "sources": [
     "电子与信息工程学院·学院公告"
    ],
-   "count": 14
+   "count": 11
+  },
+  {
+   "id": "机电工程学院",
+   "name": "机电工程学院",
+   "sources": [
+    "机电工程学院·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "计算学部",
@@ -81,7 +81,7 @@
    "sources": [
     "计算学部·通知公告"
    ],
-   "count": 12
+   "count": 8
   },
   {
    "id": "物理学院",
@@ -89,7 +89,7 @@
    "sources": [
     "物理学院·通知公告"
    ],
-   "count": 10
+   "count": 7
   },
   {
    "id": "化工与化学学院",
@@ -97,7 +97,7 @@
    "sources": [
     "化工与化学学院·通知公告"
    ],
-   "count": 5
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -204,383 +204,6 @@
  },
  "items": [
   {
-   "id": "505820b866adb588",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hit",
-   "title": "关于2026年项目制教学改革课程群遴选评审结果的公示",
-   "url": "https://hituc.hit.edu.cn/2026/1225/c17860a409902/page.htm",
-   "date": "2026-12-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-25T06:29:53.291Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "2f2e338cf26f3f18",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算学部·通知公告",
-   "school": "hit",
-   "title": "计算学部关于2026年第二批博士后副研究员及春雁英才计划推荐人选及申报材料公示的通知",
-   "url": "https://cs.hit.edu.cn/2026/1223/c11271a409845/page.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T06:30:19.493Z",
-   "unit": "计算学部"
-  },
-  {
-   "id": "8bebf0dc1038d650",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算学部·通知公告",
-   "school": "hit",
-   "title": "计算学部关于2026年“筑基策源”计划青年科学家工作室项目推荐人选及申报材料公示的通知",
-   "url": "https://cs.hit.edu.cn/2026/1223/c11271a409846/page.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T06:30:19.493Z",
-   "unit": "计算学部"
-  },
-  {
-   "id": "a0d84f508c84c4ff",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算学部·通知公告",
-   "school": "hit",
-   "title": "计算学部关于2026年人才引进推荐人选及材料公示的通知",
-   "url": "https://cs.hit.edu.cn/2026/1223/c11271a409844/page.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T06:30:19.493Z",
-   "unit": "计算学部"
-  },
-  {
-   "id": "25c5e85ae1fe643a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hit",
-   "title": "哈尔滨工业大学2027年国际寒暑期学校立项结果公示",
-   "url": "https://hituc.hit.edu.cn/2026/1222/c17860a409692/page.htm",
-   "date": "2026-12-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-22T08:31:43.413Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "bcb25c62efc5542d",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "school": "hit",
-   "title": "物理学院2025-2026年度本科生“中俄菁英”奖学金获奖人选公示",
-   "url": "https://physics.hit.edu.cn/2026/1222/c12332a409689/page.htm",
-   "date": "2026-12-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-22T08:31:33.565Z",
-   "unit": "物理学院"
-  },
-  {
-   "id": "578d4cdc461b97e4",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化工与化学学院·通知公告",
-   "school": "hit",
-   "title": "化工与化学学院关于2026年开展“筑基策源”计划青年科学家工作室项目申报材料公示的通知",
-   "url": "https://chemeng.hit.edu.cn/2026/1221/c4283a409629/page.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-21T06:29:52.184Z",
-   "unit": "化工与化学学院"
-  },
-  {
-   "id": "e1f8a68b08cb7104",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化工与化学学院·通知公告",
-   "school": "hit",
-   "title": "2026年哈尔滨工业大学电化学综合技能竞赛决赛答辩名单公示",
-   "url": "https://chemeng.hit.edu.cn/2026/1221/c4283a409626/page.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-21T06:29:52.184Z",
-   "unit": "化工与化学学院"
-  },
-  {
-   "id": "e82ab50ec892c7f6",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化工与化学学院·通知公告",
-   "school": "hit",
-   "title": "关于王栋等预备党员转正的公示",
-   "url": "https://chemeng.hit.edu.cn/2026/1225/c4283a409944/page.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-25T12:29:46.117Z",
-   "unit": "化工与化学学院"
-  },
-  {
-   "id": "c59f54b907dba182",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算学部·通知公告",
-   "school": "hit",
-   "title": "计算类学科学位评定分委员会第200次会议优秀硕士学位论文评选结果公示",
-   "url": "https://cs.hit.edu.cn/2026/1216/c11271a409465/page.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-16T22:29:57.841Z",
-   "unit": "计算学部"
-  },
-  {
-   "id": "5d89e7cfe89133c6",
-   "sourceId": "seie-xygg",
-   "sourceName": "电子与信息工程学院·学院公告",
-   "school": "hit",
-   "title": "电信学院关于2026年第二批博士后副研究员及春雁英才计划申报材料公示的通知",
-   "url": "https://seie.hit.edu.cn/2026/1216/c9263a409451/page.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-22",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-16T04:30:17.659Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "6c80bca143dbb96c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hit",
-   "title": "关于公布通过2026年秋季学期第二批本科课堂教学准入教师名单的通知",
-   "url": "https://hituc.hit.edu.cn/2026/1216/c17860a409445/page.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-16T02:32:07.543Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "36a984e3c1502098",
-   "sourceId": "sme-tzgg",
-   "sourceName": "机电工程学院·通知公告",
-   "school": "hit",
-   "title": "机电工程学院关于2026年第二批博士后副研究员及春雁英才计划申报材料公示的通知",
-   "url": "https://sme.hit.edu.cn/2026/1216/c18013a409448/page.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-16T02:31:17.787Z",
-   "unit": "机电工程学院"
-  },
-  {
-   "id": "523b139c3a6181a7",
-   "sourceId": "sme-tzgg",
-   "sourceName": "机电工程学院·通知公告",
-   "school": "hit",
-   "title": "机电工程学院关于“筑基策源”计划青年科学家工作室申报材料公示的通知",
-   "url": "https://sme.hit.edu.cn/2026/1216/c18013a409449/page.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-16T02:31:17.787Z",
-   "unit": "机电工程学院"
-  },
-  {
-   "id": "f276c1697ed642e1",
-   "sourceId": "seie-xygg",
-   "sourceName": "电子与信息工程学院·学院公告",
-   "school": "hit",
-   "title": "电子与信息工程学院2025-2026年度特殊奖学金评选结果公示（二）",
-   "url": "https://seie.hit.edu.cn/2026/1216/c9263a409437/page.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-16T02:31:17.787Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "1d69b0c9283ea39d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hit",
-   "title": "校级本科教育教学改革研究项目结题验收结果公示",
-   "url": "https://hituc.hit.edu.cn/2026/1215/c17860a409388/page.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:31:17.581Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "1956bc651287c8aa",
-   "sourceId": "seie-xygg",
-   "sourceName": "电子与信息工程学院·学院公告",
-   "school": "hit",
-   "title": "电信学院关于“筑基策源”计划青年科学家工作室项目推荐人选及申报材料公示",
-   "url": "https://seie.hit.edu.cn/2026/1215/c9263a409412/page.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-21",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T08:31:12.463Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "042bb61df36e5fd9",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "school": "hit",
-   "title": "物理学院2026年青年科学家工作室申报人选及材料公示通知",
-   "url": "https://physics.hit.edu.cn/2026/1214/c12332a409345/page.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:39.542Z",
-   "unit": "物理学院"
-  },
-  {
-   "id": "3d61f1fae870ec94",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "school": "hit",
-   "title": "关于物理学院推荐春雁英才计划/博士后副研究员人选及材料公示的通知",
-   "url": "https://physics.hit.edu.cn/2026/1214/c12332a409340/page.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:39.542Z",
-   "unit": "物理学院"
-  },
-  {
-   "id": "4dc9d5309a645bdb",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "hit",
-   "title": "数学学院关于2026年第二批博士后副研究员及春雁英才计划申报材料公示的通知",
-   "url": "https://math.hit.edu.cn/2026/1214/c10232a409352/page.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:39.542Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "e13ae5545af86524",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "hit",
-   "title": "数学学院关于开展“筑基策源”计划青年科学家工作室项目申报材料公示的通知",
-   "url": "https://math.hit.edu.cn/2026/1214/c10232a409353/page.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:39.542Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "04a8490b33fad01b",
-   "sourceId": "sme-tzgg",
-   "sourceName": "机电工程学院·通知公告",
-   "school": "hit",
-   "title": "2025-2026年度国机重装奖学金名单公示",
-   "url": "https://sme.hit.edu.cn/2026/1224/c18013a409870/page.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-24T08:30:22.315Z",
-   "unit": "机电工程学院"
-  },
-  {
-   "id": "77bdfa0d236f07ab",
-   "sourceId": "sme-tzgg",
-   "sourceName": "机电工程学院·通知公告",
-   "school": "hit",
-   "title": "2025-2026年度芯源微奖学金名单公示",
-   "url": "https://sme.hit.edu.cn/2026/1224/c18013a409868/page.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-24T08:30:22.315Z",
-   "unit": "机电工程学院"
-  },
-  {
-   "id": "88f151b668c8f95d",
-   "sourceId": "sme-tzgg",
-   "sourceName": "机电工程学院·通知公告",
-   "school": "hit",
-   "title": "2025-2026年度龙旗奖学金名单公示",
-   "url": "https://sme.hit.edu.cn/2026/1224/c18013a409869/page.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-24T08:30:22.315Z",
-   "unit": "机电工程学院"
-  },
-  {
-   "id": "f9c6df029b55d565",
-   "sourceId": "sme-tzgg",
-   "sourceName": "机电工程学院·通知公告",
-   "school": "hit",
-   "title": "2025-2026年度SMC奖助学金名单公示",
-   "url": "https://sme.hit.edu.cn/2026/1224/c18013a409871/page.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-24T08:30:22.315Z",
-   "unit": "机电工程学院"
-  },
-  {
    "id": "ae2fff24a8034411",
    "sourceId": "seie-xygg",
    "sourceName": "电子与信息工程学院·学院公告",
@@ -641,21 +264,6 @@
    "unit": "物理学院"
   },
   {
-   "id": "1b2818b5f744828a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hit",
-   "title": "2026年哈尔滨工业大学课程思政优秀教学案例评选结果公示及2026年黑龙江省本科高校课程思政优秀教学案例遴选推荐结果公示",
-   "url": "https://hituc.hit.edu.cn/2026/1208/c17860a408929/page.htm",
-   "date": "2026-12-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T07:36:07.525Z",
-   "unit": "教务处"
-  },
-  {
    "id": "579c177f822138fc",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -671,17 +279,17 @@
    "unit": "教务处"
   },
   {
-   "id": "6c1e2e9f96350d8f",
+   "id": "1b2818b5f744828a",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "hit",
-   "title": "2026年下半年全国大学英语四、六级考试考生提示",
-   "url": "https://hituc.hit.edu.cn/2026/1208/c17860a408904/page.htm",
+   "title": "2026年哈尔滨工业大学课程思政优秀教学案例评选结果公示及2026年黑龙江省本科高校课程思政优秀教学案例遴选推荐结果公示",
+   "url": "https://hituc.hit.edu.cn/2026/1208/c17860a408929/page.htm",
    "date": "2026-12-08",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
+   "tier": "digest",
    "firstSeenAt": "2026-12-13T07:36:07.525Z",
    "unit": "教务处"
   },
@@ -701,12 +309,12 @@
    "unit": "教务处"
   },
   {
-   "id": "b1704adf334a4af9",
+   "id": "f624c00c981e9aaa",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "hit",
-   "title": "关于2026年12月全国大学英语四、六级考试哈工大考点考前听力试音的通知",
-   "url": "https://hituc.hit.edu.cn/2026/1208/c17860a408903/page.htm",
+   "title": "全国大学英语四、六级考试考生注意事项",
+   "url": "https://hituc.hit.edu.cn/2026/1208/c17860a408905/page.htm",
    "date": "2026-12-08",
    "tag": null,
    "category": null,
@@ -716,12 +324,27 @@
    "unit": "教务处"
   },
   {
-   "id": "f624c00c981e9aaa",
+   "id": "6c1e2e9f96350d8f",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "hit",
-   "title": "全国大学英语四、六级考试考生注意事项",
-   "url": "https://hituc.hit.edu.cn/2026/1208/c17860a408905/page.htm",
+   "title": "2026年下半年全国大学英语四、六级考试考生提示",
+   "url": "https://hituc.hit.edu.cn/2026/1208/c17860a408904/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T07:36:07.525Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "b1704adf334a4af9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hit",
+   "title": "关于2026年12月全国大学英语四、六级考试哈工大考点考前听力试音的通知",
+   "url": "https://hituc.hit.edu.cn/2026/1208/c17860a408903/page.htm",
    "date": "2026-12-08",
    "tag": null,
    "category": null,
@@ -971,12 +594,12 @@
    "unit": "教务处"
   },
   {
-   "id": "8fa60df11e2d5550",
+   "id": "c6da939178e527a9",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "hit",
-   "title": "哈尔滨工业大学首批铸牢中华民族共同体意识教育示范课程培育项目及典型案例评选结果公示",
-   "url": "https://hituc.hit.edu.cn/2026/1113/c17860a407812/page.htm",
+   "title": "2026年“习近平新时代中国特色社会主义思想分领域思想融入专业课程”立项名单公示",
+   "url": "https://hituc.hit.edu.cn/2026/1113/c17860a407843/page.htm",
    "date": "2026-11-13",
    "tag": null,
    "category": null,
@@ -986,12 +609,12 @@
    "unit": "教务处"
   },
   {
-   "id": "c6da939178e527a9",
+   "id": "8fa60df11e2d5550",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "hit",
-   "title": "2026年“习近平新时代中国特色社会主义思想分领域思想融入专业课程”立项名单公示",
-   "url": "https://hituc.hit.edu.cn/2026/1113/c17860a407843/page.htm",
+   "title": "哈尔滨工业大学首批铸牢中华民族共同体意识教育示范课程培育项目及典型案例评选结果公示",
+   "url": "https://hituc.hit.edu.cn/2026/1113/c17860a407812/page.htm",
    "date": "2026-11-13",
    "tag": null,
    "category": null,
@@ -1061,6 +684,21 @@
    "unit": "物理学院"
   },
   {
+   "id": "ac9ce362754b9b12",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算学部·通知公告",
+   "school": "hit",
+   "title": "2026年秋季学期大学生创新创业训练计划优秀项目奖推荐公示",
+   "url": "https://cs.hit.edu.cn/2026/1021/c11271a403147/page.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:33:44.243Z",
+   "unit": "计算学部"
+  },
+  {
    "id": "62706d481364477f",
    "sourceId": "seie-xygg",
    "sourceName": "电子与信息工程学院·学院公告",
@@ -1076,13 +714,13 @@
    "unit": "电子与信息工程学院"
   },
   {
-   "id": "ac9ce362754b9b12",
+   "id": "8b955970737940c5",
    "sourceId": "cs-tzgg",
    "sourceName": "计算学部·通知公告",
    "school": "hit",
-   "title": "2026年秋季学期大学生创新创业训练计划优秀项目奖推荐公示",
-   "url": "https://cs.hit.edu.cn/2026/1021/c11271a403147/page.htm",
-   "date": "2026-10-21",
+   "title": "计算学部关于2026年教师长聘岗聘任申报材料公示的通知",
+   "url": "https://cs.hit.edu.cn/2026/1019/c11271a403015/page.htm",
+   "date": "2026-10-19",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -1107,19 +745,19 @@
    "unit": "电子与信息工程学院"
   },
   {
-   "id": "8b955970737940c5",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算学部·通知公告",
+   "id": "b8620bdd032c973f",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
    "school": "hit",
-   "title": "计算学部关于2026年教师长聘岗聘任申报材料公示的通知",
-   "url": "https://cs.hit.edu.cn/2026/1019/c11271a403015/page.htm",
+   "title": "物理学院2025-2026年度学生工作先进集体和先进个人评选推荐名单公示",
+   "url": "https://physics.hit.edu.cn/2026/1019/c12332a402981/page.htm",
    "date": "2026-10-19",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-13T23:33:44.243Z",
-   "unit": "计算学部"
+   "firstSeenAt": "2026-12-13T17:24:13.770Z",
+   "unit": "物理学院"
   },
   {
    "id": "149a7cdbd9ff8790",
@@ -1133,21 +771,6 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-13T17:24:13.770Z",
-   "unit": "物理学院"
-  },
-  {
-   "id": "b8620bdd032c973f",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "school": "hit",
-   "title": "物理学院2025-2026年度学生工作先进集体和先进个人评选推荐名单公示",
-   "url": "https://physics.hit.edu.cn/2026/1019/c12332a402981/page.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
    "firstSeenAt": "2026-12-13T17:24:13.770Z",
    "unit": "物理学院"
   },
@@ -1182,21 +805,6 @@
    "unit": "机电工程学院"
   },
   {
-   "id": "1027059a34bae288",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "hit",
-   "title": "关于申报度黑龙江省科学技术奖候选项目材料的公示通知",
-   "url": "https://math.hit.edu.cn/2026/1014/c10232a402731/page.htm",
-   "date": "2026-10-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T23:33:44.243Z",
-   "unit": "数学学院"
-  },
-  {
    "id": "b1bd65af7ab4090e",
    "sourceId": "sme-tzgg",
    "sourceName": "机电工程学院·通知公告",
@@ -1212,13 +820,13 @@
    "unit": "机电工程学院"
   },
   {
-   "id": "78f980eb0d2d2368",
+   "id": "1027059a34bae288",
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "school": "hit",
-   "title": "数学学院关于2026年教师长聘岗聘任申报材料公示的通知",
-   "url": "https://math.hit.edu.cn/2026/1010/c10232a402554/page.htm",
-   "date": "2026-10-10",
+   "title": "关于申报度黑龙江省科学技术奖候选项目材料的公示通知",
+   "url": "https://math.hit.edu.cn/2026/1014/c10232a402731/page.htm",
+   "date": "2026-10-14",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -1240,6 +848,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:33:44.243Z",
    "unit": "机电工程学院"
+  },
+  {
+   "id": "78f980eb0d2d2368",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hit",
+   "title": "数学学院关于2026年教师长聘岗聘任申报材料公示的通知",
+   "url": "https://math.hit.edu.cn/2026/1010/c10232a402554/page.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:33:44.243Z",
+   "unit": "数学学院"
   },
   {
    "id": "74af8d553d21d00c",
@@ -1364,12 +987,12 @@
    "unit": "电子与信息工程学院"
   },
   {
-   "id": "35420b87a0d47dc8",
+   "id": "512b0af345de11c3",
    "sourceId": "seie-xygg",
    "sourceName": "电子与信息工程学院·学院公告",
    "school": "hit",
-   "title": "电信学院关于2026年度宝钢教育奖优秀学生奖推荐人选的公示",
-   "url": "https://seie.hit.edu.cn/2026/0909/c9263a401292/page.htm",
+   "title": "关于学院教师参与申报2026年度陕西省自然科学奖候选项目的公示",
+   "url": "https://seie.hit.edu.cn/2026/0909/c9263a401309/page.htm",
    "date": "2026-09-09",
    "tag": null,
    "category": null,
@@ -1379,12 +1002,12 @@
    "unit": "电子与信息工程学院"
   },
   {
-   "id": "512b0af345de11c3",
+   "id": "35420b87a0d47dc8",
    "sourceId": "seie-xygg",
    "sourceName": "电子与信息工程学院·学院公告",
    "school": "hit",
-   "title": "关于学院教师参与申报2026年度陕西省自然科学奖候选项目的公示",
-   "url": "https://seie.hit.edu.cn/2026/0909/c9263a401309/page.htm",
+   "title": "电信学院关于2026年度宝钢教育奖优秀学生奖推荐人选的公示",
+   "url": "https://seie.hit.edu.cn/2026/0909/c9263a401292/page.htm",
    "date": "2026-09-09",
    "tag": null,
    "category": null,
