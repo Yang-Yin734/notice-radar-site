@@ -3,18 +3,18 @@
  "name": "武汉大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-25T08:35:57.834Z",
- "total": 25,
+ "generatedAt": "2026-12-26T04:35:56.133Z",
+ "total": 26,
  "bySource": [
+  {
+   "sourceId": "notice-list",
+   "sourceName": "官网·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "ems-tzgg",
    "sourceName": "经济与管理学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "notice-list",
-   "sourceName": "官网·通知公告",
-   "count": 10
   },
   {
    "sourceId": "maths-tzgg",
@@ -24,20 +24,20 @@
  ],
  "units": [
   {
+   "id": "官网",
+   "name": "官网",
+   "sources": [
+    "官网·通知公告"
+   ],
+   "count": 11
+  },
+  {
    "id": "经济与管理学院",
    "name": "经济与管理学院",
    "sources": [
     "经济与管理学院·通知公告"
    ],
    "count": 11
-  },
-  {
-   "id": "官网",
-   "name": "官网",
-   "sources": [
-    "官网·通知公告"
-   ],
-   "count": 10
   },
   {
    "id": "数学与统计学院",
@@ -175,6 +175,21 @@
   }
  },
  "items": [
+  {
+   "id": "ca7681390c29bba9",
+   "sourceId": "notice-list",
+   "sourceName": "官网·通知公告",
+   "school": "whu",
+   "title": "珞珈讲坛第557讲预告",
+   "url": "https://www.whu.edu.cn/info/5231/281154.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T04:30:48.039Z",
+   "unit": "官网"
+  },
   {
    "id": "7e682119d8f1d04c",
    "sourceId": "ems-tzgg",

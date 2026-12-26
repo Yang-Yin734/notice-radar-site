@@ -3,13 +3,13 @@
  "name": "中南林业科技大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-25T08:35:34.040Z",
- "total": 119,
+ "generatedAt": "2026-12-26T04:35:32.477Z",
+ "total": 120,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "本科生院·通知公告",
-   "count": 18
+   "count": 19
   },
   {
    "sourceId": "econ-tzgg",
@@ -60,20 +60,20 @@
    "count": 20
   },
   {
+   "id": "本科生院",
+   "name": "本科生院",
+   "sources": [
+    "本科生院·通知公告"
+   ],
+   "count": 19
+  },
+  {
    "id": "经济管理学院",
    "name": "经济管理学院",
    "sources": [
     "经济管理学院·通知公告"
    ],
    "count": 19
-  },
-  {
-   "id": "本科生院",
-   "name": "本科生院",
-   "sources": [
-    "本科生院·通知公告"
-   ],
-   "count": 18
   },
   {
    "id": "法学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "8cf0e43d7d127a2c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "csuft",
+   "title": "关于2028届本科毕业生推荐免试攻读研究生工作安排的通知",
+   "url": "https://bksy.csuft.edu.cn/info/1151/20711.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T04:29:43.207Z",
+   "unit": "本科生院"
+  },
   {
    "id": "374c78863717af91",
    "sourceId": "jwc-tzgg",

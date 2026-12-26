@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-26T03:51:06.781Z",
- "total": 22530,
+ "generatedAt": "2026-12-26T04:35:59.707Z",
+ "total": 22536,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 5843
+   "sourceName": "本科生院·通知公告",
+   "count": 5845
   },
   {
    "sourceId": "foreign-tzgg",
@@ -79,8 +79,8 @@
   },
   {
    "sourceId": "env-tzgg",
-   "sourceName": "环境与建筑学院·通知公告",
-   "count": 384
+   "sourceName": "环境学院·通知公告",
+   "count": 385
   },
   {
    "sourceId": "ee-tzgg",
@@ -89,8 +89,8 @@
   },
   {
    "sourceId": "civil-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "count": 320
+   "sourceName": "土木工程学院·通知公告",
+   "count": 321
   },
   {
    "sourceId": "art-tzgg",
@@ -293,14 +293,14 @@
    "count": 32
   },
   {
-   "sourceId": "music-tzgg",
-   "sourceName": "音乐与舞蹈学院·通知公告",
+   "sourceId": "notice-list",
+   "sourceName": "官网·通知公告",
    "count": 31
   },
   {
-   "sourceId": "notice-list",
-   "sourceName": "官网·通知公告",
-   "count": 30
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐与舞蹈学院·通知公告",
+   "count": 31
   },
   {
    "sourceId": "clxy-tzgg",
@@ -1533,6 +1533,11 @@
    "count": 4
   },
   {
+   "sourceId": "zute-tzgg",
+   "sourceName": "浙江工业大学埃克塞特联合学院·通知公告",
+   "count": 4
+  },
+  {
    "sourceId": "zwxy-tzgg",
    "sourceName": "中国语言文化学院·通知公告",
    "count": 4
@@ -1640,11 +1645,6 @@
   {
    "sourceId": "zzyjy-tzgg",
    "sourceName": "现代竹业科技学院·通知公告",
-   "count": 3
-  },
-  {
-   "sourceId": "zute-tzgg",
-   "sourceName": "浙江工业大学埃克塞特联合学院·通知公告",
    "count": 3
   },
   {
@@ -1849,6 +1849,77 @@
   }
  ],
  "items": [
+  {
+   "id": "7a55e239f257f641",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境学院·通知公告",
+   "school": "sicau",
+   "title": "环境学院关于开展2026年筑梦奖学金评选工作的通知2026-12-26",
+   "url": "https://hjxy.sicau.edu.cn/info/1013/19063.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T04:31:03.483Z"
+  },
+  {
+   "id": "c9a546fb91d3b5c7",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "sicau",
+   "title": "关于开展2026年筑梦奖学金评选工作的通知",
+   "url": "https://tmgcxy.sicau.edu.cn/info/1046/12484.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T04:31:03.483Z"
+  },
+  {
+   "id": "ca7681390c29bba9",
+   "sourceId": "notice-list",
+   "sourceName": "官网·通知公告",
+   "school": "whu",
+   "title": "珞珈讲坛第557讲预告",
+   "url": "https://www.whu.edu.cn/info/5231/281154.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T04:30:48.039Z"
+  },
+  {
+   "id": "8cf0e43d7d127a2c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "csuft",
+   "title": "关于2028届本科毕业生推荐免试攻读研究生工作安排的通知",
+   "url": "https://bksy.csuft.edu.cn/info/1151/20711.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T04:29:43.207Z"
+  },
+  {
+   "id": "97aecd0298ac5e63",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113013408",
+   "title": "2027年上半年全国计算机等级考试报名通知",
+   "url": "https://www.ncstqgxy.edu.cn/contents/224/10123.html",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T04:21:01.598Z"
+  },
   {
    "id": "b990c2f390450987",
    "sourceId": "news",
@@ -243016,6 +243087,20 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T06:21:21.352Z"
+  },
+  {
+   "id": "a8703d6df0b235bf",
+   "sourceId": "zute-tzgg",
+   "sourceName": "浙江工业大学埃克塞特联合学院·通知公告",
+   "school": "zjut",
+   "title": "【本科生教育】2026-2027第二学期本科教学新增境外教材公示 2026年12月21日",
+   "url": "https://zute.zjut.edu.cn/cn/news/bkbkjbkjcbkjcg",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T04:31:04.263Z"
   },
   {
    "id": "114c0c3e4f31f482",
