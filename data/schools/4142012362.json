@@ -3,13 +3,13 @@
  "name": "武汉生物工程学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 49,
+ "generatedAt": "2026-12-26T22:59:38.890Z",
+ "total": 53,
  "bySource": [
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
-   "count": 16
+   "count": 17
   },
   {
    "sourceId": "sports-tzgg",
@@ -19,17 +19,17 @@
   {
    "sourceId": "pharm-tzgg",
    "sourceName": "医药学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 11
+   "count": 5
   },
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与技术学院·通知公告",
-   "count": 10
+   "count": 11
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 12
   }
  ],
  "units": [
@@ -39,7 +39,7 @@
    "sources": [
     "文学院·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "教务",
@@ -47,7 +47,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "生命科学与技术学院",
@@ -55,7 +55,7 @@
    "sources": [
     "生命科学与技术学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "体育学院",
@@ -71,7 +71,7 @@
    "sources": [
     "医药学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -161,7 +161,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-16T06:27:29.759Z",
    "unit": "文学院"
   },
   {
@@ -177,8 +177,23 @@
    "alsoIn": [],
    "deadline": "2026-12-15",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T08:26:42.625Z",
    "unit": "体育学院"
+  },
+  {
+   "id": "bb21ef2f253ff8d7",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "医药学院·通知公告",
+   "school": "4142012362",
+   "title": "医药学院2026-2027-2学期专业任选课清单",
+   "url": "https://www.whsw.cn/yyxy/info/1008/2103.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "医药学院"
   },
   {
    "id": "6e05e8029d366c3f",
@@ -192,7 +207,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "体育学院"
   },
   {
@@ -207,7 +222,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "文学院"
   },
   {
@@ -222,7 +237,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "文学院"
   },
   {
@@ -237,7 +252,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "文学院"
   },
   {
@@ -252,7 +267,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "文学院"
   },
   {
@@ -267,7 +282,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "文学院"
   },
   {
@@ -282,22 +297,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "文学院"
-  },
-  {
-   "id": "b4995cb877ead8f0",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4142012362",
-   "title": "文学院关于2025-2026学年校五好学生标兵候选人推荐名单的公示",
-   "url": "https://www.whsw.cn/wxy/info/1033/2677.htm",
-   "date": "2026-10-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "文学院"
   },
   {
@@ -312,22 +312,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "文学院"
   },
   {
-   "id": "cb7de6d5ea6e270c",
+   "id": "b4995cb877ead8f0",
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
    "school": "4142012362",
-   "title": "文学院2026-2027学年第一学期专业任选课明细公示",
-   "url": "https://www.whsw.cn/wxy/info/1033/2636.htm",
-   "date": "2026-06-18",
+   "title": "文学院关于2025-2026学年校五好学生标兵候选人推荐名单的公示",
+   "url": "https://www.whsw.cn/wxy/info/1033/2677.htm",
+   "date": "2026-10-12",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "文学院"
   },
   {
@@ -343,7 +343,7 @@
    "alsoIn": [],
    "deadline": "2026-06-18",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "体育学院"
   },
   {
@@ -358,8 +358,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "医药学院"
+  },
+  {
+   "id": "cb7de6d5ea6e270c",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4142012362",
+   "title": "文学院2026-2027学年第一学期专业任选课明细公示",
+   "url": "https://www.whsw.cn/wxy/info/1033/2636.htm",
+   "date": "2026-06-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "文学院"
   },
   {
    "id": "42544b05dc38b7e2",
@@ -373,7 +388,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "体育学院"
   },
   {
@@ -388,7 +403,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "文学院"
   },
   {
@@ -403,7 +418,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "文学院"
   },
   {
@@ -418,7 +433,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "体育学院"
   },
   {
@@ -434,7 +449,7 @@
    "alsoIn": [],
    "deadline": "2025-12-28",
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "文学院"
   },
   {
@@ -450,23 +465,8 @@
    "alsoIn": [],
    "deadline": "2025-12-12",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "体育学院"
-  },
-  {
-   "id": "5a666a863f926cf4",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4142012362",
-   "title": "文学院2025-2026-2学期专业任选课课程清单",
-   "url": "https://www.whsw.cn/wxy/info/1033/2346.htm",
-   "date": "2025-12-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "文学院"
   },
   {
    "id": "29ee072abd54fc90",
@@ -480,8 +480,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "医药学院"
+  },
+  {
+   "id": "5a666a863f926cf4",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4142012362",
+   "title": "文学院2025-2026-2学期专业任选课课程清单",
+   "url": "https://www.whsw.cn/wxy/info/1033/2346.htm",
+   "date": "2025-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "文学院"
   },
   {
    "id": "58e0868c59db1c0f",
@@ -495,7 +510,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "体育学院"
   },
   {
@@ -510,7 +525,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "文学院"
   },
   {
@@ -525,8 +540,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "体育学院"
+  },
+  {
+   "id": "964f32b3a76b676c",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4142012362",
+   "title": "文学院关于2024届毕业生开展《毕业实习》的通知",
+   "url": "https://www.whsw.cn/wxy/info/1033/1305.htm",
+   "date": "2023-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "文学院"
   },
   {
    "id": "1d0935d186e80db5",
@@ -540,8 +570,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
    "unit": "医药学院"
+  },
+  {
+   "id": "74c077dcc3f0fec5",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "4142012362",
+   "title": "关于武生院2026年实验室安全隐患“随手拍”大赛获奖名单的公示",
+   "url": "https://www.whsw.cn/sky/info/1158/2373.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T10:28:15.008Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "ba05253f7100db77",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "4142012362",
+   "title": "生命科学与技术学院2026-2027学年第二学期专业任选课明细公示",
+   "url": "https://www.whsw.cn/sky/info/1158/2372.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T10:28:15.008Z",
+   "unit": "生命科学与技术学院"
   },
   {
    "id": "ae9eb9409addbd56",
@@ -556,102 +616,187 @@
    "alsoIn": [],
    "deadline": "2027-03-29",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:59.460Z",
+   "firstSeenAt": "2026-12-16T06:27:29.023Z",
    "unit": "教务"
   },
   {
-   "id": "4005ae41807441f8",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "021aa85169acabce",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
    "school": "4142012362",
-   "title": "关于开展2026—2027学年第二学期专业任选课选课工作的通知",
-   "url": "https://www.whsw.cn/jwc/info/1059/6896.htm",
+   "title": "关于校级“第二届显微摄影大赛（2025）获奖名单的公示",
+   "url": "https://www.whsw.cn/sky/info/1158/2233.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-12-21",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:59.460Z",
-   "unit": "教务"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "生命科学与技术学院"
   },
   {
-   "id": "c9da3f4bda89b837",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "03363fce9ea0e0ac",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
    "school": "4142012362",
-   "title": "关于开展2026—2027学年第一学期公共选修课选课的通知",
-   "url": "https://www.whsw.cn/jwc/info/1059/6776.htm",
+   "title": "生命科学与技术学院关于2026—2027学年家庭经济困难学生认定结果的公示",
+   "url": "https://www.whsw.cn/sky/info/1158/2291.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-12-18",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:59.460Z",
-   "unit": "教务"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "生命科学与技术学院"
   },
   {
-   "id": "ff516211cd8da3fb",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "1547aff41ad6e5b9",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
    "school": "4142012362",
-   "title": "关于2026级本、专科生大学体育（分项）教学选课的通知",
-   "url": "https://www.whsw.cn/jwc/info/1059/6771.htm",
+   "title": "生命科学与技术学院2024-2025学年度“五好学生”“优秀学生干部”推荐名单公示",
+   "url": "https://www.whsw.cn/sky/info/1158/2184.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2027-09-23",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:59.460Z",
-   "unit": "教务"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "生命科学与技术学院"
   },
   {
-   "id": "e04ad902f7bb9de0",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "26acfadc026e2a31",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
    "school": "4142012362",
-   "title": "关于2026年9月全国计算机等级考试模拟上机练习及考试相关要求的通知",
-   "url": "https://www.whsw.cn/jwc/info/1059/6770.htm",
+   "title": "生命科学与技术学院2026-2027学年第一学期专业任选课明细公示",
+   "url": "https://www.whsw.cn/sky/info/1158/2267.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:59.460Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "生命科学与技术学院"
   },
   {
-   "id": "4142012362:c83f23a0e307756c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "61a662583661dfe7",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
    "school": "4142012362",
-   "title": "关于做好2026年下半年全国大学英语四、六级考试报名工作的通知",
-   "url": "https://www.whsw.cn/jwc/info/1059/6765.htm",
+   "title": "2026年“长河—阳春杯”大学生创新创业大赛生命科学与技术学院获奖项目名单公示",
+   "url": "https://www.whsw.cn/sky/info/1158/2241.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2027-09-10",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:59.460Z",
-   "unit": "教务"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "生命科学与技术学院"
   },
   {
-   "id": "b89425c548b8d8dd",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "6265c438ba2ed052",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
    "school": "4142012362",
-   "title": "关于2025级本科生大学体育（分项）教学选课的通知",
-   "url": "https://www.whsw.cn/jwc/info/1059/6762.htm",
+   "title": "生命科学与技术学院2022-2023-1学年专业技能劳动课程学分认定公示",
+   "url": "https://www.whsw.cn/sky/info/1158/1024.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2027-09-03",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "7f4c39c8a9eca502",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "4142012362",
+   "title": "生命科学与技术学院2024年国家奖、助学金评选信访接待通告",
+   "url": "https://www.whsw.cn/sky/info/1158/1912.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:59.460Z",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "8645d4c2e00c6e2b",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "医药学院·通知公告",
+   "school": "4142012362",
+   "title": "喜报·医药学院2025届毕业生考取硕士研究生光荣榜2025.7.8",
+   "url": "https://www.whsw.cn/yyxy/info/1008/1867.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "医药学院"
+  },
+  {
+   "id": "dfe13de38caa4225",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "4142012362",
+   "title": "生命科学与技术学院关于2021-2022学年度“五好学生”“优秀学生干部”评选结果公示",
+   "url": "https://www.whsw.cn/sky/info/1158/1019.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "fdbb71c1ede7f588",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4142012362",
+   "title": "专业竞赛",
+   "url": "https://www.whsw.cn/wxy/jxky/zyjs.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "fed4d5be032594cc",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "4142012362",
+   "title": "生命科学与技术学院2025-2026学年度国家奖学金、五好学生、优秀学生干部评选、家庭经济困难认定信访接待通告",
+   "url": "https://www.whsw.cn/sky/info/1158/2289.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:27:35.193Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "01282f985f6c3422",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142012362",
+   "title": "武汉生物工程学院关于2026年普通专升本考试考前的提示",
+   "url": "https://www.whsw.cn/jwc/info/1059/6556.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:26:55.494Z",
    "unit": "教务"
   },
   {
@@ -667,37 +812,55 @@
    "alsoIn": [],
    "deadline": "2027-09-21",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:59.460Z",
+   "firstSeenAt": "2026-12-15T06:26:55.494Z",
    "unit": "教务"
   },
   {
-   "id": "01282f985f6c3422",
+   "id": "4005ae41807441f8",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142012362",
-   "title": "武汉生物工程学院关于2026年普通专升本考试考前的提示",
-   "url": "https://www.whsw.cn/jwc/info/1059/6556.htm",
+   "title": "关于开展2026—2027学年第二学期专业任选课选课工作的通知",
+   "url": "https://www.whsw.cn/jwc/info/1059/6896.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "deadline": "2026-12-21",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:59.460Z",
+   "firstSeenAt": "2026-12-15T06:26:55.494Z",
    "unit": "教务"
   },
   {
-   "id": "bc43dc633e010c75",
+   "id": "4142012362:b36acb0ec42a20a4",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142012362",
-   "title": "关于2026年3月全国计算机等级考试模拟上机练习及考试相关要求的通知",
-   "url": "https://www.whsw.cn/jwc/info/1059/6502.htm",
+   "title": "关于做好2026年上半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://www.whsw.cn/jwc/info/1059/6488.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "deadline": "2027-03-17",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:59.460Z",
+   "firstSeenAt": "2026-12-15T06:26:55.494Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4142012362:c83f23a0e307756c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142012362",
+   "title": "关于做好2026年下半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://www.whsw.cn/jwc/info/1059/6765.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-10",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:26:55.494Z",
    "unit": "教务"
   },
   {
@@ -712,188 +875,86 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:59.460Z",
+   "firstSeenAt": "2026-12-15T06:26:55.494Z",
    "unit": "教务"
   },
   {
-   "id": "ba05253f7100db77",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学与技术学院·通知公告",
+   "id": "b89425c548b8d8dd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4142012362",
-   "title": "生命科学与技术学院2026-2027学年第二学期专业任选课明细公示",
-   "url": "https://www.whsw.cn/sky/info/1158/2372.htm",
+   "title": "关于2025级本科生大学体育（分项）教学选课的通知",
+   "url": "https://www.whsw.cn/jwc/info/1059/6762.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-03",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:26:55.494Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bc43dc633e010c75",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142012362",
+   "title": "关于2026年3月全国计算机等级考试模拟上机练习及考试相关要求的通知",
+   "url": "https://www.whsw.cn/jwc/info/1059/6502.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "生命科学与技术学院"
+   "firstSeenAt": "2026-12-15T06:26:55.494Z",
+   "unit": "教务"
   },
   {
-   "id": "03363fce9ea0e0ac",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学与技术学院·通知公告",
+   "id": "c9da3f4bda89b837",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4142012362",
-   "title": "生命科学与技术学院关于2026—2027学年家庭经济困难学生认定结果的公示",
-   "url": "https://www.whsw.cn/sky/info/1158/2291.htm",
+   "title": "关于开展2026—2027学年第一学期公共选修课选课的通知",
+   "url": "https://www.whsw.cn/jwc/info/1059/6776.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "生命科学与技术学院"
+   "deadline": "2026-12-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:26:55.494Z",
+   "unit": "教务"
   },
   {
-   "id": "fed4d5be032594cc",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学与技术学院·通知公告",
+   "id": "e04ad902f7bb9de0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4142012362",
-   "title": "生命科学与技术学院2025-2026学年度国家奖学金、五好学生、优秀学生干部评选、家庭经济困难认定信访接待通告",
-   "url": "https://www.whsw.cn/sky/info/1158/2289.htm",
+   "title": "关于2026年9月全国计算机等级考试模拟上机练习及考试相关要求的通知",
+   "url": "https://www.whsw.cn/jwc/info/1059/6770.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "生命科学与技术学院"
+   "firstSeenAt": "2026-12-15T06:26:55.494Z",
+   "unit": "教务"
   },
   {
-   "id": "26acfadc026e2a31",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学与技术学院·通知公告",
+   "id": "ff516211cd8da3fb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4142012362",
-   "title": "生命科学与技术学院2026-2027学年第一学期专业任选课明细公示",
-   "url": "https://www.whsw.cn/sky/info/1158/2267.htm",
+   "title": "关于2026级本、专科生大学体育（分项）教学选课的通知",
+   "url": "https://www.whsw.cn/jwc/info/1059/6771.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "deadline": "2027-09-23",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "生命科学与技术学院"
-  },
-  {
-   "id": "61a662583661dfe7",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学与技术学院·通知公告",
-   "school": "4142012362",
-   "title": "2026年“长河—阳春杯”大学生创新创业大赛生命科学与技术学院获奖项目名单公示",
-   "url": "https://www.whsw.cn/sky/info/1158/2241.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "生命科学与技术学院"
-  },
-  {
-   "id": "021aa85169acabce",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学与技术学院·通知公告",
-   "school": "4142012362",
-   "title": "关于校级“第二届显微摄影大赛（2025）获奖名单的公示",
-   "url": "https://www.whsw.cn/sky/info/1158/2233.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "生命科学与技术学院"
-  },
-  {
-   "id": "1547aff41ad6e5b9",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学与技术学院·通知公告",
-   "school": "4142012362",
-   "title": "生命科学与技术学院2024-2025学年度“五好学生”“优秀学生干部”推荐名单公示",
-   "url": "https://www.whsw.cn/sky/info/1158/2184.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "生命科学与技术学院"
-  },
-  {
-   "id": "7f4c39c8a9eca502",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学与技术学院·通知公告",
-   "school": "4142012362",
-   "title": "生命科学与技术学院2024年国家奖、助学金评选信访接待通告",
-   "url": "https://www.whsw.cn/sky/info/1158/1912.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "生命科学与技术学院"
-  },
-  {
-   "id": "6265c438ba2ed052",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学与技术学院·通知公告",
-   "school": "4142012362",
-   "title": "生命科学与技术学院2022-2023-1学年专业技能劳动课程学分认定公示",
-   "url": "https://www.whsw.cn/sky/info/1158/1024.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "生命科学与技术学院"
-  },
-  {
-   "id": "dfe13de38caa4225",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学与技术学院·通知公告",
-   "school": "4142012362",
-   "title": "生命科学与技术学院关于2021-2022学年度“五好学生”“优秀学生干部”评选结果公示",
-   "url": "https://www.whsw.cn/sky/info/1158/1019.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "生命科学与技术学院"
-  },
-  {
-   "id": "fdbb71c1ede7f588",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4142012362",
-   "title": "专业竞赛",
-   "url": "https://www.whsw.cn/wxy/jxky/zyjs.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "文学院"
-  },
-  {
-   "id": "8645d4c2e00c6e2b",
-   "sourceId": "pharm-tzgg",
-   "sourceName": "医药学院·通知公告",
-   "school": "4142012362",
-   "title": "喜报·医药学院2025届毕业生考取硕士研究生光荣榜2025.7.8",
-   "url": "https://www.whsw.cn/yyxy/info/1008/1867.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T22:51:55.629Z",
-   "unit": "医药学院"
+   "firstSeenAt": "2026-12-15T06:26:55.494Z",
+   "unit": "教务"
   }
  ]
 }

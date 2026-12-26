@@ -3,15 +3,23 @@
  "name": "民政职业大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T22:58:11.401Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -23,5 +31,52 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "4c7e9d41e732f764",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111014139",
+   "title": "2025-2026学年第二学期课程教材选用目录公示",
+   "url": "https://jwc.bcsa.edu.cn/info/1058/2081.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:37.158Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8843fc380aca99ce",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111014139",
+   "title": "关于本科层次职业教育学士学位授予单位及授权专业审核结果及申报材料的公示",
+   "url": "https://jwc.bcsa.edu.cn/info/1058/2252.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-17",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:37.158Z",
+   "unit": "教务"
+  },
+  {
+   "id": "97175ed20b175bfb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111014139",
+   "title": "关于2026年北京市职业教育教学改革项目拟推荐名单的公示",
+   "url": "https://jwc.bcsa.edu.cn/info/1058/2261.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:37.158Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,15 +3,36 @@
  "name": "烟台科技学院",
  "province": "山东省",
  "city": "烟台市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T22:59:23.482Z",
+ "total": 8,
+ "bySource": [
+  {
+   "sourceId": "ptjxy-tzgg",
+   "sourceName": "国际葡萄酒学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "国际葡萄酒学院",
    "name": "国际葡萄酒学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "国际葡萄酒学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "信息工程学院",
+   "name": "信息工程学院",
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "海洋工程学院",
@@ -22,12 +43,6 @@
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "信息工程学院",
-   "name": "信息工程学院",
    "sources": [],
    "count": 0
   }
@@ -92,5 +107,126 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "29570567edfb02ab",
+   "sourceId": "ptjxy-tzgg",
+   "sourceName": "国际葡萄酒学院·通知公告",
+   "school": "4137014002",
+   "title": "精细部署严抓考风——国际葡萄酒学院召开2026年下半年全国计算机等级考试专题会议",
+   "url": "https://ptjxy.ytkj.edu.cn/info/1117/4301.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:19.635Z",
+   "unit": "国际葡萄酒学院"
+  },
+  {
+   "id": "1c7483e4d9a519dc",
+   "sourceId": "ptjxy-tzgg",
+   "sourceName": "国际葡萄酒学院·通知公告",
+   "school": "4137014002",
+   "title": "关于举办2026年中国技协葡萄酒品酒师职业技能竞赛暨“鲁工杯”城市主导产业职业技能竞赛的通知",
+   "url": "https://ptjxy.ytkj.edu.cn/info/1117/3926.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:19.635Z",
+   "unit": "国际葡萄酒学院"
+  },
+  {
+   "id": "57846a9b017b9e25",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4137014002",
+   "title": "比赛| 信息工程学院关于召开“以赛为媒赋能未来”学生竞赛指导培训会的公告",
+   "url": "https://iei.ytkj.edu.cn/info/1080/3197.htm",
+   "date": "2026-08-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:19.635Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "b5ecc56873bd3b73",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4137014002",
+   "title": "企业宣讲| 信息工程学院关于举办2027届毕业生实习专场宣讲会的公告",
+   "url": "https://iei.ytkj.edu.cn/info/1080/3198.htm",
+   "date": "2026-06-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:19.635Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "a7552b4af24ca4fd",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4137014002",
+   "title": "讲座｜信息工程学院关于举办“课赛融通，知行合一”学科竞赛体系与创意创新实践课程群建设专题讲座公告",
+   "url": "https://iei.ytkj.edu.cn/info/1080/3184.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:19.635Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "61abbfa0abf6a2e7",
+   "sourceId": "ptjxy-tzgg",
+   "sourceName": "国际葡萄酒学院·通知公告",
+   "school": "4137014002",
+   "title": "关于举办2026年烟台市葡萄酒品酒职业技能竞赛的通知",
+   "url": "https://ptjxy.ytkj.edu.cn/info/1117/3692.htm",
+   "date": "2026-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:19.635Z",
+   "unit": "国际葡萄酒学院"
+  },
+  {
+   "id": "19f45a56ec54d354",
+   "sourceId": "ptjxy-tzgg",
+   "sourceName": "国际葡萄酒学院·通知公告",
+   "school": "4137014002",
+   "title": "关于举办2025年葡萄酒品酒师（四级） 国家职业技能培训鉴定考试的通知",
+   "url": "https://ptjxy.ytkj.edu.cn/info/1117/3438.htm",
+   "date": "2025-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:19.635Z",
+   "unit": "国际葡萄酒学院"
+  },
+  {
+   "id": "5c8f5f052788ff46",
+   "sourceId": "ptjxy-tzgg",
+   "sourceName": "国际葡萄酒学院·通知公告",
+   "school": "4137014002",
+   "title": "关于举办“张裕杯”2025年烟台市葡萄酒品酒职业技能竞赛的通知",
+   "url": "https://ptjxy.ytkj.edu.cn/info/1117/3354.htm",
+   "date": "2025-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:19.635Z",
+   "unit": "国际葡萄酒学院"
+  }
+ ]
 }

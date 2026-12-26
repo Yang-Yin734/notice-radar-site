@@ -3,28 +3,28 @@
  "name": "上海海洋大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 108,
+ "generatedAt": "2026-12-26T22:58:44.417Z",
+ "total": 116,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 23
+   "count": 27
   },
   {
    "sourceId": "engineering-tzgg",
    "sourceName": "工程学院·通知公告",
-   "count": 9
+   "count": 11
   },
   {
    "sourceId": "food-tzgg",
    "sourceName": "食品学院·通知公告",
-   "count": 13
+   "count": 14
   },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "海洋生物资源与管理学院·通知公告",
-   "count": 14
+   "count": 15
   },
   {
    "sourceId": "marxism-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 23
+   "count": 27
   },
   {
    "id": "海洋生物资源与管理学院",
@@ -60,7 +60,7 @@
    "sources": [
     "海洋生物资源与管理学院·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "食品学院",
@@ -68,7 +68,15 @@
    "sources": [
     "食品学院·通知公告"
    ],
-   "count": 13
+   "count": 14
+  },
+  {
+   "id": "工程学院",
+   "name": "工程学院",
+   "sources": [
+    "工程学院·通知公告"
+   ],
+   "count": 11
   },
   {
    "id": "马克思主义学院",
@@ -77,14 +85,6 @@
     "马克思主义学院·通知公告"
    ],
    "count": 10
-  },
-  {
-   "id": "工程学院",
-   "name": "工程学院",
-   "sources": [
-    "工程学院·通知公告"
-   ],
-   "count": 9
   },
   {
    "id": "水产与生命学院",
@@ -208,7 +208,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-23T06:22:15.874Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8f95038955edea2d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010264",
+   "title": "2026-2027学年本科生转专业实施方案及咨询安排",
+   "url": "https://jwc.shou.edu.cn/2026/1222/c11212a372430/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T10:22:40.708Z",
    "unit": "教务"
   },
   {
@@ -224,22 +239,7 @@
    "alsoIn": [],
    "deadline": "2027-01-07",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
-   "unit": "教务"
-  },
-  {
-   "id": "8f95038955edea2d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4131010264",
-   "title": "2026-2027学年本科生转专业实施方案及咨询安排",
-   "url": "https://jwc.shou.edu.cn/2026/1222/c11212a372430/page.htm",
-   "date": "2026-12-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-22T04:23:54.705Z",
    "unit": "教务"
   },
   {
@@ -254,7 +254,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-21T04:22:41.562Z",
    "unit": "工程学院"
   },
   {
@@ -269,7 +269,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-18T16:23:37.794Z",
    "unit": "食品学院"
   },
   {
@@ -284,23 +284,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-17T16:22:48.043Z",
    "unit": "海洋生物资源与管理学院"
-  },
-  {
-   "id": "f91596853b4f24cc",
-   "sourceId": "engineering-tzgg",
-   "sourceName": "工程学院·通知公告",
-   "school": "4131010264",
-   "title": "2026-2027学年第一学期工程学院本科生创新创业教育实践学分拟认定公示",
-   "url": "https://gcxy.shou.edu.cn/2026/1214/c11246a371983/page.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
-   "unit": "工程学院"
   },
   {
    "id": "d3969d0c5a2d3489",
@@ -314,8 +299,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "食品学院"
+  },
+  {
+   "id": "f91596853b4f24cc",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工程学院·通知公告",
+   "school": "4131010264",
+   "title": "2026-2027学年第一学期工程学院本科生创新创业教育实践学分拟认定公示",
+   "url": "https://gcxy.shou.edu.cn/2026/1214/c11246a371983/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "工程学院"
   },
   {
    "id": "a2dd58713b84d9f3",
@@ -329,7 +329,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
   },
   {
@@ -344,7 +344,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "工程学院"
   },
   {
@@ -359,37 +359,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
-   "unit": "教务"
-  },
-  {
-   "id": "df3c540093b18089",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4131010264",
-   "title": "关于结算2027届毕业生2026（1）学期重修学费的通知",
-   "url": "https://jwc.shou.edu.cn/2026/1203/c11212a358106/page.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
-   "unit": "教务"
-  },
-  {
-   "id": "1e5e7da45b2265a3",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4131010264",
-   "title": "上海海洋大学16门课程入选2026年上海市级重点课程立项建设名单",
-   "url": "https://jwc.shou.edu.cn/2026/1203/c11213a358087/page.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
   },
   {
@@ -404,8 +374,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "工程学院"
+  },
+  {
+   "id": "1e5e7da45b2265a3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010264",
+   "title": "上海海洋大学16门课程入选2026年上海市级重点课程立项建设名单",
+   "url": "https://jwc.shou.edu.cn/2026/1203/c11213a358087/page.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
+   "unit": "教务"
+  },
+  {
+   "id": "df3c540093b18089",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010264",
+   "title": "关于结算2027届毕业生2026（1）学期重修学费的通知",
+   "url": "https://jwc.shou.edu.cn/2026/1203/c11212a358106/page.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
+   "unit": "教务"
   },
   {
    "id": "4014bacfafae048a",
@@ -419,38 +419,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
-  },
-  {
-   "id": "59d87f052530adec",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4131010264",
-   "title": "上海市2026年下半年全国大学英语四、六级考试考生须知&考生守则",
-   "url": "https://jwc.shou.edu.cn/2026/1130/c11212a357933/page.htm",
-   "date": "2026-11-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
-   "unit": "教务"
-  },
-  {
-   "id": "4b89bfb424635078",
-   "sourceId": "food-tzgg",
-   "sourceName": "食品学院·通知公告",
-   "school": "4131010264",
-   "title": "第二届“元一杯”食品创新创意大赛 ——上海海洋大学校赛获奖结果公示",
-   "url": "https://spxy.shou.edu.cn/2026/1130/c17577a357967/page.htm",
-   "date": "2026-11-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
-   "unit": "食品学院"
   },
   {
    "id": "1715a4d3ebad9062",
@@ -464,8 +434,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "食品学院"
+  },
+  {
+   "id": "4b89bfb424635078",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品学院·通知公告",
+   "school": "4131010264",
+   "title": "第二届“元一杯”食品创新创意大赛 ——上海海洋大学校赛获奖结果公示",
+   "url": "https://spxy.shou.edu.cn/2026/1130/c17577a357967/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "食品学院"
+  },
+  {
+   "id": "59d87f052530adec",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010264",
+   "title": "上海市2026年下半年全国大学英语四、六级考试考生须知&考生守则",
+   "url": "https://jwc.shou.edu.cn/2026/1130/c11212a357933/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
+   "unit": "教务"
   },
   {
    "id": "0845db1ef48a5210",
@@ -479,7 +479,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "食品学院"
   },
   {
@@ -494,7 +494,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
+   "unit": "教务"
+  },
+  {
+   "id": "95dc29932b25d2ff",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010264",
+   "title": "2026-2027学年第1学期考试安排（第11-12周）",
+   "url": "https://jwc.shou.edu.cn/2026/1120/c11212a357691/page.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
   },
   {
@@ -509,7 +524,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
   },
   {
@@ -524,7 +539,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "食品学院"
   },
   {
@@ -539,22 +554,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "食品学院"
   },
   {
-   "id": "10758ab80576a666",
+   "id": "82ab6a7f7aba0cfd",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4131010264",
-   "title": "2026-2027学年春季学期日本岩手大学交流本科生名单公示",
-   "url": "https://jwc.shou.edu.cn/2026/1116/c11213a357537/page.htm",
+   "title": "2027年全国高等学校英语专业四、八级考试报名缴费通知",
+   "url": "https://jwc.shou.edu.cn/2026/1117/c11212a357581/page.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cc3e91b678187db1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010264",
+   "title": "2026年下半年大学英语四、六级口语模拟考试通知",
+   "url": "https://jwc.shou.edu.cn/2026/1116/c11212a357536/page.htm",
    "date": "2026-11-16",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T02:22:53.525Z",
    "unit": "教务"
   },
   {
@@ -569,7 +600,52 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "食品学院"
+  },
+  {
+   "id": "10758ab80576a666",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010264",
+   "title": "2026-2027学年春季学期日本岩手大学交流本科生名单公示",
+   "url": "https://jwc.shou.edu.cn/2026/1116/c11213a357537/page.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
+   "unit": "教务"
+  },
+  {
+   "id": "34fe1098ecfc4d7e",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品学院·通知公告",
+   "school": "4131010264",
+   "title": "【公示】上海海洋大学食品学院2025-2026学年专项奖学金初审名单公示",
+   "url": "https://spxy.shou.edu.cn/2026/1112/c17577a357404/page.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "食品学院"
+  },
+  {
+   "id": "b21890bf314aa892",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品学院·通知公告",
+   "school": "4131010264",
+   "title": "【公示】上海海洋大学食品学院2025-2026学年爱普奖学金（本科生）初审名单公示",
+   "url": "https://spxy.shou.edu.cn/2026/1112/c17577a357405/page.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "食品学院"
   },
   {
@@ -584,38 +660,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
-  },
-  {
-   "id": "b21890bf314aa892",
-   "sourceId": "food-tzgg",
-   "sourceName": "食品学院·通知公告",
-   "school": "4131010264",
-   "title": "【公示】上海海洋大学食品学院2025-2026学年爱普奖学金（本科生）初审名单公示",
-   "url": "https://spxy.shou.edu.cn/2026/1112/c17577a357405/page.htm",
-   "date": "2026-11-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
-   "unit": "食品学院"
-  },
-  {
-   "id": "34fe1098ecfc4d7e",
-   "sourceId": "food-tzgg",
-   "sourceName": "食品学院·通知公告",
-   "school": "4131010264",
-   "title": "【公示】上海海洋大学食品学院2025-2026学年专项奖学金初审名单公示",
-   "url": "https://spxy.shou.edu.cn/2026/1112/c17577a357404/page.htm",
-   "date": "2026-11-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
-   "unit": "食品学院"
   },
   {
    "id": "c231e2ecaa53a07b",
@@ -629,7 +675,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
   },
   {
@@ -644,7 +690,82 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "食品学院"
+  },
+  {
+   "id": "4c2fdd833f37ccd7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010264",
+   "title": "关于登录教育部学信网核查学籍信息的通知",
+   "url": "https://jwc.shou.edu.cn/2026/1109/c11212a357241/page.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
+   "unit": "教务"
+  },
+  {
+   "id": "07d52a4441b53569",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品学院·通知公告",
+   "school": "4131010264",
+   "title": "第二届食品创新创意大赛入围复赛名单",
+   "url": "https://spxy.shou.edu.cn/2026/1102/c17577a356998/page.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "食品学院"
+  },
+  {
+   "id": "a3b3af817d694ce3",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品学院·通知公告",
+   "school": "4131010264",
+   "title": "食品学院 2025-2026 学年本科生先进个人公示",
+   "url": "https://spxy.shou.edu.cn/2026/1102/c17577a357000/page.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "食品学院"
+  },
+  {
+   "id": "c629b8ef3df856f4",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工程学院·通知公告",
+   "school": "4131010264",
+   "title": "关于工程学院2025-2026学年第二学期人民奖学金、单项奖学金名单公示",
+   "url": "https://gcxy.shou.edu.cn/2026/1102/c11246a356992/page.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "工程学院"
+  },
+  {
+   "id": "e5d049d6fe757f03",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品学院·通知公告",
+   "school": "4131010264",
+   "title": "食品学院2025-2026学年秋季学期先进集体拟推名单公示",
+   "url": "https://spxy.shou.edu.cn/2026/1102/c17577a356999/page.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "食品学院"
   },
   {
@@ -659,53 +780,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "工程学院"
-  },
-  {
-   "id": "c629b8ef3df856f4",
-   "sourceId": "engineering-tzgg",
-   "sourceName": "工程学院·通知公告",
-   "school": "4131010264",
-   "title": "关于工程学院2025-2026学年第二学期人民奖学金、单项奖学金名单公示",
-   "url": "https://gcxy.shou.edu.cn/2026/1102/c11246a356992/page.htm",
-   "date": "2026-11-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
-   "unit": "工程学院"
-  },
-  {
-   "id": "a3b3af817d694ce3",
-   "sourceId": "food-tzgg",
-   "sourceName": "食品学院·通知公告",
-   "school": "4131010264",
-   "title": "食品学院 2025-2026 学年本科生先进个人公示",
-   "url": "https://spxy.shou.edu.cn/2026/1102/c17577a357000/page.htm",
-   "date": "2026-11-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
-   "unit": "食品学院"
-  },
-  {
-   "id": "07d52a4441b53569",
-   "sourceId": "food-tzgg",
-   "sourceName": "食品学院·通知公告",
-   "school": "4131010264",
-   "title": "第二届食品创新创意大赛入围复赛名单",
-   "url": "https://spxy.shou.edu.cn/2026/1102/c17577a356998/page.htm",
-   "date": "2026-11-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
-   "unit": "食品学院"
   },
   {
    "id": "5abf96f7e93df16f",
@@ -719,7 +795,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
   },
   {
@@ -734,7 +810,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
   },
   {
@@ -749,7 +825,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
   },
   {
@@ -764,7 +840,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
   },
   {
@@ -780,7 +856,7 @@
    "alsoIn": [],
    "deadline": "2026-10-17",
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "海洋生物资源与管理学院"
   },
   {
@@ -795,7 +871,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "马克思主义学院"
   },
   {
@@ -810,23 +886,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
-  },
-  {
-   "id": "375086fa081fc038",
-   "sourceId": "engineering-tzgg",
-   "sourceName": "工程学院·通知公告",
-   "school": "4131010264",
-   "title": "工程学院2025-2026学年专项奖学金评选通知",
-   "url": "https://gcxy.shou.edu.cn/2026/1011/c11246a356026/page.htm",
-   "date": "2026-10-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
-   "unit": "工程学院"
   },
   {
    "id": "35a95a358b8c79e9",
@@ -840,7 +901,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "工程学院"
+  },
+  {
+   "id": "375086fa081fc038",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工程学院·通知公告",
+   "school": "4131010264",
+   "title": "工程学院2025-2026学年专项奖学金评选通知",
+   "url": "https://gcxy.shou.edu.cn/2026/1011/c11246a356026/page.htm",
+   "date": "2026-10-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "工程学院"
   },
   {
@@ -855,7 +931,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -870,23 +946,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "马克思主义学院"
-  },
-  {
-   "id": "3e6205f7e6efe49c",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息学院·通知公告",
-   "school": "4131010264",
-   "title": "上海海洋大学信息学院 2026-2027 学年秋季学期国家助学金初审公示",
-   "url": "https://xxxy.shou.edu.cn/2026/1008/c19047a356227/page.htm",
-   "date": "2026-10-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
-   "unit": "信息学院"
   },
   {
    "id": "20f77dacc26b2a23",
@@ -900,8 +961,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "工程学院"
+  },
+  {
+   "id": "3e6205f7e6efe49c",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息学院·通知公告",
+   "school": "4131010264",
+   "title": "上海海洋大学信息学院 2026-2027 学年秋季学期国家助学金初审公示",
+   "url": "https://xxxy.shou.edu.cn/2026/1008/c19047a356227/page.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "信息学院"
   },
   {
    "id": "8f761d57c3366101",
@@ -915,8 +991,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "83b9ef0cbb490087",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工程学院·通知公告",
+   "school": "4131010264",
+   "title": "工程学院2026年上海海洋大学“学生海外学习、实习项目”资助名单初审公示",
+   "url": "https://gcxy.shou.edu.cn/2026/0930/c11246a355796/page.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "工程学院"
+  },
+  {
+   "id": "0772b70d407e9355",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工程学院·通知公告",
+   "school": "4131010264",
+   "title": "关于工程学院2025-2026学年国家奖学金、国家励志奖学金、上海市奖学金名单公示",
+   "url": "https://gcxy.shou.edu.cn/2026/0929/c11246a355791/page.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "工程学院"
   },
   {
    "id": "b9f975be5f03dcbb",
@@ -930,7 +1036,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -946,7 +1052,7 @@
    "alsoIn": [],
    "deadline": "2026-12-08",
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
   },
   {
@@ -962,7 +1068,7 @@
    "alsoIn": [],
    "deadline": "2026-12-08",
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
   },
   {
@@ -977,7 +1083,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -992,7 +1098,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1007,7 +1113,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1022,7 +1128,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
   },
   {
@@ -1037,7 +1143,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1052,23 +1158,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:34.309Z",
+   "firstSeenAt": "2026-12-15T05:03:19.136Z",
    "unit": "教务"
-  },
-  {
-   "id": "dcfe0f6854002c73",
-   "sourceId": "sem-tzgg",
-   "sourceName": "海洋生物资源与管理学院·通知公告",
-   "school": "4131010264",
-   "title": "海洋生物资源与管理学院关于2027年优秀应届本科毕业生免试攻读研究生的拟推荐名单公示",
-   "url": "https://hyxy.shou.edu.cn/2026/0907/c7567a355049/page.htm",
-   "date": "2026-09-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
-   "unit": "海洋生物资源与管理学院"
   },
   {
    "id": "028bed84e4884b89",
@@ -1082,7 +1173,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "海洋生物资源与管理学院"
+  },
+  {
+   "id": "dcfe0f6854002c73",
+   "sourceId": "sem-tzgg",
+   "sourceName": "海洋生物资源与管理学院·通知公告",
+   "school": "4131010264",
+   "title": "海洋生物资源与管理学院关于2027年优秀应届本科毕业生免试攻读研究生的拟推荐名单公示",
+   "url": "https://hyxy.shou.edu.cn/2026/0907/c7567a355049/page.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "海洋生物资源与管理学院"
   },
   {
@@ -1097,7 +1203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "海洋生物资源与管理学院"
   },
   {
@@ -1113,7 +1219,7 @@
    "alsoIn": [],
    "deadline": "2026-08-10",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "海洋生物资源与管理学院"
   },
   {
@@ -1128,7 +1234,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "海洋生物资源与管理学院"
   },
   {
@@ -1143,7 +1249,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "海洋生物资源与管理学院"
   },
   {
@@ -1158,7 +1264,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1173,7 +1279,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "海洋生物资源与管理学院"
   },
   {
@@ -1188,7 +1294,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "海洋生物资源与管理学院"
   },
   {
@@ -1203,7 +1309,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1218,7 +1324,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "海洋生物资源与管理学院"
   },
   {
@@ -1233,7 +1339,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "海洋生物资源与管理学院"
   },
   {
@@ -1248,7 +1354,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1263,7 +1369,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1278,7 +1384,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "海洋生物资源与管理学院"
   },
   {
@@ -1293,7 +1399,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1308,7 +1414,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1323,7 +1429,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1338,7 +1444,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1353,7 +1459,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1368,7 +1474,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "海洋生物资源与管理学院"
   },
   {
@@ -1383,8 +1489,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "1699892ec80ea71d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "海洋生物资源与管理学院·通知公告",
+   "school": "4131010264",
+   "title": "海洋生物资源与管理学院2025-2026学年秋季学期创新学分拟认定结果公示",
+   "url": "https://hyxy.shou.edu.cn/2025/1218/c7567a349344/page.htm",
+   "date": "2025-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "海洋生物资源与管理学院"
   },
   {
    "id": "cb304fba132399c4",
@@ -1398,7 +1519,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1413,22 +1534,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
-   "unit": "信息学院"
-  },
-  {
-   "id": "f1f2a17a385b6dbd",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息学院·通知公告",
-   "school": "4131010264",
-   "title": "上海海洋大学信息学院2025-2026学年上海市慈善基金会手拉手助学资助拟推荐名单公示",
-   "url": "https://xxxy.shou.edu.cn/2025/1103/c19047a356242/page.htm",
-   "date": "2025-11-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1443,7 +1549,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "信息学院"
+  },
+  {
+   "id": "f1f2a17a385b6dbd",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息学院·通知公告",
+   "school": "4131010264",
+   "title": "上海海洋大学信息学院2025-2026学年上海市慈善基金会手拉手助学资助拟推荐名单公示",
+   "url": "https://xxxy.shou.edu.cn/2025/1103/c19047a356242/page.htm",
+   "date": "2025-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1458,7 +1579,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1473,7 +1594,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1488,7 +1609,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1503,22 +1624,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
-   "unit": "信息学院"
-  },
-  {
-   "id": "7f49f85a52550c6c",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息学院·通知公告",
-   "school": "4131010264",
-   "title": "关于调整信息学院2024-2025学年国家奖学金拟获奖学生名单的公示",
-   "url": "https://xxxy.shou.edu.cn/2025/1009/c19047a356247/page.htm",
-   "date": "2025-10-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1533,7 +1639,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
+   "unit": "信息学院"
+  },
+  {
+   "id": "7f49f85a52550c6c",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息学院·通知公告",
+   "school": "4131010264",
+   "title": "关于调整信息学院2024-2025学年国家奖学金拟获奖学生名单的公示",
+   "url": "https://xxxy.shou.edu.cn/2025/1009/c19047a356247/page.htm",
+   "date": "2025-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1548,7 +1669,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1563,7 +1684,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1578,7 +1699,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1593,7 +1714,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1608,7 +1729,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1623,7 +1744,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1638,7 +1759,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1653,7 +1774,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1668,7 +1789,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1683,7 +1804,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1698,7 +1819,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1713,7 +1834,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1728,7 +1849,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1743,7 +1864,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1758,7 +1879,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1773,7 +1894,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1788,7 +1909,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1803,7 +1924,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   },
   {
@@ -1818,7 +1939,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T18:50:30.447Z",
+   "firstSeenAt": "2026-12-15T05:04:09.046Z",
    "unit": "信息学院"
   }
  ]

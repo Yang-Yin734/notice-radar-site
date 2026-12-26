@@ -3,33 +3,62 @@
  "name": "重庆文理学院",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-26T23:00:03.990Z",
+ "total": 23,
+ "bySource": [
   {
-   "id": "城市建设工程学院",
-   "name": "城市建设工程学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 9
   },
   {
-   "id": "工程训练中心创新创业学院",
-   "name": "工程训练中心创新创业学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工程训练中心创新创业学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "城市建设工程学院·通知公告",
+   "count": 5
+  }
+ ],
+ "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "化学与环境工程学院",
    "name": "化学与环境工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "化学与环境工程学院·通知公告"
+   ],
+   "count": 6
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
+   "id": "城市建设工程学院",
+   "name": "城市建设工程学院",
+   "sources": [
+    "城市建设工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "工程训练中心创新创业学院",
+   "name": "工程训练中心创新创业学院",
+   "sources": [
+    "工程训练中心创新创业学院·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -68,5 +97,356 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "631ede9250847e8b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010642",
+   "title": "关于开展2026—2027学年第一学期期末集中考试督导巡考的通知",
+   "url": "http://ehall.cqwu.edu.cn/publicapp/sys/tzggxt/noticeDetail.do?noticeId=439814#/noticeDetail",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T10:31:03.613Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d7d47fbdce5e87f3",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工程训练中心创新创业学院·通知公告",
+   "school": "4150010642",
+   "title": "关于拟推荐参加第十期“优创优帮”大学生创业扶持计划市级片区遴选项目名单的公示",
+   "url": "https://cxcy.cqwu.edu.cn/article_439525.html",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "教务·通知公告"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:28:14.188Z",
+   "unit": "工程训练中心创新创业学院"
+  },
+  {
+   "id": "af61db9a31a23aab",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010642",
+   "title": "关于公布2026级本科生转专业资格审查结果的通告",
+   "url": "http://ehall.cqwu.edu.cn/publicapp/sys/tzggxt/noticeDetail.do?noticeId=439533#/noticeDetail",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:27:51.360Z",
+   "unit": "教务"
+  },
+  {
+   "id": "179f3c4beb4ae309",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010642",
+   "title": "关于2027年全国硕士研究生招生考试期间关闭考试区域网络的通知",
+   "url": "http://ehall.cqwu.edu.cn/publicapp/sys/tzggxt/noticeDetail.do?noticeId=439460#/noticeDetail",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T04:27:16.418Z",
+   "unit": "教务"
+  },
+  {
+   "id": "07fb6fc053853a58",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010642",
+   "title": "关于第十七届全国大学生电子商务“创新、创意及创业”挑战赛校赛报名的通知",
+   "url": "http://ehall.cqwu.edu.cn/publicapp/sys/tzggxt/noticeDetail.do?noticeId=439371#/noticeDetail",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T08:27:48.616Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5638f5fe83c274ad",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010642",
+   "title": "重庆文理学院关于2026年度筑梦奖学金获奖学生初审名单的公示",
+   "url": "http://ehall.cqwu.edu.cn/publicapp/sys/tzggxt/noticeDetail.do?noticeId=439296#/noticeDetail",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T04:28:19.698Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e609a9386c1ee045",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010642",
+   "title": "关于公布2026级全日制本科学生转专业计划接收人数及考核方案的通知",
+   "url": "http://ehall.cqwu.edu.cn/publicapp/sys/tzggxt/noticeDetail.do?noticeId=439252#/noticeDetail",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:30:00.093Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ab3ff6fea6718ecb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010642",
+   "title": "关于开展2026—2027学年第一学期智慧树通识教育网络选修课程考试的通知",
+   "url": "http://ehall.cqwu.edu.cn/publicapp/sys/tzggxt/noticeDetail.do?noticeId=439247#/noticeDetail",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:28:21.909Z",
+   "unit": "教务"
+  },
+  {
+   "id": "89abcaaa7b415c22",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010642",
+   "title": "关于2026年全国硕士研究生招生考试期间停课的通知",
+   "url": "http://ehall.cqwu.edu.cn/publicapp/sys/tzggxt/noticeDetail.do?noticeId=439154#/noticeDetail",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:03.568Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d4789a6992afc8cd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010642",
+   "title": "关于拟推荐参加第十期“优创优帮”大学生创业扶持计划重庆文理学院校内选拔赛项目名单的公示",
+   "url": "http://ehall.cqwu.edu.cn/publicapp/sys/tzggxt/noticeDetail.do?noticeId=439117#/noticeDetail",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "工程训练中心创新创业学院·通知公告"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "教务"
+  },
+  {
+   "id": "72c086148d03cfa2",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工程训练中心创新创业学院·通知公告",
+   "school": "4150010642",
+   "title": "关于报送2027届毕业生自主创业材料的通知",
+   "url": "https://cxcy.cqwu.edu.cn/article_438286.html",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "工程训练中心创新创业学院"
+  },
+  {
+   "id": "106bee9003eada81",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工程训练中心创新创业学院·通知公告",
+   "school": "4150010642",
+   "title": "关于2026年下半年创业孵化基地入驻项目评审结果的公示",
+   "url": "https://cxcy.cqwu.edu.cn/article_436225.html",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-06",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "工程训练中心创新创业学院"
+  },
+  {
+   "id": "0e2d9da2cae37d7f",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "school": "4150010642",
+   "title": "化学与环境工程学院关于2026-2027学年学生学费减免拟推荐结果的公示",
+   "url": "https://chem.cqwu.edu.cn/article_437127.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "化学与环境工程学院"
+  },
+  {
+   "id": "6c0df0df3dd60126",
+   "sourceId": "civil-tzgg",
+   "sourceName": "城市建设工程学院·通知公告",
+   "school": "4150010642",
+   "title": "城市建设工程学院 2026年社会奖学金拟评定名单公示",
+   "url": "https://tm.cqwu.edu.cn/article_437077.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "城市建设工程学院"
+  },
+  {
+   "id": "79794d2ca3249ad8",
+   "sourceId": "civil-tzgg",
+   "sourceName": "城市建设工程学院·通知公告",
+   "school": "4150010642",
+   "title": "城市建设工程学院2027届优秀本科毕业生评选结果公示",
+   "url": "https://tm.cqwu.edu.cn/article_438073.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "城市建设工程学院"
+  },
+  {
+   "id": "7a39a59601eacb65",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "school": "4150010642",
+   "title": "化学与环境工程学院关于2025-2026学年社会奖学金评选结果的公示",
+   "url": "https://chem.cqwu.edu.cn/article_437126.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "化学与环境工程学院"
+  },
+  {
+   "id": "8c44784b9f9d36a2",
+   "sourceId": "civil-tzgg",
+   "sourceName": "城市建设工程学院·通知公告",
+   "school": "4150010642",
+   "title": "城市建设工程学院墨绘蓝图——校园建筑图纸手绘竞赛结果公示",
+   "url": "https://tm.cqwu.edu.cn/article_438267.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "城市建设工程学院"
+  },
+  {
+   "id": "946b58964ae57ba2",
+   "sourceId": "civil-tzgg",
+   "sourceName": "城市建设工程学院·通知公告",
+   "school": "4150010642",
+   "title": "城市建设工程学院2026年度筑梦奖学金拟评定名单公示",
+   "url": "https://tm.cqwu.edu.cn/article_439039.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "城市建设工程学院"
+  },
+  {
+   "id": "a4342dc004119348",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "school": "4150010642",
+   "title": "关于拟评选2027届优秀本科毕业生的公示",
+   "url": "https://chem.cqwu.edu.cn/article_437808.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "化学与环境工程学院"
+  },
+  {
+   "id": "c16551c2a0b5a8df",
+   "sourceId": "civil-tzgg",
+   "sourceName": "城市建设工程学院·通知公告",
+   "school": "4150010642",
+   "title": "城市建设工程学院 2026年年度学业优秀奖学金拟评定名单公示",
+   "url": "https://tm.cqwu.edu.cn/article_437348.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "城市建设工程学院"
+  },
+  {
+   "id": "cc0abba0680f283b",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "school": "4150010642",
+   "title": "化学与环境工程学院关于2025-2026学年专项奖学金评选的公示",
+   "url": "https://chem.cqwu.edu.cn/article_437125.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "化学与环境工程学院"
+  },
+  {
+   "id": "daba5e086497d36a",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "school": "4150010642",
+   "title": "关于2026年度筑梦奖学金拟推荐学生名单的公示",
+   "url": "https://chem.cqwu.edu.cn/article_438752.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "化学与环境工程学院"
+  },
+  {
+   "id": "e0ed9afd46ecf1db",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "school": "4150010642",
+   "title": "化学与环境工程学院关于2026—2027学年国家助学金评定结果的公示",
+   "url": "https://chem.cqwu.edu.cn/article_434861.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.931Z",
+   "unit": "化学与环境工程学院"
+  }
+ ]
 }

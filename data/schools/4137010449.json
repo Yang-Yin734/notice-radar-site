@@ -3,15 +3,23 @@
  "name": "山东航空学院",
  "province": "山东省",
  "city": "滨州市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T22:59:18.192Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -32,5 +40,21 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "425248bc851e36a1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010449",
+   "title": "学校领导巡视本专科生期末考试工作",
+   "url": "http://jwc.bzu.edu.cn/2026/0707/c15876a299504/page.htm",
+   "date": "2026-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:39.357Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,21 +3,49 @@
  "name": "南昌交通学院",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-26T22:59:14.051Z",
+ "total": 8,
+ "bySource": [
   {
-   "id": "交通运输学院",
-   "name": "交通运输学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
   },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与体育学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "transport-tzgg",
+   "sourceName": "交通运输学院·通知公告",
+   "count": 1
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "艺术与体育学院",
+   "name": "艺术与体育学院",
+   "sources": [
+    "艺术与体育学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "交通运输学院",
+   "name": "交通运输学院",
+   "sources": [
+    "交通运输学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "马克思主义学院",
@@ -28,12 +56,6 @@
   {
    "id": "文法学院",
    "name": "文法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "艺术与体育学院",
-   "name": "艺术与体育学院",
    "sources": [],
    "count": 0
   },
@@ -83,5 +105,127 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "7e2406e9f6c2ea89",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013431",
+   "title": "关于2026年新增学士学位授予专业的公示",
+   "url": "https://jwc.ncjti.edu.cn/info/1025/2967.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T06:26:19.884Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7a0a595bca0e37b8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013431",
+   "title": "关于第二期试题库建设项目验收结果的公示",
+   "url": "https://jwc.ncjti.edu.cn/info/1025/2961.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T06:25:21.047Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fee7aba1cef30f2e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013431",
+   "title": "关于第五批课程思政示范课建设项目结项答辩结果的公示",
+   "url": "https://jwc.ncjti.edu.cn/info/1025/2960.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T06:25:21.047Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bd4fd0feacb15ec9",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与体育学院·通知公告",
+   "school": "4136013431",
+   "title": "关于公布“2026‘文字的视觉力’创意大赛”校赛获奖名单的通知",
+   "url": "https://ysytyxy.ncjti.edu.cn/info/1054/3967.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:25.355Z",
+   "unit": "艺术与体育学院"
+  },
+  {
+   "id": "b62219b657da5d8a",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与体育学院·通知公告",
+   "school": "4136013431",
+   "title": "关于举办2026年新锐设计竞赛·华灿奖校园选拔赛的通知",
+   "url": "https://ysytyxy.ncjti.edu.cn/info/1054/3783.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:25.355Z",
+   "unit": "艺术与体育学院"
+  },
+  {
+   "id": "d8dae766814ba7c2",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与体育学院·通知公告",
+   "school": "4136013431",
+   "title": "关于2026年9月全国计算机等级考试报名的通知",
+   "url": "https://ysytyxy.ncjti.edu.cn/info/1054/3646.htm",
+   "date": "2026-06-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-21",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:25.355Z",
+   "unit": "艺术与体育学院"
+  },
+  {
+   "id": "0f0c40ab6f146f6e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013431",
+   "title": "补办学历证明书及学位证明书流程图示",
+   "url": "https://jwc.ncjti.edu.cn/info/1025/1779.htm",
+   "date": "2024-08-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:39.030Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d46a6163f0f6c910",
+   "sourceId": "transport-tzgg",
+   "sourceName": "交通运输学院·通知公告",
+   "school": "4136013431",
+   "title": "关于2026—2027学年第一学期电气工程及其自动化专业转专业笔试通过名单的公示",
+   "url": "https://jtysxy.ncjti.edu.cn/info/1053/2934.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:24:15.971Z",
+   "unit": "交通运输学院"
+  }
+ ]
 }

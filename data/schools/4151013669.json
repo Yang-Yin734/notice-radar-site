@@ -3,15 +3,23 @@
  "name": "四川传媒学院",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T23:00:11.477Z",
+ "total": 7,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -32,5 +40,113 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "40dbdcb8a225f755",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013669",
+   "title": "2027年全国硕士研究生招生考试四川传媒学院考点（5146） 考试公告",
+   "url": "https://www.scmc.edu.cn/html/840/2026-12-14/content-4802.html",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.147Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5acd01b4fc153980",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013669",
+   "title": "四川省2026年普通高校专升本考试四川传媒学院考点（考点代码0119）考试公告",
+   "url": "https://jwc.scmc.edu.cn/2026_04/10_10/content-54103.html",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.147Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4151013669:edf29d511478ca2a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013669",
+   "title": "关于2026年上半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://www.scmc.edu.cn/html/840/2026-03-24/content-4566.html",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.147Z",
+   "unit": "教务"
+  },
+  {
+   "id": "30de2c45fe5c7890",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013669",
+   "title": "2026年全国硕士研究生招生考试四川传媒学院考点（5146）考试公告",
+   "url": "https://www.scmc.edu.cn/html/840/2025-12-17/content-4521.html",
+   "date": "2025-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.147Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4a1b7e83cc7a52f3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013669",
+   "title": "四川传媒学院报考点(5146) 2026年全国硕士研究生招生考试报名信息网上确认公告",
+   "url": "https://www.scmc.edu.cn/html/840/2025-10-30/content-4491.html",
+   "date": "2025-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-11-05",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.147Z",
+   "unit": "教务"
+  },
+  {
+   "id": "80cbc3d9913c1c04",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013669",
+   "title": "2026年全国硕士研究生招生考试四川传媒学院（5146）考点网上报名公告",
+   "url": "https://www.scmc.edu.cn/html/840/2025-10-10/content-4472.html",
+   "date": "2025-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-10-27",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.147Z",
+   "unit": "教务"
+  },
+  {
+   "id": "eb1659661f76f710",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013669",
+   "title": "2025年上半年全国大学英语四、六级考试（笔试）四川传媒学院考点考前温馨提示",
+   "url": "https://www.scmc.edu.cn/html/840/2025-06-12/content-4409.html",
+   "date": "2025-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:37.147Z",
+   "unit": "教务"
+  }
+ ]
 }

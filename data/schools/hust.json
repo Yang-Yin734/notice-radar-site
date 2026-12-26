@@ -3,43 +3,43 @@
  "name": "华中科技大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 67,
+ "generatedAt": "2026-12-26T23:00:42.730Z",
+ "total": 93,
  "bySource": [
   {
-   "sourceId": "life-bkjy-tzgg",
-   "sourceName": "生命科学与技术学院·本科教育通知公告",
-   "count": 12
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "count": 9
   },
   {
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
-   "count": 29
-  },
-  {
-   "sourceId": "aia-tzgg",
-   "sourceName": "人工智能与自动化学院·通知公告",
-   "count": 6
+   "count": 31
   },
   {
    "sourceId": "cs-bks-tzgg",
    "sourceName": "计算机科学与技术学院·本科生通知公告",
-   "count": 5
+   "count": 8
+  },
+  {
+   "sourceId": "life-bkjy-tzgg",
+   "sourceName": "生命科学与技术学院·本科教育通知公告",
+   "count": 13
   },
   {
    "sourceId": "chem-bks-tzgg",
    "sourceName": "化学与化工学院·本科生通知公告",
-   "count": 5
+   "count": 11
   },
   {
    "sourceId": "eic-bkjy-tzgg",
    "sourceName": "电子信息与通信学院·本科教育通知公告",
-   "count": 8
+   "count": 11
   },
   {
    "sourceId": "maths-bks-tzgg",
    "sourceName": "数学与统计学院·本科生通知公告",
-   "count": 2
+   "count": 10
   }
  ],
  "units": [
@@ -49,7 +49,7 @@
    "sources": [
     "本科生院·通知公告"
    ],
-   "count": 29
+   "count": 31
   },
   {
    "id": "生命科学与技术学院",
@@ -57,7 +57,7 @@
    "sources": [
     "生命科学与技术学院·本科教育通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "电子信息与通信学院",
@@ -65,15 +65,7 @@
    "sources": [
     "电子信息与通信学院·本科教育通知公告"
    ],
-   "count": 8
-  },
-  {
-   "id": "人工智能与自动化学院",
-   "name": "人工智能与自动化学院",
-   "sources": [
-    "人工智能与自动化学院·通知公告"
-   ],
-   "count": 6
+   "count": 11
   },
   {
    "id": "化学与化工学院",
@@ -81,15 +73,7 @@
    "sources": [
     "化学与化工学院·本科生通知公告"
    ],
-   "count": 5
-  },
-  {
-   "id": "计算机科学与技术学院",
-   "name": "计算机科学与技术学院",
-   "sources": [
-    "计算机科学与技术学院·本科生通知公告"
-   ],
-   "count": 5
+   "count": 11
   },
   {
    "id": "数学与统计学院",
@@ -97,7 +81,23 @@
    "sources": [
     "数学与统计学院·本科生通知公告"
    ],
-   "count": 2
+   "count": 10
+  },
+  {
+   "id": "人工智能与自动化学院",
+   "name": "人工智能与自动化学院",
+   "sources": [
+    "人工智能与自动化学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·本科生通知公告"
+   ],
+   "count": 8
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,126 @@
   }
  },
  "items": [
+  {
+   "id": "a53c22acc6309afe",
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "school": "hust",
+   "title": "人工智能与自动化学院2026级普通本科生转专业预录取名单公示",
+   "url": "https://aia.hust.edu.cn/info/1176/11813.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:30:21.792Z",
+   "unit": "人工智能与自动化学院"
+  },
+  {
+   "id": "36ee386a5a57c9ab",
+   "sourceId": "ugs-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "hust",
+   "title": "关于2026年度本科招生工作优秀院系和先进个人评选结果的公示",
+   "url": "https://ugs.hust.edu.cn/info/1142/7774.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T02:31:24.949Z",
+   "unit": "本科生院"
+  },
+  {
+   "id": "a7b3ba272b57b109",
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "school": "hust",
+   "title": "《人工智能数学基础》 课程考试安排（含主校区和军山校区）",
+   "url": "https://aia.hust.edu.cn/info/1177/11797.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T08:31:53.996Z",
+   "unit": "人工智能与自动化学院"
+  },
+  {
+   "id": "18739f011257d75b",
+   "sourceId": "cs-bks-tzgg",
+   "sourceName": "计算机科学与技术学院·本科生通知公告",
+   "school": "hust",
+   "title": "计算机学院2026级本科生转专业拟录取名单公示",
+   "url": "https://cs.hust.edu.cn/info/1074/6527.htm",
+   "date": "2026-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-19T12:30:15.760Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "c0c5d781dd954aaa",
+   "sourceId": "life-bkjy-tzgg",
+   "sourceName": "生命科学与技术学院·本科教育通知公告",
+   "school": "hust",
+   "title": "生命科学与技术学院关于2026年度本科生转专业拟录取名单的公示",
+   "url": "https://life.hust.edu.cn/info/1849/12913.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:30:34.254Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "e0d9a5fbdbd914ce",
+   "sourceId": "chem-bks-tzgg",
+   "sourceName": "化学与化工学院·本科生通知公告",
+   "school": "hust",
+   "title": "化学与化工学院2026年度普通全日制本科生转专业面试结果公...",
+   "url": "https://chem.hust.edu.cn/info/1013/12664.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T06:34:55.960Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "9e494b9df2a443a7",
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "school": "hust",
+   "title": "人工智能与自动化学院2026级转专业面试考核方案",
+   "url": "https://aia.hust.edu.cn/info/1176/11784.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T18:30:32.151Z",
+   "unit": "人工智能与自动化学院"
+  },
+  {
+   "id": "7d307c801d4f0b33",
+   "sourceId": "ugs-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "hust",
+   "title": "关于公布2026年华中科技大学本科特优生候选人名单的通知",
+   "url": "https://ugs.hust.edu.cn/info/1142/7761.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:31:56.573Z",
+   "unit": "本科生院"
+  },
   {
    "id": "c3a7b374264ff749",
    "sourceId": "life-bkjy-tzgg",
@@ -324,12 +444,12 @@
    "unit": "生命科学与技术学院"
   },
   {
-   "id": "b1d952ff83848c60",
+   "id": "546b5a68d6c96176",
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "school": "hust",
-   "title": "2026年华中科技大学本科特优生候选人名单公示",
-   "url": "https://ugs.hust.edu.cn/info/1142/7735.htm",
+   "title": "关于做好2026年度普通全日制本科生转专业工作的通知",
+   "url": "https://ugs.hust.edu.cn/info/1142/7734.htm",
    "date": "2026-11-27",
    "tag": null,
    "category": null,
@@ -339,12 +459,12 @@
    "unit": "本科生院"
   },
   {
-   "id": "546b5a68d6c96176",
+   "id": "b1d952ff83848c60",
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "school": "hust",
-   "title": "关于做好2026年度普通全日制本科生转专业工作的通知",
-   "url": "https://ugs.hust.edu.cn/info/1142/7734.htm",
+   "title": "2026年华中科技大学本科特优生候选人名单公示",
+   "url": "https://ugs.hust.edu.cn/info/1142/7735.htm",
    "date": "2026-11-27",
    "tag": null,
    "category": null,
@@ -645,12 +765,12 @@
    "unit": "本科生院"
   },
   {
-   "id": "ae4325e4334a8a88",
+   "id": "0b62a5ad576e4f56",
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "school": "hust",
-   "title": "关于公布2026级各类实验班学生录取名单的通知",
-   "url": "https://ugs.hust.edu.cn/info/1142/7602.htm",
+   "title": "关于公布2024级电子信息工程（2+2种子班）学生录取名单的通知",
+   "url": "https://ugs.hust.edu.cn/info/1142/7601.htm",
    "date": "2026-09-30",
    "tag": null,
    "alsoIn": [],
@@ -658,12 +778,12 @@
    "unit": "本科生院"
   },
   {
-   "id": "0b62a5ad576e4f56",
+   "id": "ae4325e4334a8a88",
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "school": "hust",
-   "title": "关于公布2024级电子信息工程（2+2种子班）学生录取名单的通知",
-   "url": "https://ugs.hust.edu.cn/info/1142/7601.htm",
+   "title": "关于公布2026级各类实验班学生录取名单的通知",
+   "url": "https://ugs.hust.edu.cn/info/1142/7602.htm",
    "date": "2026-09-30",
    "tag": null,
    "alsoIn": [],
@@ -725,12 +845,12 @@
    "unit": "生命科学与技术学院"
   },
   {
-   "id": "a1668faab36e3f72",
+   "id": "00c94d44122a1d3c",
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "school": "hust",
-   "title": "中国国际大学生创新大赛(2026)华中科技大学校赛获奖名单公示",
-   "url": "https://ugs.hust.edu.cn/info/1142/7580.htm",
+   "title": "关于做好2026～2027学年度主校区2026级普通本科生体育选课工作的通知",
+   "url": "https://ugs.hust.edu.cn/info/1142/7579.htm",
    "date": "2026-09-18",
    "tag": null,
    "alsoIn": [],
@@ -738,12 +858,12 @@
    "unit": "本科生院"
   },
   {
-   "id": "00c94d44122a1d3c",
+   "id": "a1668faab36e3f72",
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "school": "hust",
-   "title": "关于做好2026～2027学年度主校区2026级普通本科生体育选课工作的通知",
-   "url": "https://ugs.hust.edu.cn/info/1142/7579.htm",
+   "title": "中国国际大学生创新大赛(2026)华中科技大学校赛获奖名单公示",
+   "url": "https://ugs.hust.edu.cn/info/1142/7580.htm",
    "date": "2026-09-18",
    "tag": null,
    "alsoIn": [],
@@ -779,12 +899,12 @@
    "unit": "本科生院"
   },
   {
-   "id": "e97bec9762ed2d4e",
+   "id": "6bfa0918da1a7596",
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "school": "hust",
-   "title": "关于2024级电子信息工程（2+2种子班）录取名单的公示",
-   "url": "https://ugs.hust.edu.cn/info/1142/7567.htm",
+   "title": "关于2026级各类实验班录取名单的公示",
+   "url": "https://ugs.hust.edu.cn/info/1142/7563.htm",
    "date": "2026-09-15",
    "tag": null,
    "alsoIn": [],
@@ -805,12 +925,12 @@
    "unit": "本科生院"
   },
   {
-   "id": "6bfa0918da1a7596",
+   "id": "e97bec9762ed2d4e",
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "school": "hust",
-   "title": "关于2026级各类实验班录取名单的公示",
-   "url": "https://ugs.hust.edu.cn/info/1142/7563.htm",
+   "title": "关于2024级电子信息工程（2+2种子班）录取名单的公示",
+   "url": "https://ugs.hust.edu.cn/info/1142/7567.htm",
    "date": "2026-09-15",
    "tag": null,
    "alsoIn": [],
@@ -848,21 +968,6 @@
    "unit": "电子信息与通信学院"
   },
   {
-   "id": "f9330f1dae62b7fd",
-   "sourceId": "cs-bks-tzgg",
-   "sourceName": "计算机科学与技术学院·本科生通知公告",
-   "school": "hust",
-   "title": "2026级图灵启明实验班新生二次选拔面试名单公示",
-   "url": "https://cs.hust.edu.cn/info/1074/6030.htm",
-   "date": "2026-09-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T16:58:40.781Z",
-   "unit": "计算机科学与技术学院"
-  },
-  {
    "id": "0375dc9c1a750316",
    "sourceId": "cs-bks-tzgg",
    "sourceName": "计算机科学与技术学院·本科生通知公告",
@@ -876,6 +981,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T16:58:40.781Z",
    "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "256f3528b650fc00",
+   "sourceId": "life-bkjy-tzgg",
+   "sourceName": "生命科学与技术学院·本科教育通知公告",
+   "school": "hust",
+   "title": "2026-2027（1）学期生命学院本科生补考安排",
+   "url": "https://life.hust.edu.cn/info/1849/12605.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:58:40.781Z",
+   "unit": "生命科学与技术学院"
   },
   {
    "id": "f579b9a8ae120bb2",
@@ -893,19 +1013,19 @@
    "unit": "化学与化工学院"
   },
   {
-   "id": "256f3528b650fc00",
-   "sourceId": "life-bkjy-tzgg",
-   "sourceName": "生命科学与技术学院·本科教育通知公告",
+   "id": "f9330f1dae62b7fd",
+   "sourceId": "cs-bks-tzgg",
+   "sourceName": "计算机科学与技术学院·本科生通知公告",
    "school": "hust",
-   "title": "2026-2027（1）学期生命学院本科生补考安排",
-   "url": "https://life.hust.edu.cn/info/1849/12605.htm",
+   "title": "2026级图灵启明实验班新生二次选拔面试名单公示",
+   "url": "https://cs.hust.edu.cn/info/1074/6030.htm",
    "date": "2026-09-07",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
+   "tier": "digest",
    "firstSeenAt": "2026-12-13T16:58:40.781Z",
-   "unit": "生命科学与技术学院"
+   "unit": "计算机科学与技术学院"
   },
   {
    "id": "ded82f60a7e1c5a8",
@@ -1131,6 +1251,51 @@
    "unit": "电子信息与通信学院"
   },
   {
+   "id": "549e7cf967a04739",
+   "sourceId": "eic-bkjy-tzgg",
+   "sourceName": "电子信息与通信学院·本科教育通知公告",
+   "school": "hust",
+   "title": "电信学院2025级普通班转专业考核方案",
+   "url": "https://eic.hust.edu.cn/info/1135/8474.htm",
+   "date": "2025-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T04:31:11.994Z",
+   "unit": "电子信息与通信学院"
+  },
+  {
+   "id": "3f1b32cd306967f5",
+   "sourceId": "eic-bkjy-tzgg",
+   "sourceName": "电子信息与通信学院·本科教育通知公告",
+   "school": "hust",
+   "title": "电信学院2025年秋季学期本科生13-14周考试安排",
+   "url": "https://eic.hust.edu.cn/info/1135/8462.htm",
+   "date": "2025-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T04:31:11.994Z",
+   "unit": "电子信息与通信学院"
+  },
+  {
+   "id": "708c859cbec17746",
+   "sourceId": "eic-bkjy-tzgg",
+   "sourceName": "电子信息与通信学院·本科教育通知公告",
+   "school": "hust",
+   "title": "电信学院2025年秋季学期本科第11周考试安排",
+   "url": "https://eic.hust.edu.cn/info/1135/8439.htm",
+   "date": "2025-11-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T04:31:11.994Z",
+   "unit": "电子信息与通信学院"
+  },
+  {
    "id": "b80f2c87363882fb",
    "sourceId": "chem-bks-tzgg",
    "sourceName": "化学与化工学院·本科生通知公告",
@@ -1174,6 +1339,231 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T16:58:40.781Z",
    "unit": "化学与化工学院"
+  },
+  {
+   "id": "7b3a68f7d6d8d847",
+   "sourceId": "chem-bks-tzgg",
+   "sourceName": "化学与化工学院·本科生通知公告",
+   "school": "hust",
+   "title": "关于2025级化学（拔尖基地启明实验班）学生选拔入围复试名...",
+   "url": "https://chem.hust.edu.cn/info/1013/11927.htm",
+   "date": "2025-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "b5eed550249503b1",
+   "sourceId": "chem-bks-tzgg",
+   "sourceName": "化学与化工学院·本科生通知公告",
+   "school": "hust",
+   "title": "化学与化工学院2025年化学拔尖基地启明实验班选拔考核实施...",
+   "url": "https://chem.hust.edu.cn/info/1013/11923.htm",
+   "date": "2025-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "e4f63bf4612ff7d0",
+   "sourceId": "maths-bks-tzgg",
+   "sourceName": "数学与统计学院·本科生通知公告",
+   "school": "hust",
+   "title": "数学与统计学院2025级数学与应用数学（拔尖基地启明实验班）选拔工作细则",
+   "url": "https://maths.hust.edu.cn/info/1310/12043.htm",
+   "date": "2025-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "0a3439cf65282102",
+   "sourceId": "chem-bks-tzgg",
+   "sourceName": "化学与化工学院·本科生通知公告",
+   "school": "hust",
+   "title": "化学与化工学院2024级专业分流结果公示",
+   "url": "https://chem.hust.edu.cn/info/1013/11898.htm",
+   "date": "2025-07-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "44c340cbd316c720",
+   "sourceId": "chem-bks-tzgg",
+   "sourceName": "化学与化工学院·本科生通知公告",
+   "school": "hust",
+   "title": "化学与化工学院2025届拟推荐校本科生优秀毕业论文评选结果...",
+   "url": "https://chem.hust.edu.cn/info/1013/11806.htm",
+   "date": "2025-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "86b746d3222c6574",
+   "sourceId": "maths-bks-tzgg",
+   "sourceName": "数学与统计学院·本科生通知公告",
+   "school": "hust",
+   "title": "数学与统计学院2024级实验班学生导师配备情况一览表",
+   "url": "https://maths.hust.edu.cn/info/1310/11804.htm",
+   "date": "2025-04-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "af12948be4fde04d",
+   "sourceId": "cs-bks-tzgg",
+   "sourceName": "计算机科学与技术学院·本科生通知公告",
+   "school": "hust",
+   "title": "计算机学院2024级本科生转专业录取名单公示",
+   "url": "https://cs.hust.edu.cn/info/1074/4657.htm",
+   "date": "2024-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "7f07df716fe70f4d",
+   "sourceId": "maths-bks-tzgg",
+   "sourceName": "数学与统计学院·本科生通知公告",
+   "school": "hust",
+   "title": "2024年数学与统计学院拟接收转入学生名单公示",
+   "url": "https://maths.hust.edu.cn/info/1310/11670.htm",
+   "date": "2024-12-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "a6a64b010c5cb7ac",
+   "sourceId": "chem-bks-tzgg",
+   "sourceName": "化学与化工学院·本科生通知公告",
+   "school": "hust",
+   "title": "化学与化工学院2024年度普通全日制本科生转专业面试结果公...",
+   "url": "https://chem.hust.edu.cn/info/1013/11507.htm",
+   "date": "2024-12-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "27a7f85202c4158d",
+   "sourceId": "maths-bks-tzgg",
+   "sourceName": "数学与统计学院·本科生通知公告",
+   "school": "hust",
+   "title": "数学与统计学院2025届各专业拟推荐免试攻读研究生学生名单公示",
+   "url": "https://maths.hust.edu.cn/info/1310/11525.htm",
+   "date": "2024-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "7682f08fde29c681",
+   "sourceId": "maths-bks-tzgg",
+   "sourceName": "数学与统计学院·本科生通知公告",
+   "school": "hust",
+   "title": "数学与统计学院2024级数学与应用数学创新实验班（拔尖基地）选拔工作细则",
+   "url": "https://maths.hust.edu.cn/info/1310/11505.htm",
+   "date": "2024-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "6a70903a55565201",
+   "sourceId": "maths-bks-tzgg",
+   "sourceName": "数学与统计学院·本科生通知公告",
+   "school": "hust",
+   "title": "2023年数学与统计学院拟接收转入学生名单公示",
+   "url": "https://maths.hust.edu.cn/info/1310/11027.htm",
+   "date": "2023-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "54488e4a1b96f7b1",
+   "sourceId": "cs-bks-tzgg",
+   "sourceName": "计算机科学与技术学院·本科生通知公告",
+   "school": "hust",
+   "title": "计算机学院2023级计算机类转专业复试通知",
+   "url": "https://cs.hust.edu.cn/info/1074/3603.htm",
+   "date": "2023-12-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "296d46331e65d678",
+   "sourceId": "maths-bks-tzgg",
+   "sourceName": "数学与统计学院·本科生通知公告",
+   "school": "hust",
+   "title": "我院2024届各专业拟推荐免试攻读研究生学生名单公示",
+   "url": "https://maths.hust.edu.cn/info/1310/10856.htm",
+   "date": "2023-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "30e41333035625d9",
+   "sourceId": "maths-bks-tzgg",
+   "sourceName": "数学与统计学院·本科生通知公告",
+   "school": "hust",
+   "title": "2023年数学拔尖基地实验班录取名单公示",
+   "url": "https://maths.hust.edu.cn/info/1310/10840.htm",
+   "date": "2023-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:02.175Z",
+   "unit": "数学与统计学院"
   }
  ]
 }

@@ -3,13 +3,33 @@
  "name": "山东理工大学",
  "province": "山东省",
  "city": "淄博市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 6,
+ "generatedAt": "2026-12-26T23:00:51.307Z",
+ "total": 18,
  "bySource": [
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "count": 2
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
@@ -24,26 +44,34 @@
   {
    "id": "机械工程学院",
    "name": "机械工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "计算机科学与技术学院",
-   "name": "计算机科学与技术学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "经济学院",
    "name": "经济学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "数学与统计学院",
    "name": "数学与统计学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -122,6 +150,69 @@
  },
  "items": [
   {
+   "id": "9e0df9f398fbde51",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "sdut",
+   "title": "关于做好2026-2027学年第一学期选课学分核对工作的通知",
+   "url": "https://jxxy.sdut.edu.cn/2026/1226/c4356a580840/page.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T14:29:55.898Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "f00c8de99017ff54",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "sdut",
+   "title": "计算机科学与技术学院2027届本科毕业设计选题工作的通知",
+   "url": "https://jsjxy.sdut.edu.cn/2026/1221/c7529a579911/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "教务·通知公告"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T08:30:35.991Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "8c1fd86dfa744c4e",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "sdut",
+   "title": "关于做好2027届本科毕业生毕业设计工作及毕业设计（论文）选题工作的通知",
+   "url": "https://jxxy.sdut.edu.cn/2026/1218/c4356a579746/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:30:57.895Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "a836251642fa94db",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "sdut",
+   "title": "关于举办第二十届“挑战杯”大学生课外学术科技作品竞赛机械工程学院院级选拔赛的通知",
+   "url": "https://jxxy.sdut.edu.cn/2026/1209/c4356a578460/page.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:41.765Z",
+   "unit": "机械工程学院"
+  },
+  {
    "id": "78d3ae28b0f2c82b",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -131,10 +222,42 @@
    "date": "2026-12-07",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "计算机科学与技术学院·通知公告"
+   ],
    "tier": "urgent",
    "firstSeenAt": "2026-12-08T15:56:22.356Z",
    "unit": "教务"
+  },
+  {
+   "id": "693cb4c8c11f7278",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "sdut",
+   "title": "关于印发《数学与统计学院普通本科学生转专业实施细则》的通知--数学院字〔2026〕9号",
+   "url": "https://sci.sdut.edu.cn/2026/1202/c4416a577908/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:41.765Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "1eb586e8513070d4",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "sdut",
+   "title": "〔2026〕6号——关于印发《机械工程学院普通本科学生转专业实施细则》的通知",
+   "url": "https://jxxy.sdut.edu.cn/2026/1130/c4356a577720/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:41.765Z",
+   "unit": "机械工程学院"
   },
   {
    "id": "c70f40254b2206fc",
@@ -146,10 +269,27 @@
    "date": "2026-11-02",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "计算机科学与技术学院·通知公告"
+   ],
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T12:08:56.316Z",
    "unit": "教务"
+  },
+  {
+   "id": "ad49356f4c268aae",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "sdut",
+   "title": "大学生数学竞赛报告会（I）",
+   "url": "https://sci.sdut.edu.cn/2026/1024/c4416a575237/page.htm",
+   "date": "2026-10-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:41.765Z",
+   "unit": "数学与统计学院"
   },
   {
    "id": "26c6b25199ba379f",
@@ -161,10 +301,27 @@
    "date": "2026-10-21",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "计算机科学与技术学院·通知公告"
+   ],
    "tier": "digest",
    "firstSeenAt": "2026-11-08T12:08:56.316Z",
    "unit": "教务"
+  },
+  {
+   "id": "0d6c253aae5d21c2",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "sdut",
+   "title": "关于做好2026年奖助学金集中评选发放工作的通知",
+   "url": "https://econ.sdut.edu.cn/2026/1008/c6721a573344/page.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:41.765Z",
+   "unit": "经济学院"
   },
   {
    "id": "710c4d4acf74b65d",
@@ -176,7 +333,10 @@
    "date": "2026-10-08",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "计算机科学与技术学院·通知公告",
+    "数学与统计学院·通知公告"
+   ],
    "tier": "digest",
    "firstSeenAt": "2026-11-08T12:08:56.316Z",
    "unit": "教务"
@@ -191,10 +351,27 @@
    "date": "2026-09-21",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "计算机科学与技术学院·通知公告"
+   ],
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T12:08:56.316Z",
    "unit": "教务"
+  },
+  {
+   "id": "a52e5b5813d39ff3",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "sdut",
+   "title": "关于开展2026年国家奖学金、省政府奖学金评选工作的通知",
+   "url": "https://econ.sdut.edu.cn/2026/0916/c6721a572029/page.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:41.765Z",
+   "unit": "经济学院"
   },
   {
    "id": "a29596ec5a3a6a81",
@@ -206,10 +383,57 @@
    "date": "2026-09-08",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "计算机科学与技术学院·通知公告"
+   ],
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T12:08:56.316Z",
    "unit": "教务"
+  },
+  {
+   "id": "23088157a425cf16",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "sdut",
+   "title": "计算机科学与技术学院2027年研究生推免拟推荐名单公示",
+   "url": "https://jsjxy.sdut.edu.cn/2026/0904/c7529a570958/page.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:41.765Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "54eff943d3238b69",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "sdut",
+   "title": "关于举办2026年全国高校商业精英挑战赛创新创业竞赛创业计划赛道校级选拔赛的通知",
+   "url": "https://econ.sdut.edu.cn/2026/0521/c6721a564804/page.htm",
+   "date": "2026-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:41.765Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "ed97544d2b58afcd",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "sdut",
+   "title": "关于做好2025年奖助学金集中评选发放工作的通知",
+   "url": "https://econ.sdut.edu.cn/2025/0929/c6721a550606/page.htm",
+   "date": "2025-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:41.765Z",
+   "unit": "经济学院"
   }
  ]
 }

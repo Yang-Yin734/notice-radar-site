@@ -3,9 +3,14 @@
  "name": "中国科学技术大学",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 55,
+ "generatedAt": "2026-12-26T23:00:57.343Z",
+ "total": 56,
  "bySource": [
+  {
+   "sourceId": "som-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与技术学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "som-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "sist-tzgg",
@@ -81,7 +81,7 @@
    "sources": [
     "管理学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "教学类通知",
@@ -204,6 +204,21 @@
  },
  "items": [
   {
+   "id": "68aac20a920cb292",
+   "sourceId": "som-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "ustc",
+   "title": "科技商学院、管理学院2026年芝兰奖学金推荐人选的公示",
+   "url": "https://som.ustc.edu.cn/2026/1221/c28482a763187/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T12:31:23.609Z",
+   "unit": "管理学院"
+  },
+  {
    "id": "101baf2b450d7440",
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
@@ -216,7 +231,7 @@
    "alsoIn": [],
    "deadline": "2027-01-20",
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:49:47.525Z",
+   "firstSeenAt": "2026-12-21T04:31:15.942Z",
    "unit": "数学科学学院"
   },
   {
@@ -232,7 +247,7 @@
    "alsoIn": [],
    "deadline": "2027-03-01",
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:49:47.525Z",
+   "firstSeenAt": "2026-12-21T04:31:15.942Z",
    "unit": "数学科学学院"
   },
   {
@@ -247,7 +262,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:49:47.525Z",
+   "firstSeenAt": "2026-12-20T18:30:41.407Z",
    "unit": "化学与材料科学学院"
   },
   {
@@ -262,7 +277,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:49:47.525Z",
+   "firstSeenAt": "2026-12-15T12:34:15.543Z",
    "unit": "数学科学学院"
   },
   {
@@ -277,7 +292,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:49:47.525Z",
+   "firstSeenAt": "2026-12-15T12:34:15.543Z",
    "unit": "化学与材料科学学院"
   },
   {
@@ -341,6 +356,21 @@
    "unit": "化学与材料科学学院"
   },
   {
+   "id": "0bc94d3b3c394ce5",
+   "sourceId": "som-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "ustc",
+   "title": "科技商学院、管理学院2026-2027学年郭沫若奖学金初评结果的公示",
+   "url": "https://som.ustc.edu.cn/2026/1208/c28482a762097/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:29:57.917Z",
+   "unit": "管理学院"
+  },
+  {
    "id": "1d19a1f50aea7b78",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与技术学院·通知公告",
@@ -371,21 +401,6 @@
    "unit": "计算机科学与技术学院"
   },
   {
-   "id": "0bc94d3b3c394ce5",
-   "sourceId": "som-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "ustc",
-   "title": "科技商学院、管理学院2026-2027学年郭沫若奖学金初评结果的公示",
-   "url": "https://som.ustc.edu.cn/2026/1208/c28482a762097/page.htm",
-   "date": "2026-12-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T16:29:57.917Z",
-   "unit": "管理学院"
-  },
-  {
    "id": "5be78cda95808d77",
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
@@ -401,21 +416,6 @@
    "unit": "数学科学学院"
   },
   {
-   "id": "a6d69881a775f8a0",
-   "sourceId": "scms-tzgg",
-   "sourceName": "化学与材料科学学院·通知公告",
-   "school": "ustc",
-   "title": "关于杨承宗奖学金申请人的公示",
-   "url": "https://scms.ustc.edu.cn/2026/1126/c2402a760834/page.htm",
-   "date": "2026-11-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T16:29:57.917Z",
-   "unit": "化学与材料科学学院"
-  },
-  {
    "id": "9787ac45fb8b6187",
    "sourceId": "sist-tzgg",
    "sourceName": "信息科学技术学院·通知公告",
@@ -429,6 +429,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T16:29:57.917Z",
    "unit": "信息科学技术学院"
+  },
+  {
+   "id": "a6d69881a775f8a0",
+   "sourceId": "scms-tzgg",
+   "sourceName": "化学与材料科学学院·通知公告",
+   "school": "ustc",
+   "title": "关于杨承宗奖学金申请人的公示",
+   "url": "https://scms.ustc.edu.cn/2026/1126/c2402a760834/page.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:29:57.917Z",
+   "unit": "化学与材料科学学院"
   },
   {
    "id": "5134a9a58ae33584",
@@ -478,21 +493,6 @@
    "unit": "信息科学技术学院"
   },
   {
-   "id": "fb877668a8e9214b",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学科学学院·通知公告",
-   "school": "ustc",
-   "title": "关于2026-2027学年“郭沫若奖学金”数学科学学院候选人资格审查情况的公示",
-   "url": "https://math.ustc.edu.cn/2026/1119/c18650a760191/page.htm",
-   "date": "2026-11-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T16:29:57.917Z",
-   "unit": "数学科学学院"
-  },
-  {
    "id": "d6598ec66bc6fd38",
    "sourceId": "scms-tzgg",
    "sourceName": "化学与材料科学学院·通知公告",
@@ -508,19 +508,19 @@
    "unit": "化学与材料科学学院"
   },
   {
-   "id": "f4568506261c1eb2",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机科学与技术学院·通知公告",
+   "id": "fb877668a8e9214b",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
    "school": "ustc",
-   "title": "计算机科学与技术学院2026年度最美“六有”大学生推荐名单公示",
-   "url": "https://cs.ustc.edu.cn/2026/1118/c3054a760049/page.htm",
-   "date": "2026-11-18",
+   "title": "关于2026-2027学年“郭沫若奖学金”数学科学学院候选人资格审查情况的公示",
+   "url": "https://math.ustc.edu.cn/2026/1119/c18650a760191/page.htm",
+   "date": "2026-11-19",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
+   "tier": "urgent",
    "firstSeenAt": "2026-12-13T16:29:57.917Z",
-   "unit": "计算机科学与技术学院"
+   "unit": "数学科学学院"
   },
   {
    "id": "810539319d952784",
@@ -538,6 +538,21 @@
    "unit": "数学科学学院"
   },
   {
+   "id": "f4568506261c1eb2",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "ustc",
+   "title": "计算机科学与技术学院2026年度最美“六有”大学生推荐名单公示",
+   "url": "https://cs.ustc.edu.cn/2026/1118/c3054a760049/page.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T16:29:57.917Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
    "id": "900b812f5b314fe5",
    "sourceId": "scms-tzgg",
    "sourceName": "化学与材料科学学院·通知公告",
@@ -545,6 +560,21 @@
    "title": "关于郭沫若奖学金申请人的公示",
    "url": "https://scms.ustc.edu.cn/2026/1116/c2402a759796/page.htm",
    "date": "2026-11-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:29:57.917Z",
+   "unit": "化学与材料科学学院"
+  },
+  {
+   "id": "235bb84911546d2c",
+   "sourceId": "scms-tzgg",
+   "sourceName": "化学与材料科学学院·通知公告",
+   "school": "ustc",
+   "title": "关于2026年唐敖庆奖学金学院内推荐人选的公示",
+   "url": "https://scms.ustc.edu.cn/2026/1112/c2402a759344/page.htm",
+   "date": "2026-11-12",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -566,21 +596,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T16:29:57.917Z",
    "unit": "数学科学学院"
-  },
-  {
-   "id": "235bb84911546d2c",
-   "sourceId": "scms-tzgg",
-   "sourceName": "化学与材料科学学院·通知公告",
-   "school": "ustc",
-   "title": "关于2026年唐敖庆奖学金学院内推荐人选的公示",
-   "url": "https://scms.ustc.edu.cn/2026/1112/c2402a759344/page.htm",
-   "date": "2026-11-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T16:29:57.917Z",
-   "unit": "化学与材料科学学院"
   },
   {
    "id": "10a5aa2278bf33a6",
@@ -644,19 +659,19 @@
    "unit": "化学与材料科学学院"
   },
   {
-   "id": "910123539985805e",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学科学学院·通知公告",
+   "id": "3dbeb5e0e0a43533",
+   "sourceId": "scms-tzgg",
+   "sourceName": "化学与材料科学学院·通知公告",
    "school": "ustc",
-   "title": "数学科学学院2026年本科生奋进奖学金初评结果公示",
-   "url": "https://math.ustc.edu.cn/2026/1026/c18650a757400/page.htm",
+   "title": "关于2026年优秀学生奖学金、奋进奖学金和本科生专项奖学金候选人的公示",
+   "url": "https://scms.ustc.edu.cn/2026/1026/c2402a757306/page.htm",
    "date": "2026-10-26",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T16:29:57.917Z",
-   "unit": "数学科学学院"
+   "unit": "化学与材料科学学院"
   },
   {
    "id": "70ca405d2ed60176",
@@ -674,19 +689,19 @@
    "unit": "数学科学学院"
   },
   {
-   "id": "3dbeb5e0e0a43533",
-   "sourceId": "scms-tzgg",
-   "sourceName": "化学与材料科学学院·通知公告",
+   "id": "910123539985805e",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
    "school": "ustc",
-   "title": "关于2026年优秀学生奖学金、奋进奖学金和本科生专项奖学金候选人的公示",
-   "url": "https://scms.ustc.edu.cn/2026/1026/c2402a757306/page.htm",
+   "title": "数学科学学院2026年本科生奋进奖学金初评结果公示",
+   "url": "https://math.ustc.edu.cn/2026/1026/c18650a757400/page.htm",
    "date": "2026-10-26",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T16:29:57.917Z",
-   "unit": "化学与材料科学学院"
+   "unit": "数学科学学院"
   },
   {
    "id": "0a3c5ae617e6f270",
@@ -794,12 +809,12 @@
    "unit": "计算机科学与技术学院"
   },
   {
-   "id": "8d38868e3895fc09",
+   "id": "69872dda80b3fb45",
    "sourceId": "scms-tzgg",
    "sourceName": "化学与材料科学学院·通知公告",
    "school": "ustc",
-   "title": "关于2026年度研究生学业奖学金学院拟推荐名单的公示",
-   "url": "https://scms.ustc.edu.cn/2026/0915/c2402a753469/page.htm",
+   "title": "关于2026年本科生国家奖学金学院内推荐人选的公示",
+   "url": "https://scms.ustc.edu.cn/2026/0915/c2402a753468/page.htm",
    "date": "2026-09-15",
    "tag": null,
    "category": null,
@@ -809,12 +824,12 @@
    "unit": "化学与材料科学学院"
   },
   {
-   "id": "69872dda80b3fb45",
+   "id": "8d38868e3895fc09",
    "sourceId": "scms-tzgg",
    "sourceName": "化学与材料科学学院·通知公告",
    "school": "ustc",
-   "title": "关于2026年本科生国家奖学金学院内推荐人选的公示",
-   "url": "https://scms.ustc.edu.cn/2026/0915/c2402a753468/page.htm",
+   "title": "关于2026年度研究生学业奖学金学院拟推荐名单的公示",
+   "url": "https://scms.ustc.edu.cn/2026/0915/c2402a753469/page.htm",
    "date": "2026-09-15",
    "tag": null,
    "category": null,
@@ -870,21 +885,6 @@
    "unit": "教学类通知"
   },
   {
-   "id": "e85731dc36d8ef13",
-   "sourceId": "scms-tzgg",
-   "sourceName": "化学与材料科学学院·通知公告",
-   "school": "ustc",
-   "title": "化学与材料科学学院2026级硕士研究生学业奖学金名单公示",
-   "url": "https://scms.ustc.edu.cn/2026/0722/c2402a748280/page.htm",
-   "date": "2026-07-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T16:29:57.917Z",
-   "unit": "化学与材料科学学院"
-  },
-  {
    "id": "750664d8ca32e809",
    "sourceId": "som-tzgg",
    "sourceName": "管理学院·通知公告",
@@ -898,6 +898,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T16:29:57.917Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "e85731dc36d8ef13",
+   "sourceId": "scms-tzgg",
+   "sourceName": "化学与材料科学学院·通知公告",
+   "school": "ustc",
+   "title": "化学与材料科学学院2026级硕士研究生学业奖学金名单公示",
+   "url": "https://scms.ustc.edu.cn/2026/0722/c2402a748280/page.htm",
+   "date": "2026-07-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:29:57.917Z",
+   "unit": "化学与材料科学学院"
   },
   {
    "id": "23bef00a62790546",

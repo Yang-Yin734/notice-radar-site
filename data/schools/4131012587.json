@@ -3,15 +3,23 @@
  "name": "上海立达学院",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T22:58:46.158Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -32,5 +40,22 @@
    "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "d3426538f5a99055",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131012587",
+   "title": "上海立达学院2026年高等教育上海市级教学成果奖拟推荐申报名单公示",
+   "url": "https://jwc.lidapoly.edu.cn/tzgg/webinfo/2026/06/1782928918939374.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-06-14",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:28.365Z",
+   "unit": "教务"
+  }
+ ]
 }

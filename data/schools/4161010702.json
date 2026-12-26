@@ -3,15 +3,23 @@
  "name": "西安工业大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T23:00:19.628Z",
+ "total": 9,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 9
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 9
   }
  ],
  "sourceCatalog": [
@@ -32,5 +40,141 @@
    "items": 13
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "51efb26c83acf62b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010702",
+   "title": "关于2026-2027学年第一学期本科课程期末考试巡视安排的通知",
+   "url": "https://jwc.xatu.edu.cn/news/content.jsp?urltype=news.NewsContentUrl&wbtreeid=15490&wbnewsid=200482",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T08:28:24.996Z",
+   "unit": "教务"
+  },
+  {
+   "id": "111811db73088fce",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010702",
+   "title": "关于第十三届“广联达杯”BIM毕业设计创新大赛校内选拔赛结果的公示",
+   "url": "https://xagdjg.xatu.edu.cn/info/1061/6262.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T02:28:00.313Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9927ee99c38a8548",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010702",
+   "title": "关于举办“本科毕业论文从开题到答辩”专题培训的通知",
+   "url": "https://jwc.xatu.edu.cn/news/content.jsp?urltype=news.NewsContentUrl&wbtreeid=15491&wbnewsid=200362",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T10:28:31.435Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c8f8b2a4bd6331c1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010702",
+   "title": "关于《Python语言程序设计》课程考试的预通知",
+   "url": "https://jwc.xatu.edu.cn/news/content.jsp?urltype=news.NewsContentUrl&wbtreeid=15491&wbnewsid=200292",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T12:28:06.427Z",
+   "unit": "教务"
+  },
+  {
+   "id": "73fd7776a65f609e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010702",
+   "title": "关于开展超星智慧考试系统试用工作的通知",
+   "url": "https://jwc.xatu.edu.cn/news/content.jsp?urltype=news.NewsContentUrl&wbtreeid=15490&wbnewsid=200273",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:50.396Z",
+   "unit": "教务"
+  },
+  {
+   "id": "77fcc99d81e89e41",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010702",
+   "title": "关于开展2026年12月大学英语四六级考试工作人员网上培训的通知",
+   "url": "https://jwc.xatu.edu.cn/news/content.jsp?urltype=news.NewsContentUrl&wbtreeid=15490&wbnewsid=200266",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:50.396Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8fb62599a596debd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010702",
+   "title": "关于2026-2027学年第一学期《大学体育I》《大学体育III》《大学体育V》课程理论部分线上考试的通知",
+   "url": "https://jwc.xatu.edu.cn/info/15491/200260.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:50.396Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a1847c44064fc3e8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010702",
+   "title": "关于2027届毕业生重修课程选课及教学安排的通知",
+   "url": "https://jwc.xatu.edu.cn/news/content.jsp?urltype=news.NewsContentUrl&wbtreeid=15491&wbnewsid=200280",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:50.396Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bb115814889ae256",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010702",
+   "title": "关于开展中国机械行业卓越工程师教育联盟第十届“精雕杯”毕业设计大赛校内选拔赛的通知",
+   "url": "https://jdxy.xatu.edu.cn/info/14679/197337.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:50.396Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,45 +3,88 @@
  "name": "长沙工业学院",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T22:59:47.338Z",
+ "total": 26,
+ "bySource": [
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "网络空间安全学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
-  {
-   "id": "电子信息工程学院",
-   "name": "电子信息工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济与管理学院",
-   "name": "经济与管理学院",
-   "sources": [],
-   "count": 0
-  },
   {
    "id": "软件工程学院",
    "name": "软件工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "网络空间安全学院",
-   "name": "网络空间安全学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "软件工程学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "艺术与设计学院",
    "name": "艺术与设计学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "艺术与设计学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "电子信息工程学院",
+   "name": "电子信息工程学院",
+   "sources": [
+    "电子信息工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "网络空间安全学院",
+   "name": "网络空间安全学院",
+   "sources": [
+    "网络空间安全学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -83,5 +126,402 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "abd9481a6c923158",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4143012652",
+   "title": "电子信息工程学院2026-2027学年在校学生转专业工作方案",
+   "url": "https://dzxxgc.ccsut.edu.cn/html/177/20261215/218.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T14:26:44.287Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "65687498122b7745",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4143012652",
+   "title": "软件工程学院2026-2027学年在校学生转专业工作方案",
+   "url": "https://rjgc.ccsut.edu.cn/html/427/20261215/448.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:28:50.927Z",
+   "unit": "软件工程学院"
+  },
+  {
+   "id": "ebef93c22baddadd",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "网络空间安全学院·通知公告",
+   "school": "4143012652",
+   "title": "网络空间安全学院2026-2027学年在校学生转专业工作方案",
+   "url": "https://wlkjaq.ccsut.edu.cn/html/494/20261215/146.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T10:27:16.755Z",
+   "unit": "网络空间安全学院"
+  },
+  {
+   "id": "0d572ff964e5be26",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4143012652",
+   "title": "艺术与设计学院2026-2027学年在校学生转专业工作方案",
+   "url": "https://yssj.ccsut.edu.cn/html/605/20261215/342.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:27:20.750Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "bf81336ddcc0fcf1",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4143012652",
+   "title": "经济与管理学院2026-2027学年在校学生转专业工作方案",
+   "url": "https://jjgl.ccsut.edu.cn/html/354/20261215/373.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:27:20.750Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "22a339305c7ebe21",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012652",
+   "title": "长沙工业学院2026-2027学年在校学生转专业通知",
+   "url": "https://jwc.ccsut.edu.cn/html/319/20261215/180.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:27:16.917Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6ac944737e1928f7",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4143012652",
+   "title": "关于举办2026新锐设计竞赛·华灿奖长沙工业学院校级选拔赛的通知",
+   "url": "https://yssj.ccsut.edu.cn/html/605/20261117/334.html",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "642161f32024f57e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012652",
+   "title": "湖南省教育考试院领导来我校检查验收全国计算机等级考试考点建设工作",
+   "url": "https://jwc.ccsut.edu.cn/html/319/20261110/174.html",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:13.005Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9764fccb9497c164",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4143012652",
+   "title": "转发：关于开展2026级新生实验室安全教育和准入考试工作的通知",
+   "url": "https://yssj.ccsut.edu.cn/html/605/20260924/301.html",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "f6616c804deffd1b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012652",
+   "title": "关于2026年度湖南省课程思政示范课程拟推荐名单的公示",
+   "url": "https://jwc.ccsut.edu.cn/html/319/20260918/159.html",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:13.005Z",
+   "unit": "教务"
+  },
+  {
+   "id": "25beba03de4a5bb2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012652",
+   "title": "关于2026年拟正式申报、预申报新增本科专业的公示",
+   "url": "https://jwc.ccsut.edu.cn/html/319/20260804/157.html",
+   "date": "2026-08-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-08-04",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:13.005Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0d98fa25ae9da170",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4143012652",
+   "title": "2026年湖南省大学生数字媒体创意设计大赛长沙工业学院校赛获奖作品公示",
+   "url": "https://yssj.ccsut.edu.cn/html/605/20260707/253.html",
+   "date": "2026-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "e68c5bfaec6f9aab",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4143012652",
+   "title": "关于举办湖南省首届青年美育教师公共艺术课堂教学竞赛的通知",
+   "url": "https://yssj.ccsut.edu.cn/html/605/20260612/190.html",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "a0e3f8124b40fd4b",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4143012652",
+   "title": "关于举办长沙工业学院第二届大学生电子设计竞赛暨第十五届湖南省大学生电子设计竞赛校级选拔赛通知",
+   "url": "http://dzxxgc.ccsut.edu.cn/html/820/20260529/126.html",
+   "date": "2026-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "5e2735e6ca32d893",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4143012652",
+   "title": "关于举办2026年长沙工业学院第二届大学生数学竞赛的通知",
+   "url": "https://rjgc.ccsut.edu.cn/html/427/20260526/332.html",
+   "date": "2026-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "网络空间安全学院·通知公告"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "软件工程学院"
+  },
+  {
+   "id": "9e36b61f802d7244",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4143012652",
+   "title": "关于举办2026年第19届全国三维数字化创新设计大赛（年度竞赛）校内选拔赛的通知",
+   "url": "https://yssj.ccsut.edu.cn/html/605/20260523/187.html",
+   "date": "2026-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "861f423736d08029",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4143012652",
+   "title": "关于报名参加第十五届湖南省大学生电子设计竞赛的通知",
+   "url": "http://dzxxgc.ccsut.edu.cn/html/820/20260614/119.html",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "520a032923a0c8da",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012652",
+   "title": "关于2026年第六届“外教社·词达人杯”全国大学生英语词汇能力大赛校赛结果的公示",
+   "url": "https://jwc.ccsut.edu.cn/html/319/20260512/149.html",
+   "date": "2026-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:13.005Z",
+   "unit": "教务"
+  },
+  {
+   "id": "67c8236c82835e66",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4143012652",
+   "title": "关于经济与管理学院创新创业实践经历及成果认定素质拓展(选修)学分认定结果的公示",
+   "url": "https://jjgl.ccsut.edu.cn/html/354/20260423/165.html",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "f2a3b1a8e343b92a",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4143012652",
+   "title": "关于经济与管理学院创新创业实践经历及成果认定专业教学环节学分认定结果的公示",
+   "url": "https://jjgl.ccsut.edu.cn/html/354/20260423/164.html",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "43c185324406ea9b",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4143012652",
+   "title": "转发：关于做好2026年上半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://rjgc.ccsut.edu.cn/html/427/20260316/331.html",
+   "date": "2026-03-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-03-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "软件工程学院"
+  },
+  {
+   "id": "cc126c464ed34bf6",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "网络空间安全学院·通知公告",
+   "school": "4143012652",
+   "title": "关于做好2026年上半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://wlkjaq.ccsut.edu.cn/html/494/20260316/110.html",
+   "date": "2026-03-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-03-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "网络空间安全学院"
+  },
+  {
+   "id": "bc5991fb3ac50156",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4143012652",
+   "title": "长沙工业学院软件工程学院2024-2025学年第二学期转专业转入名单公示",
+   "url": "https://rjgc.ccsut.edu.cn/html/427/20250707/117.html",
+   "date": "2025-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "软件工程学院"
+  },
+  {
+   "id": "c0394609343abcd8",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4143012652",
+   "title": "软件工程学院关于2024-2025学年第二学期专业课期末考试工作安排的通知",
+   "url": "https://rjgc.ccsut.edu.cn/html/427/20250604/93.html",
+   "date": "2025-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "软件工程学院"
+  },
+  {
+   "id": "cd6b5f1061e6d14f",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4143012652",
+   "title": "长沙工业学院关于2024－2025学年第二学期期末考试工作安排的通知",
+   "url": "https://rjgc.ccsut.edu.cn/html/427/20250529/91.html",
+   "date": "2025-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "软件工程学院"
+  },
+  {
+   "id": "cb64008c29306267",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4143012652",
+   "title": "电子信息工程学院CET-4模拟考试与答疑方案",
+   "url": "https://dzxxgc.ccsut.edu.cn/html/177/20250519/20.html",
+   "date": "2025-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:58.049Z",
+   "unit": "电子信息工程学院"
+  }
+ ]
 }
