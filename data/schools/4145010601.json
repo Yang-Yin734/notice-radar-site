@@ -3,15 +3,23 @@
  "name": "桂林医科大学",
  "province": "广西壮族自治区",
  "city": "桂林市",
- "generatedAt": "2026-12-26T18:58:01.905Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T19:04:58.843Z",
+ "total": 11,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 11
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 11
   }
  ],
  "sourceCatalog": [
@@ -23,5 +31,171 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "dd1c5e6fa0c30ad3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "2027年上半年全国计算机等级考试桂林医科大学考点报名公告",
+   "url": "https://www.glmc.edu.cn/jwc/info/1058/64930.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T08:29:27.204Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0b7c4917547b682e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "桂林医科大学2026年度卫生系列副高级职称评审结果公示",
+   "url": "https://www.glmc.edu.cn/jwc/leftContent_tz.jsp?urltype=news.NewsContentUrl&wbtreeid=1058&wbnewsid=64925",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T10:27:53.073Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a940af1f97ae35f9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "桂林医科大学2026年度高校系列职称评审结果公示",
+   "url": "https://www.glmc.edu.cn/jwc/leftContent_tz.jsp?urltype=news.NewsContentUrl&wbtreeid=1058&wbnewsid=64924",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T10:27:53.073Z",
+   "unit": "教务"
+  },
+  {
+   "id": "434c07a15632d1e7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "2026-2027学年下学期教材选用结果公示",
+   "url": "https://www.glmc.edu.cn/jwc/info/1058/64916.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T08:29:08.647Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bcdb535f5674d742",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "关于全国硕士研究生招生考试期间临桂校区临时交通管控的通知",
+   "url": "https://www.glmc.edu.cn/jwc/info/1058/64896.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T10:29:00.826Z",
+   "unit": "教务"
+  },
+  {
+   "id": "97ab940566f9904f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "关于2027年硕士研究生招生考试监考人员交通安排的通知",
+   "url": "https://www.glmc.edu.cn/jwc/info/1058/64887.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T02:28:23.769Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2324f3d90193d894",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "关于组织2027年全国硕士研究生招生考试考务工作培训的通知",
+   "url": "https://www.glmc.edu.cn/jwc/info/1058/64882.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T12:27:53.337Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4bc0d78655dcbd72",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "关于下发2027年全国硕士研究生招生考试考务手册和组织考务工作培训的通知",
+   "url": "https://www.glmc.edu.cn/jwc/info/1058/64879.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T08:28:01.377Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1722dab0d2e950e8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "2026年12月全国大学英语等级考试考生须知",
+   "url": "https://www.glmc.edu.cn/jwc/info/1058/64779.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:16.038Z",
+   "unit": "教务"
+  },
+  {
+   "id": "37283e1cf588361d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "关于2027年寒假学生赴国（境）外访学拟资助名单公示",
+   "url": "https://www.glmc.edu.cn/jwc/info/1058/64847.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:16.038Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d1d844d88ea9e273",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "关于严肃全国大学英语等级考试考风考纪的通知",
+   "url": "https://www.glmc.edu.cn/jwc/info/1058/64801.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:16.038Z",
+   "unit": "教务"
+  }
+ ]
 }

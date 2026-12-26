@@ -3,8 +3,8 @@
  "name": "南京农业大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-26T18:58:01.905Z",
- "total": 63,
+ "generatedAt": "2026-12-26T19:05:45.524Z",
+ "total": 89,
  "bySource": [
   {
    "sourceId": "sem-tzgg",
@@ -19,12 +19,22 @@
   {
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 30
+   "count": 37
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 10
   },
   {
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境科学学院·通知公告",
-   "count": 11
+   "count": 14
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 6
   }
  ],
  "units": [
@@ -34,7 +44,15 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 30
+   "count": 37
+  },
+  {
+   "id": "资源与环境科学学院",
+   "name": "资源与环境科学学院",
+   "sources": [
+    "资源与环境科学学院·通知公告"
+   ],
+   "count": 14
   },
   {
    "id": "生命科学学院",
@@ -53,28 +71,24 @@
    "count": 11
   },
   {
-   "id": "资源与环境科学学院",
-   "name": "资源与环境科学学院",
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
    "sources": [
-    "资源与环境科学学院·通知公告"
+    "马克思主义学院·通知公告"
    ],
-   "count": 11
-  },
-  {
-   "id": "公共管理学院",
-   "name": "公共管理学院",
-   "sources": [],
-   "count": 0
+   "count": 10
   },
   {
    "id": "经济管理学院",
    "name": "经济管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 6
   },
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
+   "id": "公共管理学院",
+   "name": "公共管理学院",
    "sources": [],
    "count": 0
   }
@@ -194,7 +208,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:44:31.238Z",
+   "firstSeenAt": "2026-12-25T08:30:40.125Z",
    "unit": "信息管理学院"
   },
   {
@@ -209,16 +223,155 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:44:31.238Z",
+   "firstSeenAt": "2026-12-24T04:30:27.590Z",
    "unit": "生命科学学院"
   },
   {
-   "id": "cfc3f6b080ecd811",
+   "id": "8ae14f48b59f16ac",
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "njau",
-   "title": "关于做好2026—2027学年第一学期期末考试工作的通知",
-   "url": "https://aao.njau.edu.cn/info/1101/7056.htm",
+   "title": "南京农业大学关于数据资源与数据智能专业申请学士学位授权申报材料的公示",
+   "url": "https://aao.njau.edu.cn/info/1143/7074.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T04:30:16.965Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "f5c3c53098da2091",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njau",
+   "title": "关于做好南京农业大学 2027 年 3 月全国计算机等级考试网上报名的通知",
+   "url": "https://aao.njau.edu.cn/info/1143/7069.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-21",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T02:30:11.861Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "752d2e58c57a762d",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njau",
+   "title": "关于2026年南京农业大学教师教学创新大赛结果的公示",
+   "url": "https://aao.njau.edu.cn/info/1101/7064.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T02:30:42.021Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "920f7c74b080620f",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "njau",
+   "title": "关于拟将郑斯薇等同志转为中共正式党员的公示",
+   "url": "http://szb.njau.edu.cn/info/1014/4568.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T04:30:30.318Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "05605fcd4f380ef7",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njau",
+   "title": "关于中国国际大学生创新大赛（2026）国赛项目拟推荐名单的公示",
+   "url": "https://aao.njau.edu.cn/info/1101/7063.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T08:30:00.861Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "1fbab3882c4e15b8",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njau",
+   "title": "2027年全国大学生英语竞赛（NECCS）报名通知",
+   "url": "https://aao.njau.edu.cn/info/1101/7062.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-16",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:31:42.045Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "3159b7a124e04e35",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njau",
+   "title": "关于推荐江苏省高等教育学会第九届理事会普通理事人选的公示",
+   "url": "https://aao.njau.edu.cn/info/1101/7061.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T08:31:41.272Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "0a352b5e149944da",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njau",
+   "title": "关于做好2026-2027学年第二学期本科生选课工作的通知",
+   "url": "https://aao.njau.edu.cn/info/1101/7060.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-15",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:18.346Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "51743ccbb8f0660d",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境科学学院·通知公告",
+   "school": "njau",
+   "title": "资环学院2026年下半年预备党员转正名单公示",
+   "url": "http://re.njau.edu.cn/info/1205/12813.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "资源与环境科学学院"
+  },
+  {
+   "id": "ce71e8cbaf6a0651",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njau",
+   "title": "2026 年下半年全国大学英语四、六级考试特别提醒",
+   "url": "https://aao.njau.edu.cn/info/1101/7054.htm",
    "date": "2026-12-08",
    "tag": null,
    "category": null,
@@ -228,12 +381,12 @@
    "unit": "教务处"
   },
   {
-   "id": "ce71e8cbaf6a0651",
+   "id": "cfc3f6b080ecd811",
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "njau",
-   "title": "2026 年下半年全国大学英语四、六级考试特别提醒",
-   "url": "https://aao.njau.edu.cn/info/1101/7054.htm",
+   "title": "关于做好2026—2027学年第一学期期末考试工作的通知",
+   "url": "https://aao.njau.edu.cn/info/1101/7056.htm",
    "date": "2026-12-08",
    "tag": null,
    "category": null,
@@ -286,6 +439,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:19:25.271Z",
    "unit": "信息管理学院"
+  },
+  {
+   "id": "b92c593e35736b2a",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "njau",
+   "title": "关于拟接收李琳等同志为中共预备党员的公示",
+   "url": "http://szb.njau.edu.cn/info/1014/4561.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "43b0518f208f6ed9",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "njau",
+   "title": "关于 2026 年度学术专著出版资助拟资助人选的公示",
+   "url": "http://szb.njau.edu.cn/info/1014/4555.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "9dfed171dfc1513e",
@@ -468,6 +651,21 @@
    "unit": "生命科学学院"
   },
   {
+   "id": "2cbe7df700eee434",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "njau",
+   "title": "关于确定冯子雨等同志为发展对象的公示",
+   "url": "http://szb.njau.edu.cn/info/1014/4537.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "1defca23d575cc67",
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境科学学院·通知公告",
@@ -498,6 +696,21 @@
    "unit": "生命科学学院"
   },
   {
+   "id": "7f3bc62d536903f0",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "njau",
+   "title": "2025—2026学年教师教学质量综合评价拟认定为“优秀”教师名单公示",
+   "url": "http://szb.njau.edu.cn/info/1014/4536.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "22c4e1440ddb2af2",
    "sourceId": "sem-tzgg",
    "sourceName": "信息管理学院·通知公告",
@@ -524,7 +737,8 @@
    "category": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-29T07:22:43.248Z",
-   "unit": "教务处"
+   "unit": "教务处",
+   "tier": "urgent"
   },
   {
    "id": "b6301708c9879f98",
@@ -557,6 +771,66 @@
    "unit": "生命科学学院"
   },
   {
+   "id": "0c2fed71719696a9",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "njau",
+   "title": "2025-2026学年马克思主义学院研究生学业奖学金评选结果公示",
+   "url": "http://szb.njau.edu.cn/info/1014/4527.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "264b756d6adc9675",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "njau",
+   "title": "2025-2026学年马克思主义学院研究生校级优秀学生干部、研究生三好学生评选结果公示",
+   "url": "http://szb.njau.edu.cn/info/1014/4530.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "8429da8da3c015f4",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "njau",
+   "title": "2025-2026学年马克思主义学院研究生国家奖学金评选结果公示",
+   "url": "http://szb.njau.edu.cn/info/1014/4528.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "d1ced9ad6e0d4749",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "njau",
+   "title": "2025-2026学年马克思主义学院研究生校级名人企业奖学金评选结果公示",
+   "url": "http://szb.njau.edu.cn/info/1014/4529.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "33ff919564758969",
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
@@ -581,7 +855,8 @@
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-20T08:50:02.461Z",
-   "unit": "教务处"
+   "unit": "教务处",
+   "tier": "digest"
   },
   {
    "id": "f74638374d9519db",
@@ -594,7 +869,8 @@
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-19T06:18:21.519Z",
-   "unit": "教务处"
+   "unit": "教务处",
+   "tier": "digest"
   },
   {
    "id": "2501e6db65f42252",
@@ -639,6 +915,22 @@
    "firstSeenAt": "2026-10-09T02:00:14.380Z",
    "deadline": "2026-10-09",
    "unit": "教务处"
+  },
+  {
+   "id": "8fd7ab15677c5aba",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "njau",
+   "title": "马克思主义学院2027年研究生导师招生资格学院审核公示",
+   "url": "http://szb.njau.edu.cn/info/1014/4515.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-10-10",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "ad79ccef5fc1a47e",
@@ -787,16 +1079,17 @@
    "unit": "教务处"
   },
   {
-   "id": "f76076fdcce32748",
+   "id": "2026a0e903cc203c",
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "njau",
-   "title": "关于拟录取支冠雄等5名同学进入2026级金善宝书院工程科学实验班（农业工程方向）学习的公示",
-   "url": "https://aao.njau.edu.cn/info/1143/6972.htm",
+   "title": "关于做好2026-2027学年第一学期2026级本科生网上选课的通知",
+   "url": "https://aao.njau.edu.cn/info/1101/6969.htm",
    "date": "2026-09-16",
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-04T07:10:11.716Z",
+   "deadline": "2026-09-16",
    "unit": "教务处"
   },
   {
@@ -814,17 +1107,16 @@
    "unit": "教务处"
   },
   {
-   "id": "2026a0e903cc203c",
+   "id": "f76076fdcce32748",
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "njau",
-   "title": "关于做好2026-2027学年第一学期2026级本科生网上选课的通知",
-   "url": "https://aao.njau.edu.cn/info/1101/6969.htm",
+   "title": "关于拟录取支冠雄等5名同学进入2026级金善宝书院工程科学实验班（农业工程方向）学习的公示",
+   "url": "https://aao.njau.edu.cn/info/1143/6972.htm",
    "date": "2026-09-16",
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-04T07:10:11.716Z",
-   "deadline": "2026-09-16",
    "unit": "教务处"
   },
   {
@@ -917,12 +1209,12 @@
    "unit": "生命科学学院"
   },
   {
-   "id": "d1171b2bc0e52ddc",
+   "id": "a953234ebc316f67",
    "sourceId": "sem-tzgg",
    "sourceName": "信息管理学院·通知公告",
    "school": "njau",
-   "title": "信息管理学院2027年推荐优秀应届本科毕业生免试攻读研究生工作的通知",
-   "url": "http://info.njau.edu.cn/info/1031/3872.htm",
+   "title": "信息管理学院关于南京农业大学第29届研究生支教团拟推荐名单的公示",
+   "url": "http://info.njau.edu.cn/info/1031/3871.htm",
    "date": "2026-09-01",
    "tag": null,
    "category": null,
@@ -932,12 +1224,12 @@
    "unit": "信息管理学院"
   },
   {
-   "id": "a953234ebc316f67",
+   "id": "d1171b2bc0e52ddc",
    "sourceId": "sem-tzgg",
    "sourceName": "信息管理学院·通知公告",
    "school": "njau",
-   "title": "信息管理学院关于南京农业大学第29届研究生支教团拟推荐名单的公示",
-   "url": "http://info.njau.edu.cn/info/1031/3871.htm",
+   "title": "信息管理学院2027年推荐优秀应届本科毕业生免试攻读研究生工作的通知",
+   "url": "http://info.njau.edu.cn/info/1031/3872.htm",
    "date": "2026-09-01",
    "tag": null,
    "category": null,
@@ -977,12 +1269,12 @@
    "unit": "信息管理学院"
   },
   {
-   "id": "4cb69d2df55003f9",
+   "id": "00c725bd0593119e",
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境科学学院·通知公告",
    "school": "njau",
-   "title": "资环学院2026年上半年预备党员转正名单公示",
-   "url": "http://re.njau.edu.cn/info/1205/12605.htm",
+   "title": "资环学院2026年上半年党员发展名单公示",
+   "url": "http://re.njau.edu.cn/info/1205/12604.htm",
    "date": "2026-05-09",
    "tag": null,
    "category": null,
@@ -992,12 +1284,12 @@
    "unit": "资源与环境科学学院"
   },
   {
-   "id": "00c725bd0593119e",
+   "id": "4cb69d2df55003f9",
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境科学学院·通知公告",
    "school": "njau",
-   "title": "资环学院2026年上半年党员发展名单公示",
-   "url": "http://re.njau.edu.cn/info/1205/12604.htm",
+   "title": "资环学院2026年上半年预备党员转正名单公示",
+   "url": "http://re.njau.edu.cn/info/1205/12605.htm",
    "date": "2026-05-09",
    "tag": null,
    "category": null,
@@ -1037,12 +1329,12 @@
    "unit": "资源与环境科学学院"
   },
   {
-   "id": "3934dcb09f9b72ec",
+   "id": "2d54caa39954f6cc",
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境科学学院·通知公告",
    "school": "njau",
-   "title": "资环学院2025年下半年预备党员转正名单公示",
-   "url": "http://re.njau.edu.cn/info/1205/12472.htm",
+   "title": "资环学院2025年下半年党员发展名单公示",
+   "url": "http://re.njau.edu.cn/info/1205/12471.htm",
    "date": "2025-11-19",
    "tag": null,
    "category": null,
@@ -1052,12 +1344,12 @@
    "unit": "资源与环境科学学院"
   },
   {
-   "id": "2d54caa39954f6cc",
+   "id": "3934dcb09f9b72ec",
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境科学学院·通知公告",
    "school": "njau",
-   "title": "资环学院2025年下半年党员发展名单公示",
-   "url": "http://re.njau.edu.cn/info/1205/12471.htm",
+   "title": "资环学院2025年下半年预备党员转正名单公示",
+   "url": "http://re.njau.edu.cn/info/1205/12472.htm",
    "date": "2025-11-19",
    "tag": null,
    "category": null,
@@ -1095,6 +1387,128 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:19:25.271Z",
    "unit": "资源与环境科学学院"
+  },
+  {
+   "id": "64b5fbcf7b6c14a9",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境科学学院·通知公告",
+   "school": "njau",
+   "title": "资环学院2025年上半年党员发展名单公示",
+   "url": "http://re.njau.edu.cn/info/1205/12206.htm",
+   "date": "2025-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "资源与环境科学学院"
+  },
+  {
+   "id": "cb0eb3989f24d3ff",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境科学学院·通知公告",
+   "school": "njau",
+   "title": "资环学院2025年上半年预备党员转正名单公示",
+   "url": "http://re.njau.edu.cn/info/1205/12207.htm",
+   "date": "2025-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "资源与环境科学学院"
+  },
+  {
+   "id": "3980eaeb844a4ad1",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "njau",
+   "title": "经济管理学院2026年“本研贯通”项目综合成绩排名情况公示 302026-10",
+   "url": "http://economy.njau.edu.cn/info/1027/14673.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T06:32:51.824Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "127cafcd403197f8",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "njau",
+   "title": "2026年度“盛泉学者计划”入选人员及考核通过人员名单公示 092026-12",
+   "url": "http://economy.njau.edu.cn/info/1027/14761.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "18547d0c1c4269c1",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "njau",
+   "title": "经济管理学院2026年第二期高层次引进人才考核结果公示 092026-12",
+   "url": "http://economy.njau.edu.cn/info/1027/14760.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "5c2efd421870897d",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "njau",
+   "title": "经济管理学院2026年第二批拟发展党员对象名单公示 062026-11",
+   "url": "http://economy.njau.edu.cn/info/1027/14709.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "687400c0e6296317",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "njau",
+   "title": "关于经济管理学院2027年“盛泉博士”项目的报名通知 232026-11",
+   "url": "http://economy.njau.edu.cn/info/1027/14738.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-04",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "dfb7a45f079c0f1a",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "njau",
+   "title": "2026年12月博士生、硕士生申请学位提交材料通知 202026-11",
+   "url": "http://economy.njau.edu.cn/info/1027/14734.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-01",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:47.695Z",
+   "unit": "经济管理学院"
   }
  ]
 }

@@ -3,15 +3,23 @@
  "name": "河北民族师范学院",
  "province": "河北省",
  "city": "承德市",
- "generatedAt": "2026-12-26T18:58:01.905Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T19:03:18.790Z",
+ "total": 7,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -23,5 +31,112 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "45986fa0864ed8d5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010098",
+   "title": "关于2026年度本科专业设置工作的公示",
+   "url": "https://www.hbun.edu.cn/jwc/info/1045/3692.htm",
+   "date": "2026-08-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6156a4f6a3fdbd44",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010098",
+   "title": "关于2026年度普通本科高校课程思政典型教学案例遴选结果的公示",
+   "url": "https://www.hbun.edu.cn/jwc/info/1045/3681.htm",
+   "date": "2026-08-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "unit": "教务"
+  },
+  {
+   "id": "04fab54c0f885694",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010098",
+   "title": "2026-03-232026届师范生免试认定教师资格考试笔试成绩公示",
+   "url": "https://www.hbun.edu.cn/jwc/info/1045/3541.htm",
+   "date": "2026-03-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-03-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8626e6aaa35d4138",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010098",
+   "title": "关于严肃大学英语四六级考试考风考纪的通告",
+   "url": "https://www.hbun.edu.cn/jwc/info/1045/3062.htm",
+   "date": "2024-06-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "unit": "教务"
+  },
+  {
+   "id": "df2645f1488418f5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010098",
+   "title": "学校2024届师范生教师职业能力考核合格人员公示",
+   "url": "https://www.hbun.edu.cn/jwc/info/1045/3031.htm",
+   "date": "2024-04-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e75b5d89ce05ecd8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010098",
+   "title": "学校2024届师范生教师职业能力考核面试成绩公示",
+   "url": "https://www.hbun.edu.cn/jwc/info/1045/3021.htm",
+   "date": "2024-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "unit": "教务"
+  },
+  {
+   "id": "771474ce0035c57c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010098",
+   "title": "学校2024届师范生教师职业能力考核笔试成绩公示",
+   "url": "https://www.hbun.edu.cn/jwc/info/1045/3011.htm",
+   "date": "2024-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "unit": "教务"
+  }
+ ]
 }

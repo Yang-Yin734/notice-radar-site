@@ -3,39 +3,75 @@
  "name": "安顺学院",
  "province": "贵州省",
  "city": "安顺市",
- "generatedAt": "2026-12-26T18:58:01.905Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-26T19:05:13.261Z",
+ "total": 30,
+ "bySource": [
   {
-   "id": "电子与信息工程学院",
-   "name": "电子与信息工程学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 13
   },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "旅游管理学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "美术与设计学院·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 2
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "旅游管理学院",
-   "name": "旅游管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 13
   },
   {
    "id": "美术与设计学院",
    "name": "美术与设计学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "美术与设计学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "电子与信息工程学院",
+   "name": "电子与信息工程学院",
+   "sources": [
+    "电子与信息工程学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "旅游管理学院",
+   "name": "旅游管理学院",
+   "sources": [
+    "旅游管理学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "人文学院",
    "name": "人文学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "人文学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -80,5 +116,456 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "c500e3fff0665736",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010667",
+   "title": "周兴娅毕业证遗失公告",
+   "url": "https://jwc.asu.edu.cn/info/1281/9191.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:46.454Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cd96f7914f623a02",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010667",
+   "title": "梅小冀毕业证遗失公告",
+   "url": "https://jwc.asu.edu.cn/info/1281/9181.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:46.454Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f9716bc2338ff860",
+   "sourceId": "sem-tzgg",
+   "sourceName": "旅游管理学院·通知公告",
+   "school": "4152010667",
+   "title": "旅游管理学院关于拟上报学校对张馨瑞同学作退学处理的公示",
+   "url": "https://asly.asu.edu.cn/info/1012/21135.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "旅游管理学院"
+  },
+  {
+   "id": "3cae05040fce0867",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010667",
+   "title": "龚远毕业证遗失公告",
+   "url": "https://jwc.asu.edu.cn/info/1281/9051.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:46.454Z",
+   "unit": "教务"
+  },
+  {
+   "id": "49f393f908cf0b27",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010667",
+   "title": "包登芝毕业证遗失公告",
+   "url": "https://jwc.asu.edu.cn/info/1281/8811.htm",
+   "date": "2026-07-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:46.454Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6f5607121a64a441",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010667",
+   "title": "王加品毕业证遗失公告",
+   "url": "https://jwc.asu.edu.cn/info/1281/8801.htm",
+   "date": "2026-06-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:46.454Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e7d0f5cf55f6d448",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010667",
+   "title": "蒋梦影毕业证遗失公告",
+   "url": "https://jwc.asu.edu.cn/info/1281/8751.htm",
+   "date": "2026-04-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:46.454Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ca14392a8a71a00d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010667",
+   "title": "李洁毕业证遗失公告",
+   "url": "https://jwc.asu.edu.cn/info/1281/8711.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:46.454Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5e61a288e56622f5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010667",
+   "title": "陶栋毕业证遗失公告",
+   "url": "https://jwc.asu.edu.cn/info/1281/8651.htm",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:46.454Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f4b647a954b45682",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010667",
+   "title": "李洪仙毕业证遗失公告",
+   "url": "https://jwc.asu.edu.cn/info/1281/8621.htm",
+   "date": "2026-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:46.454Z",
+   "unit": "教务"
+  },
+  {
+   "id": "75210dbfc6ead0c3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010667",
+   "title": "肖丽毕业证遗失公告",
+   "url": "https://jwc.asu.edu.cn/info/1281/8611.htm",
+   "date": "2026-03-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:46.454Z",
+   "unit": "教务"
+  },
+  {
+   "id": "dc9b1a6af210b822",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "school": "4152010667",
+   "title": "普通高校毕业生基层就业政策公告",
+   "url": "https://dzxxxy.asu.edu.cn/info/1013/1379.htm",
+   "date": "2026-02-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "591ccd574af4f96a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010667",
+   "title": "郭茂婷毕业证遗失公告",
+   "url": "https://jwc.asu.edu.cn/info/1281/8431.htm",
+   "date": "2025-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:46.454Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e0c39e6095351b5a",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "school": "4152010667",
+   "title": "高校毕业生就业服务公告",
+   "url": "https://dzxxxy.asu.edu.cn/info/1013/1399.htm",
+   "date": "2025-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "4538ac2de2ca32ba",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010667",
+   "title": "王万成毕业证遗失公告",
+   "url": "https://jwc.asu.edu.cn/info/1281/8451.htm",
+   "date": "2025-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:46.454Z",
+   "unit": "教务"
+  },
+  {
+   "id": "523713fe6995d742",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010667",
+   "title": "刘兰毕业证遗失公告",
+   "url": "https://jwc.asu.edu.cn/info/1281/8441.htm",
+   "date": "2025-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:46.454Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9c7aa63d389ab106",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "school": "4152010667",
+   "title": "国家开发银行助学贷款毕业生须知",
+   "url": "https://dzxxxy.asu.edu.cn/info/1013/1409.htm",
+   "date": "2024-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "b2ece4382eea909d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "旅游管理学院·通知公告",
+   "school": "4152010667",
+   "title": "教育部关于做好2024届全国普通高校毕业生就业创业工作的通知",
+   "url": "https://asly.asu.edu.cn/info/1012/1465.htm",
+   "date": "2023-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "旅游管理学院"
+  },
+  {
+   "id": "10eb16f22c539f8c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "旅游管理学院·通知公告",
+   "school": "4152010667",
+   "title": "安顺学院2022年“专升本”专业考试合格分数线划线说明",
+   "url": "https://asly.asu.edu.cn/info/1012/1475.htm",
+   "date": "2022-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "旅游管理学院"
+  },
+  {
+   "id": "0bf6e67fe39822d1",
+   "sourceId": "art-tzgg",
+   "sourceName": "美术与设计学院·通知公告",
+   "school": "4152010667",
+   "title": "艺术学院关于2024年度国家奖学金评审结果的公示",
+   "url": "https://yyyyx.asu.edu.cn/info/1221/1241.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "美术与设计学院"
+  },
+  {
+   "id": "2e7e84843fc5cb37",
+   "sourceId": "art-tzgg",
+   "sourceName": "美术与设计学院·通知公告",
+   "school": "4152010667",
+   "title": "艺术学院2021-2022学年校级各项奖学金公示",
+   "url": "https://yyyyx.asu.edu.cn/info/1221/1271.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "美术与设计学院"
+  },
+  {
+   "id": "56dac620beeb5acf",
+   "sourceId": "art-tzgg",
+   "sourceName": "美术与设计学院·通知公告",
+   "school": "4152010667",
+   "title": "美术与设计学院关于2026届优秀毕业生推荐人选的公示",
+   "url": "https://yyyyx.asu.edu.cn/info/1221/16061.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "美术与设计学院"
+  },
+  {
+   "id": "69753532c1e16bca",
+   "sourceId": "art-tzgg",
+   "sourceName": "美术与设计学院·通知公告",
+   "school": "4152010667",
+   "title": "艺术学院关于2024年度国家励志奖学金评选初审人选的公示",
+   "url": "https://yyyyx.asu.edu.cn/info/1221/1231.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "美术与设计学院"
+  },
+  {
+   "id": "6e0b30fae04669bd",
+   "sourceId": "art-tzgg",
+   "sourceName": "美术与设计学院·通知公告",
+   "school": "4152010667",
+   "title": "艺术学院关于2021-2022年度国家励志奖学金名单公示",
+   "url": "https://yyyyx.asu.edu.cn/info/1221/1281.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "美术与设计学院"
+  },
+  {
+   "id": "714dd88de2d24716",
+   "sourceId": "art-tzgg",
+   "sourceName": "美术与设计学院·通知公告",
+   "school": "4152010667",
+   "title": "艺术学院关于2022—2023 学年度“国家助学贷款中央奖补专项资金”助学金（第二批）评选的公示",
+   "url": "https://yyyyx.asu.edu.cn/info/1221/1251.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "美术与设计学院"
+  },
+  {
+   "id": "7e7517d7f84bc287",
+   "sourceId": "art-tzgg",
+   "sourceName": "美术与设计学院·通知公告",
+   "school": "4152010667",
+   "title": "艺术学院关于2022-2023学年度香港慈恩基金资助评选名单公示",
+   "url": "https://yyyyx.asu.edu.cn/info/1221/1261.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "美术与设计学院"
+  },
+  {
+   "id": "b4722e4bc8d01a6e",
+   "sourceId": "art-tzgg",
+   "sourceName": "美术与设计学院·通知公告",
+   "school": "4152010667",
+   "title": "艺术学院关于2022年度“国家助学贷款中央奖补专项资金”评选名单公示",
+   "url": "https://yyyyx.asu.edu.cn/info/1221/1301.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "美术与设计学院"
+  },
+  {
+   "id": "c9c591bbb6d1c149",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4152010667",
+   "title": "喜报|我院学子在2026年贵州省高校团支部 “微团课”竞赛中斩获佳绩",
+   "url": "https://asutw.asu.edu.cn/info/1251/12251.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "d5e45b2373e08a65",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4152010667",
+   "title": "关于“AIGC影视创作及运营微专业” 录取名单的公示",
+   "url": "https://zwx.asu.edu.cn/info/1401/13923.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "e65cf90e46f27307",
+   "sourceId": "art-tzgg",
+   "sourceName": "美术与设计学院·通知公告",
+   "school": "4152010667",
+   "title": "艺术学院关于2022年度国家奖学金拟推荐人选的公示",
+   "url": "https://yyyyx.asu.edu.cn/info/1221/1291.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:34.013Z",
+   "unit": "美术与设计学院"
+  }
+ ]
 }

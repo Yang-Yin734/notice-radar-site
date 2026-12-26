@@ -3,45 +3,88 @@
  "name": "重庆三峡学院",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-26T18:58:01.905Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-26T19:05:03.956Z",
+ "total": 30,
+ "bySource": [
   {
-   "id": "电子与信息工程学院",
-   "name": "电子与信息工程学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
   },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育与健康学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "count": 5
+  }
+ ],
+ "units": [
   {
    "id": "工商管理学院",
    "name": "工商管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "工商管理学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
   },
   {
-   "id": "体育与健康学院",
-   "name": "体育与健康学院",
-   "sources": [],
-   "count": 0
+   "id": "电子与信息工程学院",
+   "name": "电子与信息工程学院",
+   "sources": [
+    "电子与信息工程学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "土木工程学院",
    "name": "土木工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "土木工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "体育与健康学院",
+   "name": "体育与健康学院",
+   "sources": [
+    "体育与健康学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "文学院",
    "name": "文学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "文学院·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -92,5 +135,456 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "1ab58d450b73e12e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010643",
+   "title": "重庆三峡科技大学关于组织2026年第2次换证考试及学位补授相关事宜的通知",
+   "url": "https://jwc.sanxiau.edu.cn/info/1261/5216.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:50.635Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6f9d1ed75964af63",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010643",
+   "title": "关于2026-2027学年第一学期普通话水平测试报名的通知",
+   "url": "https://jwc.sanxiau.edu.cn/info/1261/5214.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:50.635Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3f39b4458ed83776",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010643",
+   "title": "关于2026年下半年全国大学英语四六级和A级考试报名工作的通知",
+   "url": "https://jwc.sanxiau.edu.cn/info/1261/5212.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:50.635Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6d5b509cefccdf82",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010643",
+   "title": "学籍事宜办理指南",
+   "url": "https://jwc.sanxiau.edu.cn/info/1275/5066.htm",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:50.635Z",
+   "unit": "教务"
+  },
+  {
+   "id": "31a79a4c9a90fb54",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010643",
+   "title": "补办毕业证明书、学位证明书须知",
+   "url": "https://jwc.sanxiau.edu.cn/info/1275/4678.htm",
+   "date": "2026-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:50.635Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5843c69435b86f66",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4150010643",
+   "title": "重庆三峡科技大学文学院 2026年硕士研究生招生考试复试安排 （调剂第一批）",
+   "url": "https://wx.sanxiau.edu.cn/info/1069/5022.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "ac7c93b6888a0685",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010643",
+   "title": "重庆三峡科技大学关于组织2026年第1次换证考试及学位补授相关事宜的通知",
+   "url": "https://jwc.sanxiau.edu.cn/info/1261/5175.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:50.635Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bd8cf4c1f09ba2fd",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4150010643",
+   "title": "文学院2024级研究生转专业工作实施方案",
+   "url": "https://wx.sanxiau.edu.cn/info/1069/4586.htm",
+   "date": "2024-12-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "a6477d2f44f3ad19",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4150010643",
+   "title": "重庆三峡学院2025年硕士研究生招生考试大纲",
+   "url": "https://wx.sanxiau.edu.cn/info/1069/4501.htm",
+   "date": "2024-10-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "0e56b6bad58efcee",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "school": "4150010643",
+   "title": "关于举办2025年重庆三峡学院研究生电子设计竞赛—暨“兆易创新杯”第二十届研电赛校级选拔赛的通知",
+   "url": "https://dxy.sanxiau.edu.cn/info/1081/4902.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "11a5a03ab75f7831",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "4150010643",
+   "title": "工商管理学院2024级旅游管理硕士专业学位研究生毕业实习实施方案",
+   "url": "https://jgy.sanxiau.edu.cn/info/2462/10826.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "1a297e3570bcea05",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育与健康学院·通知公告",
+   "school": "4150010643",
+   "title": "体育与健康学院学生院内转专业实施细则",
+   "url": "https://tyx.sanxiau.edu.cn/info/2482/4867.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "体育与健康学院"
+  },
+  {
+   "id": "1be606e8b86abbce",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4150010643",
+   "title": "土木工程学院2024级研究生转专业工作实施方案",
+   "url": "https://tm.sanxiau.edu.cn/info/1060/5713.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "2c55372bc0d98c19",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "4150010643",
+   "title": "工商管理学院2025-2026学年本科转专业实施细则",
+   "url": "https://jgy.sanxiau.edu.cn/info/2462/10838.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "2cc1b6fb893fd94c",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育与健康学院·通知公告",
+   "school": "4150010643",
+   "title": "2026年重庆三峡科技大学春季田径运动会竞赛规程及报名表",
+   "url": "https://tyx.sanxiau.edu.cn/info/2482/4878.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "体育与健康学院"
+  },
+  {
+   "id": "48c87e000a37804b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "4150010643",
+   "title": "重庆三峡学院工商管理学院2024级旅游管理硕士研究生毕业论文开题报告工作实施细则",
+   "url": "https://jgy.sanxiau.edu.cn/info/2462/10777.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "59c77a089f15b5cb",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育与健康学院·通知公告",
+   "school": "4150010643",
+   "title": "关于体育与健康学院2026年院内转专业考核部分测试通知",
+   "url": "https://tyx.sanxiau.edu.cn/info/2482/4866.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "体育与健康学院"
+  },
+  {
+   "id": "5df5a8f9fc3f64ec",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4150010643",
+   "title": "土木工程学院2025-2026学年转专业实施细则",
+   "url": "https://tm.sanxiau.edu.cn/info/1060/6029.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "62cec37bd0f4041e",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "school": "4150010643",
+   "title": "关于举办第八届全国大学生创新体验竞赛重庆三峡学院校赛的通知",
+   "url": "https://dxy.sanxiau.edu.cn/info/1081/4762.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "67df635b9549dcab",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "4150010643",
+   "title": "关于规范就业工作纪律及公布毕业生就业监督举报渠道的通知",
+   "url": "https://jgy.sanxiau.edu.cn/info/2462/11114.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "6b7102d82d5e3659",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "4150010643",
+   "title": "工商管理学院2025级研究生转专业工作实施方案",
+   "url": "https://jgy.sanxiau.edu.cn/info/2462/10831.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "835a6105986dd2e5",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4150010643",
+   "title": "土木工程学院2025级研究生转专业工作实施方案",
+   "url": "https://tm.sanxiau.edu.cn/info/1060/6019.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "9b37d0bb7d45cb9d",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "school": "4150010643",
+   "title": "重庆三峡科技大学第九届大学生物理创新竞赛 ——暨重庆市第九届大学生物理创新竞赛校级选拔赛研究生组决赛结果公示",
+   "url": "https://dxy.sanxiau.edu.cn/info/1081/5275.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "b84dfc17292a2301",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "4150010643",
+   "title": "重庆三峡科技大学工商管理学院2026届旅游管理专业硕士学位论文答辩工作实施细则",
+   "url": "https://jgy.sanxiau.edu.cn/info/2462/10898.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "c1081f70fa859d4a",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4150010643",
+   "title": "土木工程学院2024-2025学年转专业实施细则",
+   "url": "https://tm.sanxiau.edu.cn/info/1060/5733.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "cff434b1fe092733",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4150010643",
+   "title": "土木工程学院2024年硕士研究生招生考试调剂复试（第一批）通知",
+   "url": "https://tm.sanxiau.edu.cn/info/1060/5469.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "e6e071287e5664c9",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "4150010643",
+   "title": "重庆三峡学院工商管理学院2025届MTA延期毕业硕士学位论文答辩工作实施细则",
+   "url": "https://jgy.sanxiau.edu.cn/info/2462/10773.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "f08895665623a122",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "school": "4150010643",
+   "title": "本科学生综合奖学金拟评结果电子与信息工程学院 2025-2026学年第一学期",
+   "url": "https://dxy.sanxiau.edu.cn/info/1081/5101.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "f396234d33fd8b1d",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "school": "4150010643",
+   "title": "关于转专业面试工作的通知",
+   "url": "https://dxy.sanxiau.edu.cn/info/1081/5077.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "f5d27b83614f4864",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育与健康学院·通知公告",
+   "school": "4150010643",
+   "title": "重庆三峡科技大学体育教育（师范） 免试教师职业能力测试考试自命题科目考试大纲",
+   "url": "https://tyx.sanxiau.edu.cn/info/2482/4875.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:12.855Z",
+   "unit": "体育与健康学院"
+  }
+ ]
 }

@@ -3,15 +3,23 @@
  "name": "长沙理工大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-26T18:58:01.905Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T19:04:43.577Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -23,5 +31,51 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "082e3f90d82dec47",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010536",
+   "title": "关于推免工作时间安排的重要提醒",
+   "url": "https://www.csust.edu.cn/jwc/info/1101/8529.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T02:26:07.635Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c30c701f2055ecfe",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010536",
+   "title": "“2026第七届国际大学生工程力学竞赛（亚洲赛区）”长沙理工大学校内选拔赛结果公示",
+   "url": "https://www.csust.edu.cn/jwc/info/1101/8462.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:51.559Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fea4bb8e2b61b004",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010536",
+   "title": "关于2026年湖南省“人工智能+教育”典型案例征集活动校级评审结果的公示",
+   "url": "https://www.csust.edu.cn/jwc/info/1101/8491.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:51.559Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,8 +3,8 @@
  "name": "山西大学",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2026-12-26T18:58:01.905Z",
- "total": 26,
+ "generatedAt": "2026-12-26T19:05:53.943Z",
+ "total": 28,
  "bySource": [
   {
    "sourceId": "fxy-tzgg",
@@ -19,12 +19,12 @@
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 1
+   "count": 2
   },
   {
    "sourceId": "life-tzgg",
    "sourceName": "山西大学生命科学学院·通知公告",
-   "count": 4
+   "count": 5
   },
   {
    "sourceId": "jky-tzgg",
@@ -55,7 +55,15 @@
    "sources": [
     "山西大学生命科学学院·通知公告"
    ],
-   "count": 4
+   "count": 5
+  },
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "山西大学教育科学学院",
@@ -64,14 +72,6 @@
     "山西大学教育科学学院·通知公告"
    ],
    "count": 2
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -161,7 +161,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学法学院"
   },
   {
@@ -176,7 +176,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学法学院"
   },
   {
@@ -191,7 +191,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学计算机与信息技术学院"
   },
   {
@@ -222,7 +222,7 @@
    "alsoIn": [],
    "deadline": "2026-11-10",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学生命科学学院"
   },
   {
@@ -237,7 +237,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学计算机与信息技术学院"
   },
   {
@@ -252,7 +252,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学法学院"
   },
   {
@@ -267,22 +267,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
-   "unit": "山西大学生命科学学院"
-  },
-  {
-   "id": "c5dc9eff2c4e5cfd",
-   "sourceId": "life-tzgg",
-   "sourceName": "山西大学生命科学学院·通知公告",
-   "school": "sxu",
-   "title": "生命科学学院2026年下半年入党积极分子情况公示（研究生新生...",
-   "url": "https://life.sxu.edu.cn/dwgz/dwgk/1dc40630a60e40b39fc17940a3b246c5.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学生命科学学院"
   },
   {
@@ -297,7 +282,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
+   "unit": "山西大学生命科学学院"
+  },
+  {
+   "id": "c5dc9eff2c4e5cfd",
+   "sourceId": "life-tzgg",
+   "sourceName": "山西大学生命科学学院·通知公告",
+   "school": "sxu",
+   "title": "生命科学学院2026年下半年入党积极分子情况公示（研究生新生...",
+   "url": "https://life.sxu.edu.cn/dwgz/dwgk/1dc40630a60e40b39fc17940a3b246c5.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学生命科学学院"
   },
   {
@@ -312,7 +312,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学计算机与信息技术学院"
   },
   {
@@ -327,7 +327,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学法学院"
   },
   {
@@ -342,7 +342,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学法学院"
   },
   {
@@ -358,7 +358,7 @@
    "alsoIn": [],
    "deadline": "2026-09-18",
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学法学院"
   },
   {
@@ -374,7 +374,7 @@
    "alsoIn": [],
    "deadline": "2026-09-16",
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学教育科学学院"
   },
   {
@@ -389,7 +389,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学法学院"
   },
   {
@@ -404,8 +404,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学法学院"
+  },
+  {
+   "id": "e9207a94fe79a1ac",
+   "sourceId": "life-tzgg",
+   "sourceName": "山西大学生命科学学院·通知公告",
+   "school": "sxu",
+   "title": "学院2022级本科生走进山西黄河中药有限公司开展毕业实习",
+   "url": "https://life.sxu.edu.cn/xydt/jxdt/078e549b13ca47fa828d5ee5bbdeb75e.htm",
+   "date": "2026-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
+   "unit": "山西大学生命科学学院"
   },
   {
    "id": "3f6cb12ade9dab34",
@@ -419,7 +434,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学法学院"
   },
   {
@@ -434,7 +449,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学法学院"
   },
   {
@@ -449,7 +464,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学法学院"
   },
   {
@@ -465,38 +480,24 @@
    "alsoIn": [],
    "deadline": "2025-09-15",
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学教育科学学院"
   },
   {
-   "id": "ebe765e77c67459e",
-   "sourceId": "cs-tzgg",
-   "sourceName": "山西大学计算机与信息技术学院·通知公告",
+   "id": "c0ab8cd77e8a07cf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
    "school": "sxu",
-   "title": "2026年度计算机科学与技术学科教师晋升职称候选人推荐名单公示",
-   "url": "https://cs.sxu.edu.cn/news/notice/19ac4170645442d09d825f6d1637ffab.htm",
-   "date": null,
+   "title": "关于组织开展2025年暑期通识游学课程选课的通知",
+   "url": "https://jwc.sxu.edu.cn/tzgg/52fc092dc3614b37a82c291d012a79fb.htm",
+   "date": "2025-06-11",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
-   "unit": "山西大学计算机与信息技术学院"
-  },
-  {
-   "id": "4ade63b122494652",
-   "sourceId": "cs-tzgg",
-   "sourceName": "山西大学计算机与信息技术学院·通知公告",
-   "school": "sxu",
-   "title": "2026年度计算机科学与技术学科符合职称申报条件教师名单公示",
-   "url": "https://cs.sxu.edu.cn/news/notice/f8950fba7ca74b3285f3ef8ff2eac2fd.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
-   "unit": "山西大学计算机与信息技术学院"
+   "deadline": "2025-07-06",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:36.698Z",
+   "unit": "教务处"
   },
   {
    "id": "15213ff7e3d7eda2",
@@ -510,7 +511,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学计算机与信息技术学院"
   },
   {
@@ -525,7 +526,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
+   "unit": "山西大学计算机与信息技术学院"
+  },
+  {
+   "id": "4ade63b122494652",
+   "sourceId": "cs-tzgg",
+   "sourceName": "山西大学计算机与信息技术学院·通知公告",
+   "school": "sxu",
+   "title": "2026年度计算机科学与技术学科符合职称申报条件教师名单公示",
+   "url": "https://cs.sxu.edu.cn/news/notice/f8950fba7ca74b3285f3ef8ff2eac2fd.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学计算机与信息技术学院"
   },
   {
@@ -541,7 +557,22 @@
    "alsoIn": [],
    "deadline": "2026-09-18",
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:48:04.556Z",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
+   "unit": "山西大学计算机与信息技术学院"
+  },
+  {
+   "id": "ebe765e77c67459e",
+   "sourceId": "cs-tzgg",
+   "sourceName": "山西大学计算机与信息技术学院·通知公告",
+   "school": "sxu",
+   "title": "2026年度计算机科学与技术学科教师晋升职称候选人推荐名单公示",
+   "url": "https://cs.sxu.edu.cn/news/notice/19ac4170645442d09d825f6d1637ffab.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:26.433Z",
    "unit": "山西大学计算机与信息技术学院"
   }
  ]

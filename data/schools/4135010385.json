@@ -3,13 +3,23 @@
  "name": "华侨大学",
  "province": "福建省",
  "city": "泉州市",
- "generatedAt": "2026-12-26T18:58:01.905Z",
- "total": 7,
+ "generatedAt": "2026-12-26T19:04:05.099Z",
+ "total": 21,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 7
+   "count": 9
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化工学院·通知公告",
+   "count": 3
   }
  ],
  "units": [
@@ -19,23 +29,27 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 7
-  },
-  {
-   "id": "化工学院",
-   "name": "化工学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "建筑学院",
-   "name": "建筑学院",
-   "sources": [],
-   "count": 0
+   "count": 9
   },
   {
    "id": "文学院",
    "name": "文学院",
+   "sources": [
+    "文学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "化工学院",
+   "name": "化工学院",
+   "sources": [
+    "化工学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "建筑学院",
+   "name": "建筑学院",
    "sources": [],
    "count": 0
   }
@@ -78,6 +92,114 @@
  },
  "items": [
   {
+   "id": "4135010385:4f3b26fac05ab37c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010385",
+   "title": "关于开展2027年3月全国计算机等级考试报名工作的通知",
+   "url": "https://jwc.hqu.edu.cn/info/1209/34664.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T08:25:41.364Z",
+   "unit": "教务"
+  },
+  {
+   "id": "40a131499bc077a4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010385",
+   "title": "关于做好2026—2027学年秋季学期本科教学期末考试有关工作的通知",
+   "url": "https://jwc.hqu.edu.cn/info/1209/34654.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T02:25:16.135Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e30c848c02fb4f70",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4135010385",
+   "title": "关于同意推荐黄春黎申报副高级职称的公示",
+   "url": "https://wxy.hqu.edu.cn/info/1032/15651.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-22",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T08:25:18.022Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "dac44b7fed43ef16",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4135010385",
+   "title": "关于文学院2025-2026学年寒假学生返乡补助评审结果的公示",
+   "url": "https://wxy.hqu.edu.cn/info/1032/15631.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-23",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T10:24:06.489Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "88f24f5c9e404af1",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4135010385",
+   "title": "关于文学院2026年下半年拟推荐发展团员对象名单的公示",
+   "url": "https://wxy.hqu.edu.cn/info/1032/15621.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:23:39.973Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "daa75cdc2c4e164d",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化工学院·通知公告",
+   "school": "4135010385",
+   "title": "化工学院2026-2027学年寒假返乡补助公示",
+   "url": "https://hgxy.hqu.edu.cn/info/1162/18544.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:23:42.149Z",
+   "unit": "化工学院"
+  },
+  {
+   "id": "d54dd99ea8e2a064",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化工学院·通知公告",
+   "school": "4135010385",
+   "title": "化学工程与技术一级学科博士学位点周期性合格评估自评估专家论证会顺利举行",
+   "url": "https://hgxy.hqu.edu.cn/info/1161/13164.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "unit": "化工学院"
+  },
+  {
    "id": "9b19307f74e28fa4",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -93,6 +215,67 @@
    "unit": "教务"
   },
   {
+   "id": "1962dfa6b619da24",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4135010385",
+   "title": "关于公布第四届职业规划大赛院级选拔赛获奖名单的通知",
+   "url": "https://wxy.hqu.edu.cn/info/1032/15491.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "0ff3474b1246a724",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4135010385",
+   "title": "关于做好2027届毕业生一次性求职补贴（第一批）申请审核和发放工作的通知",
+   "url": "https://wxy.hqu.edu.cn/info/1032/15451.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-04",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "b9476febb4f47f71",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化工学院·通知公告",
+   "school": "4135010385",
+   "title": "关于做好化工学院2027届毕业生一次性求职补贴（第一批）申请审核和发放工作的通知",
+   "url": "https://hgxy.hqu.edu.cn/info/1162/18254.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "unit": "化工学院"
+  },
+  {
+   "id": "0f95e46d48b4767e",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4135010385",
+   "title": "关于评选2026年境外研究生学业续航计划奖学金的通知",
+   "url": "https://wxy.hqu.edu.cn/info/1032/15341.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "unit": "文学院"
+  },
+  {
    "id": "23662e6206f6d64c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -106,6 +289,51 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:19:33.943Z",
    "unit": "教务"
+  },
+  {
+   "id": "21056be18e649a71",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4135010385",
+   "title": "关于开展2026届毕业生基层就业与前沿重点领域就业奖励的通知",
+   "url": "https://wxy.hqu.edu.cn/info/1032/15031.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "140b7e572edad74b",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4135010385",
+   "title": "关于文学院2026年“同心·光彩助学”活动资助人选推荐结果的公示",
+   "url": "https://wxy.hqu.edu.cn/info/1032/14991.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "71808b8f3d673dfd",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4135010385",
+   "title": "关于评选2025-2026学年本科学生校院两级奖学金的通知",
+   "url": "https://wxy.hqu.edu.cn/info/1032/14941.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "unit": "文学院"
   },
   {
    "id": "67c2e811cb0fee13",

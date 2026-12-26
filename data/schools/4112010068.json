@@ -3,10 +3,50 @@
  "name": "天津外国语大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-26T18:58:01.905Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T19:03:14.286Z",
+ "total": 16,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "japanese-tzgg",
+   "sourceName": "日语学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
+  {
+   "id": "校级",
+   "name": "校级",
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "通识教育学院",
+   "name": "通识教育学院",
+   "sources": [
+    "通识教育学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "日语学院",
+   "name": "日语学院",
+   "sources": [
+    "日语学院·通知公告"
+   ],
+   "count": 2
+  },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
@@ -22,24 +62,6 @@
   {
    "id": "求索荣誉学院",
    "name": "求索荣誉学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "日语学院",
-   "name": "日语学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "通识教育学院",
-   "name": "通识教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "校级",
-   "name": "校级",
    "sources": [],
    "count": 0
   }
@@ -83,5 +105,248 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "9441953ff6c81c0a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4112010068",
+   "title": "关于2026年专业技术职务评审及拟聘结果的公示",
+   "url": "https://www.tjfsu.edu.cn/2026/1222/c18a13239/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T04:20:57.074Z",
+   "unit": "校级"
+  },
+  {
+   "id": "6bcf0d2943a87e19",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4112010068",
+   "title": "关于我校2026年天津市大学生创新创业奖学金校级评审结果的公示",
+   "url": "https://www.tjfsu.edu.cn/2026/1218/c18a13186/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-02-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T10:20:47.722Z",
+   "unit": "校级"
+  },
+  {
+   "id": "89372767df2da5b2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4112010068",
+   "title": "关于我校2025-2026学年王克昌奖学金校级评审结果的公示",
+   "url": "https://www.tjfsu.edu.cn/2026/1218/c18a13187/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-02-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T10:20:47.722Z",
+   "unit": "校级"
+  },
+  {
+   "id": "7f5d3599c4d4d891",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4112010068",
+   "title": "天津外国语大学优秀科研贡献奖评奖结果公示",
+   "url": "https://www.tjfsu.edu.cn/2026/1216/c18a13059/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T14:20:43.300Z",
+   "unit": "校级"
+  },
+  {
+   "id": "b150b151ddda5ac8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4112010068",
+   "title": "关于遴选2027年朝鲜互换奖学金、韩国国立国际教育院韩国语研修项目留学候选人的通知",
+   "url": "https://www.tjfsu.edu.cn/2026/1214/c18a12877/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:46.071Z",
+   "unit": "校级"
+  },
+  {
+   "id": "e2d0c0b058b3a7bb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4112010068",
+   "title": "关于全国硕士研究生招生考试期间封楼及关闭网络的通知",
+   "url": "https://www.tjfsu.edu.cn/2026/1214/c18a12876/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:46.071Z",
+   "unit": "校级"
+  },
+  {
+   "id": "57da2d7ddef07cb3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4112010068",
+   "title": "科级干部提任前公示",
+   "url": "https://www.tjfsu.edu.cn/2026/1211/c18a12871/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:46.071Z",
+   "unit": "校级"
+  },
+  {
+   "id": "930dea37928243a9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4112010068",
+   "title": "转发关于组织申报2026年度天津市教育考试专项课题的通知",
+   "url": "https://www.tjfsu.edu.cn/2026/1210/c18a12860/page.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:46.071Z",
+   "unit": "校级"
+  },
+  {
+   "id": "a59a4e3fdaa93bd1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4112010068",
+   "title": "关于全国大学英语四、六级考试期间封楼的通知",
+   "url": "https://www.tjfsu.edu.cn/2026/1207/c18a12846/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:46.071Z",
+   "unit": "校级"
+  },
+  {
+   "id": "2116f06f1811c9cb",
+   "sourceId": "japanese-tzgg",
+   "sourceName": "日语学院·通知公告",
+   "school": "4112010068",
+   "title": "天津外国语大学日语学院 2027年优秀应届本科毕业生推荐免试攻读研究生工作实施方案",
+   "url": "https://japanese.tjfsu.edu.cn/info/1112/4055.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:36.805Z",
+   "unit": "日语学院"
+  },
+  {
+   "id": "9382ad895bcf2656",
+   "sourceId": "japanese-tzgg",
+   "sourceName": "日语学院·通知公告",
+   "school": "4112010068",
+   "title": "“日聚微光语绘山海”天津外国语大学日语学院2026届毕业晚会预告",
+   "url": "https://japanese.tjfsu.edu.cn/info/1112/3873.htm",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:36.805Z",
+   "unit": "日语学院"
+  },
+  {
+   "id": "9ae42e5c12060930",
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "school": "4112010068",
+   "title": "天津外国语大学通识教育学院关于法语、西班牙语微专业报名的补充通知",
+   "url": "https://tsjy.tjfsu.edu.cn/info/1012/1750.htm",
+   "date": "2025-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:36.805Z",
+   "unit": "通识教育学院"
+  },
+  {
+   "id": "46af8653b3a4bd21",
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "school": "4112010068",
+   "title": "天津外国语大学通识教育学院滨海校区2024-2025学年英语辅修（学位）招生简章",
+   "url": "https://mp.weixin.qq.com/s/y1OElS645VJtGFyv5Wl_Ig",
+   "date": "2024-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:36.805Z",
+   "unit": "通识教育学院"
+  },
+  {
+   "id": "350645b8d8bde915",
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "school": "4112010068",
+   "title": "关于2023-2024-2学期公共课缓补考安排的通知",
+   "url": "https://jwc.tjfsu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1179&wbnewsid=1473",
+   "date": "2024-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:36.805Z",
+   "unit": "通识教育学院"
+  },
+  {
+   "id": "5cb74f8577640102",
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "school": "4112010068",
+   "title": "2023-2024学年第一学期公共课期末考试安排",
+   "url": "https://jwc.tjfsu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1179&wbnewsid=1318",
+   "date": "2023-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:36.805Z",
+   "unit": "通识教育学院"
+  },
+  {
+   "id": "f7d0a467331698f3",
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "school": "4112010068",
+   "title": "天津外国语大学通识教育学院滨海校区2023-2024学年英语辅修（学位）招生简章",
+   "url": "https://tsjy.tjfsu.edu.cn/info/1012/1395.htm",
+   "date": "2023-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:36.805Z",
+   "unit": "通识教育学院"
+  }
+ ]
 }

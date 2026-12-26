@@ -3,13 +3,28 @@
  "name": "云南农业大学",
  "province": "云南省",
  "city": "昆明市",
- "generatedAt": "2026-12-26T18:58:01.905Z",
- "total": 12,
+ "generatedAt": "2026-12-26T19:05:59.377Z",
+ "total": 33,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 12
+   "count": 13
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
@@ -22,30 +37,36 @@
    "count": 11
   },
   {
+   "id": "机电工程学院",
+   "name": "机电工程学院",
+   "sources": [
+    "机电工程学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 1
-  },
-  {
-   "id": "机电工程学院",
-   "name": "机电工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -86,6 +107,21 @@
  },
  "items": [
   {
+   "id": "4428f934eca6d99d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "ynau",
+   "title": "2026年下半年新增列学士学位授予专业公示",
+   "url": "https://jwc.ynau.edu.cn/info/1021/4660.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T08:31:07.989Z",
+   "unit": "教务处"
+  },
+  {
    "id": "8ee6fc1188218d31",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -97,7 +133,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:51:00.275Z",
+   "firstSeenAt": "2026-12-15T08:32:57.474Z",
    "unit": "教务处"
   },
   {
@@ -110,7 +146,9 @@
    "date": "2026-12-08",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "教务处·通知公告"
+   ],
    "tier": "urgent",
    "firstSeenAt": "2026-12-08T15:57:06.341Z",
    "unit": "教务"
@@ -125,9 +163,11 @@
    "date": "2026-12-08",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "教务处·通知公告"
+   ],
    "deadline": "2026-12-20",
-   "tier": "digest",
+   "tier": "urgent",
    "firstSeenAt": "2026-12-08T04:40:20.342Z",
    "unit": "教务"
   },
@@ -141,7 +181,9 @@
    "date": "2026-11-30",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "教务处·通知公告"
+   ],
    "tier": "urgent",
    "firstSeenAt": "2026-12-07T05:16:16.499Z",
    "unit": "教务"
@@ -216,7 +258,9 @@
    "date": "2026-11-02",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "教务处·通知公告"
+   ],
    "tier": "digest",
    "firstSeenAt": "2026-12-07T05:16:16.499Z",
    "unit": "教务"
@@ -231,7 +275,9 @@
    "date": "2026-10-27",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "教务处·通知公告"
+   ],
    "tier": "urgent",
    "firstSeenAt": "2026-12-07T05:16:16.499Z",
    "unit": "教务"
@@ -252,6 +298,21 @@
    "unit": "教务"
   },
   {
+   "id": "f083a9a3b0fa7f0e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "ynau",
+   "title": "马克思主义学院2027年招收优秀应届本科毕业生免试攻读研究生实施细则",
+   "url": "https://marx.ynau.edu.cn/info/1033/5299.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "4a2c910fe97c6723",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -265,6 +326,292 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-07T05:16:16.499Z",
    "unit": "教务"
+  },
+  {
+   "id": "8a44de4714670d99",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "ynau",
+   "title": "马克思主义学院2026年春季学期硕士学位授予审核公示",
+   "url": "https://marx.ynau.edu.cn/info/1033/5049.htm",
+   "date": "2026-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "8d542f0ed2bda178",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "ynau",
+   "title": "马克思主义学院2026年春季学期硕士学位授予审核公示",
+   "url": "https://marx.ynau.edu.cn/info/1033/4989.htm",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "1de9320794c89eb6",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "ynau",
+   "title": "科学技术史学位点2023年硕士研究生复试录取工作细则（调剂考生）",
+   "url": "https://marx.ynau.edu.cn/info/1033/2328.htm",
+   "date": "2023-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "686af30f69f993a1",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "ynau",
+   "title": "马克思主义基本原理学位点2023年硕士研究生第一志愿初复试总成绩排名情况公告",
+   "url": "https://marx.ynau.edu.cn/info/1033/2327.htm",
+   "date": "2023-04-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "2b9cc357544c1dab",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "ynau",
+   "title": "马克思主义基本原理学位点参加2023年硕士研究生第一志愿复试名单公告",
+   "url": "https://marx.ynau.edu.cn/info/1033/2323.htm",
+   "date": "2023-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "0c9700be625151e2",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ynau",
+   "title": "外语学院2027年推免生招生实施细则",
+   "url": "https://wyxy.ynau.edu.cn/info/1043/8125.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "251ddc7cabea9389",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "ynau",
+   "title": "云南农业大学机电工程学院2027年招收优秀应届本科毕业生免试攻读研究生工作细则",
+   "url": "https://jdxy.ynau.edu.cn/info/1012/6174.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "2e31bcd01689b7eb",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ynau",
+   "title": "云南农业大学外语学院关于2027年推免生申报材料审核结果的公示",
+   "url": "https://wyxy.ynau.edu.cn/info/1043/8035.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-09",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "4faabc844f5c92f9",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ynau",
+   "title": "英语专业（辅修）培养方案、招生简章",
+   "url": "https://wyxy.ynau.edu.cn/info/1043/4475.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "53c3ff92de8d2657",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "ynau",
+   "title": "机电工程学院关于2025—2026学年云南省级 “五好学生”“优秀学生干部”和“先进班集体” 拟推荐名单的公示",
+   "url": "https://jdxy.ynau.edu.cn/info/1012/5354.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "7d8822fd3cf29e99",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "ynau",
+   "title": "机电工程学院关于2025年本专科生省政府奖学金拟推荐参评名单的公示",
+   "url": "https://jdxy.ynau.edu.cn/info/1012/4914.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "973544b31f3fff7f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ynau",
+   "title": "外语学院2026年翻译硕士研究生学位授予申请公示",
+   "url": "https://wyxy.ynau.edu.cn/info/1043/6775.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "9847718c5e3c9932",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ynau",
+   "title": "云南农业大学新生英语分级测试考试大纲（含样题）",
+   "url": "https://wyxy.ynau.edu.cn/info/1043/8005.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "987e50ea10ab9eed",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "ynau",
+   "title": "机电工程学院2026年推荐优秀应届本科毕业生免试攻读硕士研究生工作实施细则",
+   "url": "https://jdxy.ynau.edu.cn/info/1012/4844.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "c189ca04fb263d48",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "ynau",
+   "title": "机电工程学院2027年推荐优秀应届本科毕业生免试攻读硕士研究生工作实施细则",
+   "url": "https://jdxy.ynau.edu.cn/info/1012/6084.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "e782e0af34872769",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "ynau",
+   "title": "机电工程学院2026-2027学年第一学期 2025级全日制普通本科学生转专业实施细则",
+   "url": "https://jdxy.ynau.edu.cn/info/1012/6054.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "edc7db53cc087662",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "ynau",
+   "title": "机电工程学院关于2025年本专科生国家奖学金拟推荐参评名单的公示",
+   "url": "https://jdxy.ynau.edu.cn/info/1012/4854.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "f2dae67dde2b2918",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ynau",
+   "title": "跨文化与国际传播（微专业）培养方案、招生简章",
+   "url": "https://wyxy.ynau.edu.cn/info/1043/4495.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "fca6522b4f643f22",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ynau",
+   "title": "关于遴选2026年非通用语种专业在校本科生出国留学的公示",
+   "url": "https://wyxy.ynau.edu.cn/info/1043/6555.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:55.701Z",
+   "unit": "外国语学院"
   }
  ]
 }

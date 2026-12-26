@@ -3,33 +3,62 @@
  "name": "武汉文理学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-26T18:58:01.905Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T19:04:40.070Z",
+ "total": 15,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "教育学院",
    "name": "教育学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教育学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "政法学院",
    "name": "政法学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "政法学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -59,5 +88,232 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "4791b21574b9b1dd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013237",
+   "title": "致全体毕业生党员的一封信",
+   "url": "https://www.whwl.edu.cn/info/1038/7404.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:45.641Z",
+   "unit": "教务"
+  },
+  {
+   "id": "545514f4a33b75a3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013237",
+   "title": "2026年湖北省普通高等学校专升本考试考生防诈骗预警提示",
+   "url": "https://www.whwl.edu.cn/info/1038/7284.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:45.641Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6da01bb2561195e0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013237",
+   "title": "关于对超期学生开展学籍清理的公示",
+   "url": "https://www.whwl.edu.cn/info/1038/7658.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:45.641Z",
+   "unit": "教务"
+  },
+  {
+   "id": "76084597678bfa5f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013237",
+   "title": "关于12月12日全国大学英语四、六级考试启用智能安检门的通知",
+   "url": "https://www.whwl.edu.cn/info/1038/7831.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:45.641Z",
+   "unit": "教务"
+  },
+  {
+   "id": "97ff1747bf7e0ff0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013237",
+   "title": "2026年《湖北招生考试》C223招生代码正式发布",
+   "url": "https://mp.weixin.qq.com/s/AVV0VN4U69tqSP_460TPgA",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:45.641Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bff8d3397da099ed",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013237",
+   "title": "2026年湖北省普通高等学校专升本考试考生诚信守法考试告知书",
+   "url": "https://www.whwl.edu.cn/info/1038/7283.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:45.641Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e338e7549fae6d37",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013237",
+   "title": "关于2026年下半年全国大学英语四（六）级笔试报名的通知",
+   "url": "https://www.whwl.edu.cn/info/1038/7635.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-11",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:45.641Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ebc836956be2a44d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013237",
+   "title": "武汉文理学院2026年普通专升本第一批预录取考生名单",
+   "url": "https://www.whwl.edu.cn/info/1038/7352.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:45.641Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2e5d2890db0123ce",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142013237",
+   "title": "武汉文理学院关于开展 2025 年中青年教师数智教学设计竞赛的通知",
+   "url": "https://wyxb.whwl.edu.cn/info/1059/1724.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:37.367Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "4b5959f3a9f40798",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142013237",
+   "title": "共青团武汉文理学院教育学院分委员会2026年校级“五四”表彰评选结果公示无异议 【查看详情】",
+   "url": "https://jyxb.whwl.edu.cn/info/1059/2148.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:37.367Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "983974c19b4481ca",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142013237",
+   "title": "关于举办2025年全国大学生英语竞赛湖北赛区初赛的通知",
+   "url": "https://wyxb.whwl.edu.cn/info/1059/1726.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:37.367Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "a906f7730b57ddf3",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142013237",
+   "title": "武汉文理学院教育学院关于 2026届分团委学生会主席团助理评选结果公示 【查看详情】",
+   "url": "https://jyxb.whwl.edu.cn/info/1059/2324.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:37.367Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "b275068335e2534b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142013237",
+   "title": "武汉文理学院2025“全国大学生英语竞赛湖北赛区初赛”在线报名的通知",
+   "url": "https://wyxb.whwl.edu.cn/info/1059/1725.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:37.367Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "d398bcf7513a34fa",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142013237",
+   "title": "武汉文理学院教育学院关于2026届分团委学生会部长助理评选结果公示 【查看详情】",
+   "url": "https://jyxb.whwl.edu.cn/info/1059/2325.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:37.367Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "e98f5198711b9880",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "4142013237",
+   "title": "政法学院奋进奖学金学院初评公示",
+   "url": "https://zfxb.whwl.edu.cn/info/1059/1155.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:37.367Z",
+   "unit": "政法学院"
+  }
+ ]
 }

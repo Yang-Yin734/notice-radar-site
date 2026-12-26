@@ -3,23 +3,28 @@
  "name": "江苏大学",
  "province": "江苏省",
  "city": "镇江市",
- "generatedAt": "2026-12-26T18:58:01.905Z",
- "total": 20,
+ "generatedAt": "2026-12-26T19:05:55.998Z",
+ "total": 34,
  "bySource": [
   {
-   "sourceId": "energy-tzgg",
-   "sourceName": "能源与动力工程学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "pharm-tzgg",
-   "sourceName": "药学院·通知公告",
-   "count": 7
+   "sourceId": "med-tzgg",
+   "sourceName": "临床医学与医学检验学院·通知公告",
+   "count": 5
   },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 9
+   "count": 17
+  },
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "energy-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
@@ -29,7 +34,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 9
+   "count": 17
   },
   {
    "id": "药学院",
@@ -37,7 +42,15 @@
    "sources": [
     "药学院·通知公告"
    ],
-   "count": 7
+   "count": 8
+  },
+  {
+   "id": "临床医学与医学检验学院",
+   "name": "临床医学与医学检验学院",
+   "sources": [
+    "临床医学与医学检验学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "能源与动力工程学院",
@@ -46,12 +59,6 @@
     "能源与动力工程学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "临床医学与医学检验学院",
-   "name": "临床医学与医学检验学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -116,6 +123,51 @@
  },
  "items": [
   {
+   "id": "849355ee045b479d",
+   "sourceId": "med-tzgg",
+   "sourceName": "临床医学与医学检验学院·通知公告",
+   "school": "ujs",
+   "title": "临床医学与医学检验学院自设二级学科对应调整公示",
+   "url": "https://lcjy.ujs.edu.cn/info/1021/10587.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:32:08.380Z",
+   "unit": "临床医学与医学检验学院"
+  },
+  {
+   "id": "9f67884b358080d3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "ujs",
+   "title": "关于做好2026-2027学年第二学期学生选课及教材预订工作的通知",
+   "url": "https://jwc.ujs.edu.cn/info/1331/31591.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T06:31:05.009Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6e7e95753561399c",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "ujs",
+   "title": "2026年下半年药学院硕士研究生开题结果公示",
+   "url": "https://phar.ujs.edu.cn/info/1105/41049.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:03.925Z",
+   "unit": "药学院"
+  },
+  {
    "id": "10e11740d0b4d552",
    "sourceId": "energy-tzgg",
    "sourceName": "能源与动力工程学院·通知公告",
@@ -129,6 +181,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:23:24.702Z",
    "unit": "能源与动力工程学院"
+  },
+  {
+   "id": "67946a8596340cfc",
+   "sourceId": "med-tzgg",
+   "sourceName": "临床医学与医学检验学院·通知公告",
+   "school": "ujs",
+   "title": "临床医学与医学检验学院2026年度基层教学组织考核结果公示",
+   "url": "https://lcjy.ujs.edu.cn/info/1021/10227.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:03.925Z",
+   "unit": "临床医学与医学检验学院"
   },
   {
    "id": "0e824068536f788c",
@@ -146,12 +213,27 @@
    "unit": "药学院"
   },
   {
-   "id": "d56f166ef28e12e6",
+   "id": "b1f78e95772e85d6",
+   "sourceId": "med-tzgg",
+   "sourceName": "临床医学与医学检验学院·通知公告",
+   "school": "ujs",
+   "title": "临床医学与医学检验学院研究生答辩公示-3",
+   "url": "https://lcjy.ujs.edu.cn/info/1021/10237.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:03.925Z",
+   "unit": "临床医学与医学检验学院"
+  },
+  {
+   "id": "5303d90b888caff8",
    "sourceId": "pharm-tzgg",
    "sourceName": "药学院·通知公告",
    "school": "ujs",
-   "title": "药学院2026年下半年预备党员转正公示",
-   "url": "https://phar.ujs.edu.cn/info/1105/40599.htm",
+   "title": "药学院2026年下半年接收预备党员公示",
+   "url": "https://phar.ujs.edu.cn/info/1105/40579.htm",
    "date": "2026-12-04",
    "tag": null,
    "category": null,
@@ -161,12 +243,12 @@
    "unit": "药学院"
   },
   {
-   "id": "5303d90b888caff8",
+   "id": "d56f166ef28e12e6",
    "sourceId": "pharm-tzgg",
    "sourceName": "药学院·通知公告",
    "school": "ujs",
-   "title": "药学院2026年下半年接收预备党员公示",
-   "url": "https://phar.ujs.edu.cn/info/1105/40579.htm",
+   "title": "药学院2026年下半年预备党员转正公示",
+   "url": "https://phar.ujs.edu.cn/info/1105/40599.htm",
    "date": "2026-12-04",
    "tag": null,
    "category": null,
@@ -191,6 +273,21 @@
    "unit": "药学院"
   },
   {
+   "id": "42e36abc4eb70840",
+   "sourceId": "med-tzgg",
+   "sourceName": "临床医学与医学检验学院·通知公告",
+   "school": "ujs",
+   "title": "江苏大学临床医学与医学检验学2025级硕士开题结果公示",
+   "url": "https://lcjy.ujs.edu.cn/info/1021/10037.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:03.925Z",
+   "unit": "临床医学与医学检验学院"
+  },
+  {
    "id": "e6057531d3c89835",
    "sourceId": "pharm-tzgg",
    "sourceName": "药学院·通知公告",
@@ -204,6 +301,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:23:24.702Z",
    "unit": "药学院"
+  },
+  {
+   "id": "d9a3f1cd039301b9",
+   "sourceId": "med-tzgg",
+   "sourceName": "临床医学与医学检验学院·通知公告",
+   "school": "ujs",
+   "title": "2025级硕士研究生开题通知及开题名单公示",
+   "url": "https://lcjy.ujs.edu.cn/info/1021/9937.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:03.925Z",
+   "unit": "临床医学与医学检验学院"
   },
   {
    "id": "6dec8b262c1ea232",
@@ -419,6 +531,112 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:23:24.702Z",
    "unit": "能源与动力工程学院"
+  },
+  {
+   "id": "5b232f888856236c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "ujs",
+   "title": "等级考试",
+   "url": "https://jwc.ujs.edu.cn/jxyx/djks.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:30.171Z",
+   "unit": "教务"
+  },
+  {
+   "id": "94eb04a3083937cc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "ujs",
+   "title": "课程考试",
+   "url": "https://jwc.ujs.edu.cn/jxyx/kcks.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:30.171Z",
+   "unit": "教务"
+  },
+  {
+   "id": "98a97d7e935b72ba",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "ujs",
+   "title": "教学运行",
+   "url": "https://jwc.ujs.edu.cn/jxyx/jxjc.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:30.171Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a848448e03eebeb4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "ujs",
+   "title": "教学进程",
+   "url": "https://jwc.ujs.edu.cn/jxyx/jxjc.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:30.171Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a94b5c8558a997fd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "ujs",
+   "title": "学生选课",
+   "url": "https://jwc.ujs.edu.cn/jxyx/xsxk.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-07-21",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:30.171Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ujs:851cf5665fb9bbfc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "ujs",
+   "title": "实践教学",
+   "url": "https://jwc.ujs.edu.cn/sjjx/syjx.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:30.171Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ujs:b63e50fc140b5ea7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "ujs",
+   "title": "学籍管理",
+   "url": "https://jwc.ujs.edu.cn/xjgl/xj.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:30.171Z",
+   "unit": "教务"
   }
  ]
 }
