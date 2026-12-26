@@ -3,53 +3,31 @@
  "name": "临沂大学",
  "province": "山东省",
  "city": "临沂市",
- "generatedAt": "2026-12-26T13:54:35.344Z",
- "total": 11,
- "bySource": [
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "count": 3
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与车辆工程学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学学院·通知公告",
-   "count": 4
-  }
- ],
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "机械与车辆工程学院",
    "name": "机械与车辆工程学院",
-   "sources": [
-    "机械与车辆工程学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
-   "sources": [
-    "生命科学学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "数学学院",
-   "name": "数学学院",
-   "sources": [
-    "数学学院·通知公告"
-   ],
-   "count": 3
+   "sources": [],
+   "count": 0
   },
   {
    "id": "教务",
    "name": "教务",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "数学学院",
+   "name": "数学学院",
    "sources": [],
    "count": 0
   }
@@ -114,172 +92,5 @@
    "items": 0
   }
  },
- "items": [
-  {
-   "id": "30178e489d2610f2",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4137010452",
-   "title": "我院顺利举行第三十一期入党积极分子培训班结业考试",
-   "url": "https://maths.lyu.edu.cn/2026/1204/c1947a269386/page.htm",
-   "date": "2026-12-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-16T12:24:32.131Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "aab032cec7a0dfae",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4137010452",
-   "title": "第一届数学科技文化节 || 数竞π对之亚太地区大学生数学建模竞赛开始报名啦！",
-   "url": "https://maths.lyu.edu.cn/2026/1204/c1920a268935/page.htm",
-   "date": "2026-12-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-25",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:25:28.073Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "efa3006cda0bf20d",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与车辆工程学院·通知公告",
-   "school": "4137010452",
-   "title": "2025 级机械专业硕士研究生学位论文开题答辩公告",
-   "url": "https://jxxy.lyu.edu.cn/2026/1130/c14129a268633/page.htm",
-   "date": "2026-11-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:42.229Z",
-   "unit": "机械与车辆工程学院"
-  },
-  {
-   "id": "775b6b5ee374f4ca",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与车辆工程学院·通知公告",
-   "school": "4137010452",
-   "title": "2025级机械专业硕士研究生学位论文开题答辩公告",
-   "url": "https://jxxy.lyu.edu.cn/2026/1124/c14129a267978/page.htm",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:42.229Z",
-   "unit": "机械与车辆工程学院"
-  },
-  {
-   "id": "b004247c7fae3843",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与车辆工程学院·通知公告",
-   "school": "4137010452",
-   "title": "2025 级机械专业硕士研究生学位论文开题答辩公告",
-   "url": "https://jxxy.lyu.edu.cn/2026/1118/c14129a267828/page.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:42.229Z",
-   "unit": "机械与车辆工程学院"
-  },
-  {
-   "id": "7e17cf920dde05c1",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与车辆工程学院·通知公告",
-   "school": "4137010452",
-   "title": "2025 级机械专业硕士研究生学位论文开题答辩公告",
-   "url": "https://jxxy.lyu.edu.cn/2026/1109/c14129a267359/page.htm",
-   "date": "2026-11-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:42.229Z",
-   "unit": "机械与车辆工程学院"
-  },
-  {
-   "id": "85ce4ba8f9eab643",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学学院·通知公告",
-   "school": "4137010452",
-   "title": "临沂大学生物与医药硕士学位授权点2025年度建设报告",
-   "url": "https://smkx.lyu.edu.cn/2025/1126/c12174a253470/page.htm",
-   "date": "2025-11-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:42.229Z",
-   "unit": "生命科学学院"
-  },
-  {
-   "id": "a773164c78f42b2a",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学学院·通知公告",
-   "school": "4137010452",
-   "title": "临沂大学生物与医药硕士学位授权点2023年度建设报告",
-   "url": "https://smkx.lyu.edu.cn/2025/1126/c12174a253465/page.htm",
-   "date": "2025-11-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:42.229Z",
-   "unit": "生命科学学院"
-  },
-  {
-   "id": "dcf20f9e2f1cda69",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学学院·通知公告",
-   "school": "4137010452",
-   "title": "临沂大学生物与医药硕士学位授权点2024年度建设报告",
-   "url": "https://smkx.lyu.edu.cn/2025/1126/c12174a253466/page.htm",
-   "date": "2025-11-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:42.229Z",
-   "unit": "生命科学学院"
-  },
-  {
-   "id": "eaca8d7a69d3fc00",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学学院·通知公告",
-   "school": "4137010452",
-   "title": "临沂大学生物与医药硕士学位授权点2022年度建设报告",
-   "url": "https://smkx.lyu.edu.cn/2025/1126/c12174a253464/page.htm",
-   "date": "2025-11-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:42.229Z",
-   "unit": "生命科学学院"
-  },
-  {
-   "id": "6858dc3d387fb31e",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4137010452",
-   "title": "我院顺利举行第二十八期入党积极分子培训班结业考试",
-   "url": "https://maths.lyu.edu.cn/2025/0610/c1947a244651/page.htm",
-   "date": "2025-06-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:25:28.073Z",
-   "unit": "数学学院"
-  }
- ]
+ "items": []
 }

@@ -3,70 +3,44 @@
  "name": "哈尔滨工程大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-26T13:55:57.310Z",
- "total": 46,
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 25,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 11
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学科学学院·通知公告",
-   "count": 12
+   "count": 10
   },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "经济管理学院·通知公告",
-   "count": 7
+   "count": 4
   },
   {
    "sourceId": "cnst-tzgg",
    "sourceName": "核科学与技术学院·通知公告",
-   "count": 6
+   "count": 4
   },
   {
-   "sourceId": "fld-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 9
-  },
-  {
-   "sourceId": "pnec-tzgg",
-   "sourceName": "动力与能源工程学院·通知公告",
-   "count": 1
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
-  {
-   "id": "数学科学学院",
-   "name": "数学科学学院",
-   "sources": [
-    "数学科学学院·通知公告"
-   ],
-   "count": 12
-  },
   {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 11
+   "count": 10
   },
   {
-   "id": "外国语学院",
-   "name": "外国语学院",
+   "id": "数学科学学院",
+   "name": "数学科学学院",
    "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 9
-  },
-  {
-   "id": "经济管理学院",
-   "name": "经济管理学院",
-   "sources": [
-    "经济管理学院·通知公告"
+    "数学科学学院·通知公告"
    ],
    "count": 7
   },
@@ -76,19 +50,31 @@
    "sources": [
     "核科学与技术学院·通知公告"
    ],
-   "count": 6
+   "count": 4
+  },
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "动力与能源工程学院",
    "name": "动力与能源工程学院",
-   "sources": [
-    "动力与能源工程学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
   },
   {
    "id": "水声工程学院",
    "name": "水声工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
    "sources": [],
    "count": 0
   }
@@ -197,81 +183,6 @@
  },
  "items": [
   {
-   "id": "63e9363fe5e446d2",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hrbeu",
-   "title": "关于《大学物理A（二）》期末考试答疑的通知",
-   "url": "https://ugs.hrbeu.edu.cn/2026/1224/c2821a354912/page.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-24T10:35:03.626Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "094f059937a28051",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学科学学院·通知公告",
-   "school": "hrbeu",
-   "title": "数学科学学院2027年博士生秋季学期硕博连读选拔合格人员名单公示",
-   "url": "http://math.hrbeu.edu.cn/info/1012/4222.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-16T14:30:06.501Z",
-   "unit": "数学科学学院"
-  },
-  {
-   "id": "1898dd25aea73db4",
-   "sourceId": "sem-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "hrbeu",
-   "title": "经济管理学院2027年博士生“申请-考核”制秋季学期学科考核结果公示",
-   "url": "http://sem.hrbeu.edu.cn/info/1082/7996.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "经济管理学院"
-  },
-  {
-   "id": "a5577fd2a5583244",
-   "sourceId": "sem-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "hrbeu",
-   "title": "经济管理学院2027年度博士生“申请-考核”制秋季学期加试成绩",
-   "url": "http://sem.hrbeu.edu.cn/info/1082/7976.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "经济管理学院"
-  },
-  {
-   "id": "eddeca6a1d58f190",
-   "sourceId": "sem-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "hrbeu",
-   "title": "经济管理学院2027年度硕博连读复试成绩公示（普通计划）",
-   "url": "http://sem.hrbeu.edu.cn/info/1082/7986.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "经济管理学院"
-  },
-  {
    "id": "e85278ebc918a16b",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -318,21 +229,6 @@
    "unit": "教务处"
   },
   {
-   "id": "0824592e64742919",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hrbeu",
-   "title": "关于召开2026年下半年四、六级考试监考培训会的通知",
-   "url": "https://ugs.hrbeu.edu.cn/2026/1207/c2821a354442/page.htm",
-   "date": "2026-12-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:36:25.155Z",
-   "unit": "教务处"
-  },
-  {
    "id": "e1fc7436702e2d0b",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -348,13 +244,13 @@
    "unit": "教务处"
   },
   {
-   "id": "55973a710bf3951a",
+   "id": "0824592e64742919",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "hrbeu",
-   "title": "关于2027届依托本科生高水平创新成果开展毕业论文（设计）答辩试点工作的通知",
-   "url": "https://ugs.hrbeu.edu.cn/2026/1203/c2821a354373/page.htm",
-   "date": "2026-12-04",
+   "title": "关于召开2026年下半年四、六级考试监考培训会的通知",
+   "url": "https://ugs.hrbeu.edu.cn/2026/1207/c2821a354442/page.htm",
+   "date": "2026-12-07",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -369,6 +265,21 @@
    "school": "hrbeu",
    "title": "关于2026年下半年全国大学英语四、六级考试的通知",
    "url": "https://ugs.hrbeu.edu.cn/2026/1204/c2821a354390/page.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T07:36:25.155Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "55973a710bf3951a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hrbeu",
+   "title": "关于2027届依托本科生高水平创新成果开展毕业论文（设计）答辩试点工作的通知",
+   "url": "https://ugs.hrbeu.edu.cn/2026/1203/c2821a354373/page.htm",
    "date": "2026-12-04",
    "tag": null,
    "category": null,
@@ -483,21 +394,6 @@
    "unit": "核科学与技术学院"
   },
   {
-   "id": "2694e160828231dc",
-   "sourceId": "fld-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "hrbeu",
-   "title": "2027年全国硕士研究生招生考试内容范围说明",
-   "url": "http://fld.hrbeu.edu.cn/info/1061/4210.htm",
-   "date": "2026-10-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "外国语学院"
-  },
-  {
    "id": "e078eb6389878eb2",
    "sourceId": "sem-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -573,21 +469,6 @@
    "unit": "数学科学学院"
   },
   {
-   "id": "2cbff2ae2b70ad69",
-   "sourceId": "fld-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "hrbeu",
-   "title": "哈尔滨工程大学外国语学院关于2027年接收优秀应届生免试攻读研究生预报名的通知",
-   "url": "http://fld.hrbeu.edu.cn/info/1061/4040.htm",
-   "date": "2026-09-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "外国语学院"
-  },
-  {
    "id": "4284b0f901eeb681",
    "sourceId": "cnst-tzgg",
    "sourceName": "核科学与技术学院·通知公告",
@@ -634,21 +515,6 @@
    "unit": "数学科学学院"
   },
   {
-   "id": "cea3555b642f96e1",
-   "sourceId": "fld-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "hrbeu",
-   "title": "关于外国语学院2025级本科生转专业考试的通知",
-   "url": "http://fld.hrbeu.edu.cn/info/1061/3600.htm",
-   "date": "2026-04-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "外国语学院"
-  },
-  {
    "id": "3d475e2514cfb4af",
    "sourceId": "cnst-tzgg",
    "sourceName": "核科学与技术学院·通知公告",
@@ -662,51 +528,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T03:47:44.680Z",
    "unit": "核科学与技术学院"
-  },
-  {
-   "id": "a2109204a02220b4",
-   "sourceId": "fld-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "hrbeu",
-   "title": "外国语学院关于2025级学习成绩优秀本科生转专业工作的通知",
-   "url": "http://fld.hrbeu.edu.cn/info/1061/3580.htm",
-   "date": "2026-04-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "ef1ce9b4086d1da4",
-   "sourceId": "fld-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "hrbeu",
-   "title": "关于举办外国语学院2025级本科生转专业咨询会的通知",
-   "url": "http://fld.hrbeu.edu.cn/info/1061/3590.htm",
-   "date": "2026-04-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "e7efef79ba4e450f",
-   "sourceId": "fld-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "hrbeu",
-   "title": "外国语学院硕士研究生招生复试、加试科目考试大纲",
-   "url": "http://fld.hrbeu.edu.cn/info/1061/3220.htm",
-   "date": "2026-03-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "外国语学院"
   },
   {
    "id": "2f2ceeecb0d78fee",
@@ -724,21 +545,6 @@
    "unit": "数学科学学院"
   },
   {
-   "id": "8e93a92764c4bb18",
-   "sourceId": "fld-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "hrbeu",
-   "title": "外国语学院硕士研究生初试考试科目大纲",
-   "url": "http://fld.hrbeu.edu.cn/info/1061/3177.htm",
-   "date": "2025-10-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "外国语学院"
-  },
-  {
    "id": "5b0085c529fcc19a",
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
@@ -752,141 +558,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:17:18.395Z",
    "unit": "数学科学学院"
-  },
-  {
-   "id": "df4f3a6bfadc6490",
-   "sourceId": "fld-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "hrbeu",
-   "title": "外国语学院2024-2025学年本科生国家奖学金、国家励志奖学金及社会奖学金评定结果公示",
-   "url": "http://fld.hrbeu.edu.cn/info/1061/3170.htm",
-   "date": "2025-09-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "07c8c9a34d82f80a",
-   "sourceId": "cnst-tzgg",
-   "sourceName": "核科学与技术学院·通知公告",
-   "school": "hrbeu",
-   "title": "核科学与技术学院2026年预推免工作通知",
-   "url": "http://cnst.hrbeu.edu.cn/info/1046/4553.htm",
-   "date": "2025-09-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "核科学与技术学院"
-  },
-  {
-   "id": "b55e584ff10e733e",
-   "sourceId": "fld-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "hrbeu",
-   "title": "哈尔滨工程大学外国语学院关于2026年预推免工作的通知",
-   "url": "http://fld.hrbeu.edu.cn/info/1061/3159.htm",
-   "date": "2025-09-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "595ce2e2abeaf9c9",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学科学学院·通知公告",
-   "school": "hrbeu",
-   "title": "数学科学学院推荐2026年免试攻读硕士学位研究生工作实施细则",
-   "url": "http://math.hrbeu.edu.cn/info/1012/2867.htm",
-   "date": "2025-09-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "数学科学学院"
-  },
-  {
-   "id": "86871d7f5c3edc23",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学科学学院·通知公告",
-   "school": "hrbeu",
-   "title": "哈尔滨工程大学数学科学学院2026年推免生预报名通知",
-   "url": "http://math.hrbeu.edu.cn/info/1012/2864.htm",
-   "date": "2025-09-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "数学科学学院"
-  },
-  {
-   "id": "4a1d8be4f5ff3b29",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学科学学院·通知公告",
-   "school": "hrbeu",
-   "title": "2026年哈尔滨工程大学数学科学学院暑期夏令营报名通知",
-   "url": "http://math.hrbeu.edu.cn/info/1012/2821.htm",
-   "date": "2025-06-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "数学科学学院"
-  },
-  {
-   "id": "ecae4bf827fd9a93",
-   "sourceId": "cnst-tzgg",
-   "sourceName": "核科学与技术学院·通知公告",
-   "school": "hrbeu",
-   "title": "核科学与技术学院关于2024级学习成绩优秀本科生转专业工作宣讲会的通知",
-   "url": "http://cnst.hrbeu.edu.cn/info/1046/4491.htm",
-   "date": "2025-04-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "核科学与技术学院"
-  },
-  {
-   "id": "495655e224b5b47c",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学科学学院·通知公告",
-   "school": "hrbeu",
-   "title": "2025年数学科学学院转专业介绍宣讲会",
-   "url": "http://math.hrbeu.edu.cn/info/1012/2770.htm",
-   "date": "2025-04-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "数学科学学院"
-  },
-  {
-   "id": "e8652bcfda428d99",
-   "sourceId": "pnec-tzgg",
-   "sourceName": "动力与能源工程学院·通知公告",
-   "school": "hrbeu",
-   "title": "哈尔滨工程大学动力与能源工程学院2025年硕士研究生复试工作办法（单独考试）",
-   "url": "http://pnec.hrbeu.edu.cn/info/1057/8545.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:23.023Z",
-   "unit": "动力与能源工程学院"
   }
  ]
 }

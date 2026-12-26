@@ -3,23 +3,15 @@
  "name": "商丘工学院",
  "province": "河南省",
  "city": "商丘市",
- "generatedAt": "2026-12-26T13:54:47.543Z",
- "total": 2,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 2
-  }
- ],
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -40,36 +32,5 @@
    "items": 0
   }
  },
- "items": [
-  {
-   "id": "3f54f62f4faf0cbf",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141013500",
-   "title": "关于做好2026级普通本专科学生转专业工作的通知",
-   "url": "https://www.sqgxy.edu.cn/jwc/2026/1224/c337a53716/page.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-24T00:25:37.408Z",
-   "unit": "教务"
-  },
-  {
-   "id": "4a87b3105bc07741",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141013500",
-   "title": "关于2025级本专科转专业学生补修课程的通知",
-   "url": "https://www.sqgxy.edu.cn/jwc/2026/0910/c337a52079/page.htm",
-   "date": "2026-09-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:59.127Z",
-   "unit": "教务"
-  }
- ]
+ "items": []
 }

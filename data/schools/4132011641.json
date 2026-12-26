@@ -3,66 +3,37 @@
  "name": "江苏海洋大学",
  "province": "江苏省",
  "city": "连云港市",
- "generatedAt": "2026-12-26T13:54:07.049Z",
- "total": 8,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 1
-  },
-  {
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木与港海工程学院·通知公告",
-   "count": 1
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "count": 1
-  }
- ],
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 0,
+ "bySource": [],
  "units": [
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 5
-  },
   {
    "id": "机械工程学院",
    "name": "机械工程学院",
-   "sources": [
-    "机械工程学院·通知公告"
-   ],
-   "count": 1
-  },
-  {
-   "id": "土木与港海工程学院",
-   "name": "土木与港海工程学院",
-   "sources": [
-    "土木与港海工程学院·通知公告"
-   ],
-   "count": 1
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
   },
   {
    "id": "计算机工程学院",
    "name": "计算机工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "土木与港海工程学院",
+   "name": "土木与港海工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
    "sources": [],
    "count": 0
   }
@@ -102,134 +73,44 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:01:30.958Z",
+   "checkedAt": "2026-12-26T18:52:59.126Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "me-tzgg": {
+   "name": "机械工程学院·通知公告",
+   "checkedAt": "2026-12-26T18:52:58.122Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "civil-tzgg": {
+   "name": "土木与港海工程学院·通知公告",
+   "checkedAt": "2026-12-26T18:52:58.122Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-26T18:52:58.122Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "cs-tzgg": {
+   "name": "计算机工程学院·通知公告",
+   "checkedAt": "2026-12-26T18:52:58.122Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
   }
  },
- "items": [
-  {
-   "id": "7121c01cf0caeec0",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132011641",
-   "title": "关于做好本科生2026-2027-2学期体育课和部分专业课程网上选课工作的通知",
-   "url": "http://jwc.jou.edu.cn/info/1054/8308.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-23",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-21T10:22:59.015Z",
-   "unit": "教务"
-  },
-  {
-   "id": "53c1b89adc5f0e91",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132011641",
-   "title": "关于做好2026-2027-1学期课程期末考试工作的通知",
-   "url": "http://jwc.jou.edu.cn/info/1054/7828.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:49.202Z",
-   "unit": "教务"
-  },
-  {
-   "id": "188b2f2e2c948ed4",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132011641",
-   "title": "关于开展2027届本科毕业设计（论文）工作的通知",
-   "url": "http://jwc.jou.edu.cn/info/1054/7788.htm",
-   "date": "2026-11-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:49.202Z",
-   "unit": "教务"
-  },
-  {
-   "id": "feabd1a04049d860",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132011641",
-   "title": "我校学籍管理案例获评2026年江苏省高校教务管理典型案例",
-   "url": "http://jwc.jou.edu.cn/info/1055/7728.htm",
-   "date": "2026-11-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:49.202Z",
-   "unit": "教务"
-  },
-  {
-   "id": "6fabea5e55f31fd7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132011641",
-   "title": "关于做好在校本科生学籍信息核查及教务管理系统学生基本信息维护工作的通知",
-   "url": "http://jwc.jou.edu.cn/info/1054/7408.htm",
-   "date": "2026-11-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:49.202Z",
-   "unit": "教务"
-  },
-  {
-   "id": "f4b97310534cc230",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4132011641",
-   "title": "外国语学院2025届本科毕业生陈姝羽拟授予学士学位公示",
-   "url": "https://sfl.jou.edu.cn/info/1035/9003.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-25T02:22:42.545Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "5b2abff046411ff1",
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木与港海工程学院·通知公告",
-   "school": "4132011641",
-   "title": "2025、2026届本科毕、结业生学位评定结果公示",
-   "url": "https://civil.jou.edu.cn/info/1050/8565.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-23T04:22:58.765Z",
-   "unit": "土木与港海工程学院"
-  },
-  {
-   "id": "dd8587c55e8a9f0e",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "4132011641",
-   "title": "机械工程学院2026级本科生心理健康教育实践学分认定结果公示",
-   "url": "https://jixie.jou.edu.cn/info/1053/9623.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:47.531Z",
-   "unit": "机械工程学院"
-  }
- ]
+ "items": []
 }

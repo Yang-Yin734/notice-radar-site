@@ -3,8 +3,8 @@
  "name": "浙江师范大学行知学院",
  "province": "浙江省",
  "city": "金华市",
- "generatedAt": "2026-12-26T13:54:13.887Z",
- "total": 39,
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 38,
  "bySource": [
   {
    "sourceId": "science-tzgg",
@@ -14,7 +14,7 @@
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 12
+   "count": 11
   },
   {
    "sourceId": "engineering-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 12
+   "count": 11
   },
   {
    "id": "理学院",
@@ -118,7 +118,56 @@
    "unit": "商学院"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "engineering-tzgg": {
+   "name": "工学院·通知公告",
+   "checkedAt": "2026-12-26T18:55:51.200Z",
+   "lastSuccessAt": "2026-12-26T18:55:51.200Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "law-tzgg": {
+   "name": "法学院、马克思主义学院·通知公告",
+   "checkedAt": "2026-12-26T18:55:51.200Z",
+   "lastSuccessAt": "2026-12-26T18:55:51.200Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "science-tzgg": {
+   "name": "理学院·通知公告",
+   "checkedAt": "2026-12-26T18:55:51.200Z",
+   "lastSuccessAt": "2026-12-26T18:55:51.200Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "jcb-tzgg": {
+   "name": "公共基础学院·通知公告",
+   "checkedAt": "2026-12-26T18:55:51.200Z",
+   "lastSuccessAt": "2026-12-26T18:55:51.200Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
+  },
+  "sem-tzgg": {
+   "name": "商学院·通知公告",
+   "checkedAt": "2026-12-26T18:55:51.200Z",
+   "lastSuccessAt": "2026-12-26T18:55:51.200Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T18:55:55.208Z",
+   "lastSuccessAt": "2026-12-26T18:55:55.208Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
+  }
+ },
  "items": [
   {
    "id": "02fd93649c0ed38d",
@@ -132,7 +181,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-23T08:25:15.774Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "理学院"
   },
   {
@@ -147,7 +196,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T06:23:39.820Z",
+   "firstSeenAt": "2026-12-26T18:55:55.223Z",
    "unit": "教务"
   },
   {
@@ -162,11 +211,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T04:23:17.264Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "工学院"
   },
   {
-   "id": "e9de20b61787f9ec",
+   "id": "b65de8641dbe1664",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133013276",
@@ -177,11 +226,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-26T18:55:55.223Z",
    "unit": "教务"
   },
   {
-   "id": "2e5fbee9e0713eeb",
+   "id": "b85645289cf4626a",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133013276",
@@ -192,11 +241,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-26T18:55:55.223Z",
    "unit": "教务"
   },
   {
-   "id": "42d3cb62aae93049",
+   "id": "226cbb34ec81a1fc",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133013276",
@@ -207,11 +256,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-26T18:55:55.223Z",
    "unit": "教务"
   },
   {
-   "id": "e9a57887bbaa296f",
+   "id": "386dd3e4c4349933",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133013276",
@@ -222,11 +271,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-26T18:55:55.223Z",
    "unit": "教务"
   },
   {
-   "id": "ec320605afa3dde4",
+   "id": "a2dc670e867103c7",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133013276",
@@ -237,11 +286,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-26T18:55:55.223Z",
    "unit": "教务"
   },
   {
-   "id": "34b1e2f6987d2ecb",
+   "id": "2a1b2668d6dfcb3c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133013276",
@@ -253,7 +302,7 @@
    "alsoIn": [],
    "deadline": "2027-01-27",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-26T18:55:55.223Z",
    "unit": "教务"
   },
   {
@@ -268,11 +317,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "理学院"
   },
   {
-   "id": "d87b3ee443f441c9",
+   "id": "e0e5549204f32a3f",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133013276",
@@ -284,7 +333,7 @@
    "alsoIn": [],
    "deadline": "2026-11-26",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-26T18:55:55.223Z",
    "unit": "教务"
   },
   {
@@ -299,26 +348,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "理学院"
   },
   {
-   "id": "5057354010aa596b",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4133013276",
-   "title": "2026年下半年浙江省高校计算机等级考试考前温馨提示",
-   "url": "https://www.zjxz.edu.cn/2026/1112/c36a29147/page.htm",
-   "date": "2026-11-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
-   "unit": "教务"
-  },
-  {
-   "id": "d58e68b9a76b211a",
+   "id": "9248157d03a663f3",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133013276",
@@ -329,11 +363,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-26T18:55:55.223Z",
    "unit": "教务"
   },
   {
-   "id": "f57fcbf5f1e27297",
+   "id": "c92eed4dd361fe60",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133013276",
@@ -344,7 +378,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-26T18:55:55.223Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8080b2e6fa2f0013",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013276",
+   "title": "2026年下半年浙江省高校计算机等级考试考前温馨提示",
+   "url": "https://www.zjxz.edu.cn/2026/1112/c36a29147/page.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:55:55.223Z",
    "unit": "教务"
   },
   {
@@ -359,23 +408,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "理学院"
-  },
-  {
-   "id": "de9039092aaed138",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4133013276",
-   "title": "关于做好2027届毕业生电子图像和学籍信息核对的通知",
-   "url": "https://www.zjxz.edu.cn/2026/1106/c36a29049/page.htm",
-   "date": "2026-11-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
-   "unit": "教务"
   },
   {
    "id": "34ce9a72a1c6ac48",
@@ -389,7 +423,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "工学院"
   },
   {
@@ -404,7 +438,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -419,7 +453,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -434,7 +468,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -449,7 +483,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -464,7 +498,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -479,7 +513,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -494,7 +528,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "公共基础学院"
   },
   {
@@ -509,7 +543,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "公共基础学院"
   },
   {
@@ -524,7 +558,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -539,7 +573,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -554,7 +588,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "公共基础学院"
   },
   {
@@ -569,7 +603,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "理学院"
   },
   {
@@ -584,7 +618,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "公共基础学院"
   },
   {
@@ -599,7 +633,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "公共基础学院"
   },
   {
@@ -614,7 +648,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "理学院"
   },
   {
@@ -629,7 +663,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -644,7 +678,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "理学院"
   },
   {
@@ -659,7 +693,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "理学院"
   },
   {
@@ -674,7 +708,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "理学院"
   },
   {
@@ -689,7 +723,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "理学院"
   },
   {
@@ -704,7 +738,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-26T18:55:51.215Z",
    "unit": "理学院"
   }
  ]

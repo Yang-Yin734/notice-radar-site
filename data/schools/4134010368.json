@@ -3,7 +3,7 @@
  "name": "皖南医学院",
  "province": "安徽省",
  "city": "芜湖市",
- "generatedAt": "2026-12-26T13:54:17.345Z",
+ "generatedAt": "2026-12-26T18:58:01.905Z",
  "total": 6,
  "bySource": [
   {
@@ -33,8 +33,8 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:02:43.450Z",
-   "lastSuccessAt": "2026-12-14T04:02:43.450Z",
+   "checkedAt": "2026-12-26T18:56:49.080Z",
+   "lastSuccessAt": "2026-12-26T18:56:49.080Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
@@ -53,7 +53,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-25T02:23:14.256Z",
+   "firstSeenAt": "2026-12-26T18:56:49.095Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d0e71c9dc673f4b3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010368",
+   "title": "关于做好2027届本科毕业论文（设计）工作的通知",
+   "url": "https://jwc.wnmc.edu.cn/info/1042/44522.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:56:49.095Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bdc7ebb9d110a214",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010368",
+   "title": "关于2026年“脑机接口”省级微专业招生报名的通知",
+   "url": "https://jwc.wnmc.edu.cn/info/1042/44502.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:56:49.095Z",
    "unit": "教务"
   },
   {
@@ -68,22 +98,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:42.524Z",
-   "unit": "教务"
-  },
-  {
-   "id": "4134010368:d0e71c9dc673f4b3",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134010368",
-   "title": "关于做好2027届本科毕业论文（设计）工作的通知",
-   "url": "https://jwc.wnmc.edu.cn/info/1042/44522.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:42.524Z",
+   "firstSeenAt": "2026-12-26T18:56:49.095Z",
    "unit": "教务"
   },
   {
@@ -97,25 +112,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-12-25",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:42.524Z",
-   "unit": "教务"
-  },
-  {
-   "id": "bdc7ebb9d110a214",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134010368",
-   "title": "关于2026年“脑机接口”省级微专业招生报名的通知",
-   "url": "https://jwc.wnmc.edu.cn/info/1042/44502.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-10-29",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:42.524Z",
+   "firstSeenAt": "2026-12-26T18:56:49.095Z",
    "unit": "教务"
   },
   {
@@ -130,7 +128,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:42.524Z",
+   "firstSeenAt": "2026-12-26T18:56:49.095Z",
    "unit": "教务"
   }
  ]

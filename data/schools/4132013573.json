@@ -3,8 +3,8 @@
  "name": "金陵科技学院",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-26T13:54:07.708Z",
- "total": 79,
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 84,
  "bySource": [
   {
    "sourceId": "materials-tzgg",
@@ -14,7 +14,7 @@
   {
    "sourceId": "comm-eng-tzgg",
    "sourceName": "网络安全学院·通知公告",
-   "count": 21
+   "count": 20
   },
   {
    "sourceId": "arch-tzgg",
@@ -30,6 +30,11 @@
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 6
   }
  ],
  "units": [
@@ -47,7 +52,7 @@
    "sources": [
     "网络安全学院·通知公告"
    ],
-   "count": 21
+   "count": 20
   },
   {
    "id": "建筑工程学院",
@@ -74,14 +79,16 @@
    "count": 7
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "教务",
+   "name": "教务",
    "sources": [],
    "count": 0
   }
@@ -133,11 +140,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:01:41.505Z",
-   "lastSuccessAt": "2026-12-14T03:31:59.868Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-26T18:53:20.676Z",
+   "lastSuccessAt": "2026-12-26T18:53:20.676Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
+  },
+  "arch-tzgg": {
+   "name": "建筑工程学院·通知公告",
+   "checkedAt": "2026-12-26T18:53:19.364Z",
+   "lastSuccessAt": "2026-12-26T18:53:19.364Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "comm-eng-tzgg": {
+   "name": "网络安全学院·通知公告",
+   "checkedAt": "2026-12-26T18:53:19.364Z",
+   "lastSuccessAt": "2026-12-26T18:53:19.364Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-26T18:53:19.364Z",
+   "lastSuccessAt": "2026-12-26T18:53:19.364Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "materials-tzgg": {
+   "name": "材料工程学院·通知公告",
+   "checkedAt": "2026-12-26T18:53:19.364Z",
+   "lastSuccessAt": "2026-12-26T18:53:19.364Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 41
+  },
+  "sem-tzgg": {
+   "name": "商学院·通知公告",
+   "checkedAt": "2026-12-26T18:53:19.364Z",
+   "lastSuccessAt": "2026-12-26T18:53:19.364Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-26T18:53:19.364Z",
+   "lastSuccessAt": "2026-12-26T18:53:19.364Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
@@ -153,7 +208,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -168,7 +223,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-16T04:22:59.431Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -183,7 +238,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -198,7 +253,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -213,7 +268,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -228,23 +283,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
-  },
-  {
-   "id": "2c2711e883fa44c5",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料工程学院·通知公告",
-   "school": "4132013573",
-   "title": "27届毕业生圆满完成眼镜验光师（三级）职业技能认定",
-   "url": "https://clxy.jit.edu.cn/info/1050/13093.htm",
-   "date": "2026-11-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
-   "unit": "材料工程学院"
   },
   {
    "id": "7693bfea17b4e701",
@@ -258,7 +298,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
   },
   {
@@ -273,7 +313,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
+   "unit": "材料工程学院"
+  },
+  {
+   "id": "2c2711e883fa44c5",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料工程学院·通知公告",
+   "school": "4132013573",
+   "title": "27届毕业生圆满完成眼镜验光师（三级）职业技能认定",
+   "url": "https://clxy.jit.edu.cn/info/1050/13093.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -288,7 +343,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -303,23 +358,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
-  },
-  {
-   "id": "1d46b71233d27dae",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4132013573",
-   "title": "建筑工程学院2026年下半年入党积极分子公示",
-   "url": "https://jg.jit.edu.cn/info/1038/15361.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
-   "unit": "建筑工程学院"
   },
   {
    "id": "2a8778cd994f63de",
@@ -333,7 +373,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "1d46b71233d27dae",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4132013573",
+   "title": "建筑工程学院2026年下半年入党积极分子公示",
+   "url": "https://jg.jit.edu.cn/info/1038/15361.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
   },
   {
@@ -348,7 +403,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "商学院"
   },
   {
@@ -363,7 +418,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -378,7 +433,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
   },
   {
@@ -393,22 +448,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
-   "unit": "材料工程学院"
-  },
-  {
-   "id": "63841432d2baefd7",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料工程学院·通知公告",
-   "school": "4132013573",
-   "title": "材料工程学院党委2026年上半年接受预备党员公示",
-   "url": "https://clxy.jit.edu.cn/info/1039/11363.htm",
-   "date": "2026-06-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -423,7 +463,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
   },
   {
@@ -438,8 +478,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
+  },
+  {
+   "id": "63841432d2baefd7",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料工程学院·通知公告",
+   "school": "4132013573",
+   "title": "材料工程学院党委2026年上半年接受预备党员公示",
+   "url": "https://clxy.jit.edu.cn/info/1039/11363.htm",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
+   "unit": "材料工程学院"
   },
   {
    "id": "808f7e1bbcb6d319",
@@ -453,7 +508,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
   },
   {
@@ -468,7 +523,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -483,7 +538,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
   },
   {
@@ -498,7 +553,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -513,7 +568,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -528,7 +583,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "马克思主义学院"
   },
   {
@@ -543,7 +598,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -558,7 +613,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -573,7 +628,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -588,7 +643,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -603,7 +658,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -618,7 +673,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -633,7 +688,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -648,7 +703,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -663,7 +718,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -678,7 +733,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "商学院"
   },
   {
@@ -693,7 +748,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -708,7 +763,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -723,7 +778,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "商学院"
   },
   {
@@ -738,7 +793,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "商学院"
   },
   {
@@ -753,7 +808,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "商学院"
   },
   {
@@ -768,7 +823,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -783,23 +838,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
-  },
-  {
-   "id": "156b0bb4a0e9244e",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4132013573",
-   "title": "干部任前公示",
-   "url": "https://my.jit.edu.cn/info/1008/6382.htm",
-   "date": "2025-06-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:25.176Z",
-   "unit": "马克思主义学院"
   },
   {
    "id": "0d77a1456f4c328d",
@@ -813,23 +853,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
   },
   {
-   "id": "cc44c4256a7629f7",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料工程学院·通知公告",
+   "id": "156b0bb4a0e9244e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
    "school": "4132013573",
-   "title": "材料工程学院党委2025年上半年接收预备党员公示",
-   "url": "https://clxy.jit.edu.cn/info/1039/9423.htm",
-   "date": "2025-05-26",
+   "title": "干部任前公示",
+   "url": "https://my.jit.edu.cn/info/1008/6382.htm",
+   "date": "2025-06-06",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
-   "unit": "材料工程学院"
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "e2f04666375ebf75",
@@ -843,7 +883,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
   },
   {
@@ -858,8 +898,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
+  },
+  {
+   "id": "cc44c4256a7629f7",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料工程学院·通知公告",
+   "school": "4132013573",
+   "title": "材料工程学院党委2025年上半年接收预备党员公示",
+   "url": "https://clxy.jit.edu.cn/info/1039/9423.htm",
+   "date": "2025-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
+   "unit": "材料工程学院"
   },
   {
    "id": "e46a157b34821bc7",
@@ -873,7 +928,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -888,7 +943,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
   },
   {
@@ -903,7 +958,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -918,7 +973,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -933,7 +988,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -948,23 +1003,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
-  },
-  {
-   "id": "0cdaa70ff4d0186c",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4132013573",
-   "title": "马克思主义学院党总支部2024年下半年预备党员转正公示",
-   "url": "https://my.jit.edu.cn/info/1008/6042.htm",
-   "date": "2024-12-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:25.176Z",
-   "unit": "马克思主义学院"
   },
   {
    "id": "917ff0e576842497",
@@ -978,8 +1018,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
+  },
+  {
+   "id": "0cdaa70ff4d0186c",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132013573",
+   "title": "马克思主义学院党总支部2024年下半年预备党员转正公示",
+   "url": "https://my.jit.edu.cn/info/1008/6042.htm",
+   "date": "2024-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "1c5df529e6d857a2",
@@ -993,7 +1048,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -1008,7 +1063,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
   },
   {
@@ -1023,23 +1078,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
-  },
-  {
-   "id": "c590fd1c24fec780",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料工程学院·通知公告",
-   "school": "4132013573",
-   "title": "材料工程学院党委2024年下半年接收预备党员公示",
-   "url": "https://clxy.jit.edu.cn/info/1039/8413.htm",
-   "date": "2024-11-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
-   "unit": "材料工程学院"
   },
   {
    "id": "f6091e40e3138298",
@@ -1053,8 +1093,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
+  },
+  {
+   "id": "c590fd1c24fec780",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料工程学院·通知公告",
+   "school": "4132013573",
+   "title": "材料工程学院党委2024年下半年接收预备党员公示",
+   "url": "https://clxy.jit.edu.cn/info/1039/8413.htm",
+   "date": "2024-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
+   "unit": "材料工程学院"
   },
   {
    "id": "31d7d7d9d57861fa",
@@ -1068,7 +1123,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "商学院"
   },
   {
@@ -1083,7 +1138,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -1098,7 +1153,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "商学院"
   },
   {
@@ -1112,9 +1167,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2024-06-21",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -1129,7 +1183,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1144,7 +1198,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "材料工程学院"
   },
   {
@@ -1159,7 +1213,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
   },
   {
@@ -1174,7 +1228,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -1189,7 +1243,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -1204,22 +1258,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
-   "unit": "网络安全学院"
-  },
-  {
-   "id": "df24edc36ef7c6f5",
-   "sourceId": "comm-eng-tzgg",
-   "sourceName": "网络安全学院·通知公告",
-   "school": "4132013573",
-   "title": "网络安全学院党总支部2023下半年发展新党员公示",
-   "url": "https://wlaq.jit.edu.cn/info/1541/5642.htm",
-   "date": "2023-12-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "网络安全学院"
   },
   {
@@ -1234,7 +1273,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1249,7 +1288,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1264,7 +1303,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1279,7 +1318,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1294,7 +1333,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:03.162Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "建筑工程学院"
   },
   {
@@ -1310,7 +1349,7 @@
    "alsoIn": [],
    "deadline": "2021-10-13",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1326,8 +1365,98 @@
    "alsoIn": [],
    "deadline": "2019-04-25",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:25.176Z",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "9d79fd334f4bda62",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132013573",
+   "title": "关于J.TEST第190回报名的通知（含专项补贴与奖励政策）",
+   "url": "https://sfl.jit.edu.cn/info/1062/25281.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "be41460348864d97",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132013573",
+   "title": "外国语学院党总支部2026年下半年预备党员转正公示",
+   "url": "https://sfl.jit.edu.cn/info/1062/25211.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "c3f1dab5e100fd45",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132013573",
+   "title": "外国语学院党总支部2026年下半年新党员公示",
+   "url": "https://sfl.jit.edu.cn/info/1062/24531.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "1713876d86e21282",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132013573",
+   "title": "外国语学院党总支部2026年下半年拟发展对象公示",
+   "url": "https://sfl.jit.edu.cn/info/1062/24371.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "436c3a523cb85b7e",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132013573",
+   "title": "外国语学院党总支部2026年下半年入党积极分子公示",
+   "url": "https://sfl.jit.edu.cn/info/1062/24361.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "63d7e8c973f31f8c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132013573",
+   "title": "关于J.TEST第189回报名的通知（含专项补贴与奖励政策）",
+   "url": "https://sfl.jit.edu.cn/info/1062/24341.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:19.379Z",
+   "unit": "外国语学院"
   }
  ]
 }

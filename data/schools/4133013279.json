@@ -3,7 +3,7 @@
  "name": "杭州电子科技大学信息工程学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-26T13:54:14.104Z",
+ "generatedAt": "2026-12-26T18:58:01.905Z",
  "total": 2,
  "bySource": [
   {
@@ -30,10 +30,19 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T18:55:57.223Z",
+   "lastSuccessAt": "2026-12-26T18:55:57.223Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
+  }
+ },
  "items": [
   {
-   "id": "b8e9fd3122ef3d49",
+   "id": "08a4d577803a6996",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133013279",
@@ -44,11 +53,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:14.380Z",
+   "firstSeenAt": "2026-12-26T18:55:57.240Z",
    "unit": "教务"
   },
   {
-   "id": "ea40f581de7a80e8",
+   "id": "dbaf61d29fd03f22",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133013279",
@@ -59,7 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:14.380Z",
+   "firstSeenAt": "2026-12-26T18:55:57.240Z",
    "unit": "教务"
   }
  ]

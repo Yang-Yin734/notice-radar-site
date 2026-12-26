@@ -3,7 +3,7 @@
  "name": "浙江机电职业技术大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-26T13:54:13.242Z",
+ "generatedAt": "2026-12-26T18:58:01.905Z",
  "total": 5,
  "bySource": [
   {
@@ -30,7 +30,16 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T18:55:23.772Z",
+   "lastSuccessAt": "2026-12-26T18:55:23.772Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  }
+ },
  "items": [
   {
    "id": "7193cf6f17ca6a7b",
@@ -44,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:21.517Z",
+   "firstSeenAt": "2026-12-26T18:55:23.787Z",
    "unit": "教务"
   },
   {
@@ -59,7 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:21.517Z",
+   "firstSeenAt": "2026-12-26T18:55:23.787Z",
    "unit": "教务"
   },
   {
@@ -74,7 +83,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:21.517Z",
+   "firstSeenAt": "2026-12-26T18:55:23.787Z",
    "unit": "教务"
   },
   {
@@ -89,7 +98,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:21.517Z",
+   "firstSeenAt": "2026-12-26T18:55:23.787Z",
    "unit": "教务"
   },
   {
@@ -104,7 +113,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:21.517Z",
+   "firstSeenAt": "2026-12-26T18:55:23.787Z",
    "unit": "教务"
   }
  ]

@@ -3,7 +3,7 @@
  "name": "江苏大学京江学院",
  "province": "江苏省",
  "city": "镇江市",
- "generatedAt": "2026-12-26T13:54:09.471Z",
+ "generatedAt": "2026-12-26T18:58:01.905Z",
  "total": 2,
  "bySource": [
   {
@@ -30,7 +30,16 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T18:53:55.084Z",
+   "lastSuccessAt": "2026-12-26T18:53:55.084Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  }
+ },
  "items": [
   {
    "id": "0568cc11d3c66d38",
@@ -44,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:44.792Z",
+   "firstSeenAt": "2026-12-26T18:53:55.101Z",
    "unit": "教务"
   },
   {
@@ -59,7 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:44.792Z",
+   "firstSeenAt": "2026-12-26T18:53:55.101Z",
    "unit": "教务"
   }
  ]

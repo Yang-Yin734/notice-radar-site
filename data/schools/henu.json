@@ -3,13 +3,13 @@
  "name": "河南大学",
  "province": "河南省",
  "city": "开封市",
- "generatedAt": "2026-12-26T13:55:55.222Z",
- "total": 27,
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 18,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 7
+   "count": 5
   },
   {
    "sourceId": "sem-tzgg",
@@ -20,35 +20,14 @@
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子学院·通知公告",
-   "count": 7
   }
  ],
  "units": [
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 7
-  },
   {
    "id": "经济学院",
    "name": "经济学院",
    "sources": [
     "经济学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
-   "id": "物理与电子学院",
-   "name": "物理与电子学院",
-   "sources": [
-    "物理与电子学院·通知公告"
    ],
    "count": 7
   },
@@ -59,6 +38,20 @@
     "哲学与公共管理学院·通知公告"
    ],
    "count": 6
+  },
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "物理与电子学院",
+   "name": "物理与电子学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -122,37 +115,6 @@
   }
  },
  "items": [
-  {
-   "id": "f15debeaa363940a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "henu",
-   "title": "河南大学2025年立项本科研修课程（课程群）验收结果公示",
-   "url": "https://jwc.henu.edu.cn/info/2357/23533.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T08:32:00.539Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "deef145fef7f3f8f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "henu",
-   "title": "关于2026-2027学年第一学期本科生课程P/NP成绩记载申请的通知",
-   "url": "https://jwc.henu.edu.cn/info/2357/23483.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-24",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-21T04:30:24.373Z",
-   "unit": "教务处"
-  },
   {
    "id": "6d3a33e79b73be3a",
    "sourceId": "jwc-tzgg",
@@ -424,111 +386,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:16:05.506Z",
    "unit": "经济学院"
-  },
-  {
-   "id": "0f154fef6617ea59",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子学院·通知公告",
-   "school": "henu",
-   "title": "校发〔2021〕249号关于印发学位信息管理规定的通知",
-   "url": "https://phye.henu.edu.cn/info/1035/5707.htm",
-   "date": "2022-06-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.257Z",
-   "unit": "物理与电子学院"
-  },
-  {
-   "id": "42469bc517036657",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子学院·通知公告",
-   "school": "henu",
-   "title": "校发〔2021〕246号关于修订印发研究生学位论文校外专家评阅和答辩等相关费用管理办法的通知",
-   "url": "https://phye.henu.edu.cn/info/1035/5706.htm",
-   "date": "2022-06-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.257Z",
-   "unit": "物理与电子学院"
-  },
-  {
-   "id": "9922e3c16798a67f",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子学院·通知公告",
-   "school": "henu",
-   "title": "校发〔2021〕241号关于修订印发学术学位研究生培养基本要求的通知",
-   "url": "https://phye.henu.edu.cn/info/1035/5715.htm",
-   "date": "2022-06-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.257Z",
-   "unit": "物理与电子学院"
-  },
-  {
-   "id": "aab6ad42f57c7430",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子学院·通知公告",
-   "school": "henu",
-   "title": "校发〔2021〕245号关于修订印发提高博士研究生助学金补充规定的通知",
-   "url": "https://phye.henu.edu.cn/info/1035/5709.htm",
-   "date": "2022-06-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.257Z",
-   "unit": "物理与电子学院"
-  },
-  {
-   "id": "f2db9a86eec5fcd0",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子学院·通知公告",
-   "school": "henu",
-   "title": "校发〔2021〕242号关于修订印发专业学位硕士研究生培养基本要求的通知",
-   "url": "https://phye.henu.edu.cn/info/1035/5712.htm",
-   "date": "2022-06-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.257Z",
-   "unit": "物理与电子学院"
-  },
-  {
-   "id": "f64dae371950dfe1",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子学院·通知公告",
-   "school": "henu",
-   "title": "校发〔2021〕250号关于印发博士硕士学位工作条例的通知",
-   "url": "https://phye.henu.edu.cn/info/1035/5711.htm",
-   "date": "2022-06-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.257Z",
-   "unit": "物理与电子学院"
-  },
-  {
-   "id": "2fd7833a15bbb906",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子学院·通知公告",
-   "school": "henu",
-   "title": "学位介绍",
-   "url": "https://phye.henu.edu.cn/yjsjy/xwjs.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.257Z",
-   "unit": "物理与电子学院"
   }
  ]
 }

@@ -3,75 +3,47 @@
  "name": "九江学院",
  "province": "江西省",
  "city": "九江市",
- "generatedAt": "2026-12-26T13:54:29.593Z",
- "total": 21,
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 2,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "count": 7
-  },
-  {
-   "sourceId": "env-tzgg",
-   "sourceName": "资源环境学院·通知公告",
-   "count": 8
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与大数据科学学院·通知公告",
-   "count": 1
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 1
+   "count": 2
   }
  ],
  "units": [
-  {
-   "id": "资源环境学院",
-   "name": "资源环境学院",
-   "sources": [
-    "资源环境学院·通知公告"
-   ],
-   "count": 8
-  },
-  {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [
-    "经济学院·通知公告"
-   ],
-   "count": 7
-  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 2
   },
   {
    "id": "法学院",
    "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
   },
   {
    "id": "计算机与大数据科学学院",
    "name": "计算机与大数据科学学院",
-   "sources": [
-    "计算机与大数据科学学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "资源环境学院",
+   "name": "资源环境学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -118,111 +90,6 @@
  },
  "items": [
   {
-   "id": "5cdc2430208a032a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4136011843",
-   "title": "2026-2027学年第二学期选课通知",
-   "url": "https://jwc.jju.edu.cn/info/1995/8925.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-24T02:24:13.550Z",
-   "unit": "教务"
-  },
-  {
-   "id": "c9d5dd4c5beda3f8",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4136011843",
-   "title": "经济学院2026下半年转专业拟转入名单公示",
-   "url": "https://enun.jju.edu.cn/info/1013/4619.htm",
-   "date": "2026-12-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:25:47.039Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "5e42c4bf1959ad76",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4136011843",
-   "title": "关于2026年申请增列学士学位授权专业评审结果的公示",
-   "url": "https://jwc.jju.edu.cn/info/1995/8923.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-17T08:24:14.533Z",
-   "unit": "教务"
-  },
-  {
-   "id": "04240bb0890008b8",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4136011843",
-   "title": "经济学院2026年度优秀班主任、辅导员推荐人选公示",
-   "url": "https://enun.jju.edu.cn/info/1013/4602.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-16T10:24:14.350Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "817d1399857889c3",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源环境学院·通知公告",
-   "school": "4136011843",
-   "title": "资源与环境学位点硕士研究生指导教师拟推荐名单公示",
-   "url": "https://zhxy.jju.edu.cn/info/1087/4338.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "资源环境学院"
-  },
-  {
-   "id": "70c9bf4ba66f8b8b",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与大数据科学学院·通知公告",
-   "school": "4136011843",
-   "title": "计算机与大数据科学学院2026-2027学年冬季送温暖资助公示",
-   "url": "https://xxxy.jju.edu.cn/info/1013/4078.htm",
-   "date": "2026-11-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "计算机与大数据科学学院"
-  },
-  {
-   "id": "4476b8a1f0bbf882",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4136011843",
-   "title": "2025级国际商务硕士研究生毕业论文/实践成果开题答辩公告",
-   "url": "https://enun.jju.edu.cn/info/1013/4566.htm",
-   "date": "2026-11-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "经济学院"
-  },
-  {
    "id": "34f0e37d5d7faaf5",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -251,187 +118,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T00:21:04.709Z",
    "unit": "教务"
-  },
-  {
-   "id": "afce8158cc3c272b",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源环境学院·通知公告",
-   "school": "4136011843",
-   "title": "资源与环境学位点硕士研究生指导教师2027年度招生资格推荐名单公示",
-   "url": "https://zhxy.jju.edu.cn/info/1087/4314.htm",
-   "date": "2026-11-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-13",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "资源环境学院"
-  },
-  {
-   "id": "3bbb73607eea2d46",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4136011843",
-   "title": "经济学院2026年下半年硕士研究生导师遴选名单公示",
-   "url": "https://enun.jju.edu.cn/info/1013/4534.htm",
-   "date": "2026-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "bd684b89e60ff324",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4136011843",
-   "title": "关于2026年度硕士研究生导师招生资格审核结果公示",
-   "url": "https://enun.jju.edu.cn/info/1013/4518.htm",
-   "date": "2026-10-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "727bfe4f769b5dd5",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4136011843",
-   "title": "2026-2027学年经济学院国家助学金拟受资助名单公示",
-   "url": "https://enun.jju.edu.cn/info/1013/4505.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "8f5a32efe6de9141",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源环境学院·通知公告",
-   "school": "4136011843",
-   "title": "资源环境学院2026-2027学年国家助学金公示",
-   "url": "https://zhxy.jju.edu.cn/info/1087/4270.htm",
-   "date": "2026-10-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "资源环境学院"
-  },
-  {
-   "id": "4dd93682fd6eb4db",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源环境学院·通知公告",
-   "school": "4136011843",
-   "title": "资源环境学院2025-2026学年国家励志奖学金公示",
-   "url": "https://zhxy.jju.edu.cn/info/1087/4272.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "资源环境学院"
-  },
-  {
-   "id": "c59e1f159a4e20f4",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4136011843",
-   "title": "经济学院2026上半年转专业拟转入名单公示",
-   "url": "https://enun.jju.edu.cn/info/1013/4309.htm",
-   "date": "2026-05-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "a772ea3022e1f0d7",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源环境学院·通知公告",
-   "school": "4136011843",
-   "title": "关于环境智能与遥感拟录取同学名单的公示",
-   "url": "https://zhxy.jju.edu.cn/info/1087/4040.htm",
-   "date": "2026-05-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "资源环境学院"
-  },
-  {
-   "id": "d72a2bf1a8b18f3f",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源环境学院·通知公告",
-   "school": "4136011843",
-   "title": "资源与环境学位点硕士研究生指导教师拟推荐名单公示",
-   "url": "https://zhxy.jju.edu.cn/info/1087/3995.htm",
-   "date": "2026-04-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "资源环境学院"
-  },
-  {
-   "id": "f208c4775a9b1279",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源环境学院·通知公告",
-   "school": "4136011843",
-   "title": "资源与环境学位点硕士研究生指导教师拟推荐名单公示",
-   "url": "https://zhxy.jju.edu.cn/info/1087/3825.htm",
-   "date": "2025-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "资源环境学院"
-  },
-  {
-   "id": "c825fcdd37f50b1d",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源环境学院·通知公告",
-   "school": "4136011843",
-   "title": "资源与环境学位点硕士研究生指导教师拟推荐名单公示",
-   "url": "https://zhxy.jju.edu.cn/info/1087/3573.htm",
-   "date": "2025-04-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:35.631Z",
-   "unit": "资源环境学院"
-  },
-  {
-   "id": "93e931bc1718e8e2",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4136011843",
-   "title": "法学院2026级转专业拟转入同学公示",
-   "url": "https://zfxy.jju.edu.cn/info/1016/4599.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-18T02:24:50.827Z",
-   "unit": "法学院"
   }
  ]
 }

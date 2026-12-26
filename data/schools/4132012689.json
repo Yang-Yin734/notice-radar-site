@@ -3,7 +3,7 @@
  "name": "东南大学成贤学院",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-26T13:54:07.493Z",
+ "generatedAt": "2026-12-26T18:58:01.905Z",
  "total": 8,
  "bySource": [
   {
@@ -30,10 +30,19 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T18:53:10.820Z",
+   "lastSuccessAt": "2026-12-26T18:53:10.820Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
+  }
+ },
  "items": [
   {
-   "id": "92bb86b98c94fcb5",
+   "id": "43a706b9ee00febd",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4132012689",
@@ -44,27 +53,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:45.824Z",
+   "firstSeenAt": "2026-12-26T18:53:10.834Z",
    "unit": "教务"
   },
   {
-   "id": "cb686a41618a1c5c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132012689",
-   "title": "关于2026-2027学年第一学期重修选课的通知",
-   "url": "http://jwc.cxxy.seu.edu.cn/2026/0924/c543a63008/page.htm",
-   "date": "2026-09-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-11-05",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:45.824Z",
-   "unit": "教务"
-  },
-  {
-   "id": "cf1c7033daba4d17",
+   "id": "b5bcb86f4b27e0a7",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4132012689",
@@ -75,11 +68,27 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:45.824Z",
+   "firstSeenAt": "2026-12-26T18:53:10.834Z",
    "unit": "教务"
   },
   {
-   "id": "fd4aa00091975e33",
+   "id": "426dc2b7d0f7abd6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132012689",
+   "title": "关于2026-2027学年第一学期重修选课的通知",
+   "url": "http://jwc.cxxy.seu.edu.cn/2026/0924/c543a63008/page.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-05",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:53:10.834Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6c48143abf7c3e1e",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4132012689",
@@ -89,29 +98,13 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2027-09-23",
+   "deadline": "2026-09-23",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:45.824Z",
+   "firstSeenAt": "2026-12-26T18:53:10.834Z",
    "unit": "教务"
   },
   {
-   "id": "acb3bc5ddca0caf0",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132012689",
-   "title": "关于申请2027/2028学年澳门科技大学保荐硕士研究生推荐的报名通知",
-   "url": "http://jwc.cxxy.seu.edu.cn/2026/0910/c543a62861/page.htm",
-   "date": "2026-09-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-10-15",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:45.824Z",
-   "unit": "教务"
-  },
-  {
-   "id": "d9cd13070ccf8e0a",
+   "id": "f887b8a046466c56",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4132012689",
@@ -122,22 +115,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:45.824Z",
+   "firstSeenAt": "2026-12-26T18:53:10.834Z",
    "unit": "教务"
   },
   {
-   "id": "05be1710e726aad7",
+   "id": "f46db06aaeec5b54",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4132012689",
-   "title": "2025-2026第2学期暑期补考安排表",
-   "url": "http://jwc.cxxy.seu.edu.cn/_upload/article/files/42/68/982943234a3bb4862f2f407b2fd0/885a6346-6ba5-4c16-a618-e93c76a46cf0.xls",
-   "date": null,
+   "title": "关于申请2027/2028学年澳门科技大学保荐硕士研究生推荐的报名通知",
+   "url": "http://jwc.cxxy.seu.edu.cn/2026/0910/c543a62861/page.htm",
+   "date": "2026-09-10",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:45.824Z",
+   "deadline": "2026-10-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:10.834Z",
    "unit": "教务"
   },
   {
@@ -152,7 +146,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:45.824Z",
+   "firstSeenAt": "2026-12-26T18:53:10.834Z",
+   "unit": "教务"
+  },
+  {
+   "id": "05be1710e726aad7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132012689",
+   "title": "2025-2026第2学期暑期补考安排表",
+   "url": "http://jwc.cxxy.seu.edu.cn/_upload/article/files/42/68/982943234a3bb4862f2f407b2fd0/885a6346-6ba5-4c16-a618-e93c76a46cf0.xls",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:53:10.834Z",
    "unit": "教务"
   }
  ]

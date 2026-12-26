@@ -3,13 +3,13 @@
  "name": "绍兴理工学院",
  "province": "浙江省",
  "city": "绍兴市",
- "generatedAt": "2026-12-26T13:54:14.975Z",
- "total": 9,
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 7,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 9
+   "count": 7
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 9
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -30,7 +30,16 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T18:56:05.423Z",
+   "lastSuccessAt": "2026-12-26T18:56:05.423Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
  "items": [
   {
    "id": "6923e427499d7ad0",
@@ -44,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-25T08:23:07.159Z",
+   "firstSeenAt": "2026-12-26T18:56:05.438Z",
    "unit": "教务"
   },
   {
@@ -59,7 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-25T06:23:15.263Z",
+   "firstSeenAt": "2026-12-26T18:56:05.438Z",
    "unit": "教务"
   },
   {
@@ -74,7 +83,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-22T08:24:43.520Z",
+   "firstSeenAt": "2026-12-26T18:56:05.438Z",
    "unit": "教务"
   },
   {
@@ -89,7 +98,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T08:23:37.006Z",
+   "firstSeenAt": "2026-12-26T18:56:05.438Z",
    "unit": "教务"
   },
   {
@@ -105,37 +114,7 @@
    "alsoIn": [],
    "deadline": "2026-12-24",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T02:23:11.107Z",
-   "unit": "教务"
-  },
-  {
-   "id": "675224bee4df32f9",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4133013288",
-   "title": "关于公布2026-2027学年第一学期课程期末考试安排的通知",
-   "url": "https://jwc.zsit.edu.cn/info/1344/26840.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-18T04:23:16.871Z",
-   "unit": "教务"
-  },
-  {
-   "id": "ede3642938aacc64",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4133013288",
-   "title": "2026-2027学年第二学期转专业考核结果公示",
-   "url": "https://jwc.zsit.edu.cn/info/1344/26830.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T08:23:15.613Z",
+   "firstSeenAt": "2026-12-26T18:56:05.438Z",
    "unit": "教务"
   },
   {
@@ -150,23 +129,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-16T10:23:16.634Z",
+   "firstSeenAt": "2026-12-26T18:56:05.438Z",
    "unit": "教务"
   },
   {
-   "id": "04776dc02b4521dc",
+   "id": "1315cd0ef463686f",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133013288",
-   "title": "关于开展集成电路封装测试微专业报名工作的通知",
-   "url": "https://jwc.zsit.edu.cn/info/1344/26790.htm",
+   "title": "关于2027年全国硕士研究生招生考试教室征用及课程调整的通知",
+   "url": "https://jwc.zsit.edu.cn/info/1344/26740.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-12-21",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-16T08:23:20.146Z",
+   "firstSeenAt": "2026-12-26T18:56:05.438Z",
    "unit": "教务"
   }
  ]

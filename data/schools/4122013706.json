@@ -3,13 +3,13 @@
  "name": "吉林医药学院",
  "province": "吉林省",
  "city": "吉林市",
- "generatedAt": "2026-12-26T13:53:56.537Z",
- "total": 2,
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 1,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 2
+   "count": 1
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 2
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -33,29 +33,14 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:59:42.773Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-26T18:48:20.479Z",
+   "lastSuccessAt": "2026-12-26T18:48:20.479Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 43
   }
  },
  "items": [
-  {
-   "id": "30d346ade80dd3ac",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4122013706",
-   "title": "关于公布“建行杯”中国国际大学生创新大赛（2026）吉林医药学院校赛成绩的通知",
-   "url": "https://www.jlmu.edu.cn/info/1021/84351.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:11.480Z",
-   "unit": "教务"
-  },
   {
    "id": "ada0c1020038a7f6",
    "sourceId": "jwc-tzgg",
@@ -68,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:11.480Z",
+   "firstSeenAt": "2026-12-26T18:48:20.492Z",
    "unit": "教务"
   }
  ]

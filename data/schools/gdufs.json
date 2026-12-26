@@ -3,12 +3,17 @@
  "name": "广东外语外贸大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-26T13:55:52.064Z",
- "total": 47,
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 38,
  "bySource": [
   {
    "sourceId": "education-tzgg",
    "sourceName": "英语教育学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "社会与公共管理学院·通知公告",
    "count": 8
   },
   {
@@ -17,14 +22,9 @@
    "count": 9
   },
   {
-   "sourceId": "sem-tzgg",
-   "sourceName": "社会与公共管理学院·通知公告",
-   "count": 9
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济贸易学院·通知公告",
+   "count": 2
   },
   {
    "sourceId": "zwxy-tzgg",
@@ -34,12 +34,7 @@
   {
    "sourceId": "felc-tzgg",
    "sourceName": "英语语言文化学院·通知公告",
-   "count": 11
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济贸易学院·通知公告",
-   "count": 2
+   "count": 10
   }
  ],
  "units": [
@@ -49,15 +44,7 @@
    "sources": [
     "英语语言文化学院·通知公告"
    ],
-   "count": 11
-  },
-  {
-   "id": "社会与公共管理学院",
-   "name": "社会与公共管理学院",
-   "sources": [
-    "社会与公共管理学院·通知公告"
-   ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "亚非语言文化学院",
@@ -68,20 +55,20 @@
    "count": 9
   },
   {
+   "id": "社会与公共管理学院",
+   "name": "社会与公共管理学院",
+   "sources": [
+    "社会与公共管理学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
    "id": "英语教育学院",
    "name": "英语教育学院",
    "sources": [
     "英语教育学院·通知公告"
    ],
-   "count": 8
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "中国语言文化学院",
@@ -98,6 +85,12 @@
     "经济贸易学院·通知公告"
    ],
    "count": 2
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -215,7 +208,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T08:30:58.340Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "英语教育学院"
   },
   {
@@ -230,7 +223,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-18T10:30:53.576Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "英语教育学院"
   },
   {
@@ -245,38 +238,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-17T04:29:33.152Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "英语教育学院"
-  },
-  {
-   "id": "3b84cbce43d4a810",
-   "sourceId": "chem-tzgg",
-   "sourceName": "亚非语言文化学院·通知公告",
-   "school": "gdufs",
-   "title": "亚非语言文化学院2027年留基委项目拟推荐名单公示",
-   "url": "https://faas.gdufs.edu.cn/info/1127/4039.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "亚非语言文化学院"
-  },
-  {
-   "id": "ac4a985bbabe8d00",
-   "sourceId": "chem-tzgg",
-   "sourceName": "亚非语言文化学院·通知公告",
-   "school": "gdufs",
-   "title": "亚非语言文化学院留基委项目拟推荐名单公示",
-   "url": "https://faas.gdufs.edu.cn/info/1127/4049.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "亚非语言文化学院"
   },
   {
    "id": "c00f1fbe8bfe4205",
@@ -290,8 +253,8 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-12-17",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "社会与公共管理学院"
   },
   {
@@ -306,23 +269,38 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-12-20",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "社会与公共管理学院"
   },
   {
-   "id": "7fc41caf538210b9",
+   "id": "ac4a985bbabe8d00",
    "sourceId": "chem-tzgg",
    "sourceName": "亚非语言文化学院·通知公告",
    "school": "gdufs",
-   "title": "亚非学院关于清理遗留学籍数据的情况公示",
-   "url": "https://faas.gdufs.edu.cn/info/1127/3979.htm",
-   "date": "2026-12-10",
+   "title": "亚非语言文化学院留基委项目拟推荐名单公示",
+   "url": "https://faas.gdufs.edu.cn/info/1127/4049.htm",
+   "date": "2026-12-15",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
+   "unit": "亚非语言文化学院"
+  },
+  {
+   "id": "3b84cbce43d4a810",
+   "sourceId": "chem-tzgg",
+   "sourceName": "亚非语言文化学院·通知公告",
+   "school": "gdufs",
+   "title": "亚非语言文化学院2027年留基委项目拟推荐名单公示",
+   "url": "https://faas.gdufs.edu.cn/info/1127/4039.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "亚非语言文化学院"
   },
   {
@@ -337,7 +315,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
+   "unit": "亚非语言文化学院"
+  },
+  {
+   "id": "7fc41caf538210b9",
+   "sourceId": "chem-tzgg",
+   "sourceName": "亚非语言文化学院·通知公告",
+   "school": "gdufs",
+   "title": "亚非学院关于清理遗留学籍数据的情况公示",
+   "url": "https://faas.gdufs.edu.cn/info/1127/3979.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "亚非语言文化学院"
   },
   {
@@ -352,7 +345,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "社会与公共管理学院"
   },
   {
@@ -367,7 +360,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "社会与公共管理学院"
   },
   {
@@ -382,7 +375,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "亚非语言文化学院"
   },
   {
@@ -397,7 +390,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "社会与公共管理学院"
   },
   {
@@ -412,7 +405,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "社会与公共管理学院"
   },
   {
@@ -427,7 +420,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "社会与公共管理学院"
   },
   {
@@ -442,22 +435,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "社会与公共管理学院"
-  },
-  {
-   "id": "fc8586577963908b",
-   "sourceId": "sem-tzgg",
-   "sourceName": "社会与公共管理学院·通知公告",
-   "school": "gdufs",
-   "title": "粤澳社会服务协同治理与新移民社会适应访学项目拟资助名单公示",
-   "url": "https://zg.gdufs.edu.cn/info/1003/14969.htm",
-   "date": "2026-10-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "社会与公共管理学院"
   },
   {
@@ -472,22 +450,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "亚非语言文化学院"
-  },
-  {
-   "id": "0538a11ba5003d64",
-   "sourceId": "chem-tzgg",
-   "sourceName": "亚非语言文化学院·通知公告",
-   "school": "gdufs",
-   "title": "广东外语外贸大学亚非语言文化学院2027年研究生推免参加考核的考生名单公示",
-   "url": "https://faas.gdufs.edu.cn/info/1127/3719.htm",
-   "date": "2026-09-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "亚非语言文化学院"
   },
   {
@@ -502,7 +465,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "英语教育学院"
   },
   {
@@ -517,8 +480,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "英语教育学院"
+  },
+  {
+   "id": "0538a11ba5003d64",
+   "sourceId": "chem-tzgg",
+   "sourceName": "亚非语言文化学院·通知公告",
+   "school": "gdufs",
+   "title": "广东外语外贸大学亚非语言文化学院2027年研究生推免参加考核的考生名单公示",
+   "url": "https://faas.gdufs.edu.cn/info/1127/3719.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
+   "unit": "亚非语言文化学院"
   },
   {
    "id": "faae6b9241f217f7",
@@ -532,116 +510,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "亚非语言文化学院"
   },
   {
-   "id": "3f6709c5ae9b3e61",
-   "sourceId": "education-tzgg",
-   "sourceName": "英语教育学院·通知公告",
+   "id": "ad6f31da9b047709",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济贸易学院·通知公告",
    "school": "gdufs",
-   "title": "2026年06月02日关于公布2026年广东省“高教社杯”大学生“用英语讲大湾区文化”优秀短视频比赛校赛获奖名单的通知",
-   "url": "https://see.gdufs.edu.cn/info/1154/13718.htm",
-   "date": "2026-06-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "英语教育学院"
-  },
-  {
-   "id": "f41190a40fa5fb94",
-   "sourceId": "education-tzgg",
-   "sourceName": "英语教育学院·通知公告",
-   "school": "gdufs",
-   "title": "2026年05月18日广东外语外贸大学英语教育学院2026届硕士研究生学位论文答辩安排",
-   "url": "https://see.gdufs.edu.cn/info/1154/13488.htm",
-   "date": "2026-05-18",
+   "title": "2025-2026-2学期经济贸易学院创新班专项奖学金名单公示",
+   "url": "https://jingmao.gdufs.edu.cn/info/1462/20949.htm",
+   "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "英语教育学院"
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
+   "unit": "经济贸易学院"
   },
   {
-   "id": "b1b4eda25dbcdd6a",
-   "sourceId": "education-tzgg",
-   "sourceName": "英语教育学院·通知公告",
+   "id": "37a0e54e9f3a8eb8",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济贸易学院·通知公告",
    "school": "gdufs",
-   "title": "2026年05月11日英语教育学院2026年硕导任职资格遴选结果公示",
-   "url": "https://see.gdufs.edu.cn/info/1154/13428.htm",
-   "date": "2026-05-11",
+   "title": "关于2025-2026-2学期创新班专项奖学金评定的通知",
+   "url": "https://jingmao.gdufs.edu.cn/info/1462/20819.htm",
+   "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-05-15",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "英语教育学院"
-  },
-  {
-   "id": "6ede2b56aef6ee0d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "gdufs",
-   "title": "广东外语外贸大学2024年省级教学质量与教学改革工程拟推荐项目名单公示 2024-10-18 /",
-   "url": "https://jwb.gdufs.edu.cn/info/1044/3834.htm",
-   "date": "2024-10-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:23.142Z",
-   "unit": "教务"
-  },
-  {
-   "id": "1ebb81f31535f6a5",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "gdufs",
-   "title": "关于2024－2025学年度第一学期本科生网上选课的通知 2024-06-07 /",
-   "url": "https://jwb.gdufs.edu.cn/info/1044/3725.htm",
-   "date": "2024-06-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2024-06-13",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:23.142Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
+   "unit": "经济贸易学院"
   },
   {
-   "id": "1516d52f7f51d3a5",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "56d1c7f797d5bdf1",
+   "sourceId": "chem-tzgg",
+   "sourceName": "亚非语言文化学院·通知公告",
    "school": "gdufs",
-   "title": "关于陈思宁同学转到安徽财经大学学习的公示 2023-06-08 /",
-   "url": "https://jwb.gdufs.edu.cn/info/1044/3499.htm",
-   "date": "2023-06-08",
+   "title": "研究生导师名单",
+   "url": "https://faas.gdufs.edu.cn/yjsjy/yjsdsmd.htm",
+   "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:23.142Z",
-   "unit": "教务"
-  },
-  {
-   "id": "be3a87c116c80f42",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "gdufs",
-   "title": "关于2023－2024学年度第一学期本科生网上选课的通知 2023-06-05 /",
-   "url": "https://jwb.gdufs.edu.cn/info/1044/3488.htm",
-   "date": "2023-06-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2023-06-06",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:23.142Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
+   "unit": "亚非语言文化学院"
   },
   {
    "id": "741f222453be86ae",
@@ -656,7 +571,52 @@
    "alsoIn": [],
    "deadline": "2026-12-26",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-24T10:34:19.257Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
+   "unit": "中国语言文化学院"
+  },
+  {
+   "id": "dbea29805e3200c1",
+   "sourceId": "zwxy-tzgg",
+   "sourceName": "中国语言文化学院·通知公告",
+   "school": "gdufs",
+   "title": "广东外语外贸大学（中国语言文化学院）硕士研究生学位论文、实践成果答辩公告",
+   "url": "https://zwxy.gdufs.edu.cn/info/1168/10299.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
+   "unit": "中国语言文化学院"
+  },
+  {
+   "id": "5cba2eebc459fbf2",
+   "sourceId": "zwxy-tzgg",
+   "sourceName": "中国语言文化学院·通知公告",
+   "school": "gdufs",
+   "title": "广东外语外贸大学中国语言文化学院（中心）2027年推免硕士研究生复试实施细则（线下）",
+   "url": "https://zwxy.gdufs.edu.cn/info/1168/10169.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
+   "unit": "中国语言文化学院"
+  },
+  {
+   "id": "0191a57589245f02",
+   "sourceId": "zwxy-tzgg",
+   "sourceName": "中国语言文化学院·通知公告",
+   "school": "gdufs",
+   "title": "中文学院SPARK项目课程报名通知",
+   "url": "https://zwxy.gdufs.edu.cn/info/1168/9281.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "中国语言文化学院"
   },
   {
@@ -671,53 +631,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:30:26.516Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "英语语言文化学院"
-  },
-  {
-   "id": "0191a57589245f02",
-   "sourceId": "zwxy-tzgg",
-   "sourceName": "中国语言文化学院·通知公告",
-   "school": "gdufs",
-   "title": "中文学院SPARK项目课程报名通知",
-   "url": "https://zwxy.gdufs.edu.cn/info/1168/9281.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "中国语言文化学院"
-  },
-  {
-   "id": "0cf0b7fd35174913",
-   "sourceId": "felc-tzgg",
-   "sourceName": "英语语言文化学院·通知公告",
-   "school": "gdufs",
-   "title": "2023年英语专业（语言学）拔尖人才实验班选拔考试面试通知",
-   "url": "https://felc.gdufs.edu.cn/info/2063/8945.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "英语语言文化学院"
-  },
-  {
-   "id": "37a0e54e9f3a8eb8",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济贸易学院·通知公告",
-   "school": "gdufs",
-   "title": "关于2025-2026-2学期创新班专项奖学金评定的通知",
-   "url": "https://jingmao.gdufs.edu.cn/info/1462/20819.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "经济贸易学院"
   },
   {
    "id": "3fa2d0b4b3e43398",
@@ -732,67 +647,7 @@
    "alsoIn": [],
    "deadline": "2027-07-25",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "英语语言文化学院"
-  },
-  {
-   "id": "56d1c7f797d5bdf1",
-   "sourceId": "chem-tzgg",
-   "sourceName": "亚非语言文化学院·通知公告",
-   "school": "gdufs",
-   "title": "研究生导师名单",
-   "url": "https://faas.gdufs.edu.cn/yjsjy/yjsdsmd.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "亚非语言文化学院"
-  },
-  {
-   "id": "5cba2eebc459fbf2",
-   "sourceId": "zwxy-tzgg",
-   "sourceName": "中国语言文化学院·通知公告",
-   "school": "gdufs",
-   "title": "广东外语外贸大学中国语言文化学院（中心）2027年推免硕士研究生复试实施细则（线下）",
-   "url": "https://zwxy.gdufs.edu.cn/info/1168/10169.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "中国语言文化学院"
-  },
-  {
-   "id": "783a33ee8d0b0010",
-   "sourceId": "felc-tzgg",
-   "sourceName": "英语语言文化学院·通知公告",
-   "school": "gdufs",
-   "title": "英语语言文化学院2020级英语专业方向分流录取名单公示",
-   "url": "https://felc.gdufs.edu.cn/info/2063/7993.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "英语语言文化学院"
-  },
-  {
-   "id": "797ca685ae191e46",
-   "sourceId": "felc-tzgg",
-   "sourceName": "英语语言文化学院·通知公告",
-   "school": "gdufs",
-   "title": "2022年英语专业（语言学）拔尖人才实验班拟录取名单公告",
-   "url": "https://felc.gdufs.edu.cn/info/2063/8950.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "英语语言文化学院"
   },
   {
@@ -807,7 +662,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
+   "unit": "英语语言文化学院"
+  },
+  {
+   "id": "bcc44db30c04e857",
+   "sourceId": "felc-tzgg",
+   "sourceName": "英语语言文化学院·通知公告",
+   "school": "gdufs",
+   "title": "2023年英语语言学拔尖人才实验班拟录取名单公告",
+   "url": "https://felc.gdufs.edu.cn/info/2063/8944.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
+   "unit": "英语语言文化学院"
+  },
+  {
+   "id": "0cf0b7fd35174913",
+   "sourceId": "felc-tzgg",
+   "sourceName": "英语语言文化学院·通知公告",
+   "school": "gdufs",
+   "title": "2023年英语专业（语言学）拔尖人才实验班选拔考试面试通知",
+   "url": "https://felc.gdufs.edu.cn/info/2063/8945.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "英语语言文化学院"
   },
   {
@@ -822,7 +707,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
+   "unit": "英语语言文化学院"
+  },
+  {
+   "id": "797ca685ae191e46",
+   "sourceId": "felc-tzgg",
+   "sourceName": "英语语言文化学院·通知公告",
+   "school": "gdufs",
+   "title": "2022年英语专业（语言学）拔尖人才实验班拟录取名单公告",
+   "url": "https://felc.gdufs.edu.cn/info/2063/8950.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "英语语言文化学院"
   },
   {
@@ -837,7 +737,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
+   "unit": "英语语言文化学院"
+  },
+  {
+   "id": "ee706f7e3f4de981",
+   "sourceId": "felc-tzgg",
+   "sourceName": "英语语言文化学院·通知公告",
+   "school": "gdufs",
+   "title": "2022年英语专业（语言学拔尖人才培养实验班）选拔考试笔试通知",
+   "url": "https://felc.gdufs.edu.cn/info/2063/8952.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "英语语言文化学院"
   },
   {
@@ -852,67 +767,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "英语语言文化学院"
-  },
-  {
-   "id": "ad6f31da9b047709",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济贸易学院·通知公告",
-   "school": "gdufs",
-   "title": "2025-2026-2学期经济贸易学院创新班专项奖学金名单公示",
-   "url": "https://jingmao.gdufs.edu.cn/info/1462/20949.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "经济贸易学院"
-  },
-  {
-   "id": "bcc44db30c04e857",
-   "sourceId": "felc-tzgg",
-   "sourceName": "英语语言文化学院·通知公告",
-   "school": "gdufs",
-   "title": "2023年英语语言学拔尖人才实验班拟录取名单公告",
-   "url": "https://felc.gdufs.edu.cn/info/2063/8944.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "英语语言文化学院"
-  },
-  {
-   "id": "dbea29805e3200c1",
-   "sourceId": "zwxy-tzgg",
-   "sourceName": "中国语言文化学院·通知公告",
-   "school": "gdufs",
-   "title": "广东外语外贸大学（中国语言文化学院）硕士研究生学位论文、实践成果答辩公告",
-   "url": "https://zwxy.gdufs.edu.cn/info/1168/10299.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
-   "unit": "中国语言文化学院"
-  },
-  {
-   "id": "ee706f7e3f4de981",
-   "sourceId": "felc-tzgg",
-   "sourceName": "英语语言文化学院·通知公告",
-   "school": "gdufs",
-   "title": "2022年英语专业（语言学拔尖人才培养实验班）选拔考试笔试通知",
-   "url": "https://felc.gdufs.edu.cn/info/2063/8952.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:56.228Z",
+   "firstSeenAt": "2026-12-26T13:39:24.782Z",
    "unit": "英语语言文化学院"
   }
  ]
