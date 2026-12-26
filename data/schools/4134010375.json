@@ -3,33 +3,62 @@
  "name": "黄山学院",
  "province": "安徽省",
  "city": "黄山市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-26T06:38:59.097Z",
+ "total": 9,
+ "bySource": [
   {
-   "id": "机电工程学院",
-   "name": "机电工程学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
   },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "count": 1
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教育科学学院",
-   "name": "教育科学学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "机电工程学院",
+   "name": "机电工程学院",
+   "sources": [
+    "机电工程学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "教育科学学院",
+   "name": "教育科学学院",
+   "sources": [
+    "教育科学学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -68,5 +97,146 @@
    "items": 14
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "d06e83b0cc7bb324",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2026-2027学年第二学期美育通识课正式选课通知",
+   "url": "https://www.hsu.edu.cn/5f/cf/c3718a221135/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-03",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T02:23:28.272Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fcf7318c619106f9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2027年全国大学生英语竞赛黄山学院（初赛）报名通知",
+   "url": "https://www.hsu.edu.cn/5f/d0/c3718a221136/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T02:23:28.272Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e0612bedf4a354f2",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "4134010375",
+   "title": "机电工程学院2026-2027学年转专业面试考核结果公示",
+   "url": "https://jdxy.hsu.edu.cn/5f/bc/c1693a221116/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T12:23:50.481Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "4cad574ce4285742",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2026-2027学年第二学期美育通识课选课测试通知",
+   "url": "https://www.hsu.edu.cn/5f/b5/c3718a221109/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-23",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T10:24:04.712Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5136770339f57fb9",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4134010375",
+   "title": "关于2027年全国大学生英语竞赛黄山学院（初赛）报名通知",
+   "url": "https://wgy.hsu.edu.cn/5f/b2/c3517a221106/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:25:40.672Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "a70e609b2d976818",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2025-2026年大学生创新创业奖学金评审结果的公示",
+   "url": "https://www.hsu.edu.cn/5f/98/c3718a221080/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T10:23:45.688Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c31a1b29a53b7403",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4134010375",
+   "title": "关于外国语学院2026级学生第一次转专业面试成绩的公示",
+   "url": "https://wgy.hsu.edu.cn/5f/73/c3517a221043/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T10:24:29.672Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "33b27c3411f23110",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4134010375",
+   "title": "教育科学学院关于2026级第一次转专业面试考核结果的公示",
+   "url": "https://jyx.hsu.edu.cn/5f/45/c881a220997/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:23:46.128Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "3773a9d8a1683798",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2027年3月份全国计算机等级考试报名通知",
+   "url": "https://www.hsu.edu.cn/5f/31/c3718a220977/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T10:24:56.535Z",
+   "unit": "教务"
+  }
+ ]
 }

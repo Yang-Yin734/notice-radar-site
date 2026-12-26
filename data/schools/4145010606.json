@@ -3,33 +3,62 @@
  "name": "玉林师范学院",
  "province": "广西壮族自治区",
  "city": "玉林市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T06:40:01.315Z",
+ "total": 23,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与食品科学学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "历史与法律学院·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
+  {
+   "id": "教育科学学院",
+   "name": "教育科学学院",
+   "sources": [
+    "教育科学学院·通知公告"
+   ],
+   "count": 10
+  },
   {
    "id": "化学与食品科学学院",
    "name": "化学与食品科学学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "化学与食品科学学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教育科学学院",
-   "name": "教育科学学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "历史与法律学院",
    "name": "历史与法律学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "历史与法律学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -68,5 +97,351 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "12fd01aabbf14622",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010606",
+   "title": "关于做好2027年本科生转专业工作的通知",
+   "url": "https://jwc.ylu.edu.cn/info/1003/43901.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:26:51.073Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bb992a97279624dc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010606",
+   "title": "关于做好2026年秋季期成绩录入工作的通知",
+   "url": "https://jwc.ylu.edu.cn/info/1003/43881.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:28:57.513Z",
+   "unit": "教务"
+  },
+  {
+   "id": "517cadcf3ae8532f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010606",
+   "title": "玉林师范学院2026年12月普通全日制本科毕业生授予学士学位名单公示",
+   "url": "https://jwc.ylu.edu.cn/info/1003/43861.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T04:29:10.265Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1ed5ba8df12f48d5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010606",
+   "title": "2027年全国硕士研究生招生考试玉林师范学院考点 （考点代码：4516）考生须知",
+   "url": "https://jwc.ylu.edu.cn/info/1003/43841.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:27:59.431Z",
+   "unit": "教务"
+  },
+  {
+   "id": "428c57ff79ffe53e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010606",
+   "title": "关于做好2026年秋季期期末考试工作的通知",
+   "url": "https://jwc.ylu.edu.cn/info/1003/43781.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:45.001Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d9ca4a051f80abd4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010606",
+   "title": "玉林师范学院2026年11月学士学位授予名单公示",
+   "url": "https://jwc.ylu.edu.cn/info/1003/43671.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:45.001Z",
+   "unit": "教务"
+  },
+  {
+   "id": "21404a875b507efc",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4145010606",
+   "title": "教育硕士专业学位研究生2026年第二批行业导师遴选工作方案",
+   "url": "https://jky.ylu.edu.cn/info/1029/12915.htm",
+   "date": "2026-10-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "907ab05565a6847f",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4145010606",
+   "title": "教育硕士专业学位研究生2026年第二批校内导师遴选工作方案",
+   "url": "https://jky.ylu.edu.cn/info/1029/12925.htm",
+   "date": "2026-10-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "d4c376075031c629",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与食品科学学院·通知公告",
+   "school": "4145010606",
+   "title": "化学与食品科学学院2026年硕士专业学位研究生行业导师遴选工作方案",
+   "url": "https://hxy.ylu.edu.cn/info/1072/8396.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "化学与食品科学学院"
+  },
+  {
+   "id": "e227c6fea9ccb795",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与食品科学学院·通知公告",
+   "school": "4145010606",
+   "title": "化学与食品科学学院硕士专业学位研究生校内导师遴选工作方案",
+   "url": "https://hxy.ylu.edu.cn/info/1072/8376.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "化学与食品科学学院"
+  },
+  {
+   "id": "30fbf8845277b8a4",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4145010606",
+   "title": "教育科学学院研究生学位论文或实践成果开题实施细则（试行）",
+   "url": "https://jky.ylu.edu.cn/info/1029/12193.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "56b73e91c16b203b",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与食品科学学院·通知公告",
+   "school": "4145010606",
+   "title": "化学与食品科学学院硕士专业学位研究生校内导师遴选工作方案",
+   "url": "https://hxy.ylu.edu.cn/info/1072/7572.htm",
+   "date": "2026-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "化学与食品科学学院"
+  },
+  {
+   "id": "b793908d8f0e2d86",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与食品科学学院·通知公告",
+   "school": "4145010606",
+   "title": "化学与食品科学学院2026年硕士专业学位研究生行业导师遴选工作方案",
+   "url": "https://hxy.ylu.edu.cn/info/1072/7571.htm",
+   "date": "2026-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "化学与食品科学学院"
+  },
+  {
+   "id": "6c335bc6e8ee564b",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4145010606",
+   "title": "教育科学学院关于参加2026年全国“田家炳杯”全日制教育硕士专业学位研究生小学教育专业教学技能选拔赛的通知",
+   "url": "https://jky.ylu.edu.cn/info/1029/11621.htm",
+   "date": "2026-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "187d8cf9ce795d53",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4145010606",
+   "title": "教育硕士专业学位研究生2026年校内导师遴选工作方案",
+   "url": "https://jky.ylu.edu.cn/info/1029/11588.htm",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "f1956a9f81684d8a",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4145010606",
+   "title": "教育硕士专业学位研究生2026年行业导师遴选工作方案",
+   "url": "https://jky.ylu.edu.cn/info/1029/11589.htm",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "f47f4213783f1e3d",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4145010606",
+   "title": "教育科学学院2026年春季期本科学生转专业工作方案",
+   "url": "https://jky.ylu.edu.cn/info/1029/11502.htm",
+   "date": "2026-01-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "9fe9fc44f843fef8",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与食品科学学院·通知公告",
+   "school": "4145010606",
+   "title": "化学与食品科学学院硕士专业学位研究生行业导师遴选工作方案",
+   "url": "https://hxy.ylu.edu.cn/info/1072/7030.htm",
+   "date": "2025-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "化学与食品科学学院"
+  },
+  {
+   "id": "13fb4de24cb266e1",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4145010606",
+   "title": "玉林师范学院 2026 年硕士研究生招生 《课程与教学论》考试大纲",
+   "url": "https://jky.ylu.edu.cn/info/1029/11183.htm",
+   "date": "2025-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "b95fa3e6cfea2df2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与食品科学学院·通知公告",
+   "school": "4145010606",
+   "title": "玉林师范学院2026年硕士研究生招生自命题（物理化学）考试大纲",
+   "url": "https://hxy.ylu.edu.cn/info/1072/7182.htm",
+   "date": "2025-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "化学与食品科学学院"
+  },
+  {
+   "id": "889f475ddb6af624",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4145010606",
+   "title": "教育硕士专业学位研究生2025年行业导师遴选工作方案",
+   "url": "https://jky.ylu.edu.cn/info/1029/10885.htm",
+   "date": "2025-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "9c7e83eae30de864",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4145010606",
+   "title": "教育硕士专业学位研究生2025年校内导师遴选工作方案",
+   "url": "https://jky.ylu.edu.cn/info/1029/10884.htm",
+   "date": "2025-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "2ab56e7bbe101fb5",
+   "sourceId": "law-tzgg",
+   "sourceName": "历史与法律学院·通知公告",
+   "school": "4145010606",
+   "title": "历史文化旅游学院2025年春季期转专业工作方案",
+   "url": "https://ll.ylu.edu.cn/info/1042/9521.htm",
+   "date": "2025-01-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:56.066Z",
+   "unit": "历史与法律学院"
+  }
+ ]
 }

@@ -3,46 +3,51 @@
  "name": "苏州大学",
  "province": "江苏省",
  "city": "苏州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 36,
+ "generatedAt": "2026-12-26T06:41:15.698Z",
+ "total": 47,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 11
+   "count": 16
   },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理科学与技术学院·公示公告",
-   "count": 14
+   "count": 15
   },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "材料与化学化工学部·通知公告",
-   "count": 10
+   "count": 11
   },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
-   "count": 1
+   "count": 3
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·学工通知",
+   "count": 2
   }
  ],
  "units": [
-  {
-   "id": "物理科学与技术学院",
-   "name": "物理科学与技术学院",
-   "sources": [
-    "物理科学与技术学院·公示公告"
-   ],
-   "count": 14
-  },
   {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 11
+   "count": 16
+  },
+  {
+   "id": "物理科学与技术学院",
+   "name": "物理科学与技术学院",
+   "sources": [
+    "物理科学与技术学院·公示公告"
+   ],
+   "count": 15
   },
   {
    "id": "材料与化学化工学部",
@@ -50,7 +55,7 @@
    "sources": [
     "材料与化学化工学部·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "数学科学学院",
@@ -58,13 +63,15 @@
    "sources": [
     "数学科学学院·通知公告"
    ],
-   "count": 1
+   "count": 3
   },
   {
    "id": "计算机科学与技术学院",
    "name": "计算机科学与技术学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "计算机科学与技术学院·学工通知"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -143,6 +150,112 @@
  },
  "items": [
   {
+   "id": "66b23491701dbc46",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "suda",
+   "title": "2026年第二轮本科生创新创业学分拟认定结果公示",
+   "url": "https://jwc.suda.edu.cn/25/55/c8620a730453/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T08:30:40.460Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "a7fc192a894fb6a3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "suda",
+   "title": "公示",
+   "url": "https://jwc.suda.edu.cn/23/de/c8620a730078/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:32:19.136Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "ad8dc0b932613127",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "suda",
+   "title": "公示",
+   "url": "https://jwc.suda.edu.cn/23/cb/c8620a730059/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:32:19.136Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "306f92760852f351",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "suda",
+   "title": "关于“智慧交通”专业新增学士学位授权申请审核结果及相关材料的公示",
+   "url": "https://jwc.suda.edu.cn/21/3d/c8620a729405/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T08:30:53.834Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "da9d948ce24011cd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "suda",
+   "title": "关于组织2027年3月全国计算机等级考试工作的通知",
+   "url": "https://jwc.suda.edu.cn/20/33/c8620a729139/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T02:31:04.865Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "fc364390d3d8c281",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·公示公告",
+   "school": "suda",
+   "title": "【公示】关于拟将陈紫冉等四名同志转为中共正式党员的公示",
+   "url": "https://physics.suda.edu.cn/20/58/c32917a729176/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T04:30:47.154Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "707c064517ea1cc1",
+   "sourceId": "chem-tzgg",
+   "sourceName": "材料与化学化工学部·通知公告",
+   "school": "suda",
+   "title": "2026-2027学年第1学期材料与化学化工学部本科生创新创业学分拟认定结果公示",
+   "url": "https://chemistry.suda.edu.cn/1d/8a/c2100a728458/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:50.436Z",
+   "unit": "材料与化学化工学部"
+  },
+  {
    "id": "491d633c73fbd152",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -188,12 +301,12 @@
    "unit": "教务处"
   },
   {
-   "id": "daf38b26aae09526",
+   "id": "41e53de14ba311ab",
    "sourceId": "physics-tzgg",
    "sourceName": "物理科学与技术学院·公示公告",
    "school": "suda",
-   "title": "【公示】关于拟转为正式党员的卫炳旭同志的公示",
-   "url": "https://physics.suda.edu.cn/16/ef/c32917a726767/page.htm",
+   "title": "【公示】关于拟转为正式党员的邱添同志的公示",
+   "url": "https://physics.suda.edu.cn/16/ee/c32917a726766/page.htm",
    "date": "2026-12-07",
    "tag": null,
    "category": null,
@@ -203,12 +316,12 @@
    "unit": "物理科学与技术学院"
   },
   {
-   "id": "41e53de14ba311ab",
+   "id": "daf38b26aae09526",
    "sourceId": "physics-tzgg",
    "sourceName": "物理科学与技术学院·公示公告",
    "school": "suda",
-   "title": "【公示】关于拟转为正式党员的邱添同志的公示",
-   "url": "https://physics.suda.edu.cn/16/ee/c32917a726766/page.htm",
+   "title": "【公示】关于拟转为正式党员的卫炳旭同志的公示",
+   "url": "https://physics.suda.edu.cn/16/ef/c32917a726767/page.htm",
    "date": "2026-12-07",
    "tag": null,
    "category": null,
@@ -248,21 +361,6 @@
    "unit": "教务处"
   },
   {
-   "id": "ed6ebc230d4b07e6",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "suda",
-   "title": "公示",
-   "url": "https://jwc.suda.edu.cn/15/7f/c8620a726399/page.htm",
-   "date": "2026-12-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T07:37:46.591Z",
-   "unit": "教务处"
-  },
-  {
    "id": "8b0428363985d8c1",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -274,6 +372,21 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
+   "firstSeenAt": "2026-12-13T07:37:46.591Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "ed6ebc230d4b07e6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "suda",
+   "title": "公示",
+   "url": "https://jwc.suda.edu.cn/15/7f/c8620a726399/page.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
    "firstSeenAt": "2026-12-13T07:37:46.591Z",
    "unit": "教务处"
   },
@@ -324,12 +437,27 @@
    "unit": "材料与化学化工学部"
   },
   {
-   "id": "c6a315835e94f81f",
+   "id": "206583214fa0486e",
    "sourceId": "physics-tzgg",
    "sourceName": "物理科学与技术学院·公示公告",
    "school": "suda",
-   "title": "【公示】关于列为发展对象的倪永淏同志的公示",
-   "url": "https://physics.suda.edu.cn/f5/a0/c32917a718240/page.htm",
+   "title": "【公示】关于列为发展对象的莫文杰同志的公示",
+   "url": "https://physics.suda.edu.cn/f5/94/c32917a718228/page.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:51:28.561Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "431f9cbfb9353968",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·公示公告",
+   "school": "suda",
+   "title": "【公示】关于列为发展对象的王江一同志的公示",
+   "url": "https://physics.suda.edu.cn/f5/96/c32917a718230/page.htm",
    "date": "2026-10-27",
    "tag": null,
    "category": null,
@@ -345,6 +473,36 @@
    "school": "suda",
    "title": "【公示】关于列为发展对象的朱妍同志的公示",
    "url": "https://physics.suda.edu.cn/f5/9b/c32917a718235/page.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:51:28.561Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "447776651f22b8fc",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·公示公告",
+   "school": "suda",
+   "title": "【公示】关于列为发展对象的吴志龙同志的公示",
+   "url": "https://physics.suda.edu.cn/f5/97/c32917a718231/page.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:51:28.561Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "ba80ba285005d59f",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·公示公告",
+   "school": "suda",
+   "title": "【公示】关于列为发展对象的孙子娴同志的公示",
+   "url": "https://physics.suda.edu.cn/f5/95/c32917a718229/page.htm",
    "date": "2026-10-27",
    "tag": null,
    "category": null,
@@ -384,57 +542,12 @@
    "unit": "物理科学与技术学院"
   },
   {
-   "id": "447776651f22b8fc",
+   "id": "c6a315835e94f81f",
    "sourceId": "physics-tzgg",
    "sourceName": "物理科学与技术学院·公示公告",
    "school": "suda",
-   "title": "【公示】关于列为发展对象的吴志龙同志的公示",
-   "url": "https://physics.suda.edu.cn/f5/97/c32917a718231/page.htm",
-   "date": "2026-10-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T03:51:28.561Z",
-   "unit": "物理科学与技术学院"
-  },
-  {
-   "id": "431f9cbfb9353968",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·公示公告",
-   "school": "suda",
-   "title": "【公示】关于列为发展对象的王江一同志的公示",
-   "url": "https://physics.suda.edu.cn/f5/96/c32917a718230/page.htm",
-   "date": "2026-10-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T03:51:28.561Z",
-   "unit": "物理科学与技术学院"
-  },
-  {
-   "id": "ba80ba285005d59f",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·公示公告",
-   "school": "suda",
-   "title": "【公示】关于列为发展对象的孙子娴同志的公示",
-   "url": "https://physics.suda.edu.cn/f5/95/c32917a718229/page.htm",
-   "date": "2026-10-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T03:51:28.561Z",
-   "unit": "物理科学与技术学院"
-  },
-  {
-   "id": "206583214fa0486e",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·公示公告",
-   "school": "suda",
-   "title": "【公示】关于列为发展对象的莫文杰同志的公示",
-   "url": "https://physics.suda.edu.cn/f5/94/c32917a718228/page.htm",
+   "title": "【公示】关于列为发展对象的倪永淏同志的公示",
+   "url": "https://physics.suda.edu.cn/f5/a0/c32917a718240/page.htm",
    "date": "2026-10-27",
    "tag": null,
    "category": null,
@@ -451,6 +564,21 @@
    "title": "【公示】关于列为发展对象的刀郁洁同志的公示",
    "url": "https://physics.suda.edu.cn/f5/93/c32917a718227/page.htm",
    "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:51:28.561Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "0a53aa416a9c6556",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·公示公告",
+   "school": "suda",
+   "title": "【公示】关于将王聪同志确定为发展对象的公示",
+   "url": "https://physics.suda.edu.cn/f5/a3/c32917a718243/page.htm",
+   "date": "2026-10-23",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -480,21 +608,6 @@
    "school": "suda",
    "title": "【公示】关于将倪琦瑛同志确定为发展对象的公示",
    "url": "https://physics.suda.edu.cn/f5/a4/c32917a718244/page.htm",
-   "date": "2026-10-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T03:51:28.561Z",
-   "unit": "物理科学与技术学院"
-  },
-  {
-   "id": "0a53aa416a9c6556",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·公示公告",
-   "school": "suda",
-   "title": "【公示】关于将王聪同志确定为发展对象的公示",
-   "url": "https://physics.suda.edu.cn/f5/a3/c32917a718243/page.htm",
    "date": "2026-10-23",
    "tag": null,
    "category": null,
@@ -687,6 +800,66 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:37:46.591Z",
    "unit": "教务处"
+  },
+  {
+   "id": "e2ddde8568f7552d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "suda",
+   "title": "【公示】数学科学学院2025年省级、校级大学生创新创业训练计划拟推荐项目公示",
+   "url": "https://math.suda.edu.cn/1b/33/c10724a662323/page.htm",
+   "date": "2025-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.436Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "a995acf312a71afa",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "suda",
+   "title": "【公示】数学科学学院2025年国家级大学生创新创业训练计划拟推荐项目公示",
+   "url": "https://math.suda.edu.cn/17/37/c10724a661303/page.htm",
+   "date": "2025-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.436Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "57ab113bbe588f0b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·学工通知",
+   "school": "suda",
+   "title": "苏州“放大招”！毕业生们看过来，人工智能领域人才新政来啦！计算机科学与技术学院",
+   "url": "https://scst.suda.edu.cn/f9/4f/c11275a653647/page.htm",
+   "date": "2025-02-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:50.436Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "c4a78dcb7e1c6ed4",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·学工通知",
+   "school": "suda",
+   "title": "关于开展2024年度苏州大学“随锐少年图灵奖”奖学金评定工作的通...学生工作办公室",
+   "url": "https://scst.suda.edu.cn/2a/2b/c11275a600619/page.htm",
+   "date": "2024-09-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:50.436Z",
+   "unit": "计算机科学与技术学院"
   }
  ]
 }

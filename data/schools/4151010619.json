@@ -3,15 +3,23 @@
  "name": "西南科技大学",
  "province": "四川省",
  "city": "绵阳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T06:40:12.900Z",
+ "total": 11,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 11
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 11
   }
  ],
  "sourceCatalog": [
@@ -23,5 +31,175 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "950a6f8a6ee06982",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010619",
+   "title": "关于开展2027年春季学期课程网上选课的通知",
+   "url": "https://www.swust.edu.cn/2026/1223/c207a250366/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-02-26",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T02:27:18.837Z",
+   "unit": "教务"
+  },
+  {
+   "id": "857e14550a962968",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010619",
+   "title": "关于做好2027年1月本科生毕业资格审核有关工作的通知",
+   "url": "https://jwc.swust.edu.cn/2026/1221/c12721a250232/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:28:17.395Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8f99e7f39acd4e22",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010619",
+   "title": "关于2026年春季学期公共外语课程免修及成绩替代情况的公示",
+   "url": "https://jwc.swust.edu.cn/2026/1117/c12721a247135/page.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:59.618Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1b1d9c0068a0e84e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010619",
+   "title": "关于做好2027届本专科预计毕业生图像采集工作的通知",
+   "url": "https://jwc.swust.edu.cn/2026/1111/c12721a246607/page.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:59.618Z",
+   "unit": "教务"
+  },
+  {
+   "id": "db4dd0021873ee8f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010619",
+   "title": "关于开展2026级本科新生学信网学籍查询核对工作的通知",
+   "url": "https://jwc.swust.edu.cn/2026/1028/c12721a245650/page.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:59.618Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7d721cdd6d0f65e8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010619",
+   "title": "关于组织参加第十八届蓝桥杯全国大学生软件和信息技术大赛报名登记的通知",
+   "url": "https://jwc.swust.edu.cn/2026/1026/c12721a245498/page.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:59.618Z",
+   "unit": "教务"
+  },
+  {
+   "id": "94f243614ba13a78",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010619",
+   "title": "关于公布2026年微专业录取名单的通知",
+   "url": "https://jwc.swust.edu.cn/2026/1019/c12721a245130/page.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:59.618Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2b6b41e1df9c7520",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010619",
+   "title": "关于公布2026年度辅修专业修读学生名单的通知",
+   "url": "https://jwc.swust.edu.cn/2026/1010/c12721a244541/page.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:59.618Z",
+   "unit": "教务"
+  },
+  {
+   "id": "250ccd1907359561",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010619",
+   "title": "西南科技大学关于开展2026-2027学年第一学期微专业修读报名工作的通知",
+   "url": "https://jwc.swust.edu.cn/2026/0911/c12721a242688/page.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:59.618Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a30810b88dd43f77",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010619",
+   "title": "关于2026级少数民族“民考民”学生及高考外语小语种学生调整选课的通知",
+   "url": "https://jwc.swust.edu.cn/2026/0903/c12721a242020/page.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:59.618Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0891370c6950a97c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010619",
+   "title": "关于2026-2027学年第一学期课表确认及补选大一课程的通知",
+   "url": "https://jwc.swust.edu.cn/2026/0831/c12721a241675/page.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-01",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:59.618Z",
+   "unit": "教务"
+  }
+ ]
 }

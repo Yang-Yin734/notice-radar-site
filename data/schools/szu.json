@@ -3,61 +3,118 @@
  "name": "深圳大学",
  "province": "广东省",
  "city": "深圳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T06:41:17.684Z",
+ "total": 38,
+ "bySource": [
+  {
+   "sourceId": "tzgg",
+   "sourceName": "学校·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "math-xg-tzgg",
+   "sourceName": "数学科学学院·学工通知",
+   "count": 12
+  },
+  {
+   "sourceId": "cmse-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "cpoe-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "psy-tzgg",
+   "sourceName": "心理学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "saup-tzgg",
+   "sourceName": "建筑与城市规划学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "count": 7
+  },
+  {
+   "sourceId": "sfl-jw-tzgg",
+   "sourceName": "外国语学院·教务通知",
+   "count": 1
+  }
+ ],
  "units": [
   {
-   "id": "材料学院",
-   "name": "材料学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "化学与环境工程学院",
-   "name": "化学与环境工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "建筑与城市规划学院",
-   "name": "建筑与城市规划学院",
-   "sources": [],
-   "count": 0
+   "id": "数学科学学院",
+   "name": "数学科学学院",
+   "sources": [
+    "数学科学学院·学工通知"
+   ],
+   "count": 12
   },
   {
    "id": "经济学院",
    "name": "经济学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "经济学院·工作通知"
+   ],
+   "count": 7
   },
   {
-   "id": "数学科学学院",
-   "name": "数学科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "物理与光电工程学院",
-   "name": "物理与光电工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "心理学院",
-   "name": "心理学院",
-   "sources": [],
-   "count": 0
+   "id": "材料学院",
+   "name": "材料学院",
+   "sources": [
+    "材料学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "学校",
    "name": "学校",
+   "sources": [
+    "学校·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "建筑与城市规划学院",
+   "name": "建筑与城市规划学院",
+   "sources": [
+    "建筑与城市规划学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "物理与光电工程学院",
+   "name": "物理与光电工程学院",
+   "sources": [
+    "物理与光电工程学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·教务通知"
+   ],
+   "count": 1
+  },
+  {
+   "id": "心理学院",
+   "name": "心理学院",
+   "sources": [
+    "心理学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "化学与环境工程学院",
+   "name": "化学与环境工程学院",
    "sources": [],
    "count": 0
   }
@@ -192,5 +249,580 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "aa903698504a7ad3",
+   "sourceId": "tzgg",
+   "sourceName": "学校·通知公告",
+   "school": "szu",
+   "title": "2027年全国硕士研究生招生考试深圳大学考点路线指引说明",
+   "url": "https://mp.weixin.qq.com/s/G2KILgROWI59A12HFiiJCQ",
+   "date": "2026-12-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:38.673Z",
+   "unit": "学校"
+  },
+  {
+   "id": "0bfd70da07f0161a",
+   "sourceId": "math-xg-tzgg",
+   "sourceName": "数学科学学院·学工通知",
+   "school": "szu",
+   "title": "数学科学学院关于2026年下半年共青团推优入党名单的公示 2026-11-15查看详情>>",
+   "url": "http://math.szu.edu.cn/info/1043/10296.htm",
+   "date": "2026-11-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "9d4f98c4caf4a24d",
+   "sourceId": "cmse-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "szu",
+   "title": "材料学院关于2025-2026学年度本科生“荔园之星”拟获奖名单、“荔园卓越之星”拟推荐名单的公示",
+   "url": "http://cmse.szu.edu.cn/info/1496/12483.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "9baa356172b77f73",
+   "sourceId": "math-xg-tzgg",
+   "sourceName": "数学科学学院·学工通知",
+   "school": "szu",
+   "title": "关于2025-2026学年数学科学学院学生会满意度调查结果的公示 2026-10-29查看详情>>",
+   "url": "http://math.szu.edu.cn/info/1043/9826.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "b2aca253eead5c1c",
+   "sourceId": "cmse-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "szu",
+   "title": "材料学院2026年助学金初评结果公示",
+   "url": "http://cmse.szu.edu.cn/info/1496/12373.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "630798f1955e061e",
+   "sourceId": "tzgg",
+   "sourceName": "学校·通知公告",
+   "school": "szu",
+   "title": "提灯引航，聚梦成光｜2027 “深生不息计划”寒招报名启动， 等你赴约！",
+   "url": "https://mp.weixin.qq.com/s/TXtP7oiKsr51XsOqmoy--A",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:38.673Z",
+   "unit": "学校"
+  },
+  {
+   "id": "a7ea3d89a6575caf",
+   "sourceId": "cpoe-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "szu",
+   "title": "物理与光电工程学院2025-2026学年卓越班奖学金评选实施细则",
+   "url": "http://cpoe.szu.edu.cn/info/1051/9932.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "b9b4844ef4345b9e",
+   "sourceId": "cmse-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "szu",
+   "title": "材料学院2026-2027学年度国家励志奖学金、助学金评定细则",
+   "url": "http://cmse.szu.edu.cn/info/1496/12283.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-23",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "65086bd01cef505c",
+   "sourceId": "math-xg-tzgg",
+   "sourceName": "数学科学学院·学工通知",
+   "school": "szu",
+   "title": "数学科学学院关于团学组织（班级）学生骨干公共服务时认定的公示 2026-10-17查看详情>>",
+   "url": "http://math.szu.edu.cn/info/1043/9786.htm",
+   "date": "2026-10-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "8c5afd95235dc708",
+   "sourceId": "cmse-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "szu",
+   "title": "材料学院2025-2026学年度本科生校级奖学金、社会奖学金、先进班集体拟获奖名单公示",
+   "url": "http://cmse.szu.edu.cn/info/1496/12233.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "3790a2cd9e8ad321",
+   "sourceId": "tzgg",
+   "sourceName": "学校·通知公告",
+   "school": "szu",
+   "title": "9日预报名！深圳大学2027年硕士研究生招生章程发布",
+   "url": "https://mp.weixin.qq.com/s/heNa1rVJdQZZHx6clBfZXQ",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-12",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:38.673Z",
+   "unit": "学校"
+  },
+  {
+   "id": "7dd6351d11620453",
+   "sourceId": "cmse-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "szu",
+   "title": "材料学院2026-2027学年家庭经济困难学生认定结果公示",
+   "url": "http://cmse.szu.edu.cn/info/1496/11963.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "1fb60dac6a34f74f",
+   "sourceId": "cmse-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "szu",
+   "title": "材料学院2026-2027学年本科生明德助学金拟推荐名单公示",
+   "url": "http://cmse.szu.edu.cn/info/1496/11953.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "e0416281c6c94bba",
+   "sourceId": "math-xg-tzgg",
+   "sourceName": "数学科学学院·学工通知",
+   "school": "szu",
+   "title": "关于开展2025-2026学年度本科生奖学金及先进班集体评选活动的通知 2026-09-14查看详情>>",
+   "url": "http://math.szu.edu.cn/info/1043/9376.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "e496d60ee462b8b5",
+   "sourceId": "psy-tzgg",
+   "sourceName": "心理学院·通知公告",
+   "school": "szu",
+   "title": "深圳大学心理学院2027年接收推荐免试研究生预报名通知",
+   "url": "http://psy.szu.edu.cn/info/1011/4482.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "心理学院"
+  },
+  {
+   "id": "63984c988e37646a",
+   "sourceId": "tzgg",
+   "sourceName": "学校·通知公告",
+   "school": "szu",
+   "title": "关于推荐作品参加第十五届“挑战杯”中国大学生创业计划竞赛东北振兴产业升级专项...",
+   "url": "https://www.szu.edu.cn/info/1154/21034.htm",
+   "date": "2026-08-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:38.673Z",
+   "unit": "学校"
+  },
+  {
+   "id": "77b09ae9d035030c",
+   "sourceId": "cpoe-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "szu",
+   "title": "关于印发《物理与光电工程学院本科毕业生免试攻读研究生推荐工作细则》的通知",
+   "url": "http://cpoe.szu.edu.cn/info/1051/9182.htm",
+   "date": "2026-07-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "ebf3927ed74800c1",
+   "sourceId": "tzgg",
+   "sourceName": "学校·通知公告",
+   "school": "szu",
+   "title": "关于推荐作品参加第十五届“挑战杯”中国大学生创业计划竞赛的公示",
+   "url": "https://www.szu.edu.cn/info/1154/20989.htm",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:38.673Z",
+   "unit": "学校"
+  },
+  {
+   "id": "e1a8360e778b8071",
+   "sourceId": "math-xg-tzgg",
+   "sourceName": "数学科学学院·学工通知",
+   "school": "szu",
+   "title": "数学科学学院本科生党支部2025-2026学年第二学期发展对象名单公示 2026-06-17查看详情>>",
+   "url": "http://math.szu.edu.cn/info/1043/8356.htm",
+   "date": "2026-06-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "1ce99e12278f034e",
+   "sourceId": "saup-tzgg",
+   "sourceName": "建筑与城市规划学院·通知公告",
+   "school": "szu",
+   "title": "深圳大学建筑与城市规划学院2026年博士研究生招生（第二轮）申请人材料资格审查结果公示",
+   "url": "http://saup.szu.edu.cn/info/1019/4188.htm",
+   "date": "2026-06-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "建筑与城市规划学院"
+  },
+  {
+   "id": "aa954e0ee05e6026",
+   "sourceId": "math-xg-tzgg",
+   "sourceName": "数学科学学院·学工通知",
+   "school": "szu",
+   "title": "数学科学学院2026届本科优秀学生干部名单公示 2026-06-01查看详情>>",
+   "url": "http://math.szu.edu.cn/info/1043/8106.htm",
+   "date": "2026-06-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "85718917dadd5c63",
+   "sourceId": "math-xg-tzgg",
+   "sourceName": "数学科学学院·学工通知",
+   "school": "szu",
+   "title": "数学科学学院关于2026年上半年共青团推优入党名单的公示 2026-05-22查看详情>>",
+   "url": "http://math.szu.edu.cn/info/1043/8086.htm",
+   "date": "2026-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "bd73164c5a7b1c06",
+   "sourceId": "math-xg-tzgg",
+   "sourceName": "数学科学学院·学工通知",
+   "school": "szu",
+   "title": "数学科学学院2026届本科优秀毕业生拟推荐名单公示 2026-05-22查看详情>>",
+   "url": "http://math.szu.edu.cn/info/1043/8056.htm",
+   "date": "2026-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "f1176ded9e5eecdb",
+   "sourceId": "math-xg-tzgg",
+   "sourceName": "数学科学学院·学工通知",
+   "school": "szu",
+   "title": "关于开展数学科学学院 2026 届本科毕业班级优秀学生干部评选工作的通知 2026-05-22查看详情>>",
+   "url": "http://math.szu.edu.cn/info/1043/8046.htm",
+   "date": "2026-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "16fcd02b9e4c200a",
+   "sourceId": "math-xg-tzgg",
+   "sourceName": "数学科学学院·学工通知",
+   "school": "szu",
+   "title": "数学科学学院关于评选2026届优秀本科毕业生的通知 2026-04-29查看详情>>",
+   "url": "http://math.szu.edu.cn/info/1043/7676.htm",
+   "date": "2026-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "2b1b5e7117e72919",
+   "sourceId": "saup-tzgg",
+   "sourceName": "建筑与城市规划学院·通知公告",
+   "school": "szu",
+   "title": "深圳大学建筑与城市规划学院2026年硕士生拟录取名单公示",
+   "url": "http://saup.szu.edu.cn/info/1019/3658.htm",
+   "date": "2026-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "建筑与城市规划学院"
+  },
+  {
+   "id": "6de9978106e43ae1",
+   "sourceId": "saup-tzgg",
+   "sourceName": "建筑与城市规划学院·通知公告",
+   "school": "szu",
+   "title": "深圳大学建筑与城市规划学院2026年博士研究生招生申请人材料资格审查结果公示",
+   "url": "http://saup.szu.edu.cn/info/1019/3608.htm",
+   "date": "2026-03-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "建筑与城市规划学院"
+  },
+  {
+   "id": "5fb4dc0d3e05c7d3",
+   "sourceId": "math-xg-tzgg",
+   "sourceName": "数学科学学院·学工通知",
+   "school": "szu",
+   "title": "数学科学学院关于团学组织（班级）学生骨干公共服务时认定的公示 2026-03-17查看详情>>",
+   "url": "http://math.szu.edu.cn/info/1043/9776.htm",
+   "date": "2026-03-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "805b6b7906e393b4",
+   "sourceId": "saup-tzgg",
+   "sourceName": "建筑与城市规划学院·通知公告",
+   "school": "szu",
+   "title": "建筑与城市规划学院2026级博士研究生优秀生源预录取入选名单公示",
+   "url": "http://saup.szu.edu.cn/info/1019/3488.htm",
+   "date": "2026-01-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "建筑与城市规划学院"
+  },
+  {
+   "id": "004e5a9324178ccf",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "深圳大学经济学院2025年研究生学业奖学金名单公示",
+   "url": "https://eco.szu.edu.cn/info/1152/3469.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "28756a8779c1bf3b",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "深圳大学经济学院2025年研究生奖学金名单公示",
+   "url": "https://eco.szu.edu.cn/info/1152/2919.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "4b96bc0ea771222e",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "深圳大学经济学院2025年研究生学业奖学金评审细则",
+   "url": "https://eco.szu.edu.cn/info/1152/2849.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-22",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "be8dd448d18d1819",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "2025年“保理英才”奖学金评定结果公示",
+   "url": "https://eco.szu.edu.cn/info/1152/3729.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "d91afc35da3475fa",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "2025-2026学年度经济学院“保理英才”奖学金评定结果公示",
+   "url": "https://eco.szu.edu.cn/info/1063/6359.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "ddba10e71f9f0b56",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "深圳大学经济学院2024-2025学年度“保理英才”奖学金评选工作的通知",
+   "url": "https://eco.szu.edu.cn/info/1152/3659.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "fe726b18dbba5e8b",
+   "sourceId": "eco-gz-tzgg",
+   "sourceName": "经济学院·工作通知",
+   "school": "szu",
+   "title": "深圳大学经济学院2025-2026学年度“保理英才”奖学金评选工作的通知",
+   "url": "https://eco.szu.edu.cn/info/1063/6309.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:01.125Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "11cf92b2a5a2f915",
+   "sourceId": "math-xg-tzgg",
+   "sourceName": "数学科学学院·学工通知",
+   "school": "szu",
+   "title": "自学考试",
+   "url": "http://math.szu.edu.cn/zxks/zkzs.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "d659c2439bb5dc12",
+   "sourceId": "sfl-jw-tzgg",
+   "sourceName": "外国语学院·教务通知",
+   "school": "szu",
+   "title": "关于2020英语专业四、八级报名的通知",
+   "url": "http://sfl.szu.edu.cn/info/1151/2884.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2019-12-09",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:00.992Z",
+   "unit": "外国语学院"
+  }
+ ]
 }

@@ -3,10 +3,50 @@
  "name": "大连医科大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T06:38:30.324Z",
+ "total": 11,
+ "bySource": [
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "imaging-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "医学影像学院",
+   "name": "医学影像学院",
+   "sources": [
+    "医学影像学院·通知公告"
+   ],
+   "count": 1
+  },
   {
    "id": "基础医学院",
    "name": "基础医学院",
@@ -20,32 +60,14 @@
    "count": 0
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "康养学院",
    "name": "康养学院",
    "sources": [],
    "count": 0
   },
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "药学院",
    "name": "药学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "医学影像学院",
-   "name": "医学影像学院",
    "sources": [],
    "count": 0
   }
@@ -104,5 +126,173 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "d31a16d71d4b157e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "马克思主义学院关于2026年度研究生国家奖学金评审结果公示",
+   "url": "https://marx.dmu.edu.cn/info/1006/1491.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:46.072Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "2001121f0a318011",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "大连医科大学2026届马克思主义理论硕士研究生毕业论文答辩会（二）",
+   "url": "https://marx.dmu.edu.cn/info/1006/1207.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:46.072Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "9528a4fdf0ded93e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "马克思主义学院导师遴选业绩公示",
+   "url": "https://marx.dmu.edu.cn/info/1006/1204.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:46.072Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "024dceb1a503991c",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "马克思主义学院关于2025年度研究生国家奖学金评审结果公示",
+   "url": "https://marx.dmu.edu.cn/info/1006/1211.htm",
+   "date": "2025-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:46.072Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "84d9e7b891c4cec9",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "大连医科大学2025届马克思主义理论硕士研究生毕业论文答辩会",
+   "url": "https://marx.dmu.edu.cn/info/1006/1210.htm",
+   "date": "2025-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:46.072Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "d71f7de713dee8e4",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "关于2024级1名硕士研究生自然辩证法课程成绩更正的公示",
+   "url": "https://marx.dmu.edu.cn/info/1006/1208.htm",
+   "date": "2025-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:46.072Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "3dccbf5382d016b7",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "马克思主义学院导师遴选业绩公示",
+   "url": "https://marx.dmu.edu.cn/info/1006/1199.htm",
+   "date": "2024-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:46.072Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "350cbd6c7bc2be70",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "马克思主义学院关于2024年度研究生国家奖学金（第二批）评审结果公示",
+   "url": "https://marx.dmu.edu.cn/info/1006/1209.htm",
+   "date": "2024-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:46.072Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "ea50b9bd7bf74ec9",
+   "sourceId": "imaging-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4121010161",
+   "title": "影像医学学位评定分委员会关于2026年博士研究生指导教师任职资格遴选的公示",
+   "url": "https://imaging.dmu.edu.cn/info/1033/1481.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-26",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T04:21:39.906Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "31ddda6607f4df60",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010161",
+   "title": "关于2027年上半年全国计算机等级考试报名工作的通知",
+   "url": "https://jwc.dmu.edu.cn/info/1064/5212.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T02:22:22.964Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6b3d144028424371",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010161",
+   "title": "2027年全国硕士研究生招生考试（初试）大连医科大学考点温馨提示",
+   "url": "https://jwc.dmu.edu.cn/info/1064/5201.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T10:21:52.229Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,13 +3,13 @@
  "name": "河南工学院",
  "province": "河南省",
  "city": "新乡市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 24,
+ "generatedAt": "2026-12-26T06:39:26.869Z",
+ "total": 26,
  "bySource": [
   {
    "sourceId": "chem-tzgg",
    "sourceName": "电气工程与自动化学院·通知公告",
-   "count": 7
+   "count": 9
   },
   {
    "sourceId": "art-tzgg",
@@ -29,20 +29,20 @@
  ],
  "units": [
   {
+   "id": "电气工程与自动化学院",
+   "name": "电气工程与自动化学院",
+   "sources": [
+    "电气工程与自动化学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
    "id": "经济学院",
    "name": "经济学院",
    "sources": [
     "经济学院·通知公告"
    ],
    "count": 9
-  },
-  {
-   "id": "电气工程与自动化学院",
-   "name": "电气工程与自动化学院",
-   "sources": [
-    "电气工程与自动化学院·通知公告"
-   ],
-   "count": 7
   },
   {
    "id": "艺术设计学院",
@@ -134,7 +134,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-23T04:25:49.754Z",
    "unit": "电气工程与自动化学院"
   },
   {
@@ -149,7 +149,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-23T04:25:49.754Z",
    "unit": "电气工程与自动化学院"
   },
   {
@@ -157,14 +157,14 @@
    "sourceId": "art-tzgg",
    "sourceName": "艺术设计学院·通知公告",
    "school": "4141011329",
-   "title": "2026年下半年拟转正预备党员计划名册公示",
+   "title": "2026年上半年拟转正预备党员计划名册公示",
    "url": "https://yssjxy.hait.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1518&wbnewsid=7867&archive=0",
    "date": "2026-12-21",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-21T10:25:11.453Z",
    "unit": "艺术设计学院"
   },
   {
@@ -179,22 +179,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "e39024a097fe95e2",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4141011329",
-   "title": "经济学院2026年下半年接收预备党员公示",
-   "url": "https://jmx.hait.edu.cn/info/1220/6560.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "经济学院"
   },
   {
@@ -209,8 +194,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "艺术设计学院"
+  },
+  {
+   "id": "e39024a097fe95e2",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141011329",
+   "title": "经济学院2026年下半年接收预备党员公示",
+   "url": "https://jmx.hait.edu.cn/info/1220/6560.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
+   "unit": "经济学院"
   },
   {
    "id": "15109f4db12ee57a",
@@ -224,7 +224,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "经济学院"
   },
   {
@@ -239,22 +239,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "d480d8927189b45c",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4141011329",
-   "title": "2025-2026学年经济学院“景链新材奖学金”名单公示",
-   "url": "https://jmx.hait.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1220&wbnewsid=6525",
-   "date": "2026-10-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "经济学院"
   },
   {
@@ -269,7 +254,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "d480d8927189b45c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141011329",
+   "title": "2025-2026学年经济学院“景链新材奖学金”名单公示",
+   "url": "https://jmx.hait.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1220&wbnewsid=6525",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "经济学院"
   },
   {
@@ -284,7 +284,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "电气工程与自动化学院"
   },
   {
@@ -299,22 +299,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
-   "unit": "电气工程与自动化学院"
-  },
-  {
-   "id": "f5f661b5c50e081f",
-   "sourceId": "chem-tzgg",
-   "sourceName": "电气工程与自动化学院·通知公告",
-   "school": "4141011329",
-   "title": "电气工程与自动化学院关于2025-2026学年河南工学院三好学生、优秀学生干部、学习标兵、先进班集体的评选公示",
-   "url": "https://dqx.hait.edu.cn/info/1003/8625.htm",
-   "date": "2026-10-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "电气工程与自动化学院"
   },
   {
@@ -329,8 +314,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "经济学院"
+  },
+  {
+   "id": "f5f661b5c50e081f",
+   "sourceId": "chem-tzgg",
+   "sourceName": "电气工程与自动化学院·通知公告",
+   "school": "4141011329",
+   "title": "电气工程与自动化学院关于2025-2026学年河南工学院三好学生、优秀学生干部、学习标兵、先进班集体的评选公示",
+   "url": "https://dqx.hait.edu.cn/info/1003/8625.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
+   "unit": "电气工程与自动化学院"
   },
   {
    "id": "e13c085131ce5034",
@@ -344,7 +344,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "电气工程与自动化学院"
   },
   {
@@ -359,7 +359,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "经济学院"
   },
   {
@@ -374,7 +374,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
+   "unit": "电气工程与自动化学院"
+  },
+  {
+   "id": "df6e10dfcb39ec7d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "电气工程与自动化学院·通知公告",
+   "school": "4141011329",
+   "title": "电气工程与自动化学院2025-2026学年第二学期校内奖学金名单公示",
+   "url": "https://dqx.hait.edu.cn/info/1003/8702.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
+   "unit": "电气工程与自动化学院"
+  },
+  {
+   "id": "0dac748c1806c103",
+   "sourceId": "chem-tzgg",
+   "sourceName": "电气工程与自动化学院·通知公告",
+   "school": "4141011329",
+   "title": "电气工程与自动化学院2026年家庭经济困难学生认定结果公示",
+   "url": "https://dqx.hait.edu.cn/info/1003/8716.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "电气工程与自动化学院"
   },
   {
@@ -389,7 +419,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "艺术设计学院"
   },
   {
@@ -404,7 +434,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "艺术设计学院"
   },
   {
@@ -419,7 +449,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "艺术设计学院"
   },
   {
@@ -434,7 +464,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "艺术设计学院"
   },
   {
@@ -449,7 +479,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "艺术设计学院"
   },
   {
@@ -464,7 +494,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:26:52.220Z",
+   "firstSeenAt": "2026-12-15T05:06:29.345Z",
    "unit": "经济学院"
   },
   {
@@ -480,7 +510,7 @@
    "alsoIn": [],
    "deadline": "2027-02-26",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:26:57.369Z",
+   "firstSeenAt": "2026-12-21T10:25:08.656Z",
    "unit": "教务"
   }
  ]

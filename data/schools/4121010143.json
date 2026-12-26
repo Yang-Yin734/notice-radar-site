@@ -3,19 +3,53 @@
  "name": "沈阳航空航天大学",
  "province": "辽宁省",
  "city": "沈阳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T06:38:28.197Z",
+ "total": 8,
+ "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "fdj-tzgg",
+   "sourceName": "航空发动机学院·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
-   "id": "电子信息工程学院",
-   "name": "电子信息工程学院",
-   "sources": [],
-   "count": 0
+   "id": "自动化学院",
+   "name": "自动化学院",
+   "sources": [
+    "自动化学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "航空发动机学院",
    "name": "航空发动机学院",
+   "sources": [
+    "航空发动机学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "电子信息工程学院",
+   "name": "电子信息工程学院",
    "sources": [],
    "count": 0
   },
@@ -34,18 +68,6 @@
   {
    "id": "民用航空学院",
    "name": "民用航空学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "自动化学院",
-   "name": "自动化学院",
    "sources": [],
    "count": 0
   }
@@ -104,5 +126,127 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "9016327a5183a16d",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010143",
+   "title": "关于2025沈航英语演讲比赛校园选拔赛的报名通知",
+   "url": "https://wgyxy.sau.edu.cn/info/1058/1093.htm",
+   "date": "2025-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:10.221Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "8c831ebf326cb9da",
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "4121010143",
+   "title": "关于2025年全省决策咨询和新型智库委托研究课题校内评审结果公示的通知",
+   "url": "https://accc.sau.edu.cn/info/1043/1203.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-06-30",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:10.221Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "a1860adcf6da3ff3",
+   "sourceId": "fdj-tzgg",
+   "sourceName": "航空发动机学院·通知公告",
+   "school": "4121010143",
+   "title": "沈阳航空航天大学2027年全国硕士研究生招生考试自命题初试科目考试大纲〔820-工程热力学〕",
+   "url": "https://fdj.sau.edu.cn/info/1085/1322.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:10.221Z",
+   "unit": "航空发动机学院"
+  },
+  {
+   "id": "ae79012297cfb43c",
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "4121010143",
+   "title": "沈阳航空航天大学2027年全国硕士研究生招生考试复试（同等学力加试）考试大纲（自动化学院）",
+   "url": "https://accc.sau.edu.cn/info/1022/1361.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:10.221Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "b0faf73989a45baf",
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "4121010143",
+   "title": "自动化学院2027年推免生招生面试考核名单",
+   "url": "https://accc.sau.edu.cn/info/1022/1354.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:10.221Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "bc599c44e4f16627",
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "4121010143",
+   "title": "自动化学院2027年推荐优秀应届本科毕业生免试攻读研究生招生录取综合考核实施细则",
+   "url": "https://accc.sau.edu.cn/info/1022/1351.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:10.221Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "ce70ca50b8de575d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "4121010143",
+   "title": "自动化学院2027年全国硕士研究生招生考试自命题初试科目考试大纲",
+   "url": "https://accc.sau.edu.cn/info/1022/1353.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:10.221Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "e59a5d3ca9cedd6b",
+   "sourceId": "fdj-tzgg",
+   "sourceName": "航空发动机学院·通知公告",
+   "school": "4121010143",
+   "title": "航空发动机学院2027年推荐优秀应届本科毕业生免试攻读研究生招生录取综合考核实施细则",
+   "url": "https://fdj.sau.edu.cn/info/1085/1321.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:10.221Z",
+   "unit": "航空发动机学院"
+  }
+ ]
 }

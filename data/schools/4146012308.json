@@ -3,15 +3,23 @@
  "name": "海口经济学院",
  "province": "海南省",
  "city": "海口市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T06:40:05.728Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -23,5 +31,52 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "3506a8726cf11630",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4146012308",
+   "title": "关于做好2025、2026级本科生辅修专业（学位）报名工作的通知（海经教务〔2026〕41号）",
+   "url": "http://jwc.hkc.edu.cn/info/1052/10742.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:31.800Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6a0858669769fd50",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4146012308",
+   "title": "海口经济学院2025级本科生辅修第二学位招生简章",
+   "url": "http://jwc.hkc.edu.cn/info/1052/10612.htm",
+   "date": "2026-06-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:31.800Z",
+   "unit": "教务"
+  },
+  {
+   "id": "dd50c947f8a6c6f3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4146012308",
+   "title": "海口经济学院首批专业集群“五微项目”报名通知",
+   "url": "http://jwc.hkc.edu.cn/info/1052/10592.htm",
+   "date": "2026-06-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:31.800Z",
+   "unit": "教务"
+  }
+ ]
 }

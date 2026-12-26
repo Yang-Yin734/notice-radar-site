@@ -3,23 +3,36 @@
  "name": "长春理工大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 3,
+ "generatedAt": "2026-12-26T06:38:34.419Z",
+ "total": 9,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 3
+   "count": 4
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 5
   }
  ],
  "units": [
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "电子工程学院",
@@ -36,12 +49,6 @@
   {
    "id": "计算机科学技术学院",
    "name": "计算机科学技术学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济管理学院",
-   "name": "经济管理学院",
    "sources": [],
    "count": 0
   }
@@ -90,12 +97,27 @@
  },
  "items": [
   {
-   "id": "cfbebacb8d6eb993",
+   "id": "37cf21674445a4a5",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4122010186",
-   "title": "长春理工大学2026年度筑梦奖学金建议获奖学生名单公示",
-   "url": "https://www.cust.edu.cn/tzgg2026/51f83756eccd4dc28708389c3464e4f0.htm",
+   "title": "长春理工大学2026年度长春新区励志奖学金建议获奖名单公示",
+   "url": "https://www.cust.edu.cn/tzgg2026/949318248aa545a190707a552b6c143b.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T02:22:37.221Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3ab4c1459cd5de3d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010186",
+   "title": "长春理工大学2026年度姜会林奖学金（本科生）获奖学生名单公示",
+   "url": "https://www.cust.edu.cn/tzgg2026/07d424094ee24e06859cefda3d3c7525.htm",
    "date": "2026-12-09",
    "tag": null,
    "category": null,
@@ -120,12 +142,12 @@
    "unit": "教务"
   },
   {
-   "id": "3ab4c1459cd5de3d",
+   "id": "cfbebacb8d6eb993",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4122010186",
-   "title": "长春理工大学2026年度姜会林奖学金（本科生）获奖学生名单公示",
-   "url": "https://www.cust.edu.cn/tzgg2026/07d424094ee24e06859cefda3d3c7525.htm",
+   "title": "长春理工大学2026年度筑梦奖学金建议获奖学生名单公示",
+   "url": "https://www.cust.edu.cn/tzgg2026/51f83756eccd4dc28708389c3464e4f0.htm",
    "date": "2026-12-09",
    "tag": null,
    "category": null,
@@ -133,6 +155,81 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:16:45.929Z",
    "unit": "教务"
+  },
+  {
+   "id": "36577cbf3bc9fd81",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4122010186",
+   "title": "长春理工大学经济管理学院2023级申请推免学生专业综合评价成绩排名表",
+   "url": "https://ems.cust.edu.cn/zxtz/da1b2d442d0d43e4b77bb76b75e43f1b.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:27.594Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "e1303bab469bb3f2",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4122010186",
+   "title": "经济管理学院2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生工作方案",
+   "url": "https://ems.cust.edu.cn/zxtz/639ad7419d824b648c818e7bf5b3f0fd.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:27.594Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "0968223a891c04fd",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4122010186",
+   "title": "2026年全国高校商业精英挑战赛（国际贸易竞赛）拟推荐省赛名单公示",
+   "url": "https://ems.cust.edu.cn/zxtz/e64e6a9cf82f4238a61dc18ee66e7dd2.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:27.594Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "f2717a9434551d92",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4122010186",
+   "title": "2025年金融工程专业辅修学士学位招生简章",
+   "url": "https://ems.cust.edu.cn/zsxx/41594a20a46e4a95b11724fe185bf010.htm",
+   "date": "2025-07-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:27.594Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "a4bea6e2ec3c2f8f",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4122010186",
+   "title": "长春理工大学2025年硕士研究生招生考试考生进入复试的初试成绩基本要求",
+   "url": "https://ems.cust.edu.cn/zsxx/9a7154a1e0db4032b5a1311f34c29196.htm",
+   "date": "2025-03-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:27.594Z",
+   "unit": "经济管理学院"
   }
  ]
 }

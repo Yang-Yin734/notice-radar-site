@@ -3,10 +3,76 @@
  "name": "河海大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T06:41:03.592Z",
+ "total": 27,
+ "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木与交通学院·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
+  {
+   "id": "计算机与软件学院",
+   "name": "计算机与软件学院",
+   "sources": [
+    "计算机与软件学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [
+    "商学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "数学学院",
+   "name": "数学学院",
+   "sources": [
+    "数学学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "土木与交通学院",
+   "name": "土木与交通学院",
+   "sources": [
+    "土木与交通学院·通知公告"
+   ],
+   "count": 1
+  },
   {
    "id": "公共管理学院",
    "name": "公共管理学院",
@@ -14,38 +80,8 @@
    "count": 0
   },
   {
-   "id": "计算机与软件学院",
-   "name": "计算机与软件学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "教务处",
    "name": "教务处",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "商学院",
-   "name": "商学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学学院",
-   "name": "数学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "土木与交通学院",
-   "name": "土木与交通学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
    "sources": [],
    "count": 0
   }
@@ -152,5 +188,411 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "b398be3772c64c56",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "河海大学数学学院2027年接收推荐免试研究生建议录取名单公示",
+   "url": "https://math.hhu.edu.cn/2026/1012/c18392a336095/page.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "24155676a51b2a3f",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
+   "school": "hhu",
+   "title": "河海大学计算机与软件学院2027年接收推荐免试研究生建议录取名单公示",
+   "url": "https://cies.hhu.edu.cn/2026/1008/c4093a335902/page.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "计算机与软件学院"
+  },
+  {
+   "id": "407c329c3c494ea9",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
+   "school": "hhu",
+   "title": "河海大学计算机与软件学院2027年接收推荐免试研究生复试名单公示",
+   "url": "https://cies.hhu.edu.cn/2026/0930/c4093a335628/page.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "计算机与软件学院"
+  },
+  {
+   "id": "413dd7acb39dc3dd",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "河海大学数学学院2027年接收推荐免试研究生复试名单公示",
+   "url": "https://math.hhu.edu.cn/2026/0930/c18392a335627/page.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "0edff866dafdb1b6",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
+   "school": "hhu",
+   "title": "河海大学计算机与软件学院2027年推免生综合考核细则及时间安排",
+   "url": "https://cies.hhu.edu.cn/2026/0910/c4093a334307/page.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "计算机与软件学院"
+  },
+  {
+   "id": "7c8234e3910e4772",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
+   "school": "hhu",
+   "title": "计算机与软件学院2026年硕博连读（第二批）建议录取名单公示",
+   "url": "https://cies.hhu.edu.cn/2026/0616/c4093a328046/page.htm",
+   "date": "2026-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "计算机与软件学院"
+  },
+  {
+   "id": "a776de596616255b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
+   "school": "hhu",
+   "title": "计算机与软件学院2026年博士研究生申请审核制招生建议录取名单公示（二）",
+   "url": "https://cies.hhu.edu.cn/2026/0612/c4093a327887/page.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "计算机与软件学院"
+  },
+  {
+   "id": "636a9a790ae9885e",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "数学学院 2026 年硕博连读（第二批）建议录取名单公示",
+   "url": "https://math.hhu.edu.cn/2026/0521/c18392a327235/page.htm",
+   "date": "2026-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "3ae10a0a1ccb8653",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "关于2025-2026-2学期本科生公共课程结束考试及2026-2027-1学期开学补考日程安排的通知",
+   "url": "https://hhbs.hhu.edu.cn/2026/0511/c23113a326818/page.htm",
+   "date": "2026-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "319fa5dba994b980",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
+   "school": "hhu",
+   "title": "计算机与软件学院2026年博士研究生申请审核制招生建议录取名单公示",
+   "url": "https://cies.hhu.edu.cn/2026/0430/c4093a326004/page.htm",
+   "date": "2026-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "计算机与软件学院"
+  },
+  {
+   "id": "740b6d20184a329c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "2025-2026学年第二学期本科课程成绩录入工作通知",
+   "url": "https://hhbs.hhu.edu.cn/2026/0430/c23113a325939/page.htm",
+   "date": "2026-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "92186b1d0fc41f40",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "数学学院（含前沿交叉科学专项）2026年博士研究生申请审核制招生建议录取名单公示",
+   "url": "https://math.hhu.edu.cn/2026/0430/c18392a325946/page.htm",
+   "date": "2026-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "5cbd600b3d1695ea",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "前沿交叉科学研究院（数学专业、应用统计专业）2026年硕士研究生调剂建议录取名单公示",
+   "url": "https://math.hhu.edu.cn/2026/0416/c18392a324789/page.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "dcfc143c8ac4c0f4",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
+   "school": "hhu",
+   "title": "计算机与软件学院2026年硕士研究生调剂建议录取名单公示",
+   "url": "https://cies.hhu.edu.cn/2026/0416/c4093a324787/page.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "计算机与软件学院"
+  },
+  {
+   "id": "65cdfd85f8a9c855",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "前沿交叉科学研究院（数学专业、应用统计专业）2026年硕士研究生调剂复试资格名单公示",
+   "url": "https://math.hhu.edu.cn/2026/0410/c18392a324590/page.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "164da1c8f9215fb4",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "数学学院2026年硕士研究生建议录取名单公示",
+   "url": "https://math.hhu.edu.cn/2026/0403/c18392a324271/page.htm",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "a4b44c1e1745cbb3",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
+   "school": "hhu",
+   "title": "计算机与软件学院2026年硕士研究生建议录取名单公示",
+   "url": "https://cies.hhu.edu.cn/2026/0403/c4093a324246/page.htm",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "计算机与软件学院"
+  },
+  {
+   "id": "71acf4b6ea8e7ece",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "关于2025-2026-1学期河海大学超星尔雅网络视频课程学习和考试安排的通知",
+   "url": "https://hhbs.hhu.edu.cn/2025/0926/c23113a307858/page.htm",
+   "date": "2025-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "fe351b6df3d001fc",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "关于公布2025-2026-1学期本科生部分公共课考试安排及提供课程查重和网上阅卷服务的通知",
+   "url": "https://hhbs.hhu.edu.cn/2025/0926/c23113a307859/page.htm",
+   "date": "2025-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "096fbfab807f7f3f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "2025年3月全国计算机等级考试考前重要提醒",
+   "url": "https://hhbs.hhu.edu.cn/2025/0326/c23113a300123/page.htm",
+   "date": "2025-03-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "da02515edacb9ae4",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "关于2025年3月全国计算机等级考试模拟考试练习的通知",
+   "url": "https://hhbs.hhu.edu.cn/2025/0320/c23113a299827/page.htm",
+   "date": "2025-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "992b3c0f970876cd",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "关于2024-2025-2学期河海大学超星尔雅网络视频课程学习和考试安排的通知",
+   "url": "https://hhbs.hhu.edu.cn/2025/0314/c23113a299558/page.htm",
+   "date": "2025-03-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "8239519def7edc07",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hhu",
+   "title": "外国语学院2019年拟接收推荐免试研究生拟录取名单公示",
+   "url": "https://wgyxy.hhu.edu.cn/2018/1015/c6626a179553/page.htm",
+   "date": "2018-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "1d6985847947f110",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hhu",
+   "title": "2013年全国大学生英语竞赛决赛（江苏赛区）获奖名单",
+   "url": "https://wgyxy.hhu.edu.cn/2013/0613/c6626a108132/page.htm",
+   "date": "2013-06-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "3f160bf16555f159",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hhu",
+   "title": "河海大学第二十届教师讲课竞赛考评程序",
+   "url": "https://wgyxy.hhu.edu.cn/2013/0613/c6626a108130/page.htm",
+   "date": "2013-06-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "962bd22f5ddbe1dc",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hhu",
+   "title": "河海大学外国语学院2019年接收推免生复试名单公示",
+   "url": "https://wgyxy.hhu.edu.cn/_upload/article/files/17/c1/b4726e2a42998824cd673cb29247/463508be-e8e9-42b2-9cf2-cce6a8aae546.pdf",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "b29d4f41bbff1744",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木与交通学院·通知公告",
+   "school": "hhu",
+   "title": "全国大学生结构设计竞赛",
+   "url": "https://ccte.hhu.edu.cn/_redirect?siteId=134&columnId=6264&articleId=161250",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "unit": "土木与交通学院"
+  }
+ ]
 }

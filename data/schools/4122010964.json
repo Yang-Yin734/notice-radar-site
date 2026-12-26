@@ -3,45 +3,88 @@
  "name": "吉林外国语大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T06:38:35.740Z",
+ "total": 26,
+ "bySource": [
+  {
+   "sourceId": "gsti-tzgg",
+   "sourceName": "高级翻译学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "yyxy-tzgg",
+   "sourceName": "英语学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "国际艺术学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "dfyxy-tzgg",
+   "sourceName": "东方语学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "xfy-tzgg",
+   "sourceName": "西方语学院·通知公告",
+   "count": 6
+  }
+ ],
  "units": [
-  {
-   "id": "东方语学院",
-   "name": "东方语学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "高级翻译学院",
-   "name": "高级翻译学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "国际艺术学院",
-   "name": "国际艺术学院",
-   "sources": [],
-   "count": 0
-  },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "西方语学院",
    "name": "西方语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "西方语学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "国际艺术学院",
+   "name": "国际艺术学院",
+   "sources": [
+    "国际艺术学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "英语学院",
    "name": "英语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "英语学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "东方语学院",
+   "name": "东方语学院",
+   "sources": [
+    "东方语学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "高级翻译学院",
+   "name": "高级翻译学院",
+   "sources": [
+    "高级翻译学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -83,5 +126,398 @@
   }
  ],
  "sourceChecks": {},
- "items": []
+ "items": [
+  {
+   "id": "b697c0eaecd5c6e6",
+   "sourceId": "gsti-tzgg",
+   "sourceName": "高级翻译学院·通知公告",
+   "school": "4122010964",
+   "title": "高级翻译学院2027届优秀硕士论文拟推荐人选公示",
+   "url": "https://gsti.jisu.edu.cn/info/1105/2313.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T02:21:58.050Z",
+   "unit": "高级翻译学院"
+  },
+  {
+   "id": "46f9fbdf2fb13057",
+   "sourceId": "yyxy-tzgg",
+   "sourceName": "英语学院·通知公告",
+   "school": "4122010964",
+   "title": "吉林外国语大学本科学生学分及成绩兑换管理办法（2025修订版）",
+   "url": "https://yyxy.jisu.edu.cn/info/1098/3297.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "英语学院"
+  },
+  {
+   "id": "43f415f368b6f7e3",
+   "sourceId": "art-tzgg",
+   "sourceName": "国际艺术学院·通知公告",
+   "school": "4122010964",
+   "title": "国际艺术学院2027年硕士研究生招生专业目录及考试科目（含参考书目）",
+   "url": "https://gjys.jisu.edu.cn/info/1003/1635.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "国际艺术学院"
+  },
+  {
+   "id": "f6285a00bd776637",
+   "sourceId": "dfyxy-tzgg",
+   "sourceName": "东方语学院·通知公告",
+   "school": "4122010964",
+   "title": "【公示】东方语学院2026-2027学年辅导员助理面试公示表",
+   "url": "https://dfyxy.jisu.edu.cn/info/1071/2951.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "东方语学院"
+  },
+  {
+   "id": "d78bc1e2ba963ee9",
+   "sourceId": "yyxy-tzgg",
+   "sourceName": "英语学院·通知公告",
+   "school": "4122010964",
+   "title": "2027届英语学院本科毕业论文相关材料",
+   "url": "https://yyxy.jisu.edu.cn/info/1098/3204.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "英语学院"
+  },
+  {
+   "id": "ec9436811fab0f73",
+   "sourceId": "yyxy-tzgg",
+   "sourceName": "英语学院·通知公告",
+   "school": "4122010964",
+   "title": "吉林外国语大学研究生课程重修申请表",
+   "url": "https://yyxy.jisu.edu.cn/info/1098/2687.htm",
+   "date": "2026-03-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "英语学院"
+  },
+  {
+   "id": "70477c1e17feb4e6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010964",
+   "title": "吉林外国语大学关于推荐申报“十四五”普通高等教育本科国家级规划教材的公示",
+   "url": "https://jwc.jisu.edu.cn/info/1078/1231.htm",
+   "date": "2026-01-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:06.797Z",
+   "unit": "教务"
+  },
+  {
+   "id": "30aa9cb2b7b476d1",
+   "sourceId": "dfyxy-tzgg",
+   "sourceName": "东方语学院·通知公告",
+   "school": "4122010964",
+   "title": "【研究生教育】东方语学院2025年优秀硕士学位论文情况公示",
+   "url": "https://dfyxy.jisu.edu.cn/info/1071/2855.htm",
+   "date": "2025-12-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "东方语学院"
+  },
+  {
+   "id": "6b3d51da64d70244",
+   "sourceId": "yyxy-tzgg",
+   "sourceName": "英语学院·通知公告",
+   "school": "4122010964",
+   "title": "英语学院2026届毕业实习学生下载材料",
+   "url": "https://yyxy.jisu.edu.cn/info/1098/2821.htm",
+   "date": "2025-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "英语学院"
+  },
+  {
+   "id": "6e4dd218b05ec78b",
+   "sourceId": "yyxy-tzgg",
+   "sourceName": "英语学院·通知公告",
+   "school": "4122010964",
+   "title": "英语学院26届本科毕业论文相关材料",
+   "url": "https://yyxy.jisu.edu.cn/info/1098/2802.htm",
+   "date": "2025-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "英语学院"
+  },
+  {
+   "id": "221968f6d2d710fc",
+   "sourceId": "xfy-tzgg",
+   "sourceName": "西方语学院·通知公告",
+   "school": "4122010964",
+   "title": "西方语学院2024-2025学年本科生国家奖学金推荐对象公示",
+   "url": "https://xfy.jisu.edu.cn/info/1046/4973.htm",
+   "date": "2025-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "西方语学院"
+  },
+  {
+   "id": "9592f82522799530",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010964",
+   "title": "2025年下半年全国计算机等级考试考生告知书",
+   "url": "https://jwc.jisu.edu.cn/info/1078/1174.htm",
+   "date": "2025-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:06.797Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3a1f4ffb0be0b525",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010964",
+   "title": "吉林外国语大学2025年下半年全国大学英语四六级考试报名通知",
+   "url": "https://jwc.jisu.edu.cn/info/1078/1175.htm",
+   "date": "2025-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-26",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:06.797Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4351b7ea861f28e9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010964",
+   "title": "吉林外国语大学2025年下半年国际人才英语考试报名通知",
+   "url": "https://jwc.jisu.edu.cn/info/1078/1187.htm",
+   "date": "2025-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-08-04",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:06.797Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cec19d856093633d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010964",
+   "title": "吉林外国语大学2025年全国商务英语专业四、八级考试报名通知",
+   "url": "https://jwc.jisu.edu.cn/info/1078/1186.htm",
+   "date": "2025-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:06.797Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6633ca7ed8d087ec",
+   "sourceId": "xfy-tzgg",
+   "sourceName": "西方语学院·通知公告",
+   "school": "4122010964",
+   "title": "2025年西方语学院优秀研究生指导教师评选结果公示",
+   "url": "https://xfy.jisu.edu.cn/info/1046/4962.htm",
+   "date": "2025-08-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "西方语学院"
+  },
+  {
+   "id": "ec268c1ee66fce3a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010964",
+   "title": "关于2025年校级课程思政示范课程建设项目立项及省级课程思政示范课程推荐结果的公示",
+   "url": "https://jwc.jisu.edu.cn/info/1078/1204.htm",
+   "date": "2025-07-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:06.797Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b8e3bfab7013e769",
+   "sourceId": "xfy-tzgg",
+   "sourceName": "西方语学院·通知公告",
+   "school": "4122010964",
+   "title": "西方语学院2025届优秀毕业生拟公示名单",
+   "url": "https://xfy.jisu.edu.cn/info/1046/4944.htm",
+   "date": "2025-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "西方语学院"
+  },
+  {
+   "id": "31c0a366377faf77",
+   "sourceId": "xfy-tzgg",
+   "sourceName": "西方语学院·通知公告",
+   "school": "4122010964",
+   "title": "关于西方语学院2025-2026届主席团成员拟聘用公示",
+   "url": "https://xfy.jisu.edu.cn/info/1046/4943.htm",
+   "date": "2025-05-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "西方语学院"
+  },
+  {
+   "id": "8aa9184ca235115d",
+   "sourceId": "art-tzgg",
+   "sourceName": "国际艺术学院·通知公告",
+   "school": "4122010964",
+   "title": "国际艺术学院2025届本科毕业论文指导手册",
+   "url": "https://gjys.jisu.edu.cn/info/1020/1395.htm",
+   "date": "2025-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "国际艺术学院"
+  },
+  {
+   "id": "9d43ab150e9e593f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010964",
+   "title": "关于国家级实验教学和教学实验室建设研究项目推荐公示",
+   "url": "https://jwc.jisu.edu.cn/info/1078/1203.htm",
+   "date": "2024-02-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:06.797Z",
+   "unit": "教务"
+  },
+  {
+   "id": "47eae662090d5367",
+   "sourceId": "art-tzgg",
+   "sourceName": "国际艺术学院·通知公告",
+   "school": "4122010964",
+   "title": "学籍异动常用表格下载",
+   "url": "https://gjys.jisu.edu.cn/info/1020/1161.htm",
+   "date": "2023-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "国际艺术学院"
+  },
+  {
+   "id": "4d19daa888ebd802",
+   "sourceId": "art-tzgg",
+   "sourceName": "国际艺术学院·通知公告",
+   "school": "4122010964",
+   "title": "国际艺术学院2024届本科毕业论文指导手册",
+   "url": "https://gjys.jisu.edu.cn/info/1020/1146.htm",
+   "date": "2023-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "国际艺术学院"
+  },
+  {
+   "id": "873dffdd714e1693",
+   "sourceId": "xfy-tzgg",
+   "sourceName": "西方语学院·通知公告",
+   "school": "4122010964",
+   "title": "西方语学院2023年关于本科毕业论文（设计）优秀论文名单公示",
+   "url": "https://xfy.jisu.edu.cn/info/1046/4240.htm",
+   "date": "2023-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "西方语学院"
+  },
+  {
+   "id": "e312be1e8dd539a3",
+   "sourceId": "art-tzgg",
+   "sourceName": "国际艺术学院·通知公告",
+   "school": "4122010964",
+   "title": "国际艺术学院本科毕业论文格式样例（重新修订20221230）",
+   "url": "https://gjys.jisu.edu.cn/info/1020/1098.htm",
+   "date": "2022-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "国际艺术学院"
+  },
+  {
+   "id": "07724ebfd85a36ad",
+   "sourceId": "xfy-tzgg",
+   "sourceName": "西方语学院·通知公告",
+   "school": "4122010964",
+   "title": "西方语学院2022年关于本科毕业论文（设计）优秀论文名单公示（英语论文方向）",
+   "url": "https://xfy.jisu.edu.cn/info/1046/2743.htm",
+   "date": "2022-06-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:05.286Z",
+   "unit": "西方语学院"
+  }
+ ]
 }
