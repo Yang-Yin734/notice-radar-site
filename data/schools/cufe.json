@@ -3,8 +3,8 @@
  "name": "中央财经大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-27T09:35:53.783Z",
- "total": 60,
+ "generatedAt": "2026-12-27T14:35:35.480Z",
+ "total": 61,
  "bySource": [
   {
    "sourceId": "sg-tzgg",
@@ -34,23 +34,23 @@
   {
    "sourceId": "sf-tzgg",
    "sourceName": "金融学院·通知公告",
-   "count": 14
+   "count": 15
   }
  ],
  "units": [
-  {
-   "id": "创新发展学院",
-   "name": "创新发展学院",
-   "sources": [
-    "创新发展学院·通知公告"
-   ],
-   "count": 14
-  },
   {
    "id": "金融学院",
    "name": "金融学院",
    "sources": [
     "金融学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "创新发展学院",
+   "name": "创新发展学院",
+   "sources": [
+    "创新发展学院·通知公告"
    ],
    "count": 14
   },
@@ -829,6 +829,22 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T10:30:25.415Z",
    "unit": "北京学院"
+  },
+  {
+   "id": "7430b81dc2d85d39",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "金融学院2026年专业技术职务评审推荐结果公示",
+   "url": "http://sf.cufe.edu.cn/info/1104/16286.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-24",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T14:29:42.392Z",
+   "unit": "金融学院"
   },
   {
    "id": "8b65b185a2d1561f",
