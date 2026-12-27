@@ -3,7 +3,7 @@
  "name": "南昌工学院",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-27T16:49:13.025Z",
+ "generatedAt": "2026-12-27T21:33:45.054Z",
  "total": 2,
  "bySource": [
   {
@@ -30,7 +30,16 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-27T21:24:32.325Z",
+   "lastSuccessAt": "2026-12-27T21:24:32.325Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  }
+ },
  "items": [
   {
    "id": "34843f82ce348ee3",
@@ -44,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:25:37.560Z",
+   "firstSeenAt": "2026-12-27T21:24:32.349Z",
    "unit": "教务"
   },
   {
@@ -59,7 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:25:37.560Z",
+   "firstSeenAt": "2026-12-27T21:24:32.349Z",
    "unit": "教务"
   }
  ]

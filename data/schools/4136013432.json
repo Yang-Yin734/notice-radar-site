@@ -3,8 +3,8 @@
  "name": "赣东学院",
  "province": "江西省",
  "city": "抚州市",
- "generatedAt": "2026-12-27T16:49:13.482Z",
- "total": 50,
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 47,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -14,12 +14,12 @@
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
-   "count": 7
+   "count": 5
   },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械与电子工程学院·通知公告",
-   "count": 12
+   "count": 11
   },
   {
    "sourceId": "econ-tzgg",
@@ -47,7 +47,7 @@
    "sources": [
     "机械与电子工程学院·通知公告"
    ],
-   "count": 12
+   "count": 11
   },
   {
    "id": "教务",
@@ -71,7 +71,7 @@
    "sources": [
     "信息工程学院·通知公告"
    ],
-   "count": 7
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -106,7 +106,48 @@
    "unit": "人文学院"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "info-tzgg": {
+   "name": "信息工程学院·通知公告",
+   "checkedAt": "2026-12-27T21:24:44.642Z",
+   "lastSuccessAt": "2026-12-27T21:24:44.642Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  },
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2026-12-27T21:24:44.642Z",
+   "lastSuccessAt": "2026-12-27T21:24:44.642Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
+  },
+  "me-tzgg": {
+   "name": "机械与电子工程学院·通知公告",
+   "checkedAt": "2026-12-27T21:24:44.642Z",
+   "lastSuccessAt": "2026-12-27T21:24:44.642Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "literature-tzgg": {
+   "name": "人文学院·通知公告",
+   "checkedAt": "2026-12-27T21:24:44.642Z",
+   "lastSuccessAt": "2026-12-27T21:24:44.642Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-27T21:24:47.647Z",
+   "lastSuccessAt": "2026-12-27T21:24:47.647Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  }
+ },
  "items": [
   {
    "id": "0bd0a937b2b36054",
@@ -120,7 +161,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-25T10:24:02.405Z",
+   "firstSeenAt": "2026-12-27T21:24:47.670Z",
    "unit": "教务"
   },
   {
@@ -135,7 +176,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-25T04:24:08.625Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "信息工程学院"
   },
   {
@@ -150,7 +191,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T08:25:15.556Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "信息工程学院"
   },
   {
@@ -165,7 +206,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-23T10:25:04.961Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "机械与电子工程学院"
   },
   {
@@ -180,8 +221,8 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-12-31",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T02:24:13.113Z",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:24:47.670Z",
    "unit": "教务"
   },
   {
@@ -196,7 +237,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T12:26:02.564Z",
+   "firstSeenAt": "2026-12-27T21:24:47.670Z",
    "unit": "教务"
   },
   {
@@ -211,7 +252,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:41.074Z",
+   "firstSeenAt": "2026-12-27T21:24:47.670Z",
    "unit": "教务"
   },
   {
@@ -226,7 +267,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "机械与电子工程学院"
   },
   {
@@ -241,7 +282,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
   },
   {
@@ -256,23 +297,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "信息工程学院"
-  },
-  {
-   "id": "07aa8b28aeb80a91",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "4136013432",
-   "title": "2025-2026学年经济管理学院国家励志奖学金学生名单公示",
-   "url": "https://jjglx.gdc.edu.cn/2026/1009/c426a19582/page.htm",
-   "date": "2026-10-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
-   "unit": "经济管理学院"
   },
   {
    "id": "419634651eccfe51",
@@ -286,23 +312,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
   },
   {
-   "id": "42a375142cd4184d",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与电子工程学院·通知公告",
+   "id": "07aa8b28aeb80a91",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
    "school": "4136013432",
-   "title": "2026-2027年度机电学院贫困认定结果公示",
-   "url": "https://jxdzx.gdc.edu.cn/2026/1008/c324a19576/page.htm",
-   "date": "2026-10-08",
+   "title": "2025-2026学年经济管理学院国家励志奖学金学生名单公示",
+   "url": "https://jjglx.gdc.edu.cn/2026/1009/c426a19582/page.htm",
+   "date": "2026-10-09",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
-   "unit": "机械与电子工程学院"
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
+   "unit": "经济管理学院"
   },
   {
    "id": "89678d4c753e6e47",
@@ -316,7 +342,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
+   "unit": "机械与电子工程学院"
+  },
+  {
+   "id": "42a375142cd4184d",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "school": "4136013432",
+   "title": "2026-2027年度机电学院贫困认定结果公示",
+   "url": "https://jxdzx.gdc.edu.cn/2026/1008/c324a19576/page.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "机械与电子工程学院"
   },
   {
@@ -331,7 +372,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "机械与电子工程学院"
   },
   {
@@ -347,7 +388,7 @@
    "alsoIn": [],
    "deadline": "2026-09-24",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:41.074Z",
+   "firstSeenAt": "2026-12-27T21:24:47.670Z",
    "unit": "教务"
   },
   {
@@ -362,7 +403,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
   },
   {
@@ -377,7 +418,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:41.074Z",
+   "firstSeenAt": "2026-12-27T21:24:47.670Z",
    "unit": "教务"
   },
   {
@@ -392,7 +433,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
   },
   {
@@ -408,7 +449,7 @@
    "alsoIn": [],
    "deadline": "2026-09-23",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:41.074Z",
+   "firstSeenAt": "2026-12-27T21:24:47.670Z",
    "unit": "教务"
   },
   {
@@ -424,7 +465,7 @@
    "alsoIn": [],
    "deadline": "2026-09-18",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:41.074Z",
+   "firstSeenAt": "2026-12-27T21:24:47.670Z",
    "unit": "教务"
   },
   {
@@ -441,7 +482,7 @@
     "教务·通知公告"
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "信息工程学院"
   },
   {
@@ -456,7 +497,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "信息工程学院"
   },
   {
@@ -471,7 +512,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
   },
   {
@@ -486,23 +527,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "机械与电子工程学院"
-  },
-  {
-   "id": "a18e03a60c00f0e6",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4136013432",
-   "title": "信息工程学院2026-2027学年第一学期教材选用计划公示",
-   "url": "https://xxgcx.gdc.edu.cn/2026/0626/c389a9985/page.htm",
-   "date": "2026-06-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
-   "unit": "信息工程学院"
   },
   {
    "id": "c55cb2e936261d55",
@@ -516,23 +542,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "机械与电子工程学院"
-  },
-  {
-   "id": "f5ac840fd12756de",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4136013432",
-   "title": "御网杯校内参赛队伍竞赛成绩排名公示",
-   "url": "https://xxgcx.gdc.edu.cn/2026/0608/c389a9829/page.htm",
-   "date": "2026-06-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
-   "unit": "信息工程学院"
   },
   {
    "id": "7b343ccc9626e799",
@@ -546,7 +557,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
   },
   {
@@ -561,7 +572,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "人文学院"
   },
   {
@@ -576,7 +587,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "人文学院"
   },
   {
@@ -591,7 +602,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "机械与电子工程学院"
   },
   {
@@ -606,7 +617,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "人文学院"
   },
   {
@@ -621,7 +632,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
   },
   {
@@ -636,7 +647,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
   },
   {
@@ -651,7 +662,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "机械与电子工程学院"
   },
   {
@@ -666,7 +677,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "人文学院"
   },
   {
@@ -681,7 +692,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "人文学院"
   },
   {
@@ -696,7 +707,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "人文学院"
   },
   {
@@ -711,23 +722,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "机械与电子工程学院"
-  },
-  {
-   "id": "72deaca6a5d46c02",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4136013432",
-   "title": "关于开展人文学院2025级学生转专业面试考核工作的通知",
-   "url": "https://rwysx.gdc.edu.cn/2025/1223/c461a7540/page.htm",
-   "date": "2025-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
-   "unit": "人文学院"
   },
   {
    "id": "846f974c560b6dfd",
@@ -742,8 +738,23 @@
    "alsoIn": [],
    "deadline": "2025-12-22",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "机械与电子工程学院"
+  },
+  {
+   "id": "72deaca6a5d46c02",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136013432",
+   "title": "关于开展人文学院2025级学生转专业面试考核工作的通知",
+   "url": "https://rwysx.gdc.edu.cn/2025/1223/c461a7540/page.htm",
+   "date": "2025-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
+   "unit": "人文学院"
   },
   {
    "id": "41d398de5ad6bb1b",
@@ -757,23 +768,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
-  },
-  {
-   "id": "145e5d4bba6c53c8",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与电子工程学院·通知公告",
-   "school": "4136013432",
-   "title": "赣东学院机械与电子工程学院 2025年下半年团的发展对象名单公示",
-   "url": "https://jxdzx.gdc.edu.cn/2025/1121/c324a7306/page.htm",
-   "date": "2025-11-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
-   "unit": "机械与电子工程学院"
   },
   {
    "id": "6825e78ce2391785",
@@ -787,7 +783,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
   },
   {
@@ -802,22 +798,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
-   "unit": "经济管理学院"
-  },
-  {
-   "id": "124013fe20beba26",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "4136013432",
-   "title": "2024-2025学年经济管理学院校长奖学金名单公示",
-   "url": "https://jjglx.gdc.edu.cn/2025/0929/c426a6786/page.htm",
-   "date": "2025-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
   },
   {
@@ -832,7 +813,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "124013fe20beba26",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "2024-2025学年经济管理学院校长奖学金名单公示",
+   "url": "https://jjglx.gdc.edu.cn/2025/0929/c426a6786/page.htm",
+   "date": "2025-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
   },
   {
@@ -847,7 +843,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
   },
   {
@@ -862,7 +858,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:37.497Z",
+   "firstSeenAt": "2026-12-27T21:24:44.666Z",
    "unit": "经济管理学院"
   }
  ]

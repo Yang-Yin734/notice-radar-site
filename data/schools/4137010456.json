@@ -3,8 +3,8 @@
  "name": "山东财经大学",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-27T16:49:18.528Z",
- "total": 28,
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 30,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -14,7 +14,7 @@
   {
    "sourceId": "sem-tzgg",
    "sourceName": "管理科学与工程学院·通知公告",
-   "count": 7
+   "count": 5
   },
   {
    "sourceId": "law-tzgg",
@@ -29,28 +29,20 @@
   {
    "sourceId": "gsglxy-tzgg",
    "sourceName": "工商管理学院·通知公告",
-   "count": 5
+   "count": 4
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与数量经济学院·通知公告",
+   "count": 6
   },
   {
    "sourceId": "education-tzgg",
    "sourceName": "创新创业教育学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与数量经济学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
-  {
-   "id": "管理科学与工程学院",
-   "name": "管理科学与工程学院",
-   "sources": [
-    "管理科学与工程学院·通知公告"
-   ],
-   "count": 7
-  },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
@@ -60,12 +52,28 @@
    "count": 7
   },
   {
+   "id": "数学与数量经济学院",
+   "name": "数学与数量经济学院",
+   "sources": [
+    "数学与数量经济学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "管理科学与工程学院",
+   "name": "管理科学与工程学院",
+   "sources": [
+    "管理科学与工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "工商管理学院",
    "name": "工商管理学院",
    "sources": [
     "工商管理学院·通知公告"
    ],
-   "count": 5
+   "count": 4
   },
   {
    "id": "创新创业教育学院",
@@ -90,14 +98,6 @@
     "法学院·通知公告"
    ],
    "count": 2
-  },
-  {
-   "id": "数学与数量经济学院",
-   "name": "数学与数量经济学院",
-   "sources": [
-    "数学与数量经济学院·通知公告"
-   ],
-   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -147,56 +147,56 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:22:36.731Z",
-   "lastSuccessAt": "2026-12-14T04:04:52.064Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:00.842Z",
+   "lastSuccessAt": "2026-12-27T21:27:00.842Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 41
   },
   "sem-tzgg": {
    "name": "管理科学与工程学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:35.607Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:58.006Z",
+   "lastSuccessAt": "2026-12-27T21:26:58.006Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:35.607Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:58.006Z",
+   "lastSuccessAt": "2026-12-27T21:26:58.006Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 22
   },
   "gsglxy-tzgg": {
    "name": "工商管理学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:35.607Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:58.006Z",
+   "lastSuccessAt": "2026-12-27T21:26:58.006Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:35.607Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:58.006Z",
+   "lastSuccessAt": "2026-12-27T21:26:58.006Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   },
   "math-tzgg": {
    "name": "数学与数量经济学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:35.607Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:58.006Z",
+   "lastSuccessAt": "2026-12-27T21:26:58.006Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "education-tzgg": {
    "name": "创新创业教育学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:35.607Z",
-   "lastSuccessAt": "2026-12-26T06:22:35.607Z",
+   "checkedAt": "2026-12-27T21:26:58.006Z",
+   "lastSuccessAt": "2026-12-27T21:26:58.006Z",
    "outcome": "ok",
    "status": 200,
    "items": 32
@@ -216,7 +216,7 @@
    "alsoIn": [],
    "deadline": "2027-03-15",
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T04:24:55.471Z",
+   "firstSeenAt": "2026-12-27T21:27:00.865Z",
    "unit": "教务"
   },
   {
@@ -231,7 +231,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T08:25:05.445Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "管理科学与工程学院"
   },
   {
@@ -246,11 +246,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "管理科学与工程学院"
   },
   {
-   "id": "91bf0588df9522ff",
+   "id": "1d2f1ee33a1234bf",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "school": "4137010456",
@@ -261,7 +261,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "法学院"
   },
   {
@@ -291,7 +291,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "管理科学与工程学院"
   },
   {
@@ -307,38 +307,7 @@
    "alsoIn": [],
    "deadline": "2026-11-01",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
-   "unit": "管理科学与工程学院"
-  },
-  {
-   "id": "642dc5f6dd7bace5",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理科学与工程学院·通知公告",
-   "school": "4137010456",
-   "title": "关于组织报名参加第二届全国人工智能应用创新大赛的通知-山东财经大学",
-   "url": "https://gkgc.sdufe.edu.cn/info/1099/17650.htm",
-   "date": "2026-10-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-10",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
-   "unit": "管理科学与工程学院"
-  },
-  {
-   "id": "af57266c3be422ad",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理科学与工程学院·通知公告",
-   "school": "4137010456",
-   "title": "管理科学与工程学院2025—2026学年拟推荐本科生评优结果公示",
-   "url": "https://gkgc.sdufe.edu.cn/info/1099/17630.htm",
-   "date": "2026-10-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "管理科学与工程学院"
   },
   {
@@ -353,7 +322,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "管理科学与工程学院"
   },
   {
@@ -383,7 +352,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "马克思主义学院"
   },
   {
@@ -398,7 +367,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "工商管理学院"
   },
   {
@@ -414,8 +383,24 @@
    "alsoIn": [],
    "deadline": "2026-09-15",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "工商管理学院"
+  },
+  {
+   "id": "1fcf01f0fd47c570",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4137010456",
+   "title": "法学院2027年接收同等学力人员在职申请硕士学位招生简章",
+   "url": "https://law.sdufe.edu.cn/info/1287/5763.htm",
+   "date": "2026-08-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-08-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
+   "unit": "法学院"
   },
   {
    "id": "4791ea2077a52cdf",
@@ -429,22 +414,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
-   "unit": "工商管理学院"
-  },
-  {
-   "id": "075c765b6242b7bb",
-   "sourceId": "gsglxy-tzgg",
-   "sourceName": "工商管理学院·通知公告",
-   "school": "4137010456",
-   "title": "工商管理学院博士学位论文答辩公告",
-   "url": "https://gsglxy.sdufe.edu.cn/info/1193/9929.htm",
-   "date": "2026-05-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "工商管理学院"
   },
   {
@@ -459,7 +429,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "马克思主义学院"
   },
   {
@@ -475,7 +445,7 @@
    "alsoIn": [],
    "deadline": "2026-06-30",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "工商管理学院"
   },
   {
@@ -490,24 +460,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "马克思主义学院"
-  },
-  {
-   "id": "736e0d6a0e019b0e",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4137010456",
-   "title": "法学院2026年接收同等学力人员在职申请硕士学位招生简章",
-   "url": "https://law.sdufe.edu.cn/info/1287/5763.htm",
-   "date": "2025-04-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-08-30",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
-   "unit": "法学院"
   },
   {
    "id": "14a3eefb31ca272e",
@@ -521,7 +475,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "马克思主义学院"
   },
   {
@@ -536,7 +490,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "马克思主义学院"
   },
   {
@@ -551,7 +505,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "马克思主义学院"
   },
   {
@@ -566,16 +520,106 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:00.913Z",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
    "unit": "马克思主义学院"
   },
   {
-   "id": "3d53e001b4a8cd39",
+   "id": "4b4a5d1b4d8e4e43",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与数量经济学院·通知公告",
+   "school": "4137010456",
+   "title": "山东财经大学统计与数学学院2026年数据科学与智能决策方向接收同等学力人员在职申请硕士学位招生简章",
+   "url": "https://sam.sdufe.edu.cn/info/1051/4580.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
+   "unit": "数学与数量经济学院"
+  },
+  {
+   "id": "41bb6713ab0ca6e6",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与数量经济学院·通知公告",
+   "school": "4137010456",
+   "title": "统计与数学学院2027届研究生学位论文预答辩安排公告",
+   "url": "https://sam.sdufe.edu.cn/info/1051/37721.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
+   "unit": "数学与数量经济学院"
+  },
+  {
+   "id": "5e0f9e45dc851765",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与数量经济学院·通知公告",
+   "school": "4137010456",
+   "title": "统计与数学学院2027、2028届研究生学位论文中期检查工作方案",
+   "url": "https://sam.sdufe.edu.cn/info/1051/36471.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
+   "unit": "数学与数量经济学院"
+  },
+  {
+   "id": "550f4766571cfed8",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与数量经济学院·通知公告",
+   "school": "4137010456",
+   "title": "山东财经大学统计与数学学院2027年推免生推荐资格名单公示",
+   "url": "https://sam.sdufe.edu.cn/info/1051/35471.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
+   "unit": "数学与数量经济学院"
+  },
+  {
+   "id": "372bf9995023a230",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与数量经济学院·通知公告",
+   "school": "4137010456",
+   "title": "山东财经大学统计与数学学院 2027年优秀本科应届毕业生免试推荐研究生实施方案",
+   "url": "https://sam.sdufe.edu.cn/info/1051/35421.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
+   "unit": "数学与数量经济学院"
+  },
+  {
+   "id": "33667efa28ec17b9",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与数量经济学院·通知公告",
+   "school": "4137010456",
+   "title": "统计与数学学院2025级全日制本科生转专业拟录取名单公示",
+   "url": "https://sam.sdufe.edu.cn/info/1051/35401.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:58.031Z",
+   "unit": "数学与数量经济学院"
+  },
+  {
+   "id": "aa82db9b7ff36668",
    "sourceId": "education-tzgg",
    "sourceName": "创新创业教育学院·通知公告",
    "school": "4137010456",
-   "title": "2025级经管学科拔尖人才人工智能舜耕班拟录取名单公示",
-   "url": "https://sjjxcg.sdufe.edu.cn/info/1732/7341.htm",
+   "title": "创新创业教育学院2027年优秀本科应届毕业生免试推荐研究生管理实施方案",
+   "url": "https://sjjxcg.sdufe.edu.cn/info/1732/9561.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -585,12 +629,12 @@
    "unit": "创新创业教育学院"
   },
   {
-   "id": "aa82db9b7ff36668",
+   "id": "3d53e001b4a8cd39",
    "sourceId": "education-tzgg",
    "sourceName": "创新创业教育学院·通知公告",
    "school": "4137010456",
-   "title": "创新创业教育学院2027年优秀本科应届毕业生免试推荐研究生管理实施方案",
-   "url": "https://sjjxcg.sdufe.edu.cn/info/1732/9561.htm",
+   "title": "2025级经管学科拔尖人才人工智能舜耕班拟录取名单公示",
+   "url": "https://sjjxcg.sdufe.edu.cn/info/1732/7341.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -613,21 +657,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:22:35.620Z",
    "unit": "创新创业教育学院"
-  },
-  {
-   "id": "41bb6713ab0ca6e6",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与数量经济学院·通知公告",
-   "school": "4137010456",
-   "title": "统计与数学学院2027届研究生学位论文预答辩安排公告",
-   "url": "https://sam.sdufe.edu.cn/info/1051/37721.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-21T10:25:06.912Z",
-   "unit": "数学与数量经济学院"
   }
  ]
 }
