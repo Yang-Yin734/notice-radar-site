@@ -3,8 +3,8 @@
  "name": "河北建筑工程学院",
  "province": "河北省",
  "city": "张家口市",
- "generatedAt": "2026-12-27T09:33:24.528Z",
- "total": 34,
+ "generatedAt": "2026-12-27T16:44:00.047Z",
+ "total": 36,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -14,7 +14,7 @@
   {
    "sourceId": "civil-tzgg",
    "sourceName": "土木工程学院·通知公告",
-   "count": 5
+   "count": 6
   },
   {
    "sourceId": "foreign-tzgg",
@@ -24,7 +24,7 @@
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
-   "count": 4
+   "count": 5
   },
   {
    "sourceId": "arch-tzgg",
@@ -50,6 +50,14 @@
    "count": 8
   },
   {
+   "id": "土木工程学院",
+   "name": "土木工程学院",
+   "sources": [
+    "土木工程学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
@@ -58,20 +66,12 @@
    "count": 6
   },
   {
-   "id": "土木工程学院",
-   "name": "土木工程学院",
-   "sources": [
-    "土木工程学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "信息工程学院",
    "name": "信息工程学院",
    "sources": [
     "信息工程学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -109,11 +109,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:57:11.379Z",
-   "lastSuccessAt": "2026-12-14T03:57:11.379Z",
+   "checkedAt": "2026-12-27T16:34:06.719Z",
+   "lastSuccessAt": "2026-12-27T16:34:06.719Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
+  },
+  "civil-tzgg": {
+   "name": "土木工程学院·通知公告",
+   "checkedAt": "2026-12-27T16:34:04.944Z",
+   "lastSuccessAt": "2026-12-27T16:34:04.944Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 60
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-27T16:34:04.944Z",
+   "lastSuccessAt": "2026-12-27T16:34:04.944Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 26
+  },
+  "arch-tzgg": {
+   "name": "建筑与艺术学院·通知公告",
+   "checkedAt": "2026-12-27T16:34:04.944Z",
+   "lastSuccessAt": "2026-12-27T16:34:04.944Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
+  },
+  "info-tzgg": {
+   "name": "信息工程学院·通知公告",
+   "checkedAt": "2026-12-27T16:34:04.944Z",
+   "lastSuccessAt": "2026-12-27T16:34:04.944Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 62
   }
  },
  "items": [
@@ -159,23 +191,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "土木工程学院"
-  },
-  {
-   "id": "0c37afbb1e6010c3",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4113010084",
-   "title": "关于2025-2026学年本科生国家励志奖学金和2026-2027学年国家助学金评定结果的公示",
-   "url": "https://waiyx.hebiace.edu.cn/info/1006/1451.htm",
-   "date": "2026-10-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
-   "unit": "外国语学院"
   },
   {
    "id": "af41a20fd6d9d7b2",
@@ -189,7 +206,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "土木工程学院"
   },
   {
@@ -204,8 +221,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "土木工程学院"
+  },
+  {
+   "id": "0c37afbb1e6010c3",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010084",
+   "title": "关于2025-2026学年本科生国家励志奖学金和2026-2027学年国家助学金评定结果的公示",
+   "url": "https://waiyx.hebiace.edu.cn/info/1006/1451.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
+   "unit": "外国语学院"
   },
   {
    "id": "6267dbf850ee26e0",
@@ -220,7 +252,7 @@
    "alsoIn": [],
    "deadline": "2026-09-22",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "信息工程学院"
   },
   {
@@ -240,35 +272,19 @@
    "unit": "教务"
   },
   {
-   "id": "27ca596cff714e0d",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
+   "id": "e0804fa3c30ade30",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
    "school": "4113010084",
-   "title": "外语系关于2025-2026学年国家奖学金评审结果公示",
-   "url": "https://waiyx.hebiace.edu.cn/info/1006/1446.htm",
-   "date": "2026-09-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-09-18",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "827c093c7264fda3",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4113010084",
-   "title": "关于2026-2027学年家庭经济困难学生认定结果的公示",
-   "url": "https://waiyx.hebiace.edu.cn/info/1006/1445.htm",
+   "title": "2026-2027学年家庭经济困难学生认定公示",
+   "url": "https://tmgcxy.hebiace.edu.cn/info/1075/2944.htm",
    "date": "2026-09-14",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
-   "unit": "外国语学院"
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
+   "unit": "土木工程学院"
   },
   {
    "id": "cf7032ece3b6be59",
@@ -282,23 +298,39 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "土木工程学院"
   },
   {
-   "id": "e0804fa3c30ade30",
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木工程学院·通知公告",
+   "id": "827c093c7264fda3",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
    "school": "4113010084",
-   "title": "2026-2027学年家庭经济困难学生认定公示",
-   "url": "https://tmgcxy.hebiace.edu.cn/info/1075/2944.htm",
+   "title": "关于2026-2027学年家庭经济困难学生认定结果的公示",
+   "url": "https://waiyx.hebiace.edu.cn/info/1006/1445.htm",
    "date": "2026-09-14",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
-   "unit": "土木工程学院"
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "27ca596cff714e0d",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010084",
+   "title": "外语系关于2025-2026学年国家奖学金评审结果公示",
+   "url": "https://waiyx.hebiace.edu.cn/info/1006/1446.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
+   "unit": "外国语学院"
   },
   {
    "id": "c761708a79ba0c84",
@@ -373,7 +405,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "外国语学院"
   },
   {
@@ -434,7 +466,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "外国语学院"
   },
   {
@@ -465,7 +497,7 @@
    "alsoIn": [],
    "deadline": "2025-09-10",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "信息工程学院"
   },
   {
@@ -480,7 +512,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "建筑与艺术学院"
   },
   {
@@ -495,7 +527,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "建筑与艺术学院"
   },
   {
@@ -510,7 +542,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "建筑与艺术学院"
   },
   {
@@ -525,7 +557,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "外国语学院"
   },
   {
@@ -540,7 +572,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "信息工程学院"
   },
   {
@@ -555,7 +587,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "信息工程学院"
   },
   {
@@ -570,7 +602,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "建筑与艺术学院"
   },
   {
@@ -585,7 +617,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "建筑与艺术学院"
   },
   {
@@ -600,7 +632,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "建筑与艺术学院"
   },
   {
@@ -615,7 +647,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "建筑与艺术学院"
   },
   {
@@ -630,8 +662,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:23.442Z",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
    "unit": "建筑与艺术学院"
+  },
+  {
+   "id": "4113010084:644559f10f427cfc",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4113010084",
+   "title": "培养方案",
+   "url": "https://tmgcxy.hebiace.edu.cn/bksjy/pyfa.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "67864b48abcb98d0",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4113010084",
+   "title": "学科竞赛",
+   "url": "https://xxgcxy.hebiace.edu.cn/xsgz/xkjs.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:34:04.970Z",
+   "unit": "信息工程学院"
   }
  ]
 }

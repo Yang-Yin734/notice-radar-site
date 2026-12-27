@@ -3,13 +3,13 @@
  "name": "贵州师范学院",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-27T09:35:30.786Z",
- "total": 35,
+ "generatedAt": "2026-12-27T16:44:00.047Z",
+ "total": 20,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 7
+   "count": 6
   },
   {
    "sourceId": "education-tzgg",
@@ -20,27 +20,9 @@
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "count": 11
-  },
-  {
-   "sourceId": "data-tzgg",
-   "sourceName": "数学与大数据学院·通知公告",
-   "count": 3
   }
  ],
  "units": [
-  {
-   "id": "化学与材料学院",
-   "name": "化学与材料学院",
-   "sources": [
-    "化学与材料学院·通知公告"
-   ],
-   "count": 11
-  },
   {
    "id": "教育科学学院",
    "name": "教育科学学院",
@@ -55,7 +37,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 7
+   "count": 6
   },
   {
    "id": "马克思主义学院",
@@ -66,12 +48,16 @@
    "count": 6
   },
   {
+   "id": "化学与材料学院",
+   "name": "化学与材料学院",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "数学与大数据学院",
    "name": "数学与大数据学院",
-   "sources": [
-    "数学与大数据学院·通知公告"
-   ],
-   "count": 3
+   "sources": [],
+   "count": 0
   },
   {
    "id": "文学与传媒学院",
@@ -185,21 +171,6 @@
    "unit": "教务"
   },
   {
-   "id": "3ee0e85b2924497c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4152014223",
-   "title": "毕业证书学位证书作废声明",
-   "url": "https://jiaowu.gznc.edu.cn/info/1887/9455.htm",
-   "date": "2026-11-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T04:11:15.460Z",
-   "unit": "教务"
-  },
-  {
    "id": "8da5bef26011d9c5",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -211,6 +182,21 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:11:15.460Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3ee0e85b2924497c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152014223",
+   "title": "毕业证书学位证书作废声明",
+   "url": "https://jiaowu.gznc.edu.cn/info/1887/9455.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:11:15.460Z",
    "unit": "教务"
   },
@@ -271,7 +257,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
    "unit": "教育科学学院"
   },
   {
@@ -286,7 +272,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
    "unit": "教育科学学院"
   },
   {
@@ -301,7 +287,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
    "unit": "教育科学学院"
   },
   {
@@ -316,7 +302,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
    "unit": "教育科学学院"
   },
   {
@@ -331,7 +317,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
    "unit": "教育科学学院"
   },
   {
@@ -346,7 +332,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
    "unit": "教育科学学院"
   },
   {
@@ -361,7 +347,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
    "unit": "教育科学学院"
   },
   {
@@ -376,115 +362,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
    "unit": "教育科学学院"
-  },
-  {
-   "id": "4152014223:7386562255272852",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4152014223",
-   "title": "考试管理",
-   "url": "https://jiaowu.gznc.edu.cn/list_nonav.jsp?urltype=tree.TreeTempUrl&wbtreeid=1976",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:31.095Z",
-   "unit": "教务"
-  },
-  {
-   "id": "04538ec2a409687b",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4152014223",
-   "title": "2023年9月全国计算机等级考试补报名公告",
-   "url": "https://mlb.gznc.edu.cn/info/1127/7450.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-24",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "04e6628433a8a148",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4152014223",
-   "title": "贵州师范学院化学与材料学院2026年硕士研究生复试成绩（一志愿考生）",
-   "url": "https://hxycl.gznc.edu.cn/info/2088/8822.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "0ebb2a5431360f56",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4152014223",
-   "title": "2023年9月全国计算机等级考试报名将于6月26日开始",
-   "url": "https://mlb.gznc.edu.cn/info/1127/7448.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-24",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "10e5e25fec5a92cc",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4152014223",
-   "title": "贵州师范学院化学与材料学院2026年硕士研究生调剂考生进入复试名单（第二轮）",
-   "url": "https://hxycl.gznc.edu.cn/info/2088/8862.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "13748da77a555f58",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4152014223",
-   "title": "贵州师范学院化学与材料学院2025年硕士研究生调剂复试成绩（第一轮）",
-   "url": "https://hxycl.gznc.edu.cn/info/2088/7796.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "3f039994c66c4720",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4152014223",
-   "title": "贵州师范学院化学与材料学院2026年硕士研究生复试成绩（调剂第一轮）",
-   "url": "https://hxycl.gznc.edu.cn/info/2088/8853.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "化学与材料学院"
   },
   {
    "id": "663554cac62cef64",
@@ -499,7 +378,38 @@
    "alsoIn": [],
    "deadline": "2027-11-19",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "c62d2c46266c3f19",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4152014223",
+   "title": "关于普通高等教育本科毕业生学士学位2023年补授予工作的通知",
+   "url": "https://mlb.gznc.edu.cn/info/1127/7451.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "04538ec2a409687b",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4152014223",
+   "title": "2023年9月全国计算机等级考试补报名公告",
+   "url": "https://mlb.gznc.edu.cn/info/1127/7450.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
    "unit": "马克思主义学院"
   },
   {
@@ -515,173 +425,24 @@
    "alsoIn": [],
    "deadline": "2027-07-11",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
    "unit": "马克思主义学院"
   },
   {
-   "id": "7482c443bfb0b7d0",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4152014223",
-   "title": "贵州师范学院化学与材料学院2026年硕士研究生复试成绩（调剂第二轮）",
-   "url": "https://hxycl.gznc.edu.cn/info/2088/8872.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "7d6b244b5771bc91",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4152014223",
-   "title": "贵州师范学院化学与材料学院2026年硕士研究生调剂考生进入复试名单（第一轮）",
-   "url": "https://hxycl.gznc.edu.cn/info/2088/8842.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "8b0a3adfd8c5c55a",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4152014223",
-   "title": "贵州师范学院化学与材料学院2025年硕士研究生调剂复试成绩（第二轮）",
-   "url": "https://hxycl.gznc.edu.cn/info/2088/7822.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "93942a8f9c386ec5",
-   "sourceId": "data-tzgg",
-   "sourceName": "数学与大数据学院·通知公告",
-   "school": "4152014223",
-   "title": "数学与大数据学院2026年硕士研究生复试成绩（调剂第一轮）",
-   "url": "https://mcs.gznc.edu.cn/info/1092/12847.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "数学与大数据学院"
-  },
-  {
-   "id": "9e84fd7cb4701de5",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4152014223",
-   "title": "贵州师范学院2026年全国硕士研究生招生考试第一志愿进入复试人员名单",
-   "url": "https://hxycl.gznc.edu.cn/info/2088/8812.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "adac37c8c197061e",
-   "sourceId": "data-tzgg",
-   "sourceName": "数学与大数据学院·通知公告",
-   "school": "4152014223",
-   "title": "关于举办贵州师范学院数学与大数据学院第一届程序设计竞赛的通知",
-   "url": "https://mcs.gznc.edu.cn/info/1092/13459.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "数学与大数据学院"
-  },
-  {
-   "id": "aebdb5ff426c5ef4",
-   "sourceId": "data-tzgg",
-   "sourceName": "数学与大数据学院·通知公告",
-   "school": "4152014223",
-   "title": "贵州师范学院数学与大数据学院2026年硕士研究生调剂考生进入复试名单（第一轮）",
-   "url": "https://mcs.gznc.edu.cn/info/1092/12836.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "数学与大数据学院"
-  },
-  {
-   "id": "b0fe571de61be229",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4152014223",
-   "title": "贵州师范学院化学与材料学院2026年高层次人才引进公告（第三批面试成绩）",
-   "url": "https://hxycl.gznc.edu.cn/info/2088/9227.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "b3729b0bedfc1279",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4152014223",
-   "title": "贵州师范学院化学与材料学院2026年高层次人才引进公告（第一批面试成绩）",
-   "url": "https://hxycl.gznc.edu.cn/info/2088/8932.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "c62d2c46266c3f19",
+   "id": "0ebb2a5431360f56",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "school": "4152014223",
-   "title": "关于普通高等教育本科毕业生学士学位2023年补授予工作的通知",
-   "url": "https://mlb.gznc.edu.cn/info/1127/7451.htm",
+   "title": "2023年9月全国计算机等级考试报名将于6月26日开始",
+   "url": "https://mlb.gznc.edu.cn/info/1127/7448.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "deadline": "2027-09-24",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
    "unit": "马克思主义学院"
-  },
-  {
-   "id": "e4ee02eccc3b9f7e",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4152014223",
-   "title": "贵州师范学院化学与材料学院2026年高层次人才引进公告（第二批面试成绩）",
-   "url": "https://hxycl.gznc.edu.cn/info/2088/9226.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "化学与材料学院"
   },
   {
    "id": "fcaa542bc0401ef5",
@@ -695,7 +456,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
    "unit": "马克思主义学院"
   }
  ]
