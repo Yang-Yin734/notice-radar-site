@@ -3,7 +3,7 @@
  "name": "广东工商职业技术大学",
  "province": "广东省",
  "city": "肇庆市",
- "generatedAt": "2026-12-27T02:44:54.286Z",
+ "generatedAt": "2026-12-27T09:32:31.831Z",
  "total": 10,
  "bySource": [
   {
@@ -30,10 +30,19 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-27T09:23:34.214Z",
+   "lastSuccessAt": "2026-12-27T09:23:34.214Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
  "items": [
   {
-   "id": "792a5a710385aad8",
+   "id": "2c5c56b02190531b",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4144013721",
@@ -44,11 +53,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:06.771Z",
+   "firstSeenAt": "2026-12-27T09:23:34.235Z",
    "unit": "教务"
   },
   {
-   "id": "6710d2f5709b0ab1",
+   "id": "06a6821dfe36e23d",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4144013721",
@@ -59,11 +68,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:06.771Z",
+   "firstSeenAt": "2026-12-27T09:23:34.235Z",
    "unit": "教务"
   },
   {
-   "id": "a58586901e14f913",
+   "id": "e9a295f9fd52e277",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4144013721",
@@ -74,26 +83,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:06.771Z",
+   "firstSeenAt": "2026-12-27T09:23:34.235Z",
    "unit": "教务"
   },
   {
-   "id": "60a93ff38ce5aaed",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144013721",
-   "title": "[学籍通知]教务字〔2026〕19号关于做好2026届专科毕业生毕业资格审核工作的通知",
-   "url": "https://jwc.gdbtu.edu.cn/info/1863/10013.htm",
-   "date": "2026-04-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:06.771Z",
-   "unit": "教务"
-  },
-  {
-   "id": "77e891a72e7e0ec3",
+   "id": "9059ba4161f6e1f8",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4144013721",
@@ -104,11 +98,26 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:06.771Z",
+   "firstSeenAt": "2026-12-27T09:23:34.235Z",
    "unit": "教务"
   },
   {
-   "id": "0d1ff2805ef51a65",
+   "id": "a0fc5c34addfd553",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144013721",
+   "title": "[学籍通知]教务字〔2026〕19号关于做好2026届专科毕业生毕业资格审核工作的通知",
+   "url": "https://jwc.gdbtu.edu.cn/info/1863/10013.htm",
+   "date": "2026-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:34.235Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fde27b776f584c81",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4144013721",
@@ -119,11 +128,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:06.771Z",
+   "firstSeenAt": "2026-12-27T09:23:34.235Z",
    "unit": "教务"
   },
   {
-   "id": "487a7d0b944417f9",
+   "id": "1b0a2580bef9f650",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4144013721",
@@ -134,11 +143,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:06.771Z",
+   "firstSeenAt": "2026-12-27T09:23:34.235Z",
    "unit": "教务"
   },
   {
-   "id": "d9c51c8d6ee50370",
+   "id": "40e0ba05b6a2a647",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4144013721",
@@ -149,11 +158,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:06.771Z",
+   "firstSeenAt": "2026-12-27T09:23:34.235Z",
    "unit": "教务"
   },
   {
-   "id": "d7ada47d6b2466ae",
+   "id": "d3ff1abfc9090db9",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4144013721",
@@ -164,11 +173,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:06.771Z",
+   "firstSeenAt": "2026-12-27T09:23:34.235Z",
    "unit": "教务"
   },
   {
-   "id": "9264f7a0d7bc185a",
+   "id": "8122c0c99883c07d",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4144013721",
@@ -179,7 +188,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:06.771Z",
+   "firstSeenAt": "2026-12-27T09:23:34.235Z",
    "unit": "教务"
   }
  ]

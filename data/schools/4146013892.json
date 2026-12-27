@@ -3,7 +3,7 @@
  "name": "三亚学院",
  "province": "海南省",
  "city": "三亚市",
- "generatedAt": "2026-12-27T02:45:00.504Z",
+ "generatedAt": "2026-12-27T09:32:31.831Z",
  "total": 4,
  "bySource": [
   {
@@ -30,10 +30,19 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-27T09:27:05.135Z",
+   "lastSuccessAt": "2026-12-27T09:27:05.135Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 28
+  }
+ },
  "items": [
   {
-   "id": "a23377169ac7d5fe",
+   "id": "40501e51324ff342",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4146013892",
@@ -44,11 +53,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:45.831Z",
+   "firstSeenAt": "2026-12-27T09:27:05.156Z",
    "unit": "教务"
   },
   {
-   "id": "18f4abf8241dc444",
+   "id": "b92dab511d96f179",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4146013892",
@@ -59,11 +68,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:45.831Z",
+   "firstSeenAt": "2026-12-27T09:27:05.156Z",
    "unit": "教务"
   },
   {
-   "id": "aaed80c29685c3d8",
+   "id": "794cda1ac2f195ca",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4146013892",
@@ -74,11 +83,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:45.831Z",
+   "firstSeenAt": "2026-12-27T09:27:05.156Z",
    "unit": "教务"
   },
   {
-   "id": "745f5c7909aaf062",
+   "id": "45d0c5f92c9a454a",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4146013892",
@@ -89,7 +98,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:45.831Z",
+   "firstSeenAt": "2026-12-27T09:27:05.156Z",
    "unit": "教务"
   }
  ]
