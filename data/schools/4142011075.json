@@ -3,9 +3,14 @@
  "name": "三峡大学",
  "province": "湖北省",
  "city": "宜昌市",
- "generatedAt": "2026-12-28T09:54:40.997Z",
- "total": 98,
+ "generatedAt": "2026-12-28T10:34:37.718Z",
+ "total": 100,
  "bySource": [
+  {
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "count": 24
+  },
   {
    "sourceId": "art-tzgg",
    "sourceName": "艺术学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "count": 22
   },
   {
    "sourceId": "jwc-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "电气工程学院·通知公告"
    ],
-   "count": 22
+   "count": 24
   },
   {
    "id": "艺术学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "54f5a9c4c0ac09ea",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4142011075",
+   "title": "2026年秋季学期《电力系统分析（一）》期末考试安排",
+   "url": "https://newee.ctgu.edu.cn/info/1022/51102.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T10:26:28.983Z",
+   "unit": "电气工程学院"
+  },
   {
    "id": "41a52a45800a27c8",
    "sourceId": "art-tzgg",
@@ -1570,6 +1585,22 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:15.237Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "331e202dcb74a708",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4142011075",
+   "title": "电气工程学院2026级本科学生转专业资格审核合格名单公示",
+   "url": "https://newee.ctgu.edu.cn/info/1074/51112.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T10:26:28.983Z",
    "unit": "电气工程学院"
   },
   {

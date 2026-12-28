@@ -3,9 +3,14 @@
  "name": "湖南师范大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-28T09:55:46.015Z",
- "total": 56,
+ "generatedAt": "2026-12-28T10:35:43.100Z",
+ "total": 57,
  "bySource": [
+  {
+   "sourceId": "msxy-tzgg",
+   "sourceName": "美术学院·通知公告",
+   "count": 2
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "fxy-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "msxy-tzgg",
-   "sourceName": "美术学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
@@ -84,7 +84,7 @@
    "sources": [
     "美术学院·通知公告"
    ],
-   "count": 1
+   "count": 2
   },
   {
    "id": "旅游学院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "6a948ffc7e29b92e",
+   "sourceId": "msxy-tzgg",
+   "sourceName": "美术学院·通知公告",
+   "school": "hunnu",
+   "title": "我院举办拔尖创新人才培育首场大创项目立项分享会",
+   "url": "https://msxy.hunnu.edu.cn/info/10515/92366.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T10:29:50.564Z",
+   "unit": "美术学院"
+  },
   {
    "id": "46394a4349c53af4",
    "sourceId": "jwc-tzgg",

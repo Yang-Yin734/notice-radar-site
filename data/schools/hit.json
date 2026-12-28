@@ -3,9 +3,14 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-28T09:55:44.356Z",
- "total": 90,
+ "generatedAt": "2026-12-28T10:35:41.436Z",
+ "total": 91,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 17
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -35,11 +40,6 @@
    "sourceId": "sme-tzgg",
    "sourceName": "机电工程学院·通知公告",
    "count": 15
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "count": 16
   }
  ],
  "units": [
@@ -57,7 +57,7 @@
    "sources": [
     "数学学院·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "机电工程学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "188474f85da59678",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hit",
+   "title": "数学学院关于2026年度考核结果公示的通知",
+   "url": "https://math.hit.edu.cn/2026/1228/c10232a410018/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T10:29:55.027Z",
+   "unit": "数学学院"
+  },
   {
    "id": "464ed96968f7f216",
    "sourceId": "jwc-tzgg",

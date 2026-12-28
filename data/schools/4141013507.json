@@ -3,9 +3,14 @@
  "name": "郑州工商学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-28T09:54:35.448Z",
- "total": 39,
+ "generatedAt": "2026-12-28T10:34:32.056Z",
+ "total": 40,
  "bySource": [
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "engineering-tzgg",
-   "sourceName": "工学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "law-tzgg",
@@ -60,20 +60,20 @@
    "count": 8
   },
   {
+   "id": "工学院",
+   "name": "工学院",
+   "sources": [
+    "工学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 6
-  },
-  {
-   "id": "工学院",
-   "name": "工学院",
-   "sources": [
-    "工学院·通知公告"
-   ],
-   "count": 5
   },
   {
    "id": "信息工程学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "cdb45d3007e8556b",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工学院·通知公告",
+   "school": "4141013507",
+   "title": "郑州工商学院工学院2027年“挑战杯” 大学生课外学术科技作品竞赛的通知",
+   "url": "http://gxy.ztbu.edu.cn/2026_12/28_17/content-79899.html",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T10:25:40.829Z",
+   "unit": "工学院"
+  },
   {
    "id": "75132416cf90dbf8",
    "sourceId": "jwc-tzgg",

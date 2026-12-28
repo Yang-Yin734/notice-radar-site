@@ -3,28 +3,28 @@
  "name": "大连理工大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-28T09:55:38.607Z",
- "total": 103,
+ "generatedAt": "2026-12-28T10:35:35.765Z",
+ "total": 105,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 26
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 18
+  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与技术学院·通知公告",
    "count": 12
   },
   {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "count": 25
-  },
-  {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
    "count": 20
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "count": 17
   },
   {
    "sourceId": "jwc-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "物理学院·通知公告"
    ],
-   "count": 25
+   "count": 26
   },
   {
    "id": "经济管理学院",
@@ -73,7 +73,7 @@
    "sources": [
     "机械工程学院·通知公告"
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "计算机科学与技术学院",
@@ -203,6 +203,36 @@
   }
  },
  "items": [
+  {
+   "id": "0706a27bf17b0710",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "dlut",
+   "title": "关于物理学院2027届优秀毕业生评选结果的公示",
+   "url": "https://physics.dlut.edu.cn/info/1501/27471.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T10:29:38.700Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "7eed913c322bd989",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "dlut",
+   "title": "2027年度机械工程学院“卓优计划”博士研究生拟录取名单（12月批次）公示",
+   "url": "https://me.dlut.edu.cn/info/1064/25067.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T10:29:38.700Z",
+   "unit": "机械工程学院"
+  },
   {
    "id": "d8324222247c57ca",
    "sourceId": "cs-tzgg",

@@ -3,9 +3,14 @@
  "name": "湘潭大学",
  "province": "湖南省",
  "city": "湘潭市",
- "generatedAt": "2026-12-28T09:54:46.501Z",
- "total": 82,
+ "generatedAt": "2026-12-28T10:34:43.283Z",
+ "total": 83,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学学部·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
    "count": 22
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学学部·通知公告",
-   "count": 8
   },
   {
    "sourceId": "literature-tzgg",
@@ -89,7 +89,7 @@
    "sources": [
     "法学学部·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "教务",
@@ -155,6 +155,21 @@
   }
  },
  "items": [
+  {
+   "id": "a2145df3a9431f74",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学学部·通知公告",
+   "school": "4143010530",
+   "title": "法学学部2027年“硕博连读”“申请-考核”制博士研究生招生综合能力考核成绩公示",
+   "url": "https://law.xtu.edu.cn/info/1091/8338.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T10:26:26.098Z",
+   "unit": "法学学部"
+  },
   {
    "id": "2e8fcd9062a0cb4e",
    "sourceId": "jwc-tzgg",

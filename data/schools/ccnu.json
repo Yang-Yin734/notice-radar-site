@@ -3,9 +3,14 @@
  "name": "华中师范大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-28T09:55:35.920Z",
- "total": 54,
+ "generatedAt": "2026-12-28T10:35:33.006Z",
+ "total": 55,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 7
   }
  ],
  "units": [
@@ -68,7 +68,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "数学与统计学学院",
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "003b9e68994404c4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "ccnu",
+   "title": "2026级本科生大学英语课程免修名单公示",
+   "url": "https://jwc.ccnu.edu.cn/info/1102/29641.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T10:29:10.093Z",
+   "unit": "教务处"
+  },
   {
    "id": "4965bc98d40b6ef9",
    "sourceId": "chem-tzgg",

@@ -3,18 +3,18 @@
  "name": "北京师范大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-28T09:55:35.035Z",
- "total": 87,
+ "generatedAt": "2026-12-28T10:35:32.073Z",
+ "total": 89,
  "bySource": [
+  {
+   "sourceId": "psych-tzgg",
+   "sourceName": "心理学部·通知公告",
+   "count": 14
+  },
   {
    "sourceId": "jwb-tzgg",
    "sourceName": "教务部·通知公告",
    "count": 40
-  },
-  {
-   "sourceId": "psych-tzgg",
-   "sourceName": "心理学部·通知公告",
-   "count": 13
   },
   {
    "sourceId": "literature-tzgg",
@@ -22,14 +22,14 @@
    "count": 5
   },
   {
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "count": 15
+  },
+  {
    "sourceId": "history-tzgg",
    "sourceName": "历史学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "philosophy-tzgg",
-   "sourceName": "哲学院·通知公告",
-   "count": 14
   },
   {
    "sourceId": "physics-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "哲学院·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "心理学部",
@@ -60,7 +60,7 @@
    "sources": [
     "心理学部·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "历史学院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "ffbf42c66ae436de",
+   "sourceId": "psych-tzgg",
+   "sourceName": "心理学部·通知公告",
+   "school": "bnu",
+   "title": "【通知】北京师范大学心理学部2027年学术学位博士研究生招生复试通知",
+   "url": "https://psych.bnu.edu.cn/xwzx/tzgg/a0b968de78ae4399ad4701fc21bfb341.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T10:29:26.854Z",
+   "unit": "心理学部"
+  },
   {
    "id": "04757f1fdef6e1df",
    "sourceId": "jwb-tzgg",
@@ -1021,6 +1036,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:28:44.657Z",
    "unit": "文学院"
+  },
+  {
+   "id": "d4835f513449a32e",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "2027年哲学学院学术型博士研究生招生外语能力考查合格名单及复试名单公示",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T10:29:26.854Z",
+   "unit": "哲学院"
   },
   {
    "id": "87921452f4a0e62b",
