@@ -3,13 +3,13 @@
  "name": "鲁东大学",
  "province": "山东省",
  "city": "烟台市",
- "generatedAt": "2026-12-28T09:54:21.787Z",
- "total": 7,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 6,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 6
+   "count": 5
   },
   {
    "sourceId": "sem-tzgg",
@@ -24,7 +24,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 6
+   "count": 5
   },
   {
    "id": "商学院",
@@ -76,32 +76,32 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:26:26.100Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:22.791Z",
+   "lastSuccessAt": "2026-12-28T20:52:22.791Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "chem-tzgg": {
    "name": "化学与材料科学学院·通知公告",
-   "checkedAt": "2026-12-27T21:26:24.988Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:20.937Z",
+   "lastSuccessAt": "2026-12-28T20:52:20.937Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   },
   "sem-tzgg": {
    "name": "商学院·通知公告",
-   "checkedAt": "2026-12-27T21:26:24.988Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:20.937Z",
+   "lastSuccessAt": "2026-12-28T20:52:20.937Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   },
   "education-tzgg": {
    "name": "教育学院·通知公告",
-   "checkedAt": "2026-12-27T21:26:24.988Z",
-   "lastSuccessAt": "2026-12-27T21:26:24.988Z",
+   "checkedAt": "2026-12-28T20:52:20.937Z",
+   "lastSuccessAt": "2026-12-28T20:52:20.937Z",
    "outcome": "ok",
    "status": 200,
    "items": 33
@@ -121,7 +121,7 @@
    "alsoIn": [],
    "deadline": "2027-01-12",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T06:24:49.293Z",
+   "firstSeenAt": "2026-12-28T20:52:22.822Z",
    "unit": "教务"
   },
   {
@@ -136,11 +136,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-25T00:25:09.789Z",
+   "firstSeenAt": "2026-12-28T20:52:22.822Z",
    "unit": "教务"
   },
   {
-   "id": "b6c658971dd79856",
+   "id": "3572ef9fb4616c63",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4137010451",
@@ -151,11 +151,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T08:25:20.464Z",
+   "firstSeenAt": "2026-12-28T20:52:22.822Z",
    "unit": "教务"
   },
   {
-   "id": "c1870a2412f4f6af",
+   "id": "63e1134a5f72c8c9",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4137010451",
@@ -166,11 +166,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:31.398Z",
+   "firstSeenAt": "2026-12-28T20:52:22.822Z",
    "unit": "教务"
   },
   {
-   "id": "f6ee7d82f10c6a7d",
+   "id": "7de286c9be2c5d3d",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4137010451",
@@ -181,22 +181,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:31.398Z",
-   "unit": "教务"
-  },
-  {
-   "id": "d70a63692f9804fa",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4137010451",
-   "title": "鲁大教字〔2026〕141号关于毕业生线上图像信息采集的通知",
-   "url": "https://jwc.ldu.edu.cn/info/1005/3400.htm",
-   "date": "2026-11-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.398Z",
+   "firstSeenAt": "2026-12-28T20:52:22.822Z",
    "unit": "教务"
   },
   {
@@ -211,7 +196,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:54.760Z",
+   "firstSeenAt": "2026-12-28T20:52:20.967Z",
    "unit": "商学院"
   }
  ]

@@ -3,8 +3,8 @@
  "name": "安徽科技学院",
  "province": "安徽省",
  "city": "滁州市",
- "generatedAt": "2026-12-28T09:54:05.733Z",
- "total": 14,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 23,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -19,7 +19,12 @@
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学与材料工程学院·通知公告",
-   "count": 1
+   "count": 8
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
@@ -32,6 +37,14 @@
    "count": 9
   },
   {
+   "id": "化学与材料工程学院",
+   "name": "化学与材料工程学院",
+   "sources": [
+    "化学与材料工程学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
    "id": "管理学院",
    "name": "管理学院",
    "sources": [
@@ -40,18 +53,12 @@
    "count": 4
   },
   {
-   "id": "化学与材料工程学院",
-   "name": "化学与材料工程学院",
-   "sources": [
-    "化学与材料工程学院·通知公告"
-   ],
-   "count": 1
-  },
-  {
    "id": "人文与外国语学院",
    "name": "人文与外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "人文与外国语学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -80,7 +87,40 @@
    "unit": "人文与外国语学院"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "sem-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-28T20:46:21.554Z",
+   "lastSuccessAt": "2026-12-28T20:46:21.554Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 32
+  },
+  "chem-tzgg": {
+   "name": "化学与材料工程学院·通知公告",
+   "checkedAt": "2026-12-28T20:46:21.554Z",
+   "lastSuccessAt": "2026-12-28T20:46:21.554Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
+  },
+  "foreign-tzgg": {
+   "name": "人文与外国语学院·通知公告",
+   "checkedAt": "2026-12-28T20:46:21.554Z",
+   "lastSuccessAt": "2026-12-28T20:46:21.554Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T20:46:23.815Z",
+   "lastSuccessAt": "2026-12-28T20:46:23.815Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  }
+ },
  "items": [
   {
    "id": "1a8f267729e06665",
@@ -94,7 +134,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
    "unit": "教务"
   },
   {
@@ -109,7 +149,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
    "unit": "教务"
   },
   {
@@ -124,7 +164,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
    "unit": "教务"
   },
   {
@@ -139,7 +179,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
    "unit": "教务"
   },
   {
@@ -155,7 +195,7 @@
    "alsoIn": [],
    "deadline": "2026-08-21",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
    "unit": "教务"
   },
   {
@@ -170,7 +210,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
    "unit": "教务"
   },
   {
@@ -185,7 +225,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
    "unit": "教务"
   },
   {
@@ -200,7 +240,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
    "unit": "教务"
   },
   {
@@ -215,7 +255,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
    "unit": "教务"
   },
   {
@@ -230,7 +270,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:51.220Z",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
    "unit": "管理学院"
   },
   {
@@ -245,7 +285,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:51.220Z",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
    "unit": "管理学院"
   },
   {
@@ -260,7 +300,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:51.220Z",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
    "unit": "管理学院"
   },
   {
@@ -275,7 +315,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:51.220Z",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
    "unit": "管理学院"
   },
   {
@@ -290,8 +330,147 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:25:01.641Z",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
    "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "3120584f66136611",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "化学与材料工程学院 2026-2027学年第一学期教材征选情况公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/13823.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "fe1bda49351b77f2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "化学与材料工程学院2025-2026学年第二学期教材选用公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/12483.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-21",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "d529b4468b5830f1",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "关于2025年第四季度党费收缴情况的公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/12093.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "4780c2afbdff2dd6",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "化学与材料工程学院2024—2025学年本科生国家励志奖学金评审工作结果公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/11393.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-10-09",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "750ef65fc90a0dcd",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "化学与材料工程学院2025-2026学年国家助学金评审工作结果公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/11383.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-10-09",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "8f1f773a564bd37a",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "2025—2026学年化学与材料工程学院家庭经济困难学生认定工作结果公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/11293.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-24",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "03c94563d2c1939d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "化学与材料工程学院党委各党支部2025年7-9月党费交纳情况公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/11263.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "cdf73b4a15ae1525",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4134010879",
+   "title": "关于选拔安徽科技工程大学人文与外国语学院师范生教学技能竞赛实验班学员的通知",
+   "url": "https://www.ahstu.edu.cn/wyxy/info/1042/13303.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "f59bfe51e6aad839",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4134010879",
+   "title": "“2025年全国大学生英语竞赛”初赛获奖名单",
+   "url": "https://www.ahstu.edu.cn/wyxy/info/1042/10977.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "人文与外国语学院"
   }
  ]
 }

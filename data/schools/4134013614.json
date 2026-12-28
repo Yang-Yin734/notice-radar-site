@@ -3,7 +3,7 @@
  "name": "马鞍山学院",
  "province": "安徽省",
  "city": "马鞍山市",
- "generatedAt": "2026-12-28T09:54:06.614Z",
+ "generatedAt": "2026-12-28T20:55:56.722Z",
  "total": 6,
  "bySource": [
   {
@@ -30,7 +30,16 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T20:46:37.706Z",
+   "lastSuccessAt": "2026-12-28T20:46:37.706Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
  "items": [
   {
    "id": "cb64ad180816d561",
@@ -45,11 +54,11 @@
    "deadline": "2026-12-25",
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T02:23:35.302Z",
+   "firstSeenAt": "2026-12-28T20:46:37.732Z",
    "unit": "教务"
   },
   {
-   "id": "0f045d2229496b9d",
+   "id": "a9607044e5098c69",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4134013614",
@@ -61,11 +70,11 @@
    "alsoIn": [],
    "deadline": "2026-11-30",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:53.596Z",
+   "firstSeenAt": "2026-12-28T20:46:37.732Z",
    "unit": "教务"
   },
   {
-   "id": "1277d182e0418f01",
+   "id": "69502054361cb162",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4134013614",
@@ -76,11 +85,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:53.596Z",
+   "firstSeenAt": "2026-12-28T20:46:37.732Z",
    "unit": "教务"
   },
   {
-   "id": "fd2d26fec1097fa3",
+   "id": "0b5d340482bb2314",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4134013614",
@@ -90,13 +99,13 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2027-09-18",
+   "deadline": "2026-09-18",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:53.596Z",
+   "firstSeenAt": "2026-12-28T20:46:37.732Z",
    "unit": "教务"
   },
   {
-   "id": "7aa1ecf45fe1d7ff",
+   "id": "056a386bab357ca0",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4134013614",
@@ -107,11 +116,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:53.596Z",
+   "firstSeenAt": "2026-12-28T20:46:37.732Z",
    "unit": "教务"
   },
   {
-   "id": "6194f4a6dcc58622",
+   "id": "02c03635bc68b40a",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4134013614",
@@ -122,7 +131,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:53.596Z",
+   "firstSeenAt": "2026-12-28T20:46:37.732Z",
    "unit": "教务"
   }
  ]

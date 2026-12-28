@@ -3,23 +3,23 @@
  "name": "郑州轻工业大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-28T09:54:28.585Z",
- "total": 37,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 31,
  "bySource": [
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机与人工智能学院·通知公告",
-   "count": 11
+   "count": 10
   },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 12
+   "count": 8
   },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与信息科学学院·通知公告",
-   "count": 3
+   "count": 2
   },
   {
    "sourceId": "software-tzgg",
@@ -39,20 +39,20 @@
  ],
  "units": [
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 12
-  },
-  {
    "id": "计算机与人工智能学院",
    "name": "计算机与人工智能学院",
    "sources": [
     "计算机与人工智能学院·通知公告"
    ],
-   "count": 11
+   "count": 10
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "经济与管理学院",
@@ -71,18 +71,18 @@
    "count": 4
   },
   {
-   "id": "数学与信息科学学院",
-   "name": "数学与信息科学学院",
-   "sources": [
-    "数学与信息科学学院·通知公告"
-   ],
-   "count": 3
-  },
-  {
    "id": "软件学院",
    "name": "软件学院",
    "sources": [
     "软件学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "数学与信息科学学院",
+   "name": "数学与信息科学学院",
+   "sources": [
+    "数学与信息科学学院·通知公告"
    ],
    "count": 2
   }
@@ -128,48 +128,48 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:29:31.266Z",
-   "lastSuccessAt": "2026-12-27T21:29:31.266Z",
+   "checkedAt": "2026-12-28T20:54:44.198Z",
+   "lastSuccessAt": "2026-12-28T20:54:44.198Z",
    "outcome": "ok",
    "status": 200,
    "items": 26
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:29.290Z",
-   "lastSuccessAt": "2026-12-27T21:29:29.290Z",
+   "checkedAt": "2026-12-28T20:54:42.629Z",
+   "lastSuccessAt": "2026-12-28T20:54:42.629Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
   },
   "software-tzgg": {
    "name": "软件学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:29.290Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:42.629Z",
+   "lastSuccessAt": "2026-12-28T20:54:42.629Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "cs-tzgg": {
    "name": "计算机与人工智能学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:29.290Z",
-   "lastSuccessAt": "2026-12-27T21:29:29.290Z",
+   "checkedAt": "2026-12-28T20:54:42.629Z",
+   "lastSuccessAt": "2026-12-28T20:54:42.629Z",
    "outcome": "ok",
    "status": 200,
    "items": 38
   },
   "math-tzgg": {
    "name": "数学与信息科学学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:29.290Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:42.629Z",
+   "lastSuccessAt": "2026-12-28T20:54:42.629Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
   },
   "econ-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:29.290Z",
-   "lastSuccessAt": "2026-12-27T21:29:29.290Z",
+   "checkedAt": "2026-12-28T20:54:42.629Z",
+   "lastSuccessAt": "2026-12-28T20:54:42.629Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
@@ -188,7 +188,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T10:25:44.373Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "计算机与人工智能学院"
   },
   {
@@ -203,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-23T02:26:40.420Z",
+   "firstSeenAt": "2026-12-27T21:29:31.290Z",
    "unit": "教务"
   },
   {
@@ -218,7 +218,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-22T04:27:27.157Z",
+   "firstSeenAt": "2026-12-28T20:54:42.658Z",
    "unit": "数学与信息科学学院"
   },
   {
@@ -233,7 +233,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:25:38.138Z",
+   "firstSeenAt": "2026-12-27T21:29:31.290Z",
    "unit": "教务"
   },
   {
@@ -248,22 +248,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:11.018Z",
-   "unit": "教务"
-  },
-  {
-   "id": "40b9579d610e3cbc",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141010462",
-   "title": "严肃考试纪律，拒绝考试作弊 ——致全体同学的一封信",
-   "url": "https://jwc.zzuli.edu.cn/2026/1209/c3160a365736/page.htm",
-   "date": "2026-12-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:11.018Z",
+   "firstSeenAt": "2026-12-27T21:29:31.290Z",
    "unit": "教务"
   },
   {
@@ -278,7 +263,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:11.018Z",
+   "firstSeenAt": "2026-12-27T21:29:31.290Z",
+   "unit": "教务"
+  },
+  {
+   "id": "40b9579d610e3cbc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010462",
+   "title": "严肃考试纪律，拒绝考试作弊 ——致全体同学的一封信",
+   "url": "https://jwc.zzuli.edu.cn/2026/1209/c3160a365736/page.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:31.290Z",
    "unit": "教务"
   },
   {
@@ -293,7 +293,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:11.018Z",
+   "firstSeenAt": "2026-12-27T21:29:31.290Z",
    "unit": "教务"
   },
   {
@@ -308,7 +308,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:11.018Z",
+   "firstSeenAt": "2026-12-27T21:29:31.290Z",
    "unit": "教务"
   },
   {
@@ -323,38 +323,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:11.018Z",
+   "firstSeenAt": "2026-12-27T21:29:31.290Z",
    "unit": "教务"
-  },
-  {
-   "id": "3a8f43e9e7dabff0",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与信息科学学院·通知公告",
-   "school": "4141010462",
-   "title": "【数心护航】数学与信息科学学院召开2027届毕业生就业动员大会",
-   "url": "https://xk.zzuli.edu.cn/2026/1015/c20029a361521/page.htm",
-   "date": "2026-10-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:01.333Z",
-   "unit": "数学与信息科学学院"
-  },
-  {
-   "id": "01fbf631afd95092",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与人工智能学院·通知公告",
-   "school": "4141010462",
-   "title": "2026年计算机与人工智能学院国家助学金公示",
-   "url": "https://cs.zzuli.edu.cn/2026/1004/c21495a360918/page.htm",
-   "date": "2026-10-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T12:26:53.217Z",
-   "unit": "计算机与人工智能学院"
   },
   {
    "id": "424e66ed7270b3bf",
@@ -368,71 +338,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T12:26:53.217Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "计算机与人工智能学院"
   },
   {
-   "id": "86aef58411b51028",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "01fbf631afd95092",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
    "school": "4141010462",
-   "title": "“正大杯”第十七届全国大学生市场调查与分析大赛参赛报名通知",
-   "url": "https://jwc.zzuli.edu.cn/2026/0930/c3160a360736/page.htm",
-   "date": "2026-09-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-20",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:11.018Z",
-   "unit": "教务"
-  },
-  {
-   "id": "73a4e22d880c4d84",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141010462",
-   "title": "关于做好2026级本科新生学籍信息自查工作的通知",
-   "url": "https://jwc.zzuli.edu.cn/2026/0921/c3160a359835/page.htm",
-   "date": "2026-09-21",
+   "title": "2026年计算机与人工智能学院国家助学金公示",
+   "url": "https://cs.zzuli.edu.cn/2026/1004/c21495a360918/page.htm",
+   "date": "2026-10-04",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:11.018Z",
-   "unit": "教务"
-  },
-  {
-   "id": "15e1c3eb7df7fade",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141010462",
-   "title": "关于进行2026-2027学年第一学期《大学体育1》网上选课的通知",
-   "url": "https://jwc.zzuli.edu.cn/2026/0920/c3160a359692/page.htm",
-   "date": "2026-09-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-09-22",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:11.018Z",
-   "unit": "教务"
-  },
-  {
-   "id": "d8f7518a425083c4",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141010462",
-   "title": "关于全国大学英语四六级考试跨校区报名的通知",
-   "url": "https://jwc.zzuli.edu.cn/2026/0920/c3160a359592/page.htm",
-   "date": "2026-09-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-09-23",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:11.018Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
+   "unit": "计算机与人工智能学院"
   },
   {
    "id": "57ec6e672c246a5b",
@@ -446,8 +368,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:26:53.217Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "ee2971bfa7c663fc",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件学院·通知公告",
+   "school": "4141010462",
+   "title": "关于软件学院2027年推荐优秀应届本科毕业生免试攻读研究生名单的公示",
+   "url": "https://soft.zzuli.edu.cn/2026/0910/c5932a358846/page.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:42.658Z",
+   "unit": "软件学院"
   },
   {
    "id": "9a0e30083a2a8285",
@@ -461,37 +398,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:26:53.217Z",
-   "unit": "计算机与人工智能学院"
-  },
-  {
-   "id": "f7eef6c3609bfef3",
-   "sourceId": "software-tzgg",
-   "sourceName": "软件学院·通知公告",
-   "school": "4141010462",
-   "title": "关于软件学院2027年推荐优秀应届本科毕业生免试攻读研究生名单的公示",
-   "url": "https://soft.zzuli.edu.cn/2026/0910/c5932a358846/page.htm",
-   "date": "2026-09-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:01.333Z",
-   "unit": "软件学院"
-  },
-  {
-   "id": "de0460a9fdb363d5",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与人工智能学院·通知公告",
-   "school": "4141010462",
-   "title": "计算机与人工智能学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则",
-   "url": "https://cs.zzuli.edu.cn/2026/0906/c21495a358451/page.htm",
-   "date": "2026-09-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:26:53.217Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "计算机与人工智能学院"
   },
   {
@@ -506,7 +413,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:01.333Z",
+   "firstSeenAt": "2026-12-28T20:54:42.658Z",
    "unit": "数学与信息科学学院"
   },
   {
@@ -521,8 +428,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:01.333Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "de0460a9fdb363d5",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4141010462",
+   "title": "计算机与人工智能学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则",
+   "url": "https://cs.zzuli.edu.cn/2026/0906/c21495a358451/page.htm",
+   "date": "2026-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
+   "unit": "计算机与人工智能学院"
   },
   {
    "id": "9616a8c6ce626520",
@@ -536,7 +458,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:01.333Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "外国语学院"
   },
   {
@@ -551,22 +473,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:26:53.217Z",
-   "unit": "计算机与人工智能学院"
-  },
-  {
-   "id": "03703713f0e3d686",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与人工智能学院·通知公告",
-   "school": "4141010462",
-   "title": "职务科研成果赋权公示",
-   "url": "https://cs.zzuli.edu.cn/2026/0126/c21499a345014/page.htm",
-   "date": "2026-01-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:26:53.217Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "计算机与人工智能学院"
   },
   {
@@ -581,7 +488,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:26:53.217Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "03703713f0e3d686",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4141010462",
+   "title": "职务科研成果赋权公示",
+   "url": "https://cs.zzuli.edu.cn/2026/0126/c21499a345014/page.htm",
+   "date": "2026-01-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "计算机与人工智能学院"
   },
   {
@@ -597,26 +519,11 @@
    "alsoIn": [],
    "deadline": "2025-09-30",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T12:26:53.217Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "计算机与人工智能学院"
   },
   {
-   "id": "63e5ad7772a7bd36",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与人工智能学院·通知公告",
-   "school": "4141010462",
-   "title": "计算机科学与技术学院2025-2026学年家庭经济困难学生结果公示",
-   "url": "https://cs.zzuli.edu.cn/2025/0917/c21495a338539/page.htm",
-   "date": "2025-09-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:26:53.217Z",
-   "unit": "计算机与人工智能学院"
-  },
-  {
-   "id": "95a4f2088e624d57",
+   "id": "11e49e98ecfb9fb2",
    "sourceId": "software-tzgg",
    "sourceName": "软件学院·通知公告",
    "school": "4141010462",
@@ -627,7 +534,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:01.333Z",
+   "firstSeenAt": "2026-12-28T20:54:42.658Z",
    "unit": "软件学院"
   },
   {
@@ -642,7 +549,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:01.333Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "经济与管理学院"
   },
   {
@@ -657,7 +564,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:01.333Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "外国语学院"
   },
   {
@@ -673,7 +580,7 @@
    "alsoIn": [],
    "deadline": "2024-10-11",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:01.333Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "经济与管理学院"
   },
   {
@@ -688,7 +595,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:01.333Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "经济与管理学院"
   },
   {
@@ -703,7 +610,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:01.333Z",
+   "firstSeenAt": "2026-12-28T20:54:42.658Z",
    "unit": "经济与管理学院"
   },
   {
@@ -718,7 +625,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:01.333Z",
+   "firstSeenAt": "2026-12-27T21:29:29.317Z",
    "unit": "外国语学院"
   },
   {

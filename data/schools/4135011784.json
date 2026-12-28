@@ -3,13 +3,13 @@
  "name": "仰恩大学",
  "province": "福建省",
  "city": "泉州市",
- "generatedAt": "2026-12-28T09:54:10.742Z",
- "total": 28,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 24,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 1
   },
   {
    "sourceId": "literature-tzgg",
@@ -50,7 +50,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
+   "count": 1
   },
   {
    "id": "经济学院",
@@ -90,11 +90,35 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:03:46.049Z",
-   "lastSuccessAt": "2026-12-14T04:03:46.049Z",
+   "checkedAt": "2026-12-28T20:48:21.888Z",
+   "lastSuccessAt": "2026-12-28T20:48:21.888Z",
    "outcome": "ok",
    "status": 200,
    "items": 30
+  },
+  "literature-tzgg": {
+   "name": "人文学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:20.567Z",
+   "lastSuccessAt": "2026-12-28T20:48:20.567Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "accounting-tzgg": {
+   "name": "会计学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:20.567Z",
+   "lastSuccessAt": "2026-12-28T20:48:20.567Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "econ-tzgg": {
+   "name": "经济学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:20.567Z",
+   "lastSuccessAt": "2026-12-28T20:48:20.567Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
  "items": [
@@ -114,7 +138,7 @@
    "unit": "教务"
   },
   {
-   "id": "d9f042884f2a379e",
+   "id": "29f3757d69b805ca",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "4135011784",
@@ -125,11 +149,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "人文学院"
   },
   {
-   "id": "d9e1289b81aa5d25",
+   "id": "eeae956443188498",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "4135011784",
@@ -140,11 +164,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "人文学院"
   },
   {
-   "id": "e4cb50e25b38714c",
+   "id": "4e2c8a0c5fa75fde",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "4135011784",
@@ -155,7 +179,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "人文学院"
   },
   {
@@ -170,7 +194,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "会计学院"
   },
   {
@@ -186,7 +210,7 @@
    "alsoIn": [],
    "deadline": "2026-05-10",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "会计学院"
   },
   {
@@ -202,11 +226,11 @@
    "alsoIn": [],
    "deadline": "2026-12-31",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "会计学院"
   },
   {
-   "id": "50ad380d1477fa63",
+   "id": "e276c6a644080015",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "4135011784",
@@ -217,11 +241,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "人文学院"
   },
   {
-   "id": "2a39b5371d4e27a9",
+   "id": "841d1f9cb5283123",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "4135011784",
@@ -232,11 +256,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "人文学院"
   },
   {
-   "id": "8c4cfc2f310c2fd9",
+   "id": "50eee82f6809a010",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "4135011784",
@@ -247,11 +271,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "人文学院"
   },
   {
-   "id": "49373c86cdaad5c5",
+   "id": "4e147243b5ab90f5",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "4135011784",
@@ -262,11 +286,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "人文学院"
   },
   {
-   "id": "c49d0fc1895d022c",
+   "id": "a7bc9f4b4b29fbf6",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "4135011784",
@@ -277,11 +301,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "人文学院"
   },
   {
-   "id": "d1f67da251cc9cee",
+   "id": "af3660dbf2c15c8f",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "4135011784",
@@ -292,7 +316,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "人文学院"
   },
   {
@@ -307,7 +331,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "会计学院"
   },
   {
@@ -322,7 +346,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "会计学院"
   },
   {
@@ -338,7 +362,7 @@
    "alsoIn": [],
    "deadline": "2025-02-17",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "经济学院"
   },
   {
@@ -353,11 +377,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "会计学院"
   },
   {
-   "id": "17e05017142ed8b9",
+   "id": "6269f4cc1eec778a",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "4135011784",
@@ -368,11 +392,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "人文学院"
   },
   {
-   "id": "e299691cec7b9311",
+   "id": "8fd8e69739b2b3d3",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "4135011784",
@@ -383,11 +407,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "人文学院"
   },
   {
-   "id": "2ecca4571b7195a8",
+   "id": "be5bcb2a9813c2fb",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "4135011784",
@@ -398,11 +422,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "人文学院"
   },
   {
-   "id": "95ece0e9c3167d14",
+   "id": "92b71bd96c211353",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
    "school": "4135011784",
@@ -413,7 +437,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:57.536Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "人文学院"
   },
   {
@@ -428,23 +452,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "会计学院"
-  },
-  {
-   "id": "8cbe5206a1e38dcc",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135011784",
-   "title": "学位认证报告申请步骤",
-   "url": "https://jwb.yeu.edu.cn/2023/1226/c60a42087/page.htm",
-   "date": "2023-12-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:12.896Z",
-   "unit": "教务"
   },
   {
    "id": "7e14833d12fdebfb",
@@ -459,53 +468,8 @@
    "alsoIn": [],
    "deadline": "2023-12-31",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "会计学院"
-  },
-  {
-   "id": "d19377db040d4c99",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135011784",
-   "title": "成绩核查流程图",
-   "url": "https://jwb.yeu.edu.cn/2022/1125/c60a33834/page.htm",
-   "date": "2022-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:12.896Z",
-   "unit": "教务"
-  },
-  {
-   "id": "e152d0c6a117ff6e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135011784",
-   "title": "学籍异动（休学、退学、复学）办理流程",
-   "url": "https://jwb.yeu.edu.cn/2022/1125/c60a33832/page.htm",
-   "date": "2022-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:12.896Z",
-   "unit": "教务"
-  },
-  {
-   "id": "f0f6f55c81555fa8",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135011784",
-   "title": "毕业生补办毕业证明书、学士学位证明办事流程",
-   "url": "https://jwb.yeu.edu.cn/2022/1125/c60a33837/page.htm",
-   "date": "2022-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:12.896Z",
-   "unit": "教务"
   },
   {
    "id": "6fe705799c380114",
@@ -520,7 +484,7 @@
    "alsoIn": [],
    "deadline": "2022-12-31",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T08:24:14.639Z",
+   "firstSeenAt": "2026-12-28T20:48:20.596Z",
    "unit": "会计学院"
   }
  ]

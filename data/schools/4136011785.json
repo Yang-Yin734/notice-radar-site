@@ -3,7 +3,7 @@
  "name": "江西职业技术大学",
  "province": "江西省",
  "city": "九江市",
- "generatedAt": "2026-12-28T09:54:15.849Z",
+ "generatedAt": "2026-12-28T20:55:56.722Z",
  "total": 42,
  "bySource": [
   {
@@ -121,51 +121,51 @@
  "sourceChecks": {
   "electrical-tzgg": {
    "name": "电气工程学院·通知公告",
-   "checkedAt": "2026-12-27T21:23:35.965Z",
-   "lastSuccessAt": "2026-12-27T21:23:35.965Z",
+   "checkedAt": "2026-12-28T20:50:12.032Z",
+   "lastSuccessAt": "2026-12-28T20:50:12.032Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "arch-tzgg": {
    "name": "建筑工程学院·通知公告",
-   "checkedAt": "2026-12-27T21:23:35.965Z",
-   "lastSuccessAt": "2026-12-27T21:23:35.965Z",
+   "checkedAt": "2026-12-28T20:50:12.032Z",
+   "lastSuccessAt": "2026-12-28T20:50:12.032Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "me-tzgg": {
    "name": "机械工程学院·通知公告",
-   "checkedAt": "2026-12-27T21:23:35.965Z",
-   "lastSuccessAt": "2026-12-27T21:23:35.965Z",
+   "checkedAt": "2026-12-28T20:50:12.032Z",
+   "lastSuccessAt": "2026-12-28T20:50:12.032Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "info-tzgg": {
    "name": "信息工程学院·通知公告",
-   "checkedAt": "2026-12-27T21:23:35.965Z",
-   "lastSuccessAt": "2026-12-27T21:23:35.965Z",
+   "checkedAt": "2026-12-28T20:50:12.032Z",
+   "lastSuccessAt": "2026-12-28T20:50:12.032Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "marine-tzgg": {
    "name": "船舶工程学院·通知公告",
-   "checkedAt": "2026-12-27T21:23:35.965Z",
-   "lastSuccessAt": "2026-12-27T21:23:35.965Z",
+   "checkedAt": "2026-12-28T20:50:12.032Z",
+   "lastSuccessAt": "2026-12-28T20:50:12.032Z",
    "outcome": "ok",
    "status": 200,
    "items": 28
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:23:37.961Z",
-   "lastSuccessAt": "2026-12-27T21:23:37.961Z",
+   "checkedAt": "2026-12-28T20:50:13.301Z",
+   "lastSuccessAt": "2026-12-28T20:50:13.301Z",
    "outcome": "ok",
    "status": 200,
-   "items": 7
+   "items": 6
   }
  },
  "items": [
@@ -181,7 +181,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "电气工程学院"
   },
   {
@@ -196,23 +196,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "电气工程学院"
-  },
-  {
-   "id": "51e1d3699bef684a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4136011785",
-   "title": "关于江西职业技术大学2026年“课程思政”示范课程评选结果的公示",
-   "url": "https://jw.jxpu.edu.cn/info/1103/1597.htm",
-   "date": "2026-11-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:20.199Z",
-   "unit": "教务"
   },
   {
    "id": "ae3d19e566dfd877",
@@ -226,7 +211,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:20.199Z",
+   "firstSeenAt": "2026-12-27T21:23:37.984Z",
+   "unit": "教务"
+  },
+  {
+   "id": "51e1d3699bef684a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136011785",
+   "title": "关于江西职业技术大学2026年“课程思政”示范课程评选结果的公示",
+   "url": "https://jw.jxpu.edu.cn/info/1103/1597.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:23:37.984Z",
    "unit": "教务"
   },
   {
@@ -241,7 +241,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:20.199Z",
+   "firstSeenAt": "2026-12-27T21:23:37.984Z",
    "unit": "教务"
   },
   {
@@ -256,7 +256,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "电气工程学院"
   },
   {
@@ -271,7 +271,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "电气工程学院"
   },
   {
@@ -286,7 +286,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "111807751aa7d33f",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4136011785",
+   "title": "电气工程学院2026-2027学年国家助学金公示",
+   "url": "https://dqgcxy.jxpu.edu.cn/info/1521/17887.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "电气工程学院"
   },
   {
@@ -301,23 +316,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "建筑工程学院"
-  },
-  {
-   "id": "111807751aa7d33f",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4136011785",
-   "title": "电气工程学院2026-2027学年国家助学金公示",
-   "url": "https://dqgcxy.jxpu.edu.cn/info/1521/17887.htm",
-   "date": "2026-10-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
-   "unit": "电气工程学院"
   },
   {
    "id": "9b9d0d7382471d15",
@@ -331,23 +331,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "建筑工程学院"
-  },
-  {
-   "id": "ad97104d66f60cc0",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4136011785",
-   "title": "电气工程学院2025--2026学年旗舰（先进）班集体评选公示",
-   "url": "https://dqgcxy.jxpu.edu.cn/info/1521/17827.htm",
-   "date": "2026-10-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
-   "unit": "电气工程学院"
   },
   {
    "id": "d0b93ce6dea1672c",
@@ -361,7 +346,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "ad97104d66f60cc0",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4136011785",
+   "title": "电气工程学院2025--2026学年旗舰（先进）班集体评选公示",
+   "url": "https://dqgcxy.jxpu.edu.cn/info/1521/17827.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "电气工程学院"
   },
   {
@@ -377,7 +377,7 @@
    "alsoIn": [],
    "deadline": "2026-10-23",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "电气工程学院"
   },
   {
@@ -392,7 +392,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "电气工程学院"
   },
   {
@@ -407,7 +407,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "建筑工程学院"
   },
   {
@@ -422,7 +422,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "建筑工程学院"
   },
   {
@@ -437,7 +437,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "建筑工程学院"
   },
   {
@@ -452,7 +452,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "建筑工程学院"
   },
   {
@@ -467,7 +467,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "建筑工程学院"
   },
   {
@@ -482,7 +482,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "建筑工程学院"
   },
   {
@@ -497,7 +497,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "建筑工程学院"
   },
   {
@@ -512,83 +512,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:06.018Z",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "建筑工程学院"
-  },
-  {
-   "id": "4279ed66caa9e03b",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "4136011785",
-   "title": "机械工程学院 2025-2026学年国家励志奖学金推荐学生公示",
-   "url": "https://jxgcxy.jxpu.edu.cn/info/1521/15502.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:23:35.993Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "65c3dd1faba6c29b",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4136011785",
-   "title": "【公示】东华理工大学2025-2026学年家庭经济困难学生认定结果公示",
-   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/13581.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:35.993Z",
-   "unit": "信息工程学院"
-  },
-  {
-   "id": "83c335a917e12910",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4136011785",
-   "title": "【公示】信息工程学院2025-2026学年国家励志奖学金评选情况公示",
-   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/29731.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:23:35.993Z",
-   "unit": "信息工程学院"
-  },
-  {
-   "id": "8b34b33d0d03e602",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4136011785",
-   "title": "【公示】2024-2025学年信息工程学院优秀学生奖学金情况公示",
-   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/13571.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:23:35.993Z",
-   "unit": "信息工程学院"
-  },
-  {
-   "id": "922faca9972707ff",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4136011785",
-   "title": "【公示】信息工程学院2026-2027学年家庭经济困难学生认定结果",
-   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/29701.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:35.993Z",
-   "unit": "信息工程学院"
   },
   {
    "id": "93aa5a6c7cda26a3",
@@ -621,12 +546,42 @@
    "unit": "机械工程学院"
   },
   {
-   "id": "b1c0d25626bccd23",
+   "id": "cf16c7408813547b",
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
    "school": "4136011785",
-   "title": "机械工程学院2024—2025学年国家励志奖学金拟推荐学生名单公示",
-   "url": "https://jxgcxy.jxpu.edu.cn/info/1521/13351.htm",
+   "title": "机械工程学院2025-2026学年获优秀学生奖学金情况公示",
+   "url": "https://jxgcxy.jxpu.edu.cn/info/1521/15482.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "4279ed66caa9e03b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4136011785",
+   "title": "机械工程学院 2025-2026学年国家励志奖学金推荐学生公示",
+   "url": "https://jxgcxy.jxpu.edu.cn/info/1521/15502.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "ddb9276032e210dc",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4136011785",
+   "title": "江西职业技术大学机械工程学院 2025-2026学年国家奖学金拟推荐学生名单公示",
+   "url": "https://jxgcxy.jxpu.edu.cn/info/1521/15342.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -651,57 +606,12 @@
    "unit": "机械工程学院"
   },
   {
-   "id": "c2e87934f1758509",
+   "id": "b1c0d25626bccd23",
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
    "school": "4136011785",
-   "title": "机械工程学院2025-2026学年家庭经济困难学生认定名单公示",
-   "url": "https://jxgcxy.jxpu.edu.cn/info/1521/13231.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:35.993Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "c3dd55ee004e21c1",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4136011785",
-   "title": "【公示】2025-2026信息工程学院优秀学生奖学金公示",
-   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/29721.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:23:35.993Z",
-   "unit": "信息工程学院"
-  },
-  {
-   "id": "c97f277a6a60ac96",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4136011785",
-   "title": "【公示】关于2026届优秀毕业生评选结果的公示",
-   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/13851.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:35.993Z",
-   "unit": "信息工程学院"
-  },
-  {
-   "id": "cf16c7408813547b",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "4136011785",
-   "title": "机械工程学院2025-2026学年获优秀学生奖学金情况公示",
-   "url": "https://jxgcxy.jxpu.edu.cn/info/1521/15482.htm",
+   "title": "机械工程学院2024—2025学年国家励志奖学金拟推荐学生名单公示",
+   "url": "https://jxgcxy.jxpu.edu.cn/info/1521/13351.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -726,42 +636,27 @@
    "unit": "机械工程学院"
   },
   {
-   "id": "d5ce5e1048aaf770",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4136011785",
-   "title": "【公示】2025-2026学年信息工程学院2026届毕业生获优秀学生奖学金情况公示",
-   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/13771.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:23:35.993Z",
-   "unit": "信息工程学院"
-  },
-  {
-   "id": "ddb9276032e210dc",
+   "id": "c2e87934f1758509",
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
    "school": "4136011785",
-   "title": "江西职业技术大学机械工程学院 2025-2026学年国家奖学金拟推荐学生名单公示",
-   "url": "https://jxgcxy.jxpu.edu.cn/info/1521/15342.htm",
+   "title": "机械工程学院2025-2026学年家庭经济困难学生认定名单公示",
+   "url": "https://jxgcxy.jxpu.edu.cn/info/1521/13231.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
+   "tier": "digest",
    "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "机械工程学院"
   },
   {
-   "id": "e37e3cbee81ca8ad",
+   "id": "e81fef99ab2e77b2",
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
    "school": "4136011785",
-   "title": "【公示】关于 2025—2026 学年评优推荐班级的公示",
-   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/29801.htm",
+   "title": "信息工程学院2026-2027学年国家助学金公示",
+   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/29891.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -786,17 +681,122 @@
    "unit": "信息工程学院"
   },
   {
-   "id": "e81fef99ab2e77b2",
+   "id": "e37e3cbee81ca8ad",
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
    "school": "4136011785",
-   "title": "信息工程学院2026-2027学年国家助学金公示",
-   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/29891.htm",
+   "title": "【公示】关于 2025—2026 学年评优推荐班级的公示",
+   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/29801.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "83c335a917e12910",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4136011785",
+   "title": "【公示】信息工程学院2025-2026学年国家励志奖学金评选情况公示",
+   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/29731.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "c3dd55ee004e21c1",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4136011785",
+   "title": "【公示】2025-2026信息工程学院优秀学生奖学金公示",
+   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/29721.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "922faca9972707ff",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4136011785",
+   "title": "【公示】信息工程学院2026-2027学年家庭经济困难学生认定结果",
+   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/29701.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "c97f277a6a60ac96",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4136011785",
+   "title": "【公示】关于2026届优秀毕业生评选结果的公示",
+   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/13851.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "d5ce5e1048aaf770",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4136011785",
+   "title": "【公示】2025-2026学年信息工程学院2026届毕业生获优秀学生奖学金情况公示",
+   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/13771.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "8b34b33d0d03e602",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4136011785",
+   "title": "【公示】2024-2025学年信息工程学院优秀学生奖学金情况公示",
+   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/13571.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:23:35.993Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "65c3dd1faba6c29b",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4136011785",
+   "title": "【公示】东华理工大学2025-2026学年家庭经济困难学生认定结果公示",
+   "url": "https://xxgcxy.jxpu.edu.cn/info/1017/13581.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
    "firstSeenAt": "2026-12-27T21:23:35.993Z",
    "unit": "信息工程学院"
   }

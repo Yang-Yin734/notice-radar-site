@@ -3,18 +3,18 @@
  "name": "福建理工大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-28T09:54:08.346Z",
- "total": 71,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 61,
  "bySource": [
   {
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
-   "count": 16
+   "count": 12
   },
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电子电气与物理学院·通知公告",
-   "count": 15
+   "count": 14
   },
   {
    "sourceId": "econ-tzgg",
@@ -39,33 +39,25 @@
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 11
+   "count": 6
   }
  ],
  "units": [
-  {
-   "id": "管理学院",
-   "name": "管理学院",
-   "sources": [
-    "管理学院·通知公告"
-   ],
-   "count": 16
-  },
   {
    "id": "电子电气与物理学院",
    "name": "电子电气与物理学院",
    "sources": [
     "电子电气与物理学院·通知公告"
    ],
-   "count": 15
+   "count": 14
   },
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
+   "id": "管理学院",
+   "name": "管理学院",
    "sources": [
-    "马克思主义学院·通知公告"
+    "管理学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "经济学院",
@@ -90,6 +82,14 @@
     "机械与汽车工程学院·通知公告"
    ],
    "count": 7
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "教务",
@@ -147,11 +147,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:03:21.023Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:47:08.771Z",
+   "lastSuccessAt": "2026-12-28T20:47:08.771Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
+  },
+  "sem-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:06.168Z",
+   "lastSuccessAt": "2026-12-28T20:47:06.168Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 49
+  },
+  "ee-tzgg": {
+   "name": "电子电气与物理学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:06.168Z",
+   "lastSuccessAt": "2026-12-28T20:47:06.168Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:06.168Z",
+   "lastSuccessAt": "2026-12-28T20:47:06.168Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:06.168Z",
+   "lastSuccessAt": "2026-12-28T20:47:06.168Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "econ-tzgg": {
+   "name": "经济学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:06.168Z",
+   "lastSuccessAt": "2026-12-28T20:47:06.168Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "me-tzgg": {
+   "name": "机械与汽车工程学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:06.168Z",
+   "lastSuccessAt": "2026-12-28T20:47:06.168Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
@@ -167,7 +215,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:24:06.984Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "管理学院"
   },
   {
@@ -182,7 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-24T10:25:25.597Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "管理学院"
   },
   {
@@ -197,7 +245,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T02:23:44.085Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "电子电气与物理学院"
   },
   {
@@ -212,7 +260,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-23T02:25:17.401Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "经济学院"
   },
   {
@@ -227,7 +275,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T08:24:04.218Z",
+   "firstSeenAt": "2026-12-28T20:47:08.797Z",
    "unit": "教务"
   },
   {
@@ -242,7 +290,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-22T06:24:32.382Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "管理学院"
   },
   {
@@ -257,7 +305,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T08:24:03.788Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -272,23 +320,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T12:23:40.139Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "机械与汽车工程学院"
-  },
-  {
-   "id": "55a0106718cbd502",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4135010388",
-   "title": "2026-2027学年第一学期经济学院《福建理工大学学生校内参赛次数乐跑抵扣》名单公示",
-   "url": "https://jjxy.fjut.edu.cn/2026/1217/c5698a275473/page.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T08:23:42.162Z",
-   "unit": "经济学院"
   },
   {
    "id": "efdeb65e5020163c",
@@ -302,8 +335,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-17T08:23:42.162Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "7d85c58cce110983",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4135010388",
+   "title": "管理学院硕士研究生学位论文开题公告（12月19日上午）",
+   "url": "https://glxy.fjut.edu.cn/2026/1217/c6779a275457/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "55a0106718cbd502",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010388",
+   "title": "2026-2027学年第一学期经济学院《福建理工大学学生校内参赛次数乐跑抵扣》名单公示",
+   "url": "https://jjxy.fjut.edu.cn/2026/1217/c5698a275473/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
+   "unit": "经济学院"
   },
   {
    "id": "68f075aac6965785",
@@ -317,22 +380,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-17T06:25:26.515Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "机械与汽车工程学院"
   },
   {
-   "id": "255258598096a0c1",
+   "id": "892e9f2b7a6f8643",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4135010388",
-   "title": "管理学院硕士研究生学位论文开题公告（12月19日上午）",
-   "url": "https://glxy.fjut.edu.cn/2026/1215/c6779a275284/page.htm",
-   "date": "2026-12-15",
+   "title": "管理学院硕士研究生学位论文开题公告（12月16日下午）",
+   "url": "https://glxy.fjut.edu.cn/2026/1214/c6779a275261/page.htm",
+   "date": "2026-12-14",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "602f07d924dac3e0",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4135010388",
+   "title": "管理学院关于2026—2027学年本科生转专业第一志愿拟录取名单的公示",
+   "url": "https://glxy.fjut.edu.cn/2026/1210/c2331a275053/page.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "管理学院"
   },
   {
@@ -347,23 +425,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "机械与汽车工程学院"
-  },
-  {
-   "id": "602f07d924dac3e0",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4135010388",
-   "title": "管理学院关于2026—2027学年本科生转专业第一志愿拟录取名单的公示",
-   "url": "https://glxy.fjut.edu.cn/2026/1210/c2331a275053/page.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "管理学院"
   },
   {
    "id": "05b8861a7014dc75",
@@ -377,7 +440,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "管理学院"
   },
   {
@@ -392,7 +455,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:45.914Z",
+   "firstSeenAt": "2026-12-28T20:47:08.797Z",
    "unit": "教务"
   },
   {
@@ -407,26 +470,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "经济学院"
   },
   {
-   "id": "7eb23c3316076911",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4135010388",
-   "title": "管理学院硕士研究生学位论文开题公告（12月7日下午）",
-   "url": "https://glxy.fjut.edu.cn/2026/1203/c6779a274602/page.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "6490f75b26d2fc45",
+   "id": "495897e5d460ba09",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4135010388",
@@ -437,22 +485,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "996d67ed3538a054",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4135010388",
-   "title": "管理学院硕士研究生学位论文答辩公告（12月4日下午）",
-   "url": "https://glxy.fjut.edu.cn/2026/1202/c6779a274525/page.htm",
-   "date": "2026-12-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "管理学院"
   },
   {
@@ -467,23 +500,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "经济学院"
-  },
-  {
-   "id": "65000434f4df2896",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4135010388",
-   "title": "管理学院硕士研究生学位论文中期检查公告（11月30日下午）",
-   "url": "https://glxy.fjut.edu.cn/2026/1126/c6779a274157/page.htm",
-   "date": "2026-11-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "管理学院"
   },
   {
    "id": "f371339b98c21f23",
@@ -497,23 +515,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "经济学院"
-  },
-  {
-   "id": "49f40991ba398f9a",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4135010388",
-   "title": "管理学院硕士研究生学位论文开题公告（11月29日上午）",
-   "url": "https://glxy.fjut.edu.cn/2026/1124/c6779a274049/page.htm",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "管理学院"
   },
   {
    "id": "86d96d01e8cbd821",
@@ -527,7 +530,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:45.914Z",
+   "firstSeenAt": "2026-12-28T20:47:08.797Z",
    "unit": "教务"
   },
   {
@@ -542,23 +545,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:45.914Z",
+   "firstSeenAt": "2026-12-28T20:47:08.797Z",
    "unit": "教务"
-  },
-  {
-   "id": "47b833fc27167b37",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4135010388",
-   "title": "福建理工大学经济学院本科生转专业实施细则",
-   "url": "https://jjxy.fjut.edu.cn/2026/1119/c5698a273925/page.htm",
-   "date": "2026-11-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "经济学院"
   },
   {
    "id": "d4a541e33037706b",
@@ -572,8 +560,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "47b833fc27167b37",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010388",
+   "title": "福建理工大学经济学院本科生转专业实施细则",
+   "url": "https://jjxy.fjut.edu.cn/2026/1119/c5698a273925/page.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
+   "unit": "经济学院"
   },
   {
    "id": "018ee60b8d7b3ddc",
@@ -587,7 +590,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -602,23 +605,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "管理学院"
-  },
-  {
-   "id": "8e237c2e9f36f5e6",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与汽车工程学院·通知公告",
-   "school": "4135010388",
-   "title": "福建理工大学机械与汽车工程学院本科生转专业实施细则",
-   "url": "https://jxxy.fjut.edu.cn/2026/1117/c4792a273792/page.htm",
-   "date": "2026-11-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "机械与汽车工程学院"
   },
   {
    "id": "a7d743949ef7ea82",
@@ -634,7 +622,22 @@
     "教务·通知公告"
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
+   "unit": "机械与汽车工程学院"
+  },
+  {
+   "id": "8e237c2e9f36f5e6",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与汽车工程学院·通知公告",
+   "school": "4135010388",
+   "title": "福建理工大学机械与汽车工程学院本科生转专业实施细则",
+   "url": "https://jxxy.fjut.edu.cn/2026/1117/c4792a273792/page.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -649,7 +652,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "管理学院"
   },
   {
@@ -664,38 +667,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "法学院"
-  },
-  {
-   "id": "d3e7ae941eba82c5",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4135010388",
-   "title": "马克思主义学院关于推荐申报2026年专业技术职务人员情况的公示",
-   "url": "https://mkszyxy.fjut.edu.cn/2026/0909/c5454a271271/page.htm",
-   "date": "2026-09-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "dae7e812bb1a79f1",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4135010388",
-   "title": "关于做好2026年下半年微专业报名工作的通知",
-   "url": "https://jwc.fjut.edu.cn/2026/0907/c12007a271158/page.htm",
-   "date": "2026-09-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "管理学院"
   },
   {
    "id": "82957be4f62fd38a",
@@ -709,7 +682,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "经济学院"
   },
   {
@@ -724,7 +697,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "经济学院"
   },
   {
@@ -739,7 +712,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "经济学院"
   },
   {
@@ -754,7 +727,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "法学院"
   },
   {
@@ -769,7 +742,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "法学院"
   },
   {
@@ -784,7 +757,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "法学院"
   },
   {
@@ -799,7 +772,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "马克思主义学院"
   },
   {
@@ -814,7 +787,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "马克思主义学院"
   },
   {
@@ -829,37 +802,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "22e9ff3322410c63",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4135010388",
-   "title": "福建理工大学马克思主义学院2026年硕士研究生复试名单（4月9日批）",
-   "url": "https://mkszyxy.fjut.edu.cn/2026/0409/c5454a266192/page.htm",
-   "date": "2026-04-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "913644bf03b6a916",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4135010388",
-   "title": "福建理工大学法学院·知识产权学院 2026年硕士研究生招生复试结果公示 （4月9日批）",
-   "url": "https://law.fjut.edu.cn/2026/0409/c6633a266262/page.htm",
-   "date": "2026-04-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "法学院"
   },
   {
@@ -874,8 +817,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "22e9ff3322410c63",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4135010388",
+   "title": "福建理工大学马克思主义学院2026年硕士研究生复试名单（4月9日批）",
+   "url": "https://mkszyxy.fjut.edu.cn/2026/0409/c5454a266192/page.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "913644bf03b6a916",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4135010388",
+   "title": "福建理工大学法学院·知识产权学院 2026年硕士研究生招生复试结果公示 （4月9日批）",
+   "url": "https://law.fjut.edu.cn/2026/0409/c6633a266262/page.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
+   "unit": "法学院"
   },
   {
    "id": "d15c8f64ed9b6842",
@@ -889,7 +862,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "法学院"
   },
   {
@@ -904,7 +877,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "法学院"
   },
   {
@@ -919,23 +892,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "经济学院"
-  },
-  {
-   "id": "c758418ce90ec427",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4135010388",
-   "title": "马克思主义学院关于推荐申报2025年专业技术职务人员情况的公示",
-   "url": "https://mkszyxy.fjut.edu.cn/2025/0915/c5454a257518/page.htm",
-   "date": "2025-09-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "马克思主义学院"
   },
   {
    "id": "775c6daaa5eee30d",
@@ -949,7 +907,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "电子电气与物理学院"
   },
   {
@@ -964,23 +922,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "电子电气与物理学院"
-  },
-  {
-   "id": "18aed8a0a0d81657",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4135010388",
-   "title": "马克思主义学院关于推荐申报2024年专业技术职务人员情况的公示",
-   "url": "https://mkszyxy.fjut.edu.cn/2024/0904/c5454a238351/page.htm",
-   "date": "2024-09-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "马克思主义学院"
   },
   {
    "id": "b2e3a767dfc3cf2a",
@@ -994,37 +937,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "电子电气与物理学院"
-  },
-  {
-   "id": "37edca0b644f9eba",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子电气与物理学院·通知公告",
-   "school": "4135010388",
-   "title": "20240308 校教务〔2024〕20号关于开展毕业设计（论文）期初自查工作的通知",
-   "url": "https://seie.fjut.edu.cn/2024/0409/c7140a231989/page.htm",
-   "date": "2024-04-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "电子电气与物理学院"
-  },
-  {
-   "id": "6cd3dd917729c725",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子电气与物理学院·通知公告",
-   "school": "4135010388",
-   "title": "20240108校教务 (2024) 5 号关于做好2024届毕业实践环节工作的通知",
-   "url": "https://seie.fjut.edu.cn/2024/0409/c7140a231988/page.htm",
-   "date": "2024-04-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "电子电气与物理学院"
   },
   {
@@ -1039,7 +952,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
+   "unit": "电子电气与物理学院"
+  },
+  {
+   "id": "37edca0b644f9eba",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子电气与物理学院·通知公告",
+   "school": "4135010388",
+   "title": "20240308 校教务〔2024〕20号关于开展毕业设计（论文）期初自查工作的通知",
+   "url": "https://seie.fjut.edu.cn/2024/0409/c7140a231989/page.htm",
+   "date": "2024-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
+   "unit": "电子电气与物理学院"
+  },
+  {
+   "id": "6cd3dd917729c725",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子电气与物理学院·通知公告",
+   "school": "4135010388",
+   "title": "20240108校教务 (2024) 5 号关于做好2024届毕业实践环节工作的通知",
+   "url": "https://seie.fjut.edu.cn/2024/0409/c7140a231988/page.htm",
+   "date": "2024-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "电子电气与物理学院"
   },
   {
@@ -1054,38 +997,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "电子电气与物理学院"
-  },
-  {
-   "id": "bdb5866b3d6f162f",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4135010388",
-   "title": "关于马克思主义学院新一轮岗位聘任拟聘人员名单的公示",
-   "url": "https://mkszyxy.fjut.edu.cn/2024/0319/c5454a230459/page.htm",
-   "date": "2024-03-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "26a097e3c317d1fa",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4135010388",
-   "title": "关于2022-2023学年教学督导经费和专业认证评估教学建设工作量分配明细的公示",
-   "url": "https://mkszyxy.fjut.edu.cn/2023/1102/c5454a224488/page.htm",
-   "date": "2023-11-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "马克思主义学院"
   },
   {
    "id": "92122f5d12ca00e6",
@@ -1099,22 +1012,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "电子电气与物理学院"
-  },
-  {
-   "id": "e5367cb87385cb0a",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子电气与物理学院·通知公告",
-   "school": "4135010388",
-   "title": "电子电气与物理学院2023届本科毕业设计（论文）工作安排",
-   "url": "https://seie.fjut.edu.cn/2023/0924/c7140a222232/page.htm",
-   "date": "2023-09-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "电子电气与物理学院"
   },
   {
@@ -1129,7 +1027,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
+   "unit": "电子电气与物理学院"
+  },
+  {
+   "id": "e5367cb87385cb0a",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子电气与物理学院·通知公告",
+   "school": "4135010388",
+   "title": "电子电气与物理学院2023届本科毕业设计（论文）工作安排",
+   "url": "https://seie.fjut.edu.cn/2023/0924/c7140a222232/page.htm",
+   "date": "2023-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "电子电气与物理学院"
   },
   {
@@ -1144,7 +1057,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T08:24:03.788Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1159,7 +1072,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T08:24:03.788Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1174,7 +1087,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "电子电气与物理学院"
   },
   {
@@ -1189,22 +1102,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
-   "unit": "电子电气与物理学院"
-  },
-  {
-   "id": "70d03e583ca23d0a",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子电气与物理学院·通知公告",
-   "school": "4135010388",
-   "title": "电子电气与物理学院关于2021届毕业设计中期检查的通知",
-   "url": "https://seie.fjut.edu.cn/2021/0629/c7140a178410/page.htm",
-   "date": "2021-06-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "电子电气与物理学院"
   },
   {
@@ -1219,7 +1117,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:47.249Z",
+   "firstSeenAt": "2026-12-28T20:47:06.197Z",
    "unit": "电子电气与物理学院"
   }
  ]

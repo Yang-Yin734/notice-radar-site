@@ -3,8 +3,8 @@
  "name": "肇庆学院",
  "province": "广东省",
  "city": "肇庆市",
- "generatedAt": "2026-12-28T09:54:53.720Z",
- "total": 33,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 32,
  "bySource": [
   {
    "sourceId": "chem-tzgg",
@@ -25,11 +25,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与软件学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 1
   }
  ],
  "units": [
@@ -68,10 +63,8 @@
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -161,7 +154,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-17T10:28:51.092Z",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
    "unit": "外国语言文化学院"
   },
   {
@@ -176,7 +169,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
    "unit": "外国语言文化学院"
   },
   {
@@ -191,7 +184,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "环境与化学工程学院"
   },
   {
@@ -206,7 +199,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "环境与化学工程学院"
   },
   {
@@ -221,7 +214,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "教育科学学院"
   },
   {
@@ -237,7 +230,7 @@
    "alsoIn": [],
    "deadline": "2026-09-11",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "教育科学学院"
   },
   {
@@ -252,7 +245,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "教育科学学院"
   },
   {
@@ -267,7 +260,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "教育科学学院"
   },
   {
@@ -282,8 +275,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
    "unit": "外国语言文化学院"
+  },
+  {
+   "id": "5655d02c45671b51",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4144010580",
+   "title": "学生课程成绩更改公示",
+   "url": "https://jky.zqu.edu.cn/info/1055/26963.htm",
+   "date": "2026-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
+   "unit": "教育科学学院"
   },
   {
    "id": "309f1e2f1030d725",
@@ -297,23 +305,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "环境与化学工程学院"
-  },
-  {
-   "id": "5655d02c45671b51",
-   "sourceId": "education-tzgg",
-   "sourceName": "教育科学学院·通知公告",
-   "school": "4144010580",
-   "title": "学生课程成绩更改公示",
-   "url": "https://jky.zqu.edu.cn/info/1055/26963.htm",
-   "date": "2026-07-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
-   "unit": "教育科学学院"
   },
   {
    "id": "054e51f13f921e6a",
@@ -327,23 +320,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "教育科学学院"
-  },
-  {
-   "id": "a951e9168899b3af",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机科学与软件学院·通知公告",
-   "school": "4144010580",
-   "title": "计算机科学与软件学院2026年全日制本科学生转专业考试安排",
-   "url": "https://cs.zqu.edu.cn/info/1055/18003.htm",
-   "date": "2026-04-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
-   "unit": "计算机科学与软件学院"
   },
   {
    "id": "dc02a6e4025e8b5c",
@@ -357,7 +335,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
+   "unit": "计算机科学与软件学院"
+  },
+  {
+   "id": "a951e9168899b3af",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与软件学院·通知公告",
+   "school": "4144010580",
+   "title": "计算机科学与软件学院2026年全日制本科学生转专业考试安排",
+   "url": "https://cs.zqu.edu.cn/info/1055/18003.htm",
+   "date": "2026-04-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "计算机科学与软件学院"
   },
   {
@@ -372,22 +365,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
-   "unit": "外国语言文化学院"
-  },
-  {
-   "id": "976bbbd5159281ef",
-   "sourceId": "chem-tzgg",
-   "sourceName": "外国语言文化学院·通知公告",
-   "school": "4144010580",
-   "title": "外国语言文化学院2026年调剂第一批次区域国别学硕士研究生成绩公示",
-   "url": "https://wyxy.zqu.edu.cn/info/1079/9285.htm",
-   "date": "2026-04-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
    "unit": "外国语言文化学院"
   },
   {
@@ -402,7 +380,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
+   "unit": "外国语言文化学院"
+  },
+  {
+   "id": "976bbbd5159281ef",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言文化学院·通知公告",
+   "school": "4144010580",
+   "title": "外国语言文化学院2026年调剂第一批次区域国别学硕士研究生成绩公示",
+   "url": "https://wyxy.zqu.edu.cn/info/1079/9285.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
    "unit": "外国语言文化学院"
   },
   {
@@ -417,7 +410,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
    "unit": "外国语言文化学院"
   },
   {
@@ -432,7 +425,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "环境与化学工程学院"
   },
   {
@@ -447,7 +440,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "环境与化学工程学院"
   },
   {
@@ -463,7 +456,7 @@
    "alsoIn": [],
    "deadline": "2026-03-20",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "教育科学学院"
   },
   {
@@ -478,7 +471,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "环境与化学工程学院"
   },
   {
@@ -493,7 +486,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "环境与化学工程学院"
   },
   {
@@ -508,7 +501,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "教育科学学院"
   },
   {
@@ -523,7 +516,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "教育科学学院"
   },
   {
@@ -538,7 +531,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "环境与化学工程学院"
   },
   {
@@ -553,7 +546,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "环境与化学工程学院"
   },
   {
@@ -563,14 +556,12 @@
    "school": "4144010580",
    "title": "关于我院2025届毕业生毕业和学位授予审核结果的公示",
    "url": "https://chem.zqu.edu.cn/info/1126/19171.htm",
-   "date": "2025-05-28",
+   "date": "2025-05-26",
    "tag": null,
    "category": null,
-   "alsoIn": [
-    "外国语言文化学院·通知公告"
-   ],
+   "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "环境与化学工程学院"
   },
   {
@@ -585,7 +576,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "环境与化学工程学院"
   },
   {
@@ -600,7 +591,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "环境与化学工程学院"
   },
   {
@@ -616,23 +607,8 @@
    "alsoIn": [],
    "deadline": "2023-09-28",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "计算机科学与软件学院"
-  },
-  {
-   "id": "481db946961e2dcb",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144010580",
-   "title": "“就在南粤”广东省2027届普通高校毕业生系列供需对接活动—肇庆地区专场邀请函",
-   "url": "https://www.zqu.edu.cn/info/1361/144901.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:21.184Z",
-   "unit": "教务"
   },
   {
    "id": "e1f45d974611ca27",
@@ -646,7 +622,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:58.235Z",
+   "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "环境与化学工程学院"
   }
  ]

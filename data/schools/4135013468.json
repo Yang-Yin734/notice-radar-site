@@ -3,28 +3,28 @@
  "name": "阳光学院",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-28T09:54:11.612Z",
- "total": 80,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 82,
  "bySource": [
   {
    "sourceId": "art-tzgg",
    "sourceName": "艺术学院·通知公告",
-   "count": 6
+   "count": 5
   },
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
-   "count": 12
+   "count": 10
   },
   {
    "sourceId": "civil-tzgg",
    "sourceName": "智能建造学院·通知公告",
-   "count": 19
+   "count": 18
   },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
-   "count": 10
+   "count": 12
   },
   {
    "sourceId": "sem-tzgg",
@@ -39,7 +39,7 @@
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 3
+   "count": 7
   }
  ],
  "units": [
@@ -57,15 +57,7 @@
    "sources": [
     "智能建造学院·通知公告"
    ],
-   "count": 19
-  },
-  {
-   "id": "信息工程学院",
-   "name": "信息工程学院",
-   "sources": [
-    "信息工程学院·通知公告"
-   ],
-   "count": 12
+   "count": 18
   },
   {
    "id": "经济管理学院",
@@ -73,7 +65,7 @@
    "sources": [
     "经济管理学院·通知公告"
    ],
-   "count": 10
+   "count": 12
   },
   {
    "id": "马克思主义学院",
@@ -84,12 +76,12 @@
    "count": 10
   },
   {
-   "id": "艺术学院",
-   "name": "艺术学院",
+   "id": "信息工程学院",
+   "name": "信息工程学院",
    "sources": [
-    "艺术学院·通知公告"
+    "信息工程学院·通知公告"
    ],
-   "count": 6
+   "count": 10
   },
   {
    "id": "教务",
@@ -97,7 +89,15 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 3
+   "count": 7
+  },
+  {
+   "id": "艺术学院",
+   "name": "艺术学院",
+   "sources": [
+    "艺术学院·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -144,7 +144,64 @@
    "unit": "艺术学院"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "sem-tzgg": {
+   "name": "跨境电商学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:50.461Z",
+   "lastSuccessAt": "2026-12-28T20:48:50.461Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "civil-tzgg": {
+   "name": "智能建造学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:50.461Z",
+   "lastSuccessAt": "2026-12-28T20:48:50.461Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:50.461Z",
+   "lastSuccessAt": "2026-12-28T20:48:50.461Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 35
+  },
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:50.461Z",
+   "lastSuccessAt": "2026-12-28T20:48:50.461Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 46
+  },
+  "info-tzgg": {
+   "name": "信息工程学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:50.461Z",
+   "lastSuccessAt": "2026-12-28T20:48:50.461Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 48
+  },
+  "art-tzgg": {
+   "name": "艺术学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:50.461Z",
+   "lastSuccessAt": "2026-12-28T20:48:50.461Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T20:48:51.967Z",
+   "lastSuccessAt": "2026-12-28T20:48:51.967Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 28
+  }
+ },
  "items": [
   {
    "id": "27a21c190c7b50d0",
@@ -158,7 +215,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-25T08:23:57.562Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "艺术学院"
   },
   {
@@ -173,7 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T02:23:48.884Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "信息工程学院"
   },
   {
@@ -188,22 +245,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T02:23:48.884Z",
-   "unit": "信息工程学院"
-  },
-  {
-   "id": "0b68315083f1b082",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4135013468",
-   "title": "信息工程学院2026年“出彩阳光人”拟推荐人选公示",
-   "url": "https://gyhlw.ygu.edu.cn/info/1016/3926.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T08:24:20.637Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "信息工程学院"
   },
   {
@@ -218,8 +260,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T08:24:20.637Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
+  },
+  {
+   "id": "0b68315083f1b082",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4135013468",
+   "title": "信息工程学院2026年“出彩阳光人”拟推荐人选公示",
+   "url": "https://gyhlw.ygu.edu.cn/info/1016/3926.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "信息工程学院"
   },
   {
    "id": "484981ffe1c33121",
@@ -233,22 +290,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "艺术学院"
-  },
-  {
-   "id": "ba517cc54afe925d",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4135013468",
-   "title": "关于2027年福建省选调生报名符合条件人员名单的公示",
-   "url": "https://sjxy.ygu.edu.cn/info/1132/11214.htm",
-   "date": "2026-12-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "艺术学院"
   },
   {
@@ -264,68 +306,23 @@
    "alsoIn": [],
    "deadline": "2026-12-11",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "经济管理学院"
   },
   {
-   "id": "0e90cc76ab69c101",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "4135013468",
-   "title": "经济管理学院2026-2027学年第一学期团推优公示名单3",
-   "url": "https://jgxy.ygu.edu.cn/info/1025/4933.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "经济管理学院"
-  },
-  {
-   "id": "375253e7ec826d2e",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "4135013468",
-   "title": "经济管理学院“出彩阳光人”优秀大学生评选推荐人选公示",
-   "url": "https://jgxy.ygu.edu.cn/info/1025/4934.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "经济管理学院"
-  },
-  {
-   "id": "5df761ca82c7c7bf",
+   "id": "ba517cc54afe925d",
    "sourceId": "art-tzgg",
    "sourceName": "艺术学院·通知公告",
    "school": "4135013468",
-   "title": "2026-2027学年第一学期团推优公示名单",
-   "url": "https://sjxy.ygu.edu.cn/info/1132/11206.htm",
-   "date": "2026-12-10",
+   "title": "关于2027年福建省选调生报名符合条件人员名单的公示",
+   "url": "https://sjxy.ygu.edu.cn/info/1132/11214.htm",
+   "date": "2026-12-11",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "艺术学院"
-  },
-  {
-   "id": "81c8e7795e6569ab",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4135013468",
-   "title": "阳光学院信息工程学院2026年度授予学士学位（第三批）名单公示",
-   "url": "https://gyhlw.ygu.edu.cn/info/1016/3916.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "信息工程学院"
   },
   {
    "id": "aa38c7083f85b3ec",
@@ -339,7 +336,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
   },
   {
@@ -354,8 +351,68 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
+  },
+  {
+   "id": "375253e7ec826d2e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4135013468",
+   "title": "经济管理学院“出彩阳光人”优秀大学生评选推荐人选公示",
+   "url": "https://jgxy.ygu.edu.cn/info/1025/4934.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "0e90cc76ab69c101",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4135013468",
+   "title": "经济管理学院2026-2027学年第一学期团推优公示名单3",
+   "url": "https://jgxy.ygu.edu.cn/info/1025/4933.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "81c8e7795e6569ab",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4135013468",
+   "title": "阳光学院信息工程学院2026年度授予学士学位（第三批）名单公示",
+   "url": "https://gyhlw.ygu.edu.cn/info/1016/3916.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "5df761ca82c7c7bf",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4135013468",
+   "title": "2026-2027学年第一学期团推优公示名单",
+   "url": "https://sjxy.ygu.edu.cn/info/1132/11206.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "艺术学院"
   },
   {
    "id": "aa2dc8acb8076fc0",
@@ -369,23 +426,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "经济管理学院"
-  },
-  {
-   "id": "543fc536ca13c4dc",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4135013468",
-   "title": "信息工程学院关于2027年福建省选调生报名符合条件人员名单的公示",
-   "url": "https://gyhlw.ygu.edu.cn/info/1016/3915.htm",
-   "date": "2026-12-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "信息工程学院"
   },
   {
    "id": "d4fb7c7cbc9c161d",
@@ -399,8 +441,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
+  },
+  {
+   "id": "543fc536ca13c4dc",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4135013468",
+   "title": "信息工程学院关于2027年福建省选调生报名符合条件人员名单的公示",
+   "url": "https://gyhlw.ygu.edu.cn/info/1016/3915.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "信息工程学院"
   },
   {
    "id": "2e89556ecc9a6402",
@@ -414,7 +471,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
   },
   {
@@ -429,7 +486,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
   },
   {
@@ -444,7 +501,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "艺术学院"
   },
   {
@@ -459,7 +516,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
   },
   {
@@ -474,23 +531,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
-  },
-  {
-   "id": "d541888f7d22e3cf",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4135013468",
-   "title": "【公示】2025-2026学年艺术学院“十佳宿舍”院级评选及校级推荐名单",
-   "url": "https://sjxy.ygu.edu.cn/info/1132/11086.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "艺术学院"
   },
   {
    "id": "e185c84f96c1bd5a",
@@ -504,7 +546,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
   },
   {
@@ -519,7 +561,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
   },
   {
@@ -534,7 +576,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
   },
   {
@@ -549,7 +591,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "信息工程学院"
   },
   {
@@ -564,23 +606,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "经济管理学院"
-  },
-  {
-   "id": "450beb5be0bf32a7",
-   "sourceId": "civil-tzgg",
-   "sourceName": "智能建造学院·通知公告",
-   "school": "4135013468",
-   "title": "【通知公告】阳光学院智能建造学院团（工）委关于确定发展对象人选的公示",
-   "url": "https://civil.ygu.edu.cn/info/1145/7090.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "智能建造学院"
   },
   {
    "id": "c3702aa484976f38",
@@ -594,7 +621,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "跨境电商学院"
+  },
+  {
+   "id": "450beb5be0bf32a7",
+   "sourceId": "civil-tzgg",
+   "sourceName": "智能建造学院·通知公告",
+   "school": "4135013468",
+   "title": "【通知公告】阳光学院智能建造学院团（工）委关于确定发展对象人选的公示",
+   "url": "https://civil.ygu.edu.cn/info/1145/7090.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "智能建造学院"
+  },
+  {
+   "id": "b081d3756c3d4f94",
+   "sourceId": "sem-tzgg",
+   "sourceName": "跨境电商学院·通知公告",
+   "school": "4135013468",
+   "title": "阳光学院跨境电商学院2026-2027学年第一学期团推优公示",
+   "url": "https://wy.ygu.edu.cn/info/1031/8780.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
   },
   {
@@ -609,7 +666,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
   },
   {
@@ -624,23 +681,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "经济管理学院"
-  },
-  {
-   "id": "b081d3756c3d4f94",
-   "sourceId": "sem-tzgg",
-   "sourceName": "跨境电商学院·通知公告",
-   "school": "4135013468",
-   "title": "阳光学院跨境电商学院2026-2027学年第一学期团推优公示",
-   "url": "https://wy.ygu.edu.cn/info/1031/8780.htm",
-   "date": "2026-10-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "跨境电商学院"
   },
   {
    "id": "2a61ac4405c15ebb",
@@ -655,38 +697,8 @@
    "alsoIn": [],
    "deadline": "2026-09-30",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
-  },
-  {
-   "id": "6a6e87fb965649fa",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4135013468",
-   "title": "【公示】阳光学院信息工程学院2025-2026学年国家励志奖学金公示名单",
-   "url": "https://gyhlw.ygu.edu.cn/info/1016/3694.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "信息工程学院"
-  },
-  {
-   "id": "6e20a0cb04204824",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4135013468",
-   "title": "【公示】阳光学院信息工程学院2025-2026学年国家奖学金公示名单",
-   "url": "https://gyhlw.ygu.edu.cn/info/1016/3693.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "信息工程学院"
   },
   {
    "id": "75df0819c903c643",
@@ -701,7 +713,7 @@
    "alsoIn": [],
    "deadline": "2026-09-30",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
   },
   {
@@ -716,37 +728,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "智能建造学院"
-  },
-  {
-   "id": "9d2927ed3a4fb6d2",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4135013468",
-   "title": "【公示】阳光学院信息工程学院2023、2024级2025-2026学年奖学金最终公示名单",
-   "url": "https://gyhlw.ygu.edu.cn/info/1016/3692.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "信息工程学院"
-  },
-  {
-   "id": "b0b9d2a3f0d44fd4",
-   "sourceId": "civil-tzgg",
-   "sourceName": "智能建造学院·通知公告",
-   "school": "4135013468",
-   "title": "阳光学院智能建造学院2025-2026学年国家奖学金评审名单公示",
-   "url": "https://civil.ygu.edu.cn/info/1145/7061.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
   },
   {
@@ -762,22 +744,67 @@
    "alsoIn": [],
    "deadline": "2026-09-30",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
   },
   {
-   "id": "408638d6752d5625",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
+   "id": "b0b9d2a3f0d44fd4",
+   "sourceId": "civil-tzgg",
+   "sourceName": "智能建造学院·通知公告",
    "school": "4135013468",
-   "title": "关于2024年福建省“十四五”普通高等教育本科规划教材项目成员变更的公示",
-   "url": "https://gyhlw.ygu.edu.cn/info/1016/3736.htm",
-   "date": "2026-09-03",
+   "title": "阳光学院智能建造学院2025-2026学年国家奖学金评审名单公示",
+   "url": "https://civil.ygu.edu.cn/info/1145/7061.htm",
+   "date": "2026-09-28",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "智能建造学院"
+  },
+  {
+   "id": "6e20a0cb04204824",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4135013468",
+   "title": "【公示】阳光学院信息工程学院2025-2026学年国家奖学金公示名单",
+   "url": "https://gyhlw.ygu.edu.cn/info/1016/3693.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "9d2927ed3a4fb6d2",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4135013468",
+   "title": "【公示】阳光学院信息工程学院2023、2024级2025-2026学年奖学金最终公示名单",
+   "url": "https://gyhlw.ygu.edu.cn/info/1016/3692.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "6a6e87fb965649fa",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4135013468",
+   "title": "【公示】阳光学院信息工程学院2025-2026学年国家励志奖学金公示名单",
+   "url": "https://gyhlw.ygu.edu.cn/info/1016/3694.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "信息工程学院"
   },
   {
@@ -792,7 +819,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "经济管理学院"
   },
   {
@@ -807,7 +834,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
   },
   {
@@ -822,23 +849,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "马克思主义学院"
-  },
-  {
-   "id": "8a95d2feb46db9d4",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4135013468",
-   "title": "2026年“我最喜爱的老师”推荐公示",
-   "url": "https://gyhlw.ygu.edu.cn/info/1016/3613.htm",
-   "date": "2026-07-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "信息工程学院"
   },
   {
    "id": "9c84a1a983696e29",
@@ -852,7 +864,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
   },
   {
@@ -867,7 +879,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "马克思主义学院"
   },
   {
@@ -882,23 +894,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
-  },
-  {
-   "id": "9be4e2928fb4e492",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4135013468",
-   "title": "关于信息工程学院2026-2027学年第一学期开设课程教材选用结果公示",
-   "url": "https://gyhlw.ygu.edu.cn/info/1016/3606.htm",
-   "date": "2026-07-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "信息工程学院"
   },
   {
    "id": "b3f071a4c0ad8d18",
@@ -912,37 +909,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "智能建造学院"
-  },
-  {
-   "id": "5accbbc0037c043a",
-   "sourceId": "sem-tzgg",
-   "sourceName": "跨境电商学院·通知公告",
-   "school": "4135013468",
-   "title": "阳光学院跨境电商学院2026年度授予学士学位名单公示",
-   "url": "https://wy.ygu.edu.cn/info/1031/8704.htm",
-   "date": "2026-07-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "跨境电商学院"
-  },
-  {
-   "id": "8e4b3c55d5349548",
-   "sourceId": "civil-tzgg",
-   "sourceName": "智能建造学院·通知公告",
-   "school": "4135013468",
-   "title": "【通知公告】阳光学院智能建造学院2026年度授予学士学位名单公示",
-   "url": "https://civil.ygu.edu.cn/info/1145/6928.htm",
-   "date": "2026-07-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
   },
   {
@@ -957,8 +924,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
+  },
+  {
+   "id": "5accbbc0037c043a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "跨境电商学院·通知公告",
+   "school": "4135013468",
+   "title": "阳光学院跨境电商学院2026年度授予学士学位名单公示",
+   "url": "https://wy.ygu.edu.cn/info/1031/8704.htm",
+   "date": "2026-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "跨境电商学院"
+  },
+  {
+   "id": "8e4b3c55d5349548",
+   "sourceId": "civil-tzgg",
+   "sourceName": "智能建造学院·通知公告",
+   "school": "4135013468",
+   "title": "【通知公告】阳光学院智能建造学院2026年度授予学士学位名单公示",
+   "url": "https://civil.ygu.edu.cn/info/1145/6928.htm",
+   "date": "2026-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "智能建造学院"
   },
   {
    "id": "9f123706c28be4d2",
@@ -972,7 +969,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
   },
   {
@@ -987,7 +984,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1002,7 +999,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
   },
   {
@@ -1017,7 +1014,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1032,7 +1029,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
   },
   {
@@ -1047,7 +1044,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
   },
   {
@@ -1062,7 +1059,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
   },
   {
@@ -1077,22 +1074,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "智能建造学院"
-  },
-  {
-   "id": "2c5f53bc21725f6f",
-   "sourceId": "civil-tzgg",
-   "sourceName": "智能建造学院·通知公告",
-   "school": "4135013468",
-   "title": "【通知公告】阳光学院智能建造学院团（工）委关于确定发展对象人选的公示",
-   "url": "https://civil.ygu.edu.cn/info/1145/6864.htm",
-   "date": "2026-05-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "智能建造学院"
   },
   {
@@ -1107,7 +1089,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
   },
   {
@@ -1122,7 +1104,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
   },
   {
@@ -1137,7 +1119,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
   },
   {
@@ -1152,7 +1134,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
   },
   {
@@ -1167,7 +1149,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "经济管理学院"
   },
   {
@@ -1182,23 +1164,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "跨境电商学院"
-  },
-  {
-   "id": "d9e02d32a5134713",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "4135013468",
-   "title": "经济管理学院2025—2026学年春季学期家庭经济困难学生复核认定和国家助学金调整名单公示",
-   "url": "https://jgxy.ygu.edu.cn/info/1025/4042.htm",
-   "date": "2026-04-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
-   "unit": "经济管理学院"
   },
   {
    "id": "e7179ccdde50c416",
@@ -1212,7 +1179,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "d9e02d32a5134713",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4135013468",
+   "title": "经济管理学院2025—2026学年春季学期家庭经济困难学生复核认定和国家助学金调整名单公示",
+   "url": "https://jgxy.ygu.edu.cn/info/1025/4042.htm",
+   "date": "2026-04-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "经济管理学院"
   },
   {
@@ -1227,7 +1209,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1242,7 +1224,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1257,7 +1239,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1272,7 +1254,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1287,7 +1269,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1302,7 +1284,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:03.795Z",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1317,7 +1299,67 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T04:23:48.494Z",
+   "firstSeenAt": "2026-12-28T20:48:51.994Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c5dd6cff92bc96ac",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135013468",
+   "title": "教务处关于开展2026—2027学年第1学期本科生转专业...",
+   "url": "https://jwc.ygu.edu.cn/info/1002/3133.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:51.994Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e597285f5a0cbcc2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135013468",
+   "title": "教务处关于校级课程思政示范建设项目验收结果的公示",
+   "url": "https://jwc.ygu.edu.cn/info/1002/3126.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:51.994Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8c8988c50309a4c0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135013468",
+   "title": "1.学分认定、置换与奖励成绩流程指南",
+   "url": "https://jwc.ygu.edu.cn/info/1094/2679.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:51.994Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c3bb1792cd4d64f2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135013468",
+   "title": "5.出国留学用在读及成绩均分证明办理流程",
+   "url": "https://jwc.ygu.edu.cn/info/1094/2487.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:51.994Z",
    "unit": "教务"
   },
   {
@@ -1333,7 +1375,7 @@
    "alsoIn": [],
    "deadline": "2026-12-14",
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T02:23:59.803Z",
+   "firstSeenAt": "2026-12-28T20:48:51.994Z",
    "unit": "教务"
   },
   {
@@ -1348,8 +1390,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-24T02:23:59.803Z",
+   "firstSeenAt": "2026-12-28T20:48:51.994Z",
    "unit": "教务"
+  },
+  {
+   "id": "4135013468:b2f370ed6bd20780",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4135013468",
+   "title": "学科竞赛",
+   "url": "https://jgxy.ygu.edu.cn/rcpy1/xkjs.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "e176b197facc5641",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4135013468",
+   "title": "公告公示",
+   "url": "https://jgxy.ygu.edu.cn/zszt/gggs.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "4135013468:67864b48abcb98d0",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4135013468",
+   "title": "学科竞赛",
+   "url": "https://gyhlw.ygu.edu.cn/xsgz/xkjs.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:50.491Z",
+   "unit": "信息工程学院"
   }
  ]
 }

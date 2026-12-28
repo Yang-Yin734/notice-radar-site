@@ -3,18 +3,18 @@
  "name": "厦门理工学院",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-28T09:54:09.846Z",
- "total": 76,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 68,
  "bySource": [
-  {
-   "sourceId": "comm-eng-tzgg",
-   "sourceName": "光电与通信工程学院·通知公告",
-   "count": 13
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 13
+   "count": 7
+  },
+  {
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "光电与通信工程学院·通知公告",
+   "count": 11
   },
   {
    "sourceId": "marxism-tzgg",
@@ -52,22 +52,6 @@
    "count": 15
   },
   {
-   "id": "光电与通信工程学院",
-   "name": "光电与通信工程学院",
-   "sources": [
-    "光电与通信工程学院·通知公告"
-   ],
-   "count": 13
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 13
-  },
-  {
    "id": "机械与汽车工程学院",
    "name": "机械与汽车工程学院",
    "sources": [
@@ -84,12 +68,28 @@
    "count": 12
   },
   {
+   "id": "光电与通信工程学院",
+   "name": "光电与通信工程学院",
+   "sources": [
+    "光电与通信工程学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
    ],
    "count": 9
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "文化产业与旅游学院",
@@ -144,22 +144,79 @@
    "unit": "马克思主义学院"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "tourism-tzgg": {
+   "name": "文化产业与旅游学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:03.526Z",
+   "lastSuccessAt": "2026-12-28T20:48:03.526Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "math-tzgg": {
+   "name": "数学与统计学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:03.526Z",
+   "lastSuccessAt": "2026-12-28T20:48:03.526Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:03.526Z",
+   "lastSuccessAt": "2026-12-28T20:48:03.526Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
+  },
+  "me-tzgg": {
+   "name": "机械与汽车工程学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:03.526Z",
+   "lastSuccessAt": "2026-12-28T20:48:03.526Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
+  },
+  "comm-eng-tzgg": {
+   "name": "光电与通信工程学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:03.526Z",
+   "lastSuccessAt": "2026-12-28T20:48:03.526Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 34
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-28T20:48:03.526Z",
+   "lastSuccessAt": "2026-12-28T20:48:03.526Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 57
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T20:48:06.232Z",
+   "lastSuccessAt": "2026-12-28T20:48:06.232Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  }
+ },
  "items": [
   {
-   "id": "91f4131183dc5010",
-   "sourceId": "comm-eng-tzgg",
-   "sourceName": "光电与通信工程学院·通知公告",
+   "id": "9a6e8a2a92440ec2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4135011062",
-   "title": "我院学子荣获2026年全国大学生数学建模竞赛二等奖",
-   "url": "https://oec.xmut.edu.cn/info/1042/6211.htm",
+   "title": "【转发】关于做好我校2027年03月全国计算机等级考试报考的通知",
+   "url": "https://cs.xmut.edu.cn/info/1077/6341.htm",
    "date": "2026-12-24",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-25T04:23:45.755Z",
-   "unit": "光电与通信工程学院"
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:48:06.259Z",
+   "unit": "教务"
   },
   {
    "id": "4349d18e93d1a35b",
@@ -173,22 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-24T10:25:38.961Z",
-   "unit": "教务"
-  },
-  {
-   "id": "9a6e8a2a92440ec2",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135011062",
-   "title": "【转发】关于做好我校2027年03月全国计算机等级考试报考的通知",
-   "url": "https://cs.xmut.edu.cn/info/1077/6341.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-24T10:25:38.961Z",
+   "firstSeenAt": "2026-12-28T20:48:06.259Z",
    "unit": "教务"
   },
   {
@@ -203,7 +245,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-24T08:24:45.661Z",
+   "firstSeenAt": "2026-12-28T20:48:06.259Z",
    "unit": "教务"
   },
   {
@@ -218,7 +260,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T02:23:50.175Z",
+   "firstSeenAt": "2026-12-28T20:48:06.259Z",
    "unit": "教务"
   },
   {
@@ -233,8 +275,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T02:23:50.175Z",
+   "firstSeenAt": "2026-12-28T20:48:06.259Z",
    "unit": "教务"
+  },
+  {
+   "id": "91f4131183dc5010",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "光电与通信工程学院·通知公告",
+   "school": "4135011062",
+   "title": "我院学子荣获2026年全国大学生数学建模竞赛二等奖",
+   "url": "https://oec.xmut.edu.cn/info/1042/6211.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
+   "unit": "光电与通信工程学院"
   },
   {
    "id": "a45b00c245a007aa",
@@ -248,7 +305,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-23T02:25:20.561Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "光电与通信工程学院"
   },
   {
@@ -263,7 +320,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T10:23:59.688Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "光电与通信工程学院"
   },
   {
@@ -278,7 +335,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T08:23:49.706Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "光电与通信工程学院"
   },
   {
@@ -293,7 +350,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "光电与通信工程学院"
   },
   {
@@ -308,7 +365,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "光电与通信工程学院"
   },
   {
@@ -323,22 +380,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
-   "unit": "光电与通信工程学院"
-  },
-  {
-   "id": "1c6b42c969747a04",
-   "sourceId": "comm-eng-tzgg",
-   "sourceName": "光电与通信工程学院·通知公告",
-   "school": "4135011062",
-   "title": "关于拟推荐参加2027届福建省选调生的人选公示",
-   "url": "https://oec.xmut.edu.cn/info/1014/6167.htm",
-   "date": "2026-11-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "光电与通信工程学院"
   },
   {
@@ -353,7 +395,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
+   "unit": "光电与通信工程学院"
+  },
+  {
+   "id": "1c6b42c969747a04",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "光电与通信工程学院·通知公告",
+   "school": "4135011062",
+   "title": "关于拟推荐参加2027届福建省选调生的人选公示",
+   "url": "https://oec.xmut.edu.cn/info/1014/6167.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "光电与通信工程学院"
   },
   {
@@ -368,7 +425,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "光电与通信工程学院"
   },
   {
@@ -383,7 +440,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "光电与通信工程学院"
   },
   {
@@ -398,128 +455,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:06.966Z",
+   "firstSeenAt": "2026-12-28T20:48:06.259Z",
    "unit": "教务"
-  },
-  {
-   "id": "b1ed5d87b214be0c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135011062",
-   "title": "2026年12月四六级笔试听力耳机试听的通知",
-   "url": "https://jwc.xmut.edu.cn/content2.jsp?urltype=news.NewsContentUrl&wbtreeid=1057&wbnewsid=10801",
-   "date": "2026-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:06.966Z",
-   "unit": "教务"
-  },
-  {
-   "id": "c1fa3168881f2201",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135011062",
-   "title": "2026年12月全国大学英语四六级笔试考生须知",
-   "url": "https://jwc.xmut.edu.cn/content2.jsp?urltype=news.NewsContentUrl&wbtreeid=1057&wbnewsid=10802",
-   "date": "2026-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:06.966Z",
-   "unit": "教务"
-  },
-  {
-   "id": "242f96fd7fb70799",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135011062",
-   "title": "2026-2027-1学期微专业学费公示",
-   "url": "https://jwc.xmut.edu.cn/content2.jsp?urltype=news.NewsContentUrl&wbtreeid=1059&wbnewsid=10796",
-   "date": "2026-11-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:06.966Z",
-   "unit": "教务"
-  },
-  {
-   "id": "cf9223a0d6021ab5",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135011062",
-   "title": "关于公布2026年度校级教材建设基金项目（本科教育）立项名单的通知",
-   "url": "https://jwc.xmut.edu.cn/content2.jsp?urltype=news.NewsContentUrl&wbtreeid=1061&wbnewsid=10793",
-   "date": "2026-11-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:06.966Z",
-   "unit": "教务"
-  },
-  {
-   "id": "71fb6147228d645d",
-   "sourceId": "comm-eng-tzgg",
-   "sourceName": "光电与通信工程学院·通知公告",
-   "school": "4135011062",
-   "title": "2026-2027学年光电与通信工程学院研究生困难认定结果公示",
-   "url": "https://oec.xmut.edu.cn/info/1014/6151.htm",
-   "date": "2026-11-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
-   "unit": "光电与通信工程学院"
-  },
-  {
-   "id": "9dbb03b1bbc250f5",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135011062",
-   "title": "厦门理工学院关于对姚瑶等同学注销学籍的公告",
-   "url": "https://jwc.xmut.edu.cn/content2.jsp?urltype=news.NewsContentUrl&wbtreeid=1059&wbnewsid=10787",
-   "date": "2026-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:06.966Z",
-   "unit": "教务"
-  },
-  {
-   "id": "f449c6b9e4863d74",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135011062",
-   "title": "关于做好2027届预毕业生图像采集工作的通知",
-   "url": "https://jwc.xmut.edu.cn/content2.jsp?urltype=news.NewsContentUrl&wbtreeid=1059&wbnewsid=10785",
-   "date": "2026-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:06.966Z",
-   "unit": "教务"
-  },
-  {
-   "id": "e46573dfe7e59175",
-   "sourceId": "comm-eng-tzgg",
-   "sourceName": "光电与通信工程学院·通知公告",
-   "school": "4135011062",
-   "title": "光电学院2026年硕士研究生学业奖学金评选公示",
-   "url": "https://oec.xmut.edu.cn/info/1014/6143.htm",
-   "date": "2026-11-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
-   "unit": "光电与通信工程学院"
   },
   {
    "id": "0fc529c9c3305351",
@@ -533,7 +470,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:06.966Z",
+   "firstSeenAt": "2026-12-28T20:48:06.259Z",
    "unit": "教务"
   },
   {
@@ -548,23 +485,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "52fa28819d1f9a06",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4135011062",
-   "title": "→ 关于2026-2027学年“四史”公共必修课选课通知",
-   "url": "https://mks.xmut.edu.cn/info/1016/3700.htm",
-   "date": "2026-10-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-10-25",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "马克思主义学院"
   },
   {
@@ -579,8 +500,24 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
+  },
+  {
+   "id": "52fa28819d1f9a06",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4135011062",
+   "title": "→ 关于2026-2027学年“四史”公共必修课选课通知",
+   "url": "https://mks.xmut.edu.cn/info/1016/3700.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "0caa5ecf07905e83",
@@ -594,7 +531,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
   },
   {
@@ -609,7 +546,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "马克思主义学院"
   },
   {
@@ -624,7 +561,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "文化产业与旅游学院"
   },
   {
@@ -639,7 +576,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
   },
   {
@@ -654,7 +591,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "马克思主义学院"
   },
   {
@@ -669,7 +606,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:24:30.536Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "外国语学院"
   },
   {
@@ -684,7 +621,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:24:30.536Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "外国语学院"
   },
   {
@@ -699,7 +636,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "马克思主义学院"
   },
   {
@@ -714,7 +651,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:24:30.536Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "外国语学院"
   },
   {
@@ -729,7 +666,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:24:30.536Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "外国语学院"
   },
   {
@@ -744,7 +681,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -759,7 +696,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "马克思主义学院"
   },
   {
@@ -774,7 +711,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "文化产业与旅游学院"
   },
   {
@@ -789,7 +726,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
   },
   {
@@ -804,7 +741,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:24:30.536Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "外国语学院"
   },
   {
@@ -819,7 +756,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "马克思主义学院"
   },
   {
@@ -834,7 +771,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:24:30.536Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "外国语学院"
   },
   {
@@ -849,7 +786,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:24:30.536Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "外国语学院"
   },
   {
@@ -864,7 +801,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:24:30.536Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "外国语学院"
   },
   {
@@ -879,7 +816,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:24:30.536Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "外国语学院"
   },
   {
@@ -894,7 +831,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
   },
   {
@@ -909,7 +846,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -925,7 +862,7 @@
    "alsoIn": [],
    "deadline": "2025-09-17",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "马克思主义学院"
   },
   {
@@ -940,7 +877,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "马克思主义学院"
   },
   {
@@ -955,7 +892,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
   },
   {
@@ -970,7 +907,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
   },
   {
@@ -985,7 +922,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1000,7 +937,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -1015,7 +952,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
   },
   {
@@ -1030,7 +967,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1045,7 +982,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
   },
   {
@@ -1060,7 +997,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1075,7 +1012,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
   },
   {
@@ -1090,7 +1027,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
   },
   {
@@ -1105,7 +1042,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -1120,22 +1057,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
-   "unit": "数学与统计学院"
-  },
-  {
-   "id": "27196494ba63f990",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "school": "4135011062",
-   "title": "数学与统计学院学生第一党支部关于拟将陈昭丹等10位同志列为党的发展对象人选的公示",
-   "url": "https://yysx.xmut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1174&wbnewsid=5016",
-   "date": "2024-03-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
   },
   {
@@ -1150,7 +1072,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "27196494ba63f990",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4135011062",
+   "title": "数学与统计学院学生第一党支部关于拟将陈昭丹等10位同志列为党的发展对象人选的公示",
+   "url": "https://yysx.xmut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1174&wbnewsid=5016",
+   "date": "2024-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
   },
   {
@@ -1165,7 +1102,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "数学与统计学院"
   },
   {
@@ -1180,7 +1117,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -1195,7 +1132,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -1210,7 +1147,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -1225,7 +1162,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -1240,7 +1177,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -1255,7 +1192,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -1270,7 +1207,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "机械与汽车工程学院"
   },
   {
@@ -1285,7 +1222,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:01.979Z",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
    "unit": "机械与汽车工程学院"
   }
  ]

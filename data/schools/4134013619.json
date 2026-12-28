@@ -3,13 +3,13 @@
  "name": "阜阳理工学院",
  "province": "安徽省",
  "city": "阜阳市",
- "generatedAt": "2026-12-28T10:34:03.724Z",
- "total": 6,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 5,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 6
+   "count": 5
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 6
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -30,7 +30,16 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T20:46:42.256Z",
+   "lastSuccessAt": "2026-12-28T20:46:42.256Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
  "items": [
   {
    "id": "9dbe0c3567ebdb8f",
@@ -45,7 +54,7 @@
    "alsoIn": [],
    "deadline": "2027-01-02",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T10:23:59.964Z",
+   "firstSeenAt": "2026-12-28T20:46:42.282Z",
    "unit": "教务"
   },
   {
@@ -60,11 +69,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-23T02:25:07.382Z",
+   "firstSeenAt": "2026-12-28T20:46:42.282Z",
    "unit": "教务"
   },
   {
-   "id": "271828eb76cb93cd",
+   "id": "c19f638826401f6a",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4134013619",
@@ -75,11 +84,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:41.793Z",
+   "firstSeenAt": "2026-12-28T20:46:42.282Z",
    "unit": "教务"
   },
   {
-   "id": "ee194290ce20256c",
+   "id": "a4357fd2d1e0126e",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4134013619",
@@ -90,11 +99,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:41.793Z",
+   "firstSeenAt": "2026-12-28T20:46:42.282Z",
    "unit": "教务"
   },
   {
-   "id": "652cfa2067e67548",
+   "id": "e37a144c834bee55",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4134013619",
@@ -105,23 +114,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:41.793Z",
-   "unit": "教务"
-  },
-  {
-   "id": "9a32602ef8b79079",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134013619",
-   "title": "关于做好2026年下半年全国大学英语四、六级考试报名工作的通知",
-   "url": "https://fyut.edu.cn/jwc/info/1261/1261.htm",
-   "date": "2026-09-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-18",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:41.793Z",
+   "firstSeenAt": "2026-12-28T20:46:42.282Z",
    "unit": "教务"
   }
  ]

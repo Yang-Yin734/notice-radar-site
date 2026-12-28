@@ -3,18 +3,23 @@
  "name": "安徽中医药大学",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-28T09:54:03.762Z",
- "total": 14,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 13,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 7
+   "count": 4
   },
   {
    "sourceId": "nursing-tzgg",
    "sourceName": "护理学院·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育健康学院·通知公告",
+   "count": 2
   },
   {
    "sourceId": "marxism-tzgg",
@@ -24,14 +29,6 @@
  ],
  "units": [
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 7
-  },
-  {
    "id": "护理学院",
    "name": "护理学院",
    "sources": [
@@ -40,18 +37,28 @@
    "count": 6
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "体育健康学院",
+   "name": "体育健康学院",
+   "sources": [
+    "体育健康学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
    "sources": [
     "马克思主义学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "体育健康学院",
-   "name": "体育健康学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -83,35 +90,35 @@
  "sourceChecks": {
   "nursing-tzgg": {
    "name": "护理学院·通知公告",
-   "checkedAt": "2026-12-26T18:56:50.686Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:44:49.090Z",
+   "lastSuccessAt": "2026-12-28T20:44:49.090Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 51
   },
   "sports-tzgg": {
    "name": "体育健康学院·通知公告",
-   "checkedAt": "2026-12-26T18:56:50.686Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:44:49.090Z",
+   "lastSuccessAt": "2026-12-28T20:44:49.090Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T18:56:50.686Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:44:49.090Z",
+   "lastSuccessAt": "2026-12-28T20:44:49.090Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T18:56:51.443Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:44:50.652Z",
+   "lastSuccessAt": "2026-12-28T20:44:50.652Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   }
  },
  "items": [
@@ -127,7 +134,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T06:24:02.726Z",
+   "firstSeenAt": "2026-12-28T20:44:50.677Z",
    "unit": "教务"
   },
   {
@@ -143,7 +150,7 @@
    "alsoIn": [],
    "deadline": "2026-12-25",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-18T08:23:22.326Z",
+   "firstSeenAt": "2026-12-28T20:44:50.677Z",
    "unit": "教务"
   },
   {
@@ -158,22 +165,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-16T08:23:27.786Z",
-   "unit": "教务"
-  },
-  {
-   "id": "ec3e33b573d90b52",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134010369",
-   "title": "2026年度校级教学案例库建设项目拟立项名单的公示",
-   "url": "https://jwc.ahtcm.edu.cn/info/1281/27511.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-16T04:23:45.646Z",
+   "firstSeenAt": "2026-12-28T20:44:50.677Z",
    "unit": "教务"
   },
   {
@@ -188,37 +180,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:29.670Z",
-   "unit": "教务"
-  },
-  {
-   "id": "35b4d089e71d14e4",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134010369",
-   "title": "教材编写信息公示（2026.12.3）",
-   "url": "https://jwc.ahtcm.edu.cn/info/1281/27401.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:29.670Z",
-   "unit": "教务"
-  },
-  {
-   "id": "df7be185c1af17fe",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134010369",
-   "title": "教材编写信息公示（2026.11.27）",
-   "url": "https://jwc.ahtcm.edu.cn/info/1281/27311.htm",
-   "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:29.670Z",
+   "firstSeenAt": "2026-12-28T20:44:50.677Z",
    "unit": "教务"
   },
   {
@@ -233,7 +195,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.107Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "护理学院"
   },
   {
@@ -248,7 +210,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.107Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "护理学院"
   },
   {
@@ -263,7 +225,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.107Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "护理学院"
   },
   {
@@ -278,7 +240,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.107Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "护理学院"
   },
   {
@@ -293,7 +255,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.107Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "护理学院"
   },
   {
@@ -308,8 +270,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.107Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "护理学院"
+  },
+  {
+   "id": "b867660cd0674ef7",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育健康学院·通知公告",
+   "school": "4134010369",
+   "title": "体育健康学院2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生拟推荐人员公示",
+   "url": "https://tyb.ahtcm.edu.cn/info/1015/8903.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
+   "unit": "体育健康学院"
+  },
+  {
+   "id": "cf5f2cc35507337c",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育健康学院·通知公告",
+   "school": "4134010369",
+   "title": "体育健康学院2027年推荐优秀应届本科毕业生免试攻读硕士学位实施细则",
+   "url": "https://tyb.ahtcm.edu.cn/info/1015/8883.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
+   "unit": "体育健康学院"
   },
   {
    "id": "c190a5d066029aa0",
@@ -323,7 +315,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T14:23:29.979Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "马克思主义学院"
   }
  ]

@@ -3,18 +3,18 @@
  "name": "齐鲁师范学院",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-28T09:54:27.286Z",
- "total": 24,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 23,
  "bySource": [
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学与化工学院·通知公告",
-   "count": 4
+   "count": 2
   },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 1
+   "count": 2
   },
   {
    "sourceId": "math-tzgg",
@@ -52,14 +52,6 @@
    "count": 10
   },
   {
-   "id": "化学与化工学院",
-   "name": "化学与化工学院",
-   "sources": [
-    "化学与化工学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
    "id": "体育学院",
    "name": "体育学院",
    "sources": [
@@ -76,18 +68,26 @@
    "count": 3
   },
   {
-   "id": "地理与旅游学院",
-   "name": "地理与旅游学院",
+   "id": "化学与化工学院",
+   "name": "化学与化工学院",
    "sources": [
-    "地理与旅游学院·通知公告"
+    "化学与化工学院·通知公告"
    ],
-   "count": 1
+   "count": 2
   },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "地理与旅游学院",
+   "name": "地理与旅游学院",
+   "sources": [
+    "地理与旅游学院·通知公告"
    ],
    "count": 1
   },
@@ -147,56 +147,56 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:29:00.358Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:18.631Z",
+   "lastSuccessAt": "2026-12-28T20:54:18.631Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   },
   "sports-tzgg": {
    "name": "体育学院·通知公告",
-   "checkedAt": "2026-12-27T21:28:59.134Z",
-   "lastSuccessAt": "2026-12-27T21:28:59.134Z",
+   "checkedAt": "2026-12-28T20:54:16.707Z",
+   "lastSuccessAt": "2026-12-28T20:54:16.707Z",
    "outcome": "ok",
    "status": 200,
    "items": 26
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-27T21:28:59.134Z",
-   "lastSuccessAt": "2026-12-27T21:28:59.134Z",
+   "checkedAt": "2026-12-28T20:54:16.707Z",
+   "lastSuccessAt": "2026-12-28T20:54:16.707Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "geo-tzgg": {
    "name": "地理与旅游学院·通知公告",
-   "checkedAt": "2026-12-27T21:28:59.134Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:16.707Z",
+   "lastSuccessAt": "2026-12-28T20:54:16.707Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "education-tzgg": {
    "name": "教师教育学院·通知公告",
-   "checkedAt": "2026-12-27T21:28:59.134Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:16.707Z",
+   "lastSuccessAt": "2026-12-28T20:54:16.707Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-27T21:28:59.134Z",
-   "lastSuccessAt": "2026-12-27T21:28:59.134Z",
+   "checkedAt": "2026-12-28T20:54:16.707Z",
+   "lastSuccessAt": "2026-12-28T20:54:16.707Z",
    "outcome": "ok",
    "status": 200,
    "items": 62
   },
   "chemeng-tzgg": {
    "name": "化学与化工学院·通知公告",
-   "checkedAt": "2026-12-27T21:28:59.134Z",
-   "lastSuccessAt": "2026-12-27T21:28:59.134Z",
+   "checkedAt": "2026-12-28T20:54:16.707Z",
+   "lastSuccessAt": "2026-12-28T20:54:16.707Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
@@ -215,7 +215,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-23T14:24:42.162Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "化学与化工学院"
   },
   {
@@ -230,7 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T04:24:57.970Z",
+   "firstSeenAt": "2026-12-28T20:54:18.659Z",
    "unit": "教务"
   },
   {
@@ -245,7 +245,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "数学学院"
   },
   {
@@ -260,7 +260,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "化学与化工学院"
   },
   {
@@ -275,7 +275,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "外国语学院"
   },
   {
@@ -291,7 +291,7 @@
    "alsoIn": [],
    "deadline": "2026-10-31",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "体育学院"
   },
   {
@@ -306,8 +306,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "2eed9fae1d143421",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4137014276",
+   "title": "关于举办第十八届全国大学生数学竞赛暨第十七届山东省大学生数学竞赛的通知",
+   "url": "https://tyxyn.qlnu.edu.cn/info/1120/6593.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "unit": "体育学院"
   },
   {
    "id": "2d4b2749c35348f6",
@@ -322,54 +337,8 @@
    "alsoIn": [],
    "deadline": "2026-10-18",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "体育学院"
-  },
-  {
-   "id": "2eed9fae1d143421",
-   "sourceId": "sports-tzgg",
-   "sourceName": "体育学院·通知公告",
-   "school": "4137014276",
-   "title": "关于举办第十八届全国大学生数学竞赛暨第十七届山东省大学生数学竞赛的通知",
-   "url": "https://tyxyn.qlnu.edu.cn/info/1120/6593.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
-   "unit": "体育学院"
-  },
-  {
-   "id": "2576c685f0e17240",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学与化工学院·通知公告",
-   "school": "4137014276",
-   "title": "关于开展 2026-2027 学年第一学期课程重修的通知",
-   "url": "https://hxhgn.qlnu.edu.cn/info/1047/19692.htm",
-   "date": "2026-09-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
-   "unit": "化学与化工学院"
-  },
-  {
-   "id": "52a6d29099665bc0",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学与化工学院·通知公告",
-   "school": "4137014276",
-   "title": "关于2026-2027学年度第一学期本科生（不含专升本）“四史”通识必修课程的选课通知",
-   "url": "https://hxhgn.qlnu.edu.cn/info/1047/19642.htm",
-   "date": "2026-08-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-01",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
-   "unit": "化学与化工学院"
   },
   {
    "id": "561d053d6304c7ec",
@@ -383,7 +352,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-28T20:54:16.736Z",
    "unit": "地理与旅游学院"
   },
   {
@@ -398,7 +367,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "外国语学院"
   },
   {
@@ -413,7 +382,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "外国语学院"
   },
   {
@@ -428,7 +397,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "外国语学院"
   },
   {
@@ -443,7 +412,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "外国语学院"
   },
   {
@@ -458,7 +427,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "外国语学院"
   },
   {
@@ -473,7 +442,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "外国语学院"
   },
   {
@@ -488,7 +457,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "外国语学院"
   },
   {
@@ -503,7 +472,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "外国语学院"
   },
   {
@@ -518,7 +487,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-28T20:54:16.736Z",
    "unit": "教师教育学院"
   },
   {
@@ -533,7 +502,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-28T20:54:16.736Z",
    "unit": "教师教育学院"
   },
   {
@@ -548,8 +517,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "firstSeenAt": "2026-12-28T20:54:16.736Z",
    "unit": "教师教育学院"
+  },
+  {
+   "id": "d4d0d4d8b6e257ae",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014276",
+   "title": "毕业论文流程图",
+   "url": "https://jwc1.qlnu.edu.cn/bszn.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:18.659Z",
+   "unit": "教务"
   },
   {
    "id": "183e8c366a646248",
