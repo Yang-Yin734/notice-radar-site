@@ -3,17 +3,17 @@
  "name": "太原理工大学",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2026-12-28T01:50:57.422Z",
- "total": 7,
+ "generatedAt": "2026-12-28T04:35:56.021Z",
+ "total": 8,
  "bySource": [
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与光电工程学院·通知公告",
-   "count": 1
-  },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学工程与技术学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
    "count": 1
   },
   {
@@ -37,20 +37,20 @@
    "count": 3
   },
   {
+   "id": "化学工程与技术学院",
+   "name": "化学工程与技术学院",
+   "sources": [
+    "化学工程与技术学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
    "id": "数学学院",
    "name": "数学学院",
    "sources": [
     "数学学院·通知公告"
    ],
    "count": 2
-  },
-  {
-   "id": "化学工程与技术学院",
-   "name": "化学工程与技术学院",
-   "sources": [
-    "化学工程与技术学院·通知公告"
-   ],
-   "count": 1
   },
   {
    "id": "物理与光电工程学院",
@@ -142,6 +142,21 @@
   }
  },
  "items": [
+  {
+   "id": "82a62cfedb94cc03",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程与技术学院·通知公告",
+   "school": "tyut",
+   "title": "环境与生态学院与山西蓝盛益通环保科技有限公司共建教学实践基地",
+   "url": "https://hgxy.tyut.edu.cn/info/1067/13996.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T04:30:53.044Z",
+   "unit": "化学工程与技术学院"
+  },
   {
    "id": "eca29c211c14ef93",
    "sourceId": "physics-tzgg",

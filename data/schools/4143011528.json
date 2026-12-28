@@ -3,13 +3,18 @@
  "name": "湖南工学院",
  "province": "湖南省",
  "city": "衡阳市",
- "generatedAt": "2026-12-28T01:49:46.267Z",
- "total": 63,
+ "generatedAt": "2026-12-28T04:34:45.609Z",
+ "total": 65,
  "bySource": [
   {
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
-   "count": 15
+   "count": 16
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言与文化学院·通知公告",
+   "count": 17
   },
   {
    "sourceId": "jwc-tzgg",
@@ -20,11 +25,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与工程学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "语言与文化学院·通知公告",
-   "count": 16
   },
   {
    "sourceId": "math-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "语言与文化学院·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "商学院",
@@ -47,7 +47,7 @@
    "sources": [
     "商学院·通知公告"
    ],
-   "count": 15
+   "count": 16
   },
   {
    "id": "计算机科学与工程学院",
@@ -117,6 +117,36 @@
   }
  },
  "items": [
+  {
+   "id": "f5c49e95b5dd26be",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4143011528",
+   "title": "商学院2026级学生转专业工作方案",
+   "url": "https://www.hnit.edu.cn/jgxy/info/1116/15567.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T04:26:39.281Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "fe68f400883acd04",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言与文化学院·通知公告",
+   "school": "4143011528",
+   "title": "语言与文化学院2026-2027学年学生转专业工作方案",
+   "url": "https://www.hnit.edu.cn/wgyxy/info/1028/7468.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T04:26:39.281Z",
+   "unit": "语言与文化学院"
+  },
   {
    "id": "f11bafe4b6cb4e99",
    "sourceId": "sem-tzgg",

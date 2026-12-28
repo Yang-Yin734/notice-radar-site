@@ -3,9 +3,14 @@
  "name": "黄淮学院",
  "province": "河南省",
  "city": "驻马店市",
- "generatedAt": "2026-12-28T01:49:28.030Z",
- "total": 98,
+ "generatedAt": "2026-12-28T04:34:27.268Z",
+ "total": 99,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 20
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "energy-tzgg",
    "sourceName": "能源工程学院·通知公告",
    "count": 20
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 19
   },
   {
    "sourceId": "cs-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "生物与食品工程学院",
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "3e56b6651fae1f11",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010918",
+   "title": "外国语学院2025—2026学年拟认定星级志愿者公示",
+   "url": "https://wyxy.huanghuai.edu.cn/tzggLk/f418e4560110413c93719bd0d34b1600.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T04:25:41.145Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "38d6ee441a92a386",
    "sourceId": "math-tzgg",

@@ -3,8 +3,8 @@
  "name": "广西大学",
  "province": "广西壮族自治区",
  "city": "南宁市",
- "generatedAt": "2026-12-28T01:50:39.424Z",
- "total": 40,
+ "generatedAt": "2026-12-28T04:35:38.076Z",
+ "total": 41,
  "bySource": [
   {
    "sourceId": "ee-tzgg",
@@ -22,6 +22,11 @@
    "count": 5
   },
   {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 8
+  },
+  {
    "sourceId": "econ-tzgg",
    "sourceName": "工商管理学院·通知公告",
    "count": 10
@@ -30,11 +35,6 @@
    "sourceId": "physics-tzgg",
    "sourceName": "物理科学与工程技术学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 7
   }
  ],
  "units": [
@@ -55,18 +55,18 @@
    "count": 9
   },
   {
-   "id": "电气工程学院",
-   "name": "电气工程学院",
-   "sources": [
-    "电气工程学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "电气工程学院",
+   "name": "电气工程学院",
+   "sources": [
+    "电气工程学院·通知公告"
    ],
    "count": 7
   },
@@ -490,6 +490,22 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:12:04.478Z",
    "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "b5c3241dd301e641",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gxu",
+   "title": "关于报名参加2026～2027学年第二学期合作培养交流生的通知",
+   "url": "https://jwc.gxu.edu.cn/info/1221/3963.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-08",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T04:29:52.542Z",
+   "unit": "教务处"
   },
   {
    "id": "2250d9fdd0464a5c",

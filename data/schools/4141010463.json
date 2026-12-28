@@ -3,9 +3,14 @@
  "name": "河南工业大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-28T02:34:26.802Z",
- "total": 63,
+ "generatedAt": "2026-12-28T04:34:24.854Z",
+ "total": 64,
  "bySource": [
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "materials-tzgg",
    "sourceName": "材料科学与工程学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "env-tzgg",
-   "sourceName": "环境工程学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "jwc-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "环境工程学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "材料科学与工程学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "2528a8ae5f5d3e08",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "school": "4141010463",
+   "title": "环境工程学院关于2026-2027学年第二学期教材选用的公示",
+   "url": "https://hjgc.haut.edu.cn/info/1152/18520.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T04:25:43.099Z",
+   "unit": "环境工程学院"
+  },
   {
    "id": "66057a9cfb702773",
    "sourceId": "electrical-tzgg",

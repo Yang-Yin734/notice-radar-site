@@ -3,9 +3,14 @@
  "name": "湘潭大学",
  "province": "湖南省",
  "city": "湘潭市",
- "generatedAt": "2026-12-28T01:49:43.374Z",
- "total": 81,
+ "generatedAt": "2026-12-28T04:34:42.711Z",
+ "total": 82,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "literature-tzgg",
    "sourceName": "文学与新闻学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 3
   },
   {
    "sourceId": "math-tzgg",
@@ -97,7 +97,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 3
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -155,6 +155,21 @@
   }
  },
  "items": [
+  {
+   "id": "2e8fcd9062a0cb4e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010530",
+   "title": "关于做好2027上半年全国计算机等级考试（NCRE）湘潭大学考点报名工作的通知",
+   "url": "https://jwc.xtu.edu.cn/info/1077/5049.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T04:26:59.755Z",
+   "unit": "教务"
+  },
   {
    "id": "3861525a7d6226d3",
    "sourceId": "foreign-tzgg",
