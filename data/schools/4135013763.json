@@ -3,33 +3,33 @@
  "name": "福建江夏学院",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-28T06:34:09.658Z",
- "total": 101,
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 82,
  "bySource": [
-  {
-   "sourceId": "hxcjxy-tzgg",
-   "sourceName": "海峡财经学院·通知公告",
-   "count": 16
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 9
+   "count": 7
+  },
+  {
+   "sourceId": "hxcjxy-tzgg",
+   "sourceName": "海峡财经学院·通知公告",
+   "count": 14
   },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济贸易学院·通知公告",
-   "count": 14
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 26
+   "count": 13
   },
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息科学学院·通知公告",
-   "count": 15
+   "count": 14
+  },
+  {
+   "sourceId": "finance-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "count": 10
   },
   {
    "sourceId": "art-tzgg",
@@ -37,19 +37,19 @@
    "count": 11
   },
   {
-   "sourceId": "finance-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "count": 10
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 13
   }
  ],
  "units": [
   {
-   "id": "外国语学院",
-   "name": "外国语学院",
+   "id": "电子信息科学学院",
+   "name": "电子信息科学学院",
    "sources": [
-    "外国语学院·通知公告"
+    "电子信息科学学院·通知公告"
    ],
-   "count": 26
+   "count": 14
   },
   {
    "id": "海峡财经学院",
@@ -57,15 +57,7 @@
    "sources": [
     "海峡财经学院·通知公告"
    ],
-   "count": 16
-  },
-  {
-   "id": "电子信息科学学院",
-   "name": "电子信息科学学院",
-   "sources": [
-    "电子信息科学学院·通知公告"
-   ],
-   "count": 15
+   "count": 14
   },
   {
    "id": "经济贸易学院",
@@ -73,7 +65,15 @@
    "sources": [
     "经济贸易学院·通知公告"
    ],
-   "count": 14
+   "count": 13
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 13
   },
   {
    "id": "设计与创意学院",
@@ -97,7 +97,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 9
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -204,36 +204,6 @@
  },
  "items": [
   {
-   "id": "692051e1a1fdad7f",
-   "sourceId": "hxcjxy-tzgg",
-   "sourceName": "海峡财经学院·通知公告",
-   "school": "4135013763",
-   "title": "海峡财经学院2025—2026学年度教师师德考核公示",
-   "url": "https://hxcjxy.fjjxu.edu.cn/2026/1228/c1659a126265/page.htm",
-   "date": "2026-12-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T06:23:48.336Z",
-   "unit": "海峡财经学院"
-  },
-  {
-   "id": "af754b139c377b60",
-   "sourceId": "hxcjxy-tzgg",
-   "sourceName": "海峡财经学院·通知公告",
-   "school": "4135013763",
-   "title": "海峡财经学院2025-2026学年度考核公示",
-   "url": "https://hxcjxy.fjjxu.edu.cn/2026/1228/c1659a126261/page.htm",
-   "date": "2026-12-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T04:24:27.481Z",
-   "unit": "海峡财经学院"
-  },
-  {
    "id": "0e60136b910c424f",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -246,7 +216,7 @@
    "alsoIn": [],
    "deadline": "2027-03-28",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-23T04:24:39.673Z",
+   "firstSeenAt": "2026-12-27T21:21:53.267Z",
    "unit": "教务"
   },
   {
@@ -261,7 +231,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-22T02:25:39.840Z",
+   "firstSeenAt": "2026-12-27T21:21:53.267Z",
    "unit": "教务"
   },
   {
@@ -276,7 +246,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T10:24:17.059Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "海峡财经学院"
   },
   {
@@ -292,7 +262,7 @@
    "alsoIn": [],
    "deadline": "2026-12-22",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-18T08:24:06.640Z",
+   "firstSeenAt": "2026-12-27T21:21:53.267Z",
    "unit": "教务"
   },
   {
@@ -307,23 +277,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-16T02:24:23.343Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "经济贸易学院"
-  },
-  {
-   "id": "a9fed104f5c0774f",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "外国语学院2026年下半年入团拟发展对象公示",
-   "url": "https://fld.fjjxu.edu.cn/2026/1214/c2273a125823/page.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "外国语学院"
   },
   {
    "id": "c0dd12200d3ac6e3",
@@ -337,7 +292,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:20.689Z",
+   "firstSeenAt": "2026-12-27T21:21:53.267Z",
    "unit": "教务"
   },
   {
@@ -352,7 +307,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:20.689Z",
+   "firstSeenAt": "2026-12-27T21:21:53.267Z",
    "unit": "教务"
   },
   {
@@ -367,7 +322,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:20.689Z",
+   "firstSeenAt": "2026-12-27T21:21:53.267Z",
    "unit": "教务"
   },
   {
@@ -382,53 +337,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "电子信息科学学院"
-  },
-  {
-   "id": "4fcfa6a42cc9d013",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "外国语学院2027年度选调生拟推荐考试人选的公示",
-   "url": "https://fld.fjjxu.edu.cn/2026/1130/c2273a125309/page.htm",
-   "date": "2026-11-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "ad0b86960098daa6",
-   "sourceId": "art-tzgg",
-   "sourceName": "设计与创意学院·通知公告",
-   "school": "4135013763",
-   "title": "设计与创意学院2027年度选调生拟推荐考试人选的公示",
-   "url": "https://rwxy.fjjxu.edu.cn/2026/1130/c222a125356/page.htm",
-   "date": "2026-11-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "设计与创意学院"
-  },
-  {
-   "id": "b0670cc154cb0ebb",
-   "sourceId": "finance-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "4135013763",
-   "title": "金融学院2027年度选调生拟推荐考试人选的公示",
-   "url": "https://jrxy.fjjxu.edu.cn/2026/1130/c313a125359/page.htm",
-   "date": "2026-11-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "金融学院"
   },
   {
    "id": "c83b07d051dfba5e",
@@ -442,8 +352,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "海峡财经学院"
+  },
+  {
+   "id": "b0670cc154cb0ebb",
+   "sourceId": "finance-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "4135013763",
+   "title": "金融学院2027年度选调生拟推荐考试人选的公示",
+   "url": "https://jrxy.fjjxu.edu.cn/2026/1130/c313a125359/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
+   "unit": "金融学院"
+  },
+  {
+   "id": "ad0b86960098daa6",
+   "sourceId": "art-tzgg",
+   "sourceName": "设计与创意学院·通知公告",
+   "school": "4135013763",
+   "title": "设计与创意学院2027年度选调生拟推荐考试人选的公示",
+   "url": "https://rwxy.fjjxu.edu.cn/2026/1130/c222a125356/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
+   "unit": "设计与创意学院"
   },
   {
    "id": "122f7bff7806b592",
@@ -457,7 +397,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "电子信息科学学院"
   },
   {
@@ -472,23 +412,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:20.689Z",
+   "firstSeenAt": "2026-12-27T21:21:53.267Z",
    "unit": "教务"
-  },
-  {
-   "id": "59eb3a69d9c0567c",
-   "sourceId": "finance-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "4135013763",
-   "title": "金融学院2026-2027学年国家助学金资助学生名单及档次公示",
-   "url": "https://jrxy.fjjxu.edu.cn/2026/1124/c313a125185/page.htm",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "金融学院"
   },
   {
    "id": "f617b9dfd65a0d3f",
@@ -502,38 +427,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "金融学院"
   },
   {
-   "id": "088c14be467bd57c",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子信息科学学院·通知公告",
+   "id": "59eb3a69d9c0567c",
+   "sourceId": "finance-tzgg",
+   "sourceName": "金融学院·通知公告",
    "school": "4135013763",
-   "title": "电子信息科学学院2026-2027学年国家助学金名单公示",
-   "url": "https://eis.fjjxu.edu.cn/2026/1123/c1553a125076/page.htm",
+   "title": "金融学院2026-2027学年国家助学金资助学生名单及档次公示",
+   "url": "https://jrxy.fjjxu.edu.cn/2026/1124/c313a125185/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
+   "unit": "金融学院"
+  },
+  {
+   "id": "b63cbeec4828cef8",
+   "sourceId": "hxcjxy-tzgg",
+   "sourceName": "海峡财经学院·通知公告",
+   "school": "4135013763",
+   "title": "关于海峡财经学院2026-2027学年国家助学金评定结果的公示",
+   "url": "https://hxcjxy.fjjxu.edu.cn/2026/1123/c1659a125073/page.htm",
    "date": "2026-11-23",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "电子信息科学学院"
-  },
-  {
-   "id": "2f62f8ddc3692fb8",
-   "sourceId": "art-tzgg",
-   "sourceName": "设计与创意学院·通知公告",
-   "school": "4135013763",
-   "title": "关于设计与创意学院2026年度职称评聘拟推荐人选的公示",
-   "url": "https://rwxy.fjjxu.edu.cn/2026/1123/c222a125110/page.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "设计与创意学院"
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
+   "unit": "海峡财经学院"
   },
   {
    "id": "3ddd32c1a3d72710",
@@ -547,8 +472,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "海峡财经学院"
+  },
+  {
+   "id": "088c14be467bd57c",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息科学学院·通知公告",
+   "school": "4135013763",
+   "title": "电子信息科学学院2026-2027学年国家助学金名单公示",
+   "url": "https://eis.fjjxu.edu.cn/2026/1123/c1553a125076/page.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
+   "unit": "电子信息科学学院"
+  },
+  {
+   "id": "c497ed53b75927ea",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息科学学院·通知公告",
+   "school": "4135013763",
+   "title": "电子信息科学学院2026-2027学年家庭经济困难学生名单及困难档次公示",
+   "url": "https://eis.fjjxu.edu.cn/2026/1123/c1553a125074/page.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
+   "unit": "电子信息科学学院"
   },
   {
    "id": "47e9c864a5ff2c1e",
@@ -562,7 +517,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "设计与创意学院"
   },
   {
@@ -577,53 +532,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "设计与创意学院"
   },
   {
-   "id": "b63cbeec4828cef8",
-   "sourceId": "hxcjxy-tzgg",
-   "sourceName": "海峡财经学院·通知公告",
+   "id": "2f62f8ddc3692fb8",
+   "sourceId": "art-tzgg",
+   "sourceName": "设计与创意学院·通知公告",
    "school": "4135013763",
-   "title": "关于海峡财经学院2026-2027学年国家助学金评定结果的公示",
-   "url": "https://hxcjxy.fjjxu.edu.cn/2026/1123/c1659a125073/page.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "海峡财经学院"
-  },
-  {
-   "id": "c497ed53b75927ea",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子信息科学学院·通知公告",
-   "school": "4135013763",
-   "title": "电子信息科学学院2026-2027学年家庭经济困难学生名单及困难档次公示",
-   "url": "https://eis.fjjxu.edu.cn/2026/1123/c1553a125074/page.htm",
+   "title": "关于设计与创意学院2026年度职称评聘拟推荐人选的公示",
+   "url": "https://rwxy.fjjxu.edu.cn/2026/1123/c222a125110/page.htm",
    "date": "2026-11-23",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "电子信息科学学院"
-  },
-  {
-   "id": "1d8f39f87e680535",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "外国语学院2026-2027学年国家助学金名单公示",
-   "url": "https://fld.fjjxu.edu.cn/2026/1120/c2273a125056/page.htm",
-   "date": "2026-11-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "外国语学院"
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
+   "unit": "设计与创意学院"
   },
   {
    "id": "2a4405fa77f79ce4",
@@ -637,38 +562,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "经济贸易学院"
-  },
-  {
-   "id": "9f1285caee0ae0b6",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135013763",
-   "title": "关于做好2026—2027学年本科生转专业工作的通知",
-   "url": "https://jwc.fjjxu.edu.cn/2026/1118/c530a124975/page.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:20.689Z",
-   "unit": "教务"
-  },
-  {
-   "id": "ced03154fc1c050b",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135013763",
-   "title": "关于2026—2027学年参军退役学生转专业名单的公示",
-   "url": "https://jwc.fjjxu.edu.cn/2026/1118/c530a124974/page.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:20.689Z",
-   "unit": "教务"
   },
   {
    "id": "c714c4425f7784ec",
@@ -682,38 +577,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "海峡财经学院"
-  },
-  {
-   "id": "13bfbd89ccc56e79",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "外国语学院2026-2027学年上学期学生第一党支部入党积极分子名单公示",
-   "url": "https://fld.fjjxu.edu.cn/2026/1111/c2273a124845/page.htm",
-   "date": "2026-11-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "173126738e286172",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "外国语学院2026-2027学年第一学期团推优名单公示",
-   "url": "https://fld.fjjxu.edu.cn/2026/1104/c2273a124636/page.htm",
-   "date": "2026-11-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "外国语学院"
   },
   {
    "id": "393c66c7d73d2cd4",
@@ -727,23 +592,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "经济贸易学院"
-  },
-  {
-   "id": "c1de97c69da5e48b",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "福建江夏学院2025-2026学年评优评先外国语学院拟奖励名单公示",
-   "url": "https://fld.fjjxu.edu.cn/2026/1027/c2273a124454/page.htm",
-   "date": "2026-10-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "外国语学院"
   },
   {
    "id": "ce56d622435ba055",
@@ -757,7 +607,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "电子信息科学学院"
   },
   {
@@ -772,23 +622,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "海峡财经学院"
-  },
-  {
-   "id": "794df5a8fa574528",
-   "sourceId": "art-tzgg",
-   "sourceName": "设计与创意学院·通知公告",
-   "school": "4135013763",
-   "title": "设计与创意学院2025—2026学年评优评先名单公示",
-   "url": "https://rwxy.fjjxu.edu.cn/2026/1026/c222a124391/page.htm",
-   "date": "2026-10-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "设计与创意学院"
   },
   {
    "id": "e4636a21c2ef828b",
@@ -802,8 +637,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "金融学院"
+  },
+  {
+   "id": "794df5a8fa574528",
+   "sourceId": "art-tzgg",
+   "sourceName": "设计与创意学院·通知公告",
+   "school": "4135013763",
+   "title": "设计与创意学院2025—2026学年评优评先名单公示",
+   "url": "https://rwxy.fjjxu.edu.cn/2026/1026/c222a124391/page.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
+   "unit": "设计与创意学院"
   },
   {
    "id": "2a25b83c867a9188",
@@ -817,7 +667,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "金融学院"
   },
   {
@@ -832,7 +682,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "海峡财经学院"
   },
   {
@@ -847,7 +697,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "海峡财经学院"
   },
   {
@@ -862,7 +712,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "金融学院"
   },
   {
@@ -877,7 +727,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "设计与创意学院"
   },
   {
@@ -892,38 +742,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "金融学院"
-  },
-  {
-   "id": "32506b9c4fbd6e41",
-   "sourceId": "art-tzgg",
-   "sourceName": "设计与创意学院·通知公告",
-   "school": "4135013763",
-   "title": "设计与创意学院关于增设教研室副主任的公示",
-   "url": "https://rwxy.fjjxu.edu.cn/2026/0928/c222a123780/page.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "设计与创意学院"
-  },
-  {
-   "id": "58c79c1f1bfa07cb",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "关于外国语学院2025-2026学年国家奖学金、国家奖学金差额及国家励志奖学金候选人推荐名单的公示",
-   "url": "https://fld.fjjxu.edu.cn/2026/0928/c2273a123825/page.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "外国语学院"
   },
   {
    "id": "aead38f83bf18e3e",
@@ -937,7 +757,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "电子信息科学学院"
   },
   {
@@ -952,7 +772,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
+   "unit": "设计与创意学院"
+  },
+  {
+   "id": "32506b9c4fbd6e41",
+   "sourceId": "art-tzgg",
+   "sourceName": "设计与创意学院·通知公告",
+   "school": "4135013763",
+   "title": "设计与创意学院关于增设教研室副主任的公示",
+   "url": "https://rwxy.fjjxu.edu.cn/2026/0928/c222a123780/page.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "设计与创意学院"
   },
   {
@@ -967,7 +802,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "设计与创意学院"
   },
   {
@@ -982,23 +817,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "海峡财经学院"
-  },
-  {
-   "id": "c8f03107016c6c99",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "外国语学院关于第二轮聘期考核结果的公示",
-   "url": "https://fld.fjjxu.edu.cn/2026/0915/c2273a123462/page.htm",
-   "date": "2026-09-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "外国语学院"
   },
   {
    "id": "c9c2c7b856804cf8",
@@ -1012,7 +832,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "海峡财经学院"
   },
   {
@@ -1027,7 +847,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "海峡财经学院"
   },
   {
@@ -1042,7 +862,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "海峡财经学院"
   },
   {
@@ -1058,7 +878,7 @@
    "alsoIn": [],
    "deadline": "2026-07-17",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "经济贸易学院"
   },
   {
@@ -1073,7 +893,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "设计与创意学院"
   },
   {
@@ -1089,7 +909,7 @@
    "alsoIn": [],
    "deadline": "2026-07-17",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "金融学院"
   },
   {
@@ -1104,7 +924,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "经济贸易学院"
   },
   {
@@ -1119,7 +939,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "电子信息科学学院"
   },
   {
@@ -1134,23 +954,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "电子信息科学学院"
-  },
-  {
-   "id": "b20d42107c1876cc",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "外国语学院关于区域国别学硕士学位点带头人推荐名单的公示",
-   "url": "https://fld.fjjxu.edu.cn/2026/0615/c2273a121872/page.htm",
-   "date": "2026-06-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "外国语学院"
   },
   {
    "id": "6efff41b76d14cf7",
@@ -1164,7 +969,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "外国语学院"
   },
   {
@@ -1181,7 +986,7 @@
     "设计与创意学院·通知公告"
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "电子信息科学学院"
   },
   {
@@ -1196,7 +1001,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "海峡财经学院"
   },
   {
@@ -1211,7 +1016,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T04:23:51.207Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "电子信息科学学院"
   },
   {
@@ -1226,7 +1031,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "海峡财经学院"
   },
   {
@@ -1241,23 +1046,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "设计与创意学院"
-  },
-  {
-   "id": "de7b5f2e14fd2494",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子信息科学学院·通知公告",
-   "school": "4135013763",
-   "title": "电子信息科学学院2024-2025学年院级评优评先学生名单公示",
-   "url": "https://eis.fjjxu.edu.cn/2026/0520/c1553a121194/page.htm",
-   "date": "2026-05-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-18T04:23:51.207Z",
-   "unit": "电子信息科学学院"
   },
   {
    "id": "0255134c30e4369c",
@@ -1272,22 +1062,22 @@
    "alsoIn": [],
    "deadline": "2026-05-20",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "电子信息科学学院"
   },
   {
-   "id": "d9f6b62b1dd3b3f2",
+   "id": "de7b5f2e14fd2494",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息科学学院·通知公告",
    "school": "4135013763",
-   "title": "高性能GPU显卡及内存条报价公示",
-   "url": "https://eis.fjjxu.edu.cn/2026/0519/c1553a121162/page.htm",
-   "date": "2026-05-19",
+   "title": "电子信息科学学院2024-2025学年院级评优评先学生名单公示",
+   "url": "https://eis.fjjxu.edu.cn/2026/0520/c1553a121194/page.htm",
+   "date": "2026-05-20",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "电子信息科学学院"
   },
   {
@@ -1302,7 +1092,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "金融学院"
   },
   {
@@ -1317,7 +1107,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "金融学院"
   },
   {
@@ -1332,23 +1122,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "经济贸易学院"
-  },
-  {
-   "id": "00a59b3d13426a80",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "关于外国语学院2025-2026学年学费减免名单和金额的公示",
-   "url": "https://fld.fjjxu.edu.cn/2026/0512/c2273a120971/page.htm",
-   "date": "2026-05-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "外国语学院"
   },
   {
    "id": "3bdded964c01d353",
@@ -1362,7 +1137,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "外国语学院"
   },
   {
@@ -1377,7 +1152,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T04:23:51.207Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "电子信息科学学院"
   },
   {
@@ -1392,39 +1167,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T04:23:51.207Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "电子信息科学学院"
-  },
-  {
-   "id": "120d77242c67d7b0",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "外国语学院2026届毕业生就业补助金申请名单的公示",
-   "url": "https://fld.fjjxu.edu.cn/2026/0428/c2273a120597/page.htm",
-   "date": "2026-04-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-04-30",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "5d09ce0c80446717",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "外国语学院2025-2026学年第二学期国家助学金资助学生名单公示",
-   "url": "https://fld.fjjxu.edu.cn/2026/0428/c2273a120586/page.htm",
-   "date": "2026-04-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "外国语学院"
   },
   {
    "id": "05791e370481658d",
@@ -1438,7 +1182,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:25:30.186Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "外国语学院"
   },
   {
@@ -1453,7 +1197,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
+   "unit": "经济贸易学院"
+  },
+  {
+   "id": "6210925d44947074",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济贸易学院·通知公告",
+   "school": "4135013763",
+   "title": "经济贸易学院2026届毕业生奖励拟定名单公示",
+   "url": "https://jjmyxy.fjjxu.edu.cn/2026/0323/c1498a118728/page.htm",
+   "date": "2026-03-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "经济贸易学院"
   },
   {
@@ -1468,23 +1227,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:25:30.186Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "6210925d44947074",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济贸易学院·通知公告",
-   "school": "4135013763",
-   "title": "经济贸易学院2026届毕业生奖励拟定名单公示",
-   "url": "https://jjmyxy.fjjxu.edu.cn/2026/0323/c1498a118728/page.htm",
-   "date": "2026-03-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "经济贸易学院"
   },
   {
    "id": "1bed220c7f9afcf3",
@@ -1498,22 +1242,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:25:30.186Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "e8d8c66982cc966e",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "关于2026年家庭经济困难学生春节返乡补助名单及金额的公示",
-   "url": "https://fld.fjjxu.edu.cn/2026/0106/c2273a117961/page.htm",
-   "date": "2026-01-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:25:30.186Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "外国语学院"
   },
   {
@@ -1528,7 +1257,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "经济贸易学院"
   },
   {
@@ -1543,7 +1272,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:25:30.186Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "外国语学院"
   },
   {
@@ -1558,7 +1287,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:25:30.186Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "外国语学院"
   },
   {
@@ -1573,7 +1302,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "经济贸易学院"
   },
   {
@@ -1588,7 +1317,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "经济贸易学院"
   },
   {
@@ -1603,7 +1332,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-23T02:25:29.059Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "外国语学院"
   },
   {
@@ -1618,22 +1347,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-23T10:24:56.341Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "311d832ec2061044",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "外国语学院关于2025-2026学年家庭经济困难学生名单和档次的公示",
-   "url": "https://fld.fjjxu.edu.cn/2025/1117/c2273a116635/page.htm",
-   "date": "2025-11-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T10:24:56.341Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "外国语学院"
   },
   {
@@ -1648,7 +1362,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-23T10:24:56.341Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "311d832ec2061044",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4135013763",
+   "title": "外国语学院关于2025-2026学年家庭经济困难学生名单和档次的公示",
+   "url": "https://fld.fjjxu.edu.cn/2025/1117/c2273a116635/page.htm",
+   "date": "2025-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "外国语学院"
   },
   {
@@ -1663,22 +1392,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-23T10:24:56.341Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "fac86689c5860264",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135013763",
-   "title": "福建江夏学院2024-2025学年评优评先外国语学院拟奖励名单公示",
-   "url": "https://fld.fjjxu.edu.cn/2025/1028/c2273a116121/page.htm",
-   "date": "2025-10-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-23T10:24:56.341Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "外国语学院"
   },
   {
@@ -1693,8 +1407,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "经济贸易学院"
+  },
+  {
+   "id": "fac86689c5860264",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4135013763",
+   "title": "福建江夏学院2024-2025学年评优评先外国语学院拟奖励名单公示",
+   "url": "https://fld.fjjxu.edu.cn/2025/1028/c2273a116121/page.htm",
+   "date": "2025-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
+   "unit": "外国语学院"
   },
   {
    "id": "19fd65b5713ccb6b",
@@ -1708,22 +1437,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
-   "unit": "经济贸易学院"
-  },
-  {
-   "id": "e47ceb94fe235fe4",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济贸易学院·通知公告",
-   "school": "4135013763",
-   "title": "关于经济贸易学院2024-2025学年“校长通令嘉奖”拟推荐人选的公示",
-   "url": "https://jjmyxy.fjjxu.edu.cn/2025/0506/c1498a112381/page.htm",
-   "date": "2025-05-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:02.647Z",
+   "firstSeenAt": "2026-12-27T21:21:50.100Z",
    "unit": "经济贸易学院"
   }
  ]

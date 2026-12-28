@@ -3,13 +3,13 @@
  "name": "贵州民族大学",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-28T01:50:15.936Z",
- "total": 6,
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 5,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 6
+   "count": 5
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 6
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:31:26.776Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:50:26.354Z",
+   "lastSuccessAt": "2026-12-28T09:50:26.354Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
@@ -53,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:27.614Z",
+   "firstSeenAt": "2026-12-28T09:50:26.379Z",
    "unit": "教务"
   },
   {
@@ -68,7 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:27.614Z",
+   "firstSeenAt": "2026-12-28T09:50:26.379Z",
    "unit": "教务"
   },
   {
@@ -83,7 +83,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:27.614Z",
+   "firstSeenAt": "2026-12-28T09:50:26.379Z",
    "unit": "教务"
   },
   {
@@ -98,26 +98,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:27.614Z",
+   "firstSeenAt": "2026-12-28T09:50:26.379Z",
    "unit": "教务"
   },
   {
-   "id": "3ce6fe6ff4ae43e6",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4152010672",
-   "title": "关于田茂超等三名同学转专业的公示",
-   "url": "https://jwc.gzmu.edu.cn/tzgg/content_86764",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:27.614Z",
-   "unit": "教务"
-  },
-  {
-   "id": "4152010672:c20d5e251da0a0d6",
+   "id": "c20d5e251da0a0d6",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4152010672",
@@ -128,7 +113,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:27.614Z",
+   "firstSeenAt": "2026-12-28T09:50:26.379Z",
    "unit": "教务"
   }
  ]

@@ -3,7 +3,7 @@
  "name": "广东金融学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-28T01:49:53.103Z",
+ "generatedAt": "2026-12-28T09:52:36.922Z",
  "total": 29,
  "bySource": [
   {
@@ -121,51 +121,51 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:22:05.584Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:13.531Z",
+   "lastSuccessAt": "2026-12-28T09:42:13.531Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "cs-tzgg": {
    "name": "计算机学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:01.746Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:10.565Z",
+   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
   },
   "chem-tzgg": {
    "name": "外国语言与文化学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:01.746Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:10.565Z",
+   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "math-tzgg": {
    "name": "金融数学与统计学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:01.746Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:10.565Z",
+   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:01.746Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:10.565Z",
+   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 44
   },
   "cjcm-tzgg": {
    "name": "财经与新媒体学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:01.746Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:10.565Z",
+   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
@@ -182,7 +182,7 @@
    "alsoIn": [],
    "deadline": "2027-10-31",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "金融数学与统计学院"
   },
   {
@@ -197,11 +197,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "财经与新媒体学院"
   },
   {
-   "id": "d8b8532559815b99",
+   "id": "7cf828b586b5034f",
    "sourceId": "math-tzgg",
    "sourceName": "金融数学与统计学院·通知公告",
    "school": "4144011540",
@@ -213,11 +213,11 @@
    "alsoIn": [],
    "deadline": "2026-10-12",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "金融数学与统计学院"
   },
   {
-   "id": "cb4592380c39d74f",
+   "id": "c4326ff07a67c7d9",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "school": "4144011540",
@@ -228,11 +228,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "计算机学院"
   },
   {
-   "id": "3d2fee5c89c93b6d",
+   "id": "36952898cbbfb982",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "school": "4144011540",
@@ -243,11 +243,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "计算机学院"
   },
   {
-   "id": "a8eb56ae822574ea",
+   "id": "26e83183c00e9008",
    "sourceId": "math-tzgg",
    "sourceName": "金融数学与统计学院·通知公告",
    "school": "4144011540",
@@ -258,11 +258,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "金融数学与统计学院"
   },
   {
-   "id": "ce4e86054120bbee",
+   "id": "582d3f2101b1b65e",
    "sourceId": "math-tzgg",
    "sourceName": "金融数学与统计学院·通知公告",
    "school": "4144011540",
@@ -273,7 +273,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "金融数学与统计学院"
   },
   {
@@ -289,7 +289,7 @@
    "alsoIn": [],
    "deadline": "2026-05-19",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "金融数学与统计学院"
   },
   {
@@ -304,7 +304,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "金融数学与统计学院"
   },
   {
@@ -319,7 +319,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "财经与新媒体学院"
   },
   {
@@ -334,7 +334,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "财经与新媒体学院"
   },
   {
@@ -349,11 +349,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "外国语言与文化学院"
   },
   {
-   "id": "143ceca914c202e3",
+   "id": "986bd719e39cae03",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "school": "4144011540",
@@ -364,11 +364,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "计算机学院"
   },
   {
-   "id": "dfccc9ca07505c1f",
+   "id": "07814d3f236f2fbd",
    "sourceId": "math-tzgg",
    "sourceName": "金融数学与统计学院·通知公告",
    "school": "4144011540",
@@ -379,7 +379,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "金融数学与统计学院"
   },
   {
@@ -394,7 +394,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "财经与新媒体学院"
   },
   {
@@ -409,7 +409,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "财经与新媒体学院"
   },
   {
@@ -424,7 +424,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "外国语言与文化学院"
   },
   {
@@ -439,11 +439,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "外国语言与文化学院"
   },
   {
-   "id": "1b8544d0b4fd2ca2",
+   "id": "5c07c62a1108b393",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "school": "4144011540",
@@ -454,11 +454,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "计算机学院"
   },
   {
-   "id": "8882f22981de4780",
+   "id": "a1b1d722cb5b537f",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "school": "4144011540",
@@ -469,11 +469,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "计算机学院"
   },
   {
-   "id": "302e7baf73a47888",
+   "id": "77ee8fafd693ea3b",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "school": "4144011540",
@@ -484,7 +484,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "计算机学院"
   },
   {
@@ -499,11 +499,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "法学院"
   },
   {
-   "id": "5fe3373249ff10e0",
+   "id": "c8d0e585567f6783",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "school": "4144011540",
@@ -514,11 +514,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "计算机学院"
   },
   {
-   "id": "b40ba413e48ee48c",
+   "id": "3e155a59a915610d",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "school": "4144011540",
@@ -529,11 +529,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "计算机学院"
   },
   {
-   "id": "e921c33937726e21",
+   "id": "1fea2bf6c48a6ee7",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "school": "4144011540",
@@ -544,11 +544,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "计算机学院"
   },
   {
-   "id": "ab6d0e5f1ac9eead",
+   "id": "595d54740b2f4d8f",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "school": "4144011540",
@@ -559,11 +559,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "计算机学院"
   },
   {
-   "id": "55dd5aa41d1b60a2",
+   "id": "336f60cd50d766df",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "school": "4144011540",
@@ -574,7 +574,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "计算机学院"
   },
   {
@@ -589,11 +589,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "计算机学院"
   },
   {
-   "id": "b96c68f55ea512f4",
+   "id": "38dd721ad21e8b6b",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "school": "4144011540",
@@ -605,7 +605,7 @@
    "alsoIn": [],
    "deadline": "2019-09-17",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
    "unit": "计算机学院"
   }
  ]

@@ -3,13 +3,13 @@
  "name": "成都文理学院",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-28T01:50:12.195Z",
- "total": 14,
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 11,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 14
+   "count": 11
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 14
+   "count": 11
   }
  ],
  "sourceCatalog": [
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:30:30.830Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:49:41.000Z",
+   "lastSuccessAt": "2026-12-28T09:49:41.000Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
@@ -53,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-23T04:28:17.252Z",
+   "firstSeenAt": "2026-12-28T09:49:41.026Z",
    "unit": "教务"
   },
   {
@@ -68,7 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-20T14:28:22.445Z",
+   "firstSeenAt": "2026-12-28T09:49:41.026Z",
    "unit": "教务"
   },
   {
@@ -83,11 +83,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-16T02:28:55.862Z",
+   "firstSeenAt": "2026-12-28T09:49:41.026Z",
    "unit": "教务"
   },
   {
-   "id": "73dea4a7b864092b",
+   "id": "808d0e4370fe70db",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4151013671",
@@ -98,11 +98,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:20.977Z",
+   "firstSeenAt": "2026-12-28T09:49:41.026Z",
    "unit": "教务"
   },
   {
-   "id": "7fc88f279620bcb7",
+   "id": "6cefb71f90b9507c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4151013671",
@@ -113,11 +113,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:20.977Z",
+   "firstSeenAt": "2026-12-28T09:49:41.026Z",
    "unit": "教务"
   },
   {
-   "id": "1c97c69731fcd514",
+   "id": "4c75971eab68d43a",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4151013671",
@@ -128,11 +128,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:20.977Z",
+   "firstSeenAt": "2026-12-28T09:49:41.026Z",
    "unit": "教务"
   },
   {
-   "id": "5204f57bfdf0c453",
+   "id": "9aeaf13d7af98942",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4151013671",
@@ -143,57 +143,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:20.977Z",
+   "firstSeenAt": "2026-12-28T09:49:41.026Z",
    "unit": "教务"
   },
   {
-   "id": "1a91130aca235897",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4151013671",
-   "title": "・ 关于我校2026年下半年全国大学英语四六级笔试考试有关事项温...",
-   "url": "https://jw.cdcas.edu.cn/xsgg/webinfo/2026/11/1797452691702594.htm",
-   "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:20.977Z",
-   "unit": "教务"
-  },
-  {
-   "id": "bbd1e46dc91fa9b5",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4151013671",
-   "title": "・ 成都文理学院关于2027年英语专业四、八级考试报名的通知",
-   "url": "https://jw.cdcas.edu.cn/xsgg/webinfo/2026/11/1795553239229132.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-19",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:20.977Z",
-   "unit": "教务"
-  },
-  {
-   "id": "3da79e60f49de198",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4151013671",
-   "title": "・ 2027届专科毕业班重新学习考试安排（公共课）",
-   "url": "https://jw.cdcas.edu.cn/xsgg/webinfo/2026/11/1795552562183724.htm",
-   "date": "2026-11-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:20.977Z",
-   "unit": "教务"
-  },
-  {
-   "id": "06eeb29c28746d09",
+   "id": "735608fb077f61be",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4151013671",
@@ -204,26 +158,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:20.977Z",
+   "firstSeenAt": "2026-12-28T09:49:41.026Z",
    "unit": "教务"
   },
   {
-   "id": "3efd4757b4d7e5ce",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4151013671",
-   "title": "・ 关于校级培育教学团队建设情况终期评估及验收结果的公示",
-   "url": "https://jw.cdcas.edu.cn/jsgg/webinfo/2025/9/1000000000154608.htm",
-   "date": "2024-01-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:20.977Z",
-   "unit": "教务"
-  },
-  {
-   "id": "4a15d3ff46100eee",
+   "id": "797ab5ad9bcdf71e",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4151013671",
@@ -234,11 +173,26 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:20.977Z",
+   "firstSeenAt": "2026-12-28T09:49:41.026Z",
    "unit": "教务"
   },
   {
-   "id": "21a8595f8f2750c4",
+   "id": "7f6234794966deb8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013671",
+   "title": "・ 关于校级培育教学团队建设情况终期评估及验收结果的公示",
+   "url": "https://jw.cdcas.edu.cn/jsgg/webinfo/2025/9/1000000000154608.htm",
+   "date": "2024-01-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:49:41.026Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3573678dbac28f62",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4151013671",
@@ -249,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:20.977Z",
+   "firstSeenAt": "2026-12-28T09:49:41.026Z",
    "unit": "教务"
   }
  ]

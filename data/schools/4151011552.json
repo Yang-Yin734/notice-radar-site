@@ -3,7 +3,7 @@
  "name": "四川旅游学院",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-28T01:50:10.513Z",
+ "generatedAt": "2026-12-28T09:52:36.922Z",
  "total": 4,
  "bySource": [
   {
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:30:03.736Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:49:23.373Z",
+   "lastSuccessAt": "2026-12-28T09:49:23.373Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   }
  },
  "items": [
@@ -53,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-16T10:28:16.345Z",
+   "firstSeenAt": "2026-12-28T09:49:23.398Z",
    "unit": "教务"
   },
   {
@@ -68,7 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:32.881Z",
+   "firstSeenAt": "2026-12-28T09:49:23.398Z",
    "unit": "教务"
   },
   {
@@ -84,7 +84,7 @@
    "alsoIn": [],
    "deadline": "2024-10-22",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:32.881Z",
+   "firstSeenAt": "2026-12-28T09:49:23.398Z",
    "unit": "教务"
   },
   {
@@ -99,7 +99,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:32.881Z",
+   "firstSeenAt": "2026-12-28T09:49:23.398Z",
    "unit": "教务"
   }
  ]

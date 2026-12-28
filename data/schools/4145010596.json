@@ -3,8 +3,8 @@
  "name": "桂林理工大学",
  "province": "广西壮族自治区",
  "city": "桂林市",
- "generatedAt": "2026-12-28T01:49:58.589Z",
- "total": 23,
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 17,
  "bySource": [
   {
    "sourceId": "me-tzgg",
@@ -19,7 +19,7 @@
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 8
+   "count": 2
   },
   {
    "sourceId": "sem-tzgg",
@@ -42,7 +42,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 8
+   "count": 2
   },
   {
    "id": "商学院",
@@ -102,48 +102,48 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:24:51.177Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:44:06.359Z",
+   "lastSuccessAt": "2026-12-28T09:44:06.359Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "me-tzgg": {
    "name": "机械与控制工程学院·通知公告",
-   "checkedAt": "2026-12-27T09:24:49.953Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:44:03.912Z",
+   "lastSuccessAt": "2026-12-28T09:44:03.912Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 26
   },
   "info-tzgg": {
    "name": "亚太信息技术学院·通知公告",
-   "checkedAt": "2026-12-27T09:24:49.953Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:44:03.912Z",
+   "lastSuccessAt": "2026-12-28T09:44:03.912Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 36
   },
   "sem-tzgg": {
    "name": "商学院·通知公告",
-   "checkedAt": "2026-12-27T09:24:49.953Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:44:03.912Z",
+   "lastSuccessAt": "2026-12-28T09:44:03.912Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   },
   "civil-tzgg": {
    "name": "土木工程学院·通知公告",
-   "checkedAt": "2026-12-27T09:24:49.953Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:44:03.912Z",
+   "lastSuccessAt": "2026-12-28T09:44:03.912Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   }
  },
  "items": [
   {
-   "id": "c61d944416edd015",
+   "id": "3b00b6fda37914cf",
    "sourceId": "me-tzgg",
    "sourceName": "机械与控制工程学院·通知公告",
    "school": "4145010596",
@@ -154,11 +154,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "机械与控制工程学院"
   },
   {
-   "id": "ea799f755e128937",
+   "id": "0e503f558d9abb9a",
    "sourceId": "me-tzgg",
    "sourceName": "机械与控制工程学院·通知公告",
    "school": "4145010596",
@@ -169,11 +169,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "机械与控制工程学院"
   },
   {
-   "id": "3905324aa37c12a6",
+   "id": "7543410e1bd0dd7c",
    "sourceId": "me-tzgg",
    "sourceName": "机械与控制工程学院·通知公告",
    "school": "4145010596",
@@ -184,11 +184,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "机械与控制工程学院"
   },
   {
-   "id": "75305f8bc0563ab0",
+   "id": "ba34f85aad20fbf2",
    "sourceId": "me-tzgg",
    "sourceName": "机械与控制工程学院·通知公告",
    "school": "4145010596",
@@ -199,11 +199,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "机械与控制工程学院"
   },
   {
-   "id": "588f732941a6705a",
+   "id": "1295532d02f89274",
    "sourceId": "me-tzgg",
    "sourceName": "机械与控制工程学院·通知公告",
    "school": "4145010596",
@@ -214,11 +214,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "机械与控制工程学院"
   },
   {
-   "id": "886311e22348098d",
+   "id": "fa15a7dfaa149976",
    "sourceId": "me-tzgg",
    "sourceName": "机械与控制工程学院·通知公告",
    "school": "4145010596",
@@ -229,11 +229,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "机械与控制工程学院"
   },
   {
-   "id": "7f6d66792766c00c",
+   "id": "2fd593fde395aead",
    "sourceId": "me-tzgg",
    "sourceName": "机械与控制工程学院·通知公告",
    "school": "4145010596",
@@ -244,11 +244,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "机械与控制工程学院"
   },
   {
-   "id": "fc01587d4e7844f6",
+   "id": "1896d5dfb233fff9",
    "sourceId": "me-tzgg",
    "sourceName": "机械与控制工程学院·通知公告",
    "school": "4145010596",
@@ -259,11 +259,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "机械与控制工程学院"
   },
   {
-   "id": "a487451132ab4ecb",
+   "id": "c017971d57eb8c05",
    "sourceId": "me-tzgg",
    "sourceName": "机械与控制工程学院·通知公告",
    "school": "4145010596",
@@ -274,11 +274,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "机械与控制工程学院"
   },
   {
-   "id": "baf3cf30f84d4c18",
+   "id": "2c641ef8501a12e2",
    "sourceId": "me-tzgg",
    "sourceName": "机械与控制工程学院·通知公告",
    "school": "4145010596",
@@ -289,11 +289,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "机械与控制工程学院"
   },
   {
-   "id": "75cd404d51450cd2",
+   "id": "9fa837ef7bb5f84b",
    "sourceId": "me-tzgg",
    "sourceName": "机械与控制工程学院·通知公告",
    "school": "4145010596",
@@ -304,7 +304,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "机械与控制工程学院"
   },
   {
@@ -319,11 +319,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "亚太信息技术学院"
   },
   {
-   "id": "d1ca0b91f2b69326",
+   "id": "96a74b8437eaa452",
    "sourceId": "me-tzgg",
    "sourceName": "机械与控制工程学院·通知公告",
    "school": "4145010596",
@@ -334,7 +334,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "机械与控制工程学院"
   },
   {
@@ -349,7 +349,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-23T04:27:20.195Z",
+   "firstSeenAt": "2026-12-28T09:44:06.385Z",
    "unit": "教务"
   },
   {
@@ -364,23 +364,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-17T10:29:18.400Z",
+   "firstSeenAt": "2026-12-28T09:44:06.385Z",
    "unit": "教务"
-  },
-  {
-   "id": "467f5113fe5a3a0e",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4145010596",
-   "title": "桂林理工大学商学院职称审议推荐结果公示",
-   "url": "https://sxy.glut.edu.cn/info/1020/7545.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
-   "unit": "商学院"
   },
   {
    "id": "48c321776b0e5596",
@@ -394,98 +379,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
    "unit": "商学院"
   },
   {
-   "id": "1e0402c56c3b6a55",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "467f5113fe5a3a0e",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
    "school": "4145010596",
-   "title": "关于转发《自治区招生考试院关于开展我区2026年下半年全国大学英语四、六级考试考务人员网上培训工作的通知》",
-   "url": "https://jwc.glut.edu.cn/info/1838/10343.htm",
+   "title": "桂林理工大学商学院职称审议推荐结果公示",
+   "url": "https://sxy.glut.edu.cn/info/1020/7545.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:33.981Z",
-   "unit": "教务"
-  },
-  {
-   "id": "39f941d0007dc76d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4145010596",
-   "title": "2026年下半年CET和B级考试的通知",
-   "url": "https://jwc.glut.edu.cn/info/1838/10344.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:33.981Z",
-   "unit": "教务"
-  },
-  {
-   "id": "49e62cb2e6f3e135",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4145010596",
-   "title": "2026年下半年CET和B级考试考生须知",
-   "url": "https://jwc.glut.edu.cn/info/1838/10346.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:33.981Z",
-   "unit": "教务"
-  },
-  {
-   "id": "7a0b81d82905a351",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4145010596",
-   "title": "2026秋第12周周末公共课考试雁山监考发车时间安排",
-   "url": "https://jwc.glut.edu.cn/info/1838/10332.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:33.981Z",
-   "unit": "教务"
-  },
-  {
-   "id": "83ad4fe907534653",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4145010596",
-   "title": "2026年下半年CET和B级考试监考须知",
-   "url": "https://jwc.glut.edu.cn/info/1838/10345.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:33.981Z",
-   "unit": "教务"
-  },
-  {
-   "id": "9164e67748a364f5",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4145010596",
-   "title": "2026秋第13周周末公共课考试雁山监考发车时间安排",
-   "url": "https://jwc.glut.edu.cn/info/1838/10341.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:33.981Z",
-   "unit": "教务"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:44:03.941Z",
+   "unit": "商学院"
   }
  ]
 }

@@ -3,13 +3,13 @@
  "name": "重庆机电职业技术大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-28T08:35:25.115Z",
- "total": 9,
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 7,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 9
+   "count": 7
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 9
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:28:21.184Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:47:54.437Z",
+   "lastSuccessAt": "2026-12-28T09:47:54.437Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
@@ -53,26 +53,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T08:27:26.690Z",
+   "firstSeenAt": "2026-12-28T09:47:54.462Z",
    "unit": "教务"
   },
   {
-   "id": "76f850b149a39129",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4150012607",
-   "title": "关于拟同意对学生许灿洋作退学处理的公示",
-   "url": "https://jwc.cqvtu.edu.cn/info/1021/2681.htm",
-   "date": "2026-12-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-25T06:27:24.745Z",
-   "unit": "教务"
-  },
-  {
-   "id": "3502f62c0e488638",
+   "id": "d9cd295d04fa915d",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4150012607",
@@ -84,26 +69,11 @@
    "alsoIn": [],
    "deadline": "2026-12-05",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:17.397Z",
+   "firstSeenAt": "2026-12-28T09:47:54.462Z",
    "unit": "教务"
   },
   {
-   "id": "85b89ee325654a21",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4150012607",
-   "title": "2026-2027学年第一学期重修考试通知",
-   "url": "https://jwc.cqvtu.edu.cn/info/1021/2631.htm",
-   "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:17.397Z",
-   "unit": "教务"
-  },
-  {
-   "id": "bc138806a0cd1c64",
+   "id": "47b3dd1df46c8aa3",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4150012607",
@@ -114,11 +84,26 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:17.397Z",
+   "firstSeenAt": "2026-12-28T09:47:54.462Z",
    "unit": "教务"
   },
   {
-   "id": "a53a4f5ef252b1e6",
+   "id": "41ca51f98df1dea2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150012607",
+   "title": "2026-2027学年第一学期重修考试通知",
+   "url": "https://jwc.cqvtu.edu.cn/info/1021/2631.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:47:54.462Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e9849df90ad0f2bf",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4150012607",
@@ -129,11 +114,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:17.397Z",
+   "firstSeenAt": "2026-12-28T09:47:54.462Z",
    "unit": "教务"
   },
   {
-   "id": "1cf7c85a193f66cd",
+   "id": "646792a1b6e284d5",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4150012607",
@@ -144,11 +129,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:17.397Z",
+   "firstSeenAt": "2026-12-28T09:47:54.462Z",
    "unit": "教务"
   },
   {
-   "id": "1f99e14c29947e70",
+   "id": "ccaea58f5cfeab46",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4150012607",
@@ -159,22 +144,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:17.397Z",
-   "unit": "教务"
-  },
-  {
-   "id": "13b2e493b37eae7a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4150012607",
-   "title": "大学日语选修课课表公示",
-   "url": "https://jwc.cqvtu.edu.cn/info/1021/2371.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:17.397Z",
+   "firstSeenAt": "2026-12-28T09:47:54.462Z",
    "unit": "教务"
   }
  ]
