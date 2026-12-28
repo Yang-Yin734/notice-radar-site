@@ -3,18 +3,18 @@
  "name": "南京大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-28T01:50:48.130Z",
- "total": 46,
+ "generatedAt": "2026-12-28T06:35:47.690Z",
+ "total": 48,
  "bySource": [
+  {
+   "sourceId": "jw-ggtz",
+   "sourceName": "本科生院·公告通知",
+   "count": 25
+  },
   {
    "sourceId": "nubs-tzgg",
    "sourceName": "商学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "jw-ggtz",
-   "sourceName": "本科生院·公告通知",
-   "count": 23
   },
   {
    "sourceId": "med-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "本科生院·公告通知"
    ],
-   "count": 23
+   "count": 25
   },
   {
    "id": "医学院",
@@ -196,6 +196,37 @@
   }
  },
  "items": [
+  {
+   "id": "9997c191682cf654",
+   "sourceId": "jw-ggtz",
+   "sourceName": "本科生院·公告通知",
+   "school": "nju",
+   "title": "关于加强2026-2027学年第一学期本科生期末考试管理工作的通知",
+   "url": "https://jw.nju.edu.cn/04/83/c26263a853123/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T06:30:37.987Z",
+   "unit": "本科生院"
+  },
+  {
+   "id": "c4ca628f7876e06a",
+   "sourceId": "jw-ggtz",
+   "sourceName": "本科生院·公告通知",
+   "school": "nju",
+   "title": "【学生】20261学期期末缓考申请通过名单公示（第一批）",
+   "url": "https://jw.nju.edu.cn/04/7a/c26263a853114/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T06:30:37.987Z",
+   "unit": "本科生院"
+  },
   {
    "id": "28468e7bf7486793",
    "sourceId": "nubs-tzgg",

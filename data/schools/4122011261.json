@@ -3,9 +3,14 @@
  "name": "吉林工商学院",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-28T01:48:37.307Z",
- "total": 83,
+ "generatedAt": "2026-12-28T06:33:37.932Z",
+ "total": 84,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "znzbzz-tzgg",
    "sourceName": "智能装备制造学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "ai-tzgg",
    "sourceName": "大数据与人工智能学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 8
   },
   {
    "sourceId": "accounting-tzgg",
@@ -97,7 +97,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 8
+   "count": 9
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "a87203b93c1fb5cb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122011261",
+   "title": "关于召开2026-2027学年第一学期期末考试考务工作会议的通知",
+   "url": "https://jwc1.jlbtc.edu.cn/info/1970/13399.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T06:21:49.985Z",
+   "unit": "教务"
+  },
   {
    "id": "afb69b5beac6ce8d",
    "sourceId": "znzbzz-tzgg",

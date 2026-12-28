@@ -3,9 +3,14 @@
  "name": "湖南农业大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-28T01:49:44.029Z",
- "total": 75,
+ "generatedAt": "2026-12-28T06:34:44.055Z",
+ "total": 76,
  "bySource": [
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "水利与土木工程学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "fisheries-tzgg",
    "sourceName": "水产学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "civil-tzgg",
-   "sourceName": "水利与土木工程学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "med-tzgg",
@@ -60,18 +60,18 @@
    "count": 14
   },
   {
-   "id": "水产学院",
-   "name": "水产学院",
-   "sources": [
-    "水产学院·通知公告"
-   ],
-   "count": 12
-  },
-  {
    "id": "水利与土木工程学院",
    "name": "水利与土木工程学院",
    "sources": [
     "水利与土木工程学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "水产学院",
+   "name": "水产学院",
+   "sources": [
+    "水产学院·通知公告"
    ],
    "count": 12
   },
@@ -155,6 +155,21 @@
   }
  },
  "items": [
+  {
+   "id": "3d3050d3215384c5",
+   "sourceId": "civil-tzgg",
+   "sourceName": "水利与土木工程学院·通知公告",
+   "school": "4143010537",
+   "title": "水利与土木工程学院2026年秋季学期转专业拟接收名单公示",
+   "url": "https://sltm.hunau.edu.cn/xyzx/tzgg/202612/t20261228_538632.html",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T06:26:44.411Z",
+   "unit": "水利与土木工程学院"
+  },
   {
    "id": "596466f31b614c5e",
    "sourceId": "fisheries-tzgg",

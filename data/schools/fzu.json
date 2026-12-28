@@ -3,18 +3,18 @@
  "name": "福州大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-28T01:50:38.075Z",
- "total": 96,
+ "generatedAt": "2026-12-28T06:35:37.794Z",
+ "total": 97,
  "bySource": [
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "count": 17
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 24
-  },
-  {
-   "sourceId": "med-tzgg",
-   "sourceName": "医学院·通知公告",
-   "count": 16
   },
   {
    "sourceId": "civil-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "医学院·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "土木工程学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "b8c89ed14e6497be",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "fzu",
+   "title": "福州大学医学院2026-2027学年家庭经济困难学生学费减免名单公示",
+   "url": "https://med.fzu.edu.cn/info/1137/2189.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T06:29:49.608Z",
+   "unit": "医学院"
+  },
   {
    "id": "e37faace91ee5abc",
    "sourceId": "jwc-tzgg",
