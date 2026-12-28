@@ -3,9 +3,14 @@
  "name": "大连理工大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-28T01:50:36.737Z",
- "total": 102,
+ "generatedAt": "2026-12-28T08:36:02.499Z",
+ "total": 103,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
    "count": 19
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机科学与技术学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "electrical-tzgg",
@@ -81,7 +81,7 @@
    "sources": [
     "计算机科学与技术学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "电气工程学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "d8324222247c57ca",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "dlut",
+   "title": "关于公示计算机科学与技术学院2027届优秀毕业生（研究生） 推荐名单的通知",
+   "url": "https://cs.dlut.edu.cn/info/1256/7010.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T08:29:38.781Z",
+   "unit": "计算机科学与技术学院"
+  },
   {
    "id": "7e200ad8497b3e3a",
    "sourceId": "physics-tzgg",

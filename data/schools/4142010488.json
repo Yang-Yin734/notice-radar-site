@@ -3,9 +3,14 @@
  "name": "武汉科技大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-28T02:34:35.231Z",
- "total": 72,
+ "generatedAt": "2026-12-28T08:34:40.947Z",
+ "total": 73,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 20
+  },
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学与化工学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 19
   },
   {
    "sourceId": "materials-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "生命科学与健康学院",
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "b8ded66a148b211e",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142010488",
+   "title": "外国语学院2026-2027学年普通本科生第一学期转专业拟录取名单公示",
+   "url": "https://wgy.wust.edu.cn/info/1521/39242.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T08:26:02.203Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "0542e8f13e5a85d8",
    "sourceId": "chemeng-tzgg",

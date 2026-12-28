@@ -3,12 +3,17 @@
  "name": "福建师范大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-28T01:49:05.570Z",
- "total": 15,
+ "generatedAt": "2026-12-28T08:34:06.073Z",
+ "total": 16,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "光电与信息工程学院·通知公告",
    "count": 3
   },
   {
@@ -25,11 +30,6 @@
    "sourceId": "jsjyxy-tzgg",
    "sourceName": "教师教育学院·通知公告",
    "count": 1
-  },
-  {
-   "sourceId": "info-tzgg",
-   "sourceName": "光电与信息工程学院·通知公告",
-   "count": 2
   }
  ],
  "units": [
@@ -42,20 +42,20 @@
    "count": 8
   },
   {
+   "id": "光电与信息工程学院",
+   "name": "光电与信息工程学院",
+   "sources": [
+    "光电与信息工程学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "光电与信息工程学院",
-   "name": "光电与信息工程学院",
-   "sources": [
-    "光电与信息工程学院·通知公告"
-   ],
-   "count": 2
   },
   {
    "id": "教师教育学院",
@@ -186,6 +186,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:19:40.053Z",
    "unit": "教务"
+  },
+  {
+   "id": "ab03c4f6a5cbc607",
+   "sourceId": "info-tzgg",
+   "sourceName": "光电与信息工程学院·通知公告",
+   "school": "4135010394",
+   "title": "关于2026年度“宝琛计划”岗位人选期满考核的公示",
+   "url": "https://paee.fjnu.edu.cn/02/d9/c3133a459481/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T08:23:34.284Z",
+   "unit": "光电与信息工程学院"
   },
   {
    "id": "e76429f7edf4cfa8",

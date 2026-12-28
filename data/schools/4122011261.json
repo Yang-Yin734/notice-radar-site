@@ -3,9 +3,14 @@
  "name": "吉林工商学院",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-28T06:33:37.932Z",
- "total": 84,
+ "generatedAt": "2026-12-28T08:33:37.814Z",
+ "total": 85,
  "bySource": [
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "大数据与人工智能学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "znzbzz-tzgg",
    "sourceName": "智能装备制造学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "ai-tzgg",
-   "sourceName": "大数据与人工智能学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "accounting-tzgg",
@@ -52,6 +52,14 @@
    "count": 20
   },
   {
+   "id": "大数据与人工智能学院",
+   "name": "大数据与人工智能学院",
+   "sources": [
+    "大数据与人工智能学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "国际经贸学院",
    "name": "国际经贸学院",
    "sources": [
@@ -66,14 +74,6 @@
     "会计与审计学院·通知公告"
    ],
    "count": 12
-  },
-  {
-   "id": "大数据与人工智能学院",
-   "name": "大数据与人工智能学院",
-   "sources": [
-    "大数据与人工智能学院·通知公告"
-   ],
-   "count": 11
   },
   {
    "id": "旅游文化传播学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "75ad7df050821c9b",
+   "sourceId": "ai-tzgg",
+   "sourceName": "大数据与人工智能学院·通知公告",
+   "school": "4122011261",
+   "title": "26-27-1重修考试安排-大数据与人工智能学院",
+   "url": "https://gxy2.jlbtc.edu.cn/info/1529/20972.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T08:22:07.283Z",
+   "unit": "大数据与人工智能学院"
+  },
   {
    "id": "a87203b93c1fb5cb",
    "sourceId": "jwc-tzgg",

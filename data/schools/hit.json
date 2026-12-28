@@ -3,23 +3,23 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-28T01:50:42.440Z",
- "total": 88,
+ "generatedAt": "2026-12-28T08:36:08.256Z",
+ "total": 90,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 16
+   "count": 17
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 11
   },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算学部·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "chemeng-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "数学学院",
@@ -89,7 +89,7 @@
    "sources": [
     "物理学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "化工与化学学院",
@@ -203,6 +203,37 @@
   }
  },
  "items": [
+  {
+   "id": "464ed96968f7f216",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hit",
+   "title": "关于2027年春季学期创新研修、创新实验课程选课的通知",
+   "url": "https://hituc.hit.edu.cn/2026/1228/c17860a410017/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-31",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T08:30:11.207Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "976f0ac57e6fca08",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "hit",
+   "title": "2026年教职工年度考核结果公示通知",
+   "url": "https://physics.hit.edu.cn/2026/1228/c12332a410006/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T08:29:23.079Z",
+   "unit": "物理学院"
+  },
   {
    "id": "505820b866adb588",
    "sourceId": "jwc-tzgg",

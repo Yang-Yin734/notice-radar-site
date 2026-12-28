@@ -3,9 +3,14 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-28T01:51:02.439Z",
- "total": 244,
+ "generatedAt": "2026-12-28T08:36:28.685Z",
+ "total": 245,
  "bySource": [
+  {
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "news",
    "sourceName": "新闻网·综合",
@@ -30,11 +35,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务部·通知公告",
    "count": 25
-  },
-  {
-   "sourceId": "lifesci-tzgg",
-   "sourceName": "生命科学学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "gs-gg",
@@ -108,20 +108,20 @@
    "count": 21
   },
   {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "数学与统计学院",
    "name": "数学与统计学院",
    "sources": [
     "数学与统计学院·通知公告"
    ],
    "count": 12
-  },
-  {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
-   "sources": [
-    "生命科学学院·通知公告"
-   ],
-   "count": 11
   },
   {
    "id": "法学院",
@@ -351,6 +351,21 @@
   }
  },
  "items": [
+  {
+   "id": "27c1be3a31af970e",
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "zzu",
+   "title": "关于2026年我院“求是”计划人员聘期考核结果的公示",
+   "url": "https://www5.zzu.edu.cn/lifesci/info/1180/5290.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T08:31:05.837Z",
+   "unit": "生命科学学院"
+  },
   {
    "id": "b990c2f390450987",
    "sourceId": "news",

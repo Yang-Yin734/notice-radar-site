@@ -3,9 +3,14 @@
  "name": "三峡大学",
  "province": "湖北省",
  "city": "宜昌市",
- "generatedAt": "2026-12-28T01:49:37.903Z",
- "total": 103,
+ "generatedAt": "2026-12-28T08:34:44.856Z",
+ "total": 104,
  "bySource": [
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "count": 26
-  },
-  {
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "count": 14
   },
   {
    "sourceId": "jwc-tzgg",
@@ -60,18 +60,18 @@
    "count": 26
   },
   {
-   "id": "生物与制药学院",
-   "name": "生物与制药学院",
-   "sources": [
-    "生物与制药学院·通知公告"
-   ],
-   "count": 14
-  },
-  {
    "id": "艺术学院",
    "name": "艺术学院",
    "sources": [
     "艺术学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "生物与制药学院",
+   "name": "生物与制药学院",
+   "sources": [
+    "生物与制药学院·通知公告"
    ],
    "count": 14
   },
@@ -203,6 +203,22 @@
   }
  },
  "items": [
+  {
+   "id": "41a52a45800a27c8",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4142011075",
+   "title": "艺术学院2026级本科生转专业具有转出资格学生名单公示",
+   "url": "https://ysxy.ctgu.edu.cn/info/1013/11660.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T08:25:58.217Z",
+   "unit": "艺术学院"
+  },
   {
    "id": "34822299eae0192f",
    "sourceId": "foreign-tzgg",

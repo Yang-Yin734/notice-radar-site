@@ -3,9 +3,14 @@
  "name": "长江师范学院",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-28T02:35:06.007Z",
- "total": 50,
+ "generatedAt": "2026-12-28T08:35:23.252Z",
+ "total": 52,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学化工学院·通知公告",
    "count": 16
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "music-tzgg",
@@ -63,7 +63,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 7
+   "count": 9
   },
   {
    "id": "音乐学院",
@@ -169,6 +169,37 @@
   }
  },
  "items": [
+  {
+   "id": "58a20d7a0c6c410b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4150010647",
+   "title": "外国语学院关于2026年专技五级及以下教师岗位晋升竞聘遴选推荐结果的公示",
+   "url": "https://wgyxy.yznu.edu.cn/2026/1228/c1297a292163/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T08:27:09.867Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ba70f1116c130eff",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4150010647",
+   "title": "外国语学院关于申报领军人才（国际传播类）推荐人选的公示",
+   "url": "https://wgyxy.yznu.edu.cn/2026/1228/c1297a292158/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T08:27:09.867Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "57d358f8f381b65c",
    "sourceId": "math-tzgg",
