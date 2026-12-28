@@ -3,18 +3,18 @@
  "name": "浙江树人学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-28T01:48:55.594Z",
- "total": 21,
+ "generatedAt": "2026-12-28T02:33:56.938Z",
+ "total": 22,
  "bySource": [
+  {
+   "sourceId": "cj-tzgg",
+   "sourceName": "城建学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息科技学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "cj-tzgg",
-   "sourceName": "城建学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "foreign-tzgg",
@@ -34,20 +34,20 @@
  ],
  "units": [
   {
+   "id": "城建学院",
+   "name": "城建学院",
+   "sources": [
+    "城建学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "信息科技学院",
    "name": "信息科技学院",
    "sources": [
     "信息科技学院·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "城建学院",
-   "name": "城建学院",
-   "sources": [
-    "城建学院·通知公告"
-   ],
-   "count": 6
   },
   {
    "id": "人文与外国语学院",
@@ -149,6 +149,21 @@
   }
  },
  "items": [
+  {
+   "id": "712efb5996e29ba9",
+   "sourceId": "cj-tzgg",
+   "sourceName": "城建学院·通知公告",
+   "school": "4133011842",
+   "title": "科技成果转让的公示",
+   "url": "https://cj.zjsru.edu.cn/info/1048/8577.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T02:23:22.015Z",
+   "unit": "城建学院"
+  },
   {
    "id": "2335ab83144766f6",
    "sourceId": "info-tzgg",

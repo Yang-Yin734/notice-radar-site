@@ -3,18 +3,18 @@
  "name": "石家庄铁道大学",
  "province": "河北省",
  "city": "石家庄市",
- "generatedAt": "2026-12-28T01:48:18.389Z",
- "total": 38,
+ "generatedAt": "2026-12-28T02:33:19.333Z",
+ "total": 39,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·教学动态",
+   "count": 4
+  },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
    "count": 19
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·教学动态",
-   "count": 3
   },
   {
    "sourceId": "sem-tzgg",
@@ -71,7 +71,7 @@
    "sources": [
     "教务·教学动态"
    ],
-   "count": 3
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -149,6 +149,22 @@
   }
  },
  "items": [
+  {
+   "id": "aab97a9c32f03de5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·教学动态",
+   "school": "4113010107",
+   "title": "关于2026年秋季学期往届毕业生结业证书换发毕业证书、学士学位证书申请的通知",
+   "url": "https://jwc.stdu.edu.cn/2023-02-21-01-49-05/guan-yu2026nian-qiu-ji-xue-qi-wang-jie-bi-ye-sheng-jie-ye-zheng-shu-huan-fa-bi-ye-zheng-shu-xue-shi-xue-wei-zheng-shu-shen-qing-de-tong-zhi",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-21",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T02:20:58.905Z",
+   "unit": "教务"
+  },
   {
    "id": "fdf7806e97551768",
    "sourceId": "me-tzgg",

@@ -3,9 +3,14 @@
  "name": "杭州电子科技大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-28T01:50:41.053Z",
- "total": 59,
+ "generatedAt": "2026-12-28T02:35:41.897Z",
+ "total": 60,
  "bySource": [
+  {
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "acc-tzgg",
    "sourceName": "会计学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "mgmt-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "me-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "管理学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "机械工程学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "9b189217cdd92289",
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hdu",
+   "title": "2026-2027-1学期管理学院符合普通类转专业转入资格学生名单公示",
+   "url": "https://mgmt.hdu.edu.cn/2026/1228/c12261a304116/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T02:30:10.476Z",
+   "unit": "管理学院"
+  },
   {
    "id": "330c174e0df4a756",
    "sourceId": "jwc-tzgg",

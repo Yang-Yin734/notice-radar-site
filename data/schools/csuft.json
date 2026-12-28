@@ -3,13 +3,13 @@
  "name": "中南林业科技大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-28T01:50:35.363Z",
- "total": 120,
+ "generatedAt": "2026-12-28T02:35:36.139Z",
+ "total": 121,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "本科生院·通知公告",
-   "count": 19
+   "count": 20
   },
   {
    "sourceId": "econ-tzgg",
@@ -44,6 +44,14 @@
  ],
  "units": [
   {
+   "id": "本科生院",
+   "name": "本科生院",
+   "sources": [
+    "本科生院·通知公告"
+   ],
+   "count": 20
+  },
+  {
    "id": "机械与智能制造学院",
    "name": "机械与智能制造学院",
    "sources": [
@@ -58,14 +66,6 @@
     "生命科学与技术学院·通知公告"
    ],
    "count": 20
-  },
-  {
-   "id": "本科生院",
-   "name": "本科生院",
-   "sources": [
-    "本科生院·通知公告"
-   ],
-   "count": 19
   },
   {
    "id": "经济管理学院",
@@ -203,6 +203,22 @@
   }
  },
  "items": [
+  {
+   "id": "e7badedb5a30d04f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "csuft",
+   "title": "关于2026级本科学生体育选项课选课的通知",
+   "url": "https://bksy.csuft.edu.cn/info/1151/20721.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T02:29:39.069Z",
+   "unit": "本科生院"
+  },
   {
    "id": "077cc80ac6ca1ca8",
    "sourceId": "jwc-tzgg",

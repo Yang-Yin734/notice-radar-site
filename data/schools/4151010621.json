@@ -3,9 +3,14 @@
  "name": "成都信息工程大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-28T01:50:07.327Z",
- "total": 81,
+ "generatedAt": "2026-12-28T02:35:08.671Z",
+ "total": 82,
  "bySource": [
+  {
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "应用数学学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "自动化学院·通知公告",
    "count": 25
-  },
-  {
-   "sourceId": "software-tzgg",
-   "sourceName": "软件工程学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "wlxy-tzgg",
@@ -60,20 +60,20 @@
    "count": 12
   },
   {
+   "id": "软件工程学院",
+   "name": "软件工程学院",
+   "sources": [
+    "软件工程学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
    "id": "网络空间安全学院",
    "name": "网络空间安全学院",
    "sources": [
     "网络空间安全学院·通知公告"
    ],
    "count": 11
-  },
-  {
-   "id": "软件工程学院",
-   "name": "软件工程学院",
-   "sources": [
-    "软件工程学院·通知公告"
-   ],
-   "count": 10
   },
   {
    "id": "物流学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "1aff71c8f7e75cab",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4151010621",
+   "title": "软件工程学院关于2026年本科学生校内转专业初试与综合面试考核结果公布",
+   "url": "https://rjgcxy.cuit.edu.cn/info/1039/4737.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T02:28:05.460Z",
+   "unit": "软件工程学院"
+  },
   {
    "id": "29e8c2e9c35d2726",
    "sourceId": "math-tzgg",

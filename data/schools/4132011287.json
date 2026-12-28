@@ -3,9 +3,14 @@
  "name": "南京审计大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-28T01:48:49.348Z",
- "total": 51,
+ "generatedAt": "2026-12-28T02:33:50.652Z",
+ "total": 52,
  "bySource": [
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·纪检监察学院·通知公告",
    "count": 21
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "count": 14
   },
   {
    "sourceId": "econ-tzgg",
@@ -37,18 +37,18 @@
    "count": 21
   },
   {
-   "id": "数学学院",
-   "name": "数学学院",
-   "sources": [
-    "数学学院·通知公告"
-   ],
-   "count": 14
-  },
-  {
    "id": "文学院",
    "name": "文学院",
    "sources": [
     "文学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "数学学院",
+   "name": "数学学院",
+   "sources": [
+    "数学学院·通知公告"
    ],
    "count": 14
   },
@@ -142,6 +142,21 @@
   }
  },
  "items": [
+  {
+   "id": "a0ad9c5dbbb6ad0d",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4132011287",
+   "title": "文学院关于2026-2027-2学期教材选用的公示",
+   "url": "https://wxy.nau.edu.cn/2026/1228/c10100a165334/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T02:23:07.588Z",
+   "unit": "文学院"
+  },
   {
    "id": "7f700eaa95d8ee78",
    "sourceId": "math-tzgg",

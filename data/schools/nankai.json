@@ -3,13 +3,13 @@
  "name": "南开大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-28T01:50:46.529Z",
- "total": 83,
+ "generatedAt": "2026-12-28T02:35:47.394Z",
+ "total": 84,
  "bySource": [
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
-   "count": 7
+   "count": 8
   },
   {
    "sourceId": "econ-tzgg",
@@ -76,6 +76,14 @@
    "count": 10
   },
   {
+   "id": "数学学院",
+   "name": "数学学院",
+   "sources": [
+    "数学学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
    "id": "物理学院",
    "name": "物理学院",
    "sources": [
@@ -88,14 +96,6 @@
    "name": "化学学院",
    "sources": [
     "化学学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
-   "id": "数学学院",
-   "name": "数学学院",
-   "sources": [
-    "数学学院·通知公告"
    ],
    "count": 7
   }
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "dc080c1ed8bb697d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "nankai",
+   "title": "数学学院2026-2027（1）期末缓考安排",
+   "url": "https://math.nankai.edu.cn/2026/1228/c34388a609806/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T02:30:34.002Z",
+   "unit": "数学学院"
+  },
   {
    "id": "106c2d974be6cb14",
    "sourceId": "math-tzgg",
