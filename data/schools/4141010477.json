@@ -3,38 +3,38 @@
  "name": "信阳师范大学",
  "province": "河南省",
  "city": "信阳市",
- "generatedAt": "2026-12-28T20:55:56.722Z",
- "total": 92,
+ "generatedAt": "2026-12-28T20:59:28.923Z",
+ "total": 107,
  "bySource": [
   {
    "sourceId": "geo-tzgg",
    "sourceName": "地理科学学院·通知公告",
+   "count": 21
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
    "count": 19
   },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理电子工程学院·通知公告",
-   "count": 11
+   "count": 14
   },
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学化工学院·通知公告",
-   "count": 12
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "count": 16
+   "count": 15
   },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "历史文化学院·通知公告",
-   "count": 10
+   "count": 11
   },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 4
+   "count": 7
   },
   {
    "sourceId": "sem-tzgg",
@@ -44,6 +44,14 @@
  ],
  "units": [
   {
+   "id": "地理科学学院",
+   "name": "地理科学学院",
+   "sources": [
+    "地理科学学院·通知公告"
+   ],
+   "count": 21
+  },
+  {
    "id": "商学院",
    "name": "商学院",
    "sources": [
@@ -52,20 +60,12 @@
    "count": 20
   },
   {
-   "id": "地理科学学院",
-   "name": "地理科学学院",
-   "sources": [
-    "地理科学学院·通知公告"
-   ],
-   "count": 19
-  },
-  {
    "id": "文学院",
    "name": "文学院",
    "sources": [
     "文学院·通知公告"
    ],
-   "count": 16
+   "count": 19
   },
   {
    "id": "化学化工学院",
@@ -73,7 +73,7 @@
    "sources": [
     "化学化工学院·通知公告"
    ],
-   "count": 12
+   "count": 15
   },
   {
    "id": "物理电子工程学院",
@@ -81,7 +81,7 @@
    "sources": [
     "物理电子工程学院·通知公告"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "id": "历史文化学院",
@@ -89,7 +89,7 @@
    "sources": [
     "历史文化学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "教务",
@@ -97,7 +97,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -215,8 +215,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-25T02:24:55.027Z",
    "unit": "地理科学学院"
+  },
+  {
+   "id": "30b0a361214d8da7",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4141010477",
+   "title": "关于文学院转专业拟接收学生名单的公示",
+   "url": "http://wxy.xynu.edu.cn/info/1047/13863.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T00:24:57.102Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "3cfebb596ab6b747",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理电子工程学院·通知公告",
+   "school": "4141010477",
+   "title": "2026年12月22日物理电子工程学院2026年转专业拟接收学生名单公示",
+   "url": "http://wdxy.xynu.edu.cn/info/1066/13438.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T12:27:15.145Z",
+   "unit": "物理电子工程学院"
   },
   {
    "id": "a0b8d522361c371e",
@@ -230,7 +260,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-22T12:27:15.145Z",
    "unit": "物理电子工程学院"
   },
   {
@@ -245,23 +275,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-22T10:25:24.562Z",
    "unit": "化学化工学院"
   },
   {
-   "id": "30b0a361214d8da7",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
+   "id": "2c2523638c6d2074",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
    "school": "4141010477",
-   "title": "关于文学院转专业拟接收学生名单的公示",
-   "url": "http://wxy.xynu.edu.cn/info/1047/13863.htm",
-   "date": "2026-12-22",
+   "title": "化学化工学院关于第二十届“挑战杯”全国大学生课外学术科技作品竞赛校级选拔赛拟推荐作品的公示",
+   "url": "http://cce.xynu.edu.cn/info/1047/16148.htm",
+   "date": "2026-12-21",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "文学院"
+   "firstSeenAt": "2026-12-28T10:25:30.728Z",
+   "unit": "化学化工学院"
   },
   {
    "id": "511093d697670705",
@@ -275,22 +305,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "历史文化学院"
-  },
-  {
-   "id": "98ab35b923b9729a",
-   "sourceId": "chem-tzgg",
-   "sourceName": "历史文化学院·通知公告",
-   "school": "4141010477",
-   "title": "关于历史文化学院2026年转专业第一志愿考核资格名单的公示",
-   "url": "http://lsxy.xynu.edu.cn/info/1042/12774.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-21T04:24:49.588Z",
    "unit": "历史文化学院"
   },
   {
@@ -305,8 +320,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-17T08:25:25.314Z",
    "unit": "化学化工学院"
+  },
+  {
+   "id": "fd29eb2c81f1a3dd",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理电子工程学院·通知公告",
+   "school": "4141010477",
+   "title": "2026年12月17日物理电子工程学院2026年转专业第一志愿转入考核资格名单",
+   "url": "http://wdxy.xynu.edu.cn/info/1066/13428.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T04:24:48.813Z",
+   "unit": "物理电子工程学院"
+  },
+  {
+   "id": "98ab35b923b9729a",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4141010477",
+   "title": "关于历史文化学院2026年转专业第一志愿考核资格名单的公示",
+   "url": "http://lsxy.xynu.edu.cn/info/1042/12774.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T02:25:02.448Z",
+   "unit": "历史文化学院"
   },
   {
    "id": "c99ac5e2287f1fb5",
@@ -320,7 +365,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-17T02:25:02.448Z",
    "unit": "文学院"
   },
   {
@@ -335,7 +380,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:33.301Z",
+   "firstSeenAt": "2026-12-16T02:25:23.296Z",
    "unit": "教务"
   },
   {
@@ -350,7 +395,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-16T08:25:02.804Z",
    "unit": "地理科学学院"
   },
   {
@@ -365,8 +410,24 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T16:25:58.993Z",
    "unit": "历史文化学院"
+  },
+  {
+   "id": "d66432272b1f4498",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理电子工程学院·通知公告",
+   "school": "4141010477",
+   "title": "2026年12月11日物理电子工程学院2026年转专业学生申请转出名单公示",
+   "url": "http://wdxy.xynu.edu.cn/info/1066/13419.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-11",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:26:01.596Z",
+   "unit": "物理电子工程学院"
   },
   {
    "id": "3109932b20a96f0a",
@@ -380,8 +441,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "历史文化学院"
+  },
+  {
+   "id": "4878b5ac3cc34e2d",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "4141010477",
+   "title": "地理科学学院2026年第二十届“挑战杯”全国大学生课外学术作品竞赛拟推荐名单公示",
+   "url": "http://geo.xynu.edu.cn/info/1040/15265.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "地理科学学院"
   },
   {
    "id": "8f20c9f22cc2f0b9",
@@ -395,7 +471,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "化学化工学院"
   },
   {
@@ -410,23 +486,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:33.301Z",
+   "firstSeenAt": "2026-12-15T05:06:17.309Z",
    "unit": "教务"
-  },
-  {
-   "id": "6b696b7e1514d0cf",
-   "sourceId": "chem-tzgg",
-   "sourceName": "历史文化学院·通知公告",
-   "school": "4141010477",
-   "title": "历史文化学院2026年转专业工作实施细则",
-   "url": "http://lsxy.xynu.edu.cn/info/1042/12713.htm",
-   "date": "2026-12-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "历史文化学院"
   },
   {
    "id": "1f44098bd2eed988",
@@ -440,23 +501,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T06:26:01.596Z",
    "unit": "物理电子工程学院"
   },
   {
-   "id": "e2bfaac273e308a5",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
+   "id": "6b696b7e1514d0cf",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
    "school": "4141010477",
-   "title": "化学化工学院转专业工作实施细则",
-   "url": "http://cce.xynu.edu.cn/info/1047/16030.htm",
+   "title": "历史文化学院2026年转专业工作实施细则",
+   "url": "http://lsxy.xynu.edu.cn/info/1042/12713.htm",
    "date": "2026-12-01",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "化学化工学院"
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "历史文化学院"
   },
   {
    "id": "9a5893dc579345ad",
@@ -470,8 +531,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "文学院"
+  },
+  {
+   "id": "e2bfaac273e308a5",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4141010477",
+   "title": "化学化工学院转专业工作实施细则",
+   "url": "http://cce.xynu.edu.cn/info/1047/16030.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "ea33cf6f856924dd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010477",
+   "title": "关于做好2026年本科生转专业工作的通知",
+   "url": "http://jwc.xynu.edu.cn/info/1038/11605.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:17.309Z",
+   "unit": "教务"
   },
   {
    "id": "1f0dd05260ebae84",
@@ -485,23 +576,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "历史文化学院"
   },
   {
-   "id": "f76b263f57f43a7a",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
+   "id": "43b4233d02940055",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4141010477",
-   "title": "2026年化学化工学院“学习进步奖”奖学金初审名单公示",
-   "url": "http://cce.xynu.edu.cn/info/1047/16003.htm",
-   "date": "2026-11-25",
+   "title": "关于第二批科教融汇协同育人项目拟推荐名单的公示",
+   "url": "http://jwc.xynu.edu.cn/info/1038/11602.htm",
+   "date": "2026-11-27",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "化学化工学院"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:17.309Z",
+   "unit": "教务"
+  },
+  {
+   "id": "70a388fc6ea66ba1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010477",
+   "title": "关于2026年度河南省本科高校智慧课程拟推荐名单的公示",
+   "url": "http://jwc.xynu.edu.cn/info/1038/11600.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:17.309Z",
+   "unit": "教务"
   },
   {
    "id": "0d802b4816b8b638",
@@ -515,8 +621,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
+  },
+  {
+   "id": "f76b263f57f43a7a",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4141010477",
+   "title": "2026年化学化工学院“学习进步奖”奖学金初审名单公示",
+   "url": "http://cce.xynu.edu.cn/info/1047/16003.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "化学化工学院"
   },
   {
    "id": "b3fc7a3ea810801f",
@@ -530,7 +651,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "文学院"
   },
   {
@@ -545,23 +666,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T06:26:01.596Z",
    "unit": "物理电子工程学院"
-  },
-  {
-   "id": "b3969061a82e8168",
-   "sourceId": "geo-tzgg",
-   "sourceName": "地理科学学院·通知公告",
-   "school": "4141010477",
-   "title": "地理科学学院家庭经济困难学生临时困难补助公示",
-   "url": "http://geo.xynu.edu.cn/info/1040/15239.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "地理科学学院"
   },
   {
    "id": "0c815999c87165ac",
@@ -575,23 +681,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "文学院"
   },
   {
-   "id": "5f52a93327b0951a",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
+   "id": "b3969061a82e8168",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
    "school": "4141010477",
-   "title": "化学化工学院 2025—2026 学年三好学生、模范干部、优秀大学生、先进班集体、十佳班级、百优宿舍、百好标兵名单公示",
-   "url": "http://cce.xynu.edu.cn/info/1047/15986.htm",
-   "date": "2026-11-20",
+   "title": "地理科学学院家庭经济困难学生临时困难补助公示",
+   "url": "http://geo.xynu.edu.cn/info/1040/15239.htm",
+   "date": "2026-11-23",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "化学化工学院"
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "地理科学学院"
   },
   {
    "id": "5153c9f28074e0a9",
@@ -605,23 +711,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
   },
   {
-   "id": "f280d28663bafd3d",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
+   "id": "5f52a93327b0951a",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
    "school": "4141010477",
-   "title": "商学院2026年下半年预备党员申请转正名单公示",
-   "url": "http://sxy.xynu.edu.cn/info/1038/12604.htm",
-   "date": "2026-11-16",
+   "title": "化学化工学院 2025—2026 学年三好学生、模范干部、优秀大学生、先进班集体、十佳班级、百优宿舍、百好标兵名单公示",
+   "url": "http://cce.xynu.edu.cn/info/1047/15986.htm",
+   "date": "2026-11-20",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "商学院"
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "化学化工学院"
   },
   {
    "id": "12d8f5006fb225a4",
@@ -635,7 +741,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "历史文化学院"
   },
   {
@@ -650,8 +756,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "化学化工学院"
+  },
+  {
+   "id": "f280d28663bafd3d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141010477",
+   "title": "商学院2026年下半年预备党员申请转正名单公示",
+   "url": "http://sxy.xynu.edu.cn/info/1038/12604.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "商学院"
   },
   {
    "id": "0c73277127d874ea",
@@ -665,7 +786,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
   },
   {
@@ -680,7 +801,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "化学化工学院"
   },
   {
@@ -695,7 +816,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
   },
   {
@@ -710,7 +831,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "文学院"
   },
   {
@@ -725,7 +846,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "666e5492e1a0c540",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "4141010477",
+   "title": "地理科学学院2026年校综合奖学金名单公示",
+   "url": "http://geo.xynu.edu.cn/info/1040/15170.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
   },
   {
@@ -740,38 +876,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "历史文化学院"
-  },
-  {
-   "id": "666e5492e1a0c540",
-   "sourceId": "geo-tzgg",
-   "sourceName": "地理科学学院·通知公告",
-   "school": "4141010477",
-   "title": "地理科学学院2026年校综合奖学金名单公示",
-   "url": "http://geo.xynu.edu.cn/info/1040/15170.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "地理科学学院"
-  },
-  {
-   "id": "c10d70b84f572031",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4141010477",
-   "title": "文学院2026年校级单项奖学金推荐名单公示",
-   "url": "http://wxy.xynu.edu.cn/info/1047/13686.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "文学院"
   },
   {
    "id": "949ca3918a444fe9",
@@ -785,7 +891,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "c10d70b84f572031",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4141010477",
+   "title": "文学院2026年校级单项奖学金推荐名单公示",
+   "url": "http://wxy.xynu.edu.cn/info/1047/13686.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "文学院"
   },
   {
@@ -800,7 +921,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "化学化工学院"
   },
   {
@@ -815,7 +936,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "历史文化学院"
   },
   {
@@ -830,7 +951,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
   },
   {
@@ -845,7 +966,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
   },
   {
@@ -860,38 +981,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "文学院"
-  },
-  {
-   "id": "bb93c0253a604de3",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4141010477",
-   "title": "商学院关于2026年下半年组织发展名单公示",
-   "url": "http://sxy.xynu.edu.cn/info/1038/12558.htm",
-   "date": "2026-09-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "68aca9b23fe0ed74",
-   "sourceId": "chem-tzgg",
-   "sourceName": "历史文化学院·通知公告",
-   "school": "4141010477",
-   "title": "2026年下半年历史文化学院党员发展对象公示",
-   "url": "http://lsxy.xynu.edu.cn/info.jsp?urltype=news.NewsContentUrl&wbtreeid=1042&wbnewsid=12610",
-   "date": "2026-09-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "历史文化学院"
   },
   {
    "id": "0578a3ce3ac15a1b",
@@ -905,8 +996,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
+  },
+  {
+   "id": "68aca9b23fe0ed74",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4141010477",
+   "title": "2026年下半年历史文化学院党员发展对象公示",
+   "url": "http://lsxy.xynu.edu.cn/info.jsp?urltype=news.NewsContentUrl&wbtreeid=1042&wbnewsid=12610",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "历史文化学院"
   },
   {
    "id": "a3f6c8ca72b618b0",
@@ -920,8 +1026,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
+  },
+  {
+   "id": "bb93c0253a604de3",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141010477",
+   "title": "商学院关于2026年下半年组织发展名单公示",
+   "url": "http://sxy.xynu.edu.cn/info/1038/12558.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "商学院"
   },
   {
    "id": "57efb07dba09c334",
@@ -935,7 +1056,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "化学化工学院"
   },
   {
@@ -950,7 +1071,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
   },
   {
@@ -965,7 +1086,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "文学院"
   },
   {
@@ -980,7 +1101,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
   },
   {
@@ -995,8 +1116,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "文学院"
+  },
+  {
+   "id": "43e3757f70f31d23",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4141010477",
+   "title": "历史文化学院2026级新生入学资格信息公示",
+   "url": "http://lsxy.xynu.edu.cn/info/1042/12595.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "历史文化学院"
   },
   {
    "id": "8f010d1aaf6d77f9",
@@ -1010,7 +1146,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "文学院"
   },
   {
@@ -1025,7 +1161,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "化学化工学院"
   },
   {
@@ -1040,23 +1176,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "化学化工学院"
-  },
-  {
-   "id": "ecbf8acab28f2fd9",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141010477",
-   "title": "我校2025-2026学年第二学期期末考试开考",
-   "url": "https://news.xynu.edu.cn/info/1031/31942.htm",
-   "date": "2026-06-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:33.301Z",
-   "unit": "教务"
   },
   {
    "id": "8a2774156ba7eef3",
@@ -1070,8 +1191,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
+  },
+  {
+   "id": "ecbf8acab28f2fd9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010477",
+   "title": "我校2025-2026学年第二学期期末考试开考",
+   "url": "https://news.xynu.edu.cn/info/1031/31942.htm",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:17.309Z",
+   "unit": "教务"
   },
   {
    "id": "07010dfc79fc4811",
@@ -1085,8 +1221,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:33.301Z",
+   "firstSeenAt": "2026-12-15T05:06:17.309Z",
    "unit": "教务"
+  },
+  {
+   "id": "fd6335f710b1570e",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4141010477",
+   "title": "化学化工学院2026年上半年预备党员申请转正名单公示",
+   "url": "http://cce.xynu.edu.cn/info/1047/15668.htm",
+   "date": "2026-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "475e0fd555bd3565",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4141010477",
+   "title": "关于表彰第十二届化学化工实验技能竞赛获奖学生的决定",
+   "url": "http://cce.xynu.edu.cn/info/1047/15667.htm",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "化学化工学院"
   },
   {
    "id": "4b5d488988a35dec",
@@ -1100,22 +1266,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "e141f2ee6c8fd8fa",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4141010477",
-   "title": "2026年省级三好学生、优秀学生干部和先进班集体名单公示",
-   "url": "http://sxy.xynu.edu.cn/info/1038/12435.htm",
-   "date": "2026-05-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1130,8 +1281,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
+  },
+  {
+   "id": "e141f2ee6c8fd8fa",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141010477",
+   "title": "2026年省级三好学生、优秀学生干部和先进班集体名单公示",
+   "url": "http://sxy.xynu.edu.cn/info/1038/12435.htm",
+   "date": "2026-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "商学院"
   },
   {
    "id": "129dce7d0b5677dd",
@@ -1145,7 +1311,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
   },
   {
@@ -1160,7 +1326,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "文学院"
   },
   {
@@ -1175,7 +1341,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "地理科学学院"
   },
   {
@@ -1190,8 +1356,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "文学院"
+  },
+  {
+   "id": "f34fdba806ca87f5",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "4141010477",
+   "title": "地理科学学院2026届毕业生2025-2026学年校级单项奖学金名单的公示",
+   "url": "http://geo.xynu.edu.cn/info/1040/15037.htm",
+   "date": "2026-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "地理科学学院"
   },
   {
    "id": "df5198d06f0c2d31",
@@ -1206,7 +1387,7 @@
    "alsoIn": [],
    "deadline": "2026-05-07",
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "文学院"
   },
   {
@@ -1221,7 +1402,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1236,22 +1417,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "f531864f8247e2be",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4141010477",
-   "title": "商学院关于2026年上半年组织发展名单公示",
-   "url": "http://sxy.xynu.edu.cn/info/1038/12332.htm",
-   "date": "2026-03-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1266,8 +1432,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "文学院"
+  },
+  {
+   "id": "f531864f8247e2be",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141010477",
+   "title": "商学院关于2026年上半年组织发展名单公示",
+   "url": "http://sxy.xynu.edu.cn/info/1038/12332.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "商学院"
   },
   {
    "id": "363b9caf272c272e",
@@ -1281,7 +1462,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1296,8 +1477,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
+  },
+  {
+   "id": "481c000993e0124b",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4141010477",
+   "title": "文学院2025年“学习进步奖”名单公示",
+   "url": "http://wxy.xynu.edu.cn/info/1047/12922.htm",
+   "date": "2025-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "文学院"
   },
   {
    "id": "dec1736a90d9652b",
@@ -1311,8 +1507,39 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
+  },
+  {
+   "id": "3470f84a50efbeb6",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4141010477",
+   "title": "文学院2024-2025学年三好学生、模范干部、优秀大学生和先进班集体评选名单公示",
+   "url": "http://wxy.xynu.edu.cn/info/1047/12915.htm",
+   "date": "2025-11-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "e6d113b830ebf55a",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4141010477",
+   "title": "文学院2025年“许仰民奖学金”评审结果公示",
+   "url": "http://wxy.xynu.edu.cn/info/1047/12872.htm",
+   "date": "2025-11-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-11-26",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T04:25:28.710Z",
+   "unit": "文学院"
   },
   {
    "id": "8c5c0a972cb45b80",
@@ -1326,7 +1553,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1341,7 +1568,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1356,7 +1583,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1371,7 +1598,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1386,7 +1613,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1401,7 +1628,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1416,7 +1643,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1431,7 +1658,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1446,7 +1673,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1461,7 +1688,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T05:06:36.919Z",
    "unit": "商学院"
   },
   {
@@ -1476,7 +1703,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T06:26:01.596Z",
    "unit": "物理电子工程学院"
   },
   {
@@ -1491,7 +1718,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T06:26:01.596Z",
    "unit": "物理电子工程学院"
   },
   {
@@ -1506,7 +1733,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T06:26:01.596Z",
    "unit": "物理电子工程学院"
   },
   {
@@ -1521,7 +1748,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T06:26:01.596Z",
    "unit": "物理电子工程学院"
   },
   {
@@ -1536,7 +1763,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T06:26:01.596Z",
    "unit": "物理电子工程学院"
   },
   {
@@ -1551,7 +1778,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T06:26:01.596Z",
    "unit": "物理电子工程学院"
   },
   {
@@ -1566,7 +1793,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T06:26:01.596Z",
    "unit": "物理电子工程学院"
   },
   {
@@ -1581,7 +1808,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:30:29.328Z",
+   "firstSeenAt": "2026-12-15T06:26:01.596Z",
    "unit": "物理电子工程学院"
   }
  ]

@@ -3,8 +3,8 @@
  "name": "闽江学院",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-28T20:55:56.722Z",
- "total": 36,
+ "generatedAt": "2026-12-28T20:59:07.890Z",
+ "total": 40,
  "bySource": [
   {
    "sourceId": "law-tzgg",
@@ -12,14 +12,19 @@
    "count": 4
   },
   {
+   "sourceId": "journalism-tzgg",
+   "sourceName": "新闻传播学院·通知公告",
+   "count": 9
+  },
+  {
    "sourceId": "physics-tzgg",
    "sourceName": "物理与电子信息工程学院·通知公告",
    "count": 13
   },
   {
-   "sourceId": "journalism-tzgg",
-   "sourceName": "新闻传播学院·通知公告",
-   "count": 9
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
   },
   {
    "sourceId": "cs-tzgg",
@@ -66,18 +71,20 @@
    "count": 4
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "计算机与大数据学院",
    "name": "计算机与大数据学院",
    "sources": [
     "计算机与大数据学院·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -181,23 +188,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "法学院"
-  },
-  {
-   "id": "c7de8876a116ee19",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子信息工程学院·通知公告",
-   "school": "4135010395",
-   "title": "闽江大学物理与电子信息工程学院 2026年“福启新程·芳华圆梦” ——帮扶女大学生成长成才计划资助对象拟推荐名单公示",
-   "url": "https://wdxy.mju.edu.cn/2026/1208/c5321a227949/page.htm",
-   "date": "2026-12-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
-   "unit": "物理与电子信息工程学院"
   },
   {
    "id": "03934034f7f306af",
@@ -211,37 +203,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新闻传播学院"
   },
   {
-   "id": "9e280d9fc35a5bb4",
+   "id": "c7de8876a116ee19",
    "sourceId": "physics-tzgg",
    "sourceName": "物理与电子信息工程学院·通知公告",
    "school": "4135010395",
-   "title": "闽江大学物理与电子信息工程学院、先进制造学院关于2026-2027学年学生学费减免名单的公示",
-   "url": "https://wdxy.mju.edu.cn/2026/1124/c5321a227205/page.htm",
-   "date": "2026-11-24",
+   "title": "闽江大学物理与电子信息工程学院 2026年“福启新程·芳华圆梦” ——帮扶女大学生成长成才计划资助对象拟推荐名单公示",
+   "url": "https://wdxy.mju.edu.cn/2026/1208/c5321a227949/page.htm",
+   "date": "2026-12-08",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
-   "unit": "物理与电子信息工程学院"
-  },
-  {
-   "id": "f6ffd602726da5b5",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子信息工程学院·通知公告",
-   "school": "4135010395",
-   "title": "物理与电子信息工程学院、先进制造学院2026-2027学年家庭经济困难学生认定结果及认定微调名单的公示",
-   "url": "https://wdxy.mju.edu.cn/2026/1124/c5321a227150/page.htm",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -256,7 +233,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
+   "unit": "物理与电子信息工程学院"
+  },
+  {
+   "id": "9e280d9fc35a5bb4",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子信息工程学院·通知公告",
+   "school": "4135010395",
+   "title": "闽江大学物理与电子信息工程学院、先进制造学院关于2026-2027学年学生学费减免名单的公示",
+   "url": "https://wdxy.mju.edu.cn/2026/1124/c5321a227205/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
+   "unit": "物理与电子信息工程学院"
+  },
+  {
+   "id": "f6ffd602726da5b5",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子信息工程学院·通知公告",
+   "school": "4135010395",
+   "title": "物理与电子信息工程学院、先进制造学院2026-2027学年家庭经济困难学生认定结果及认定微调名单的公示",
+   "url": "https://wdxy.mju.edu.cn/2026/1124/c5321a227150/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -271,7 +278,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -286,7 +293,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -301,7 +308,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -317,7 +324,7 @@
    "alsoIn": [],
    "deadline": "2026-11-20",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -332,7 +339,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -347,37 +354,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
-   "unit": "物理与电子信息工程学院"
-  },
-  {
-   "id": "d5237645b75ae69c",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子信息工程学院·通知公告",
-   "school": "4135010395",
-   "title": "闽江大学物理与电子信息工程学院、先进制造学院2025-2026学年院级优良学风班拟推荐名单公示",
-   "url": "https://wdxy.mju.edu.cn/2026/1020/c5321a225615/page.htm",
-   "date": "2026-10-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
-   "unit": "物理与电子信息工程学院"
-  },
-  {
-   "id": "8702f59cc79d1069",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子信息工程学院·通知公告",
-   "school": "4135010395",
-   "title": "闽江大学物理与电子信息工程学院、先进制造学院2025-2026学年本科生校内奖学金拟推荐名单",
-   "url": "https://wdxy.mju.edu.cn/2026/1020/c5321a225605/page.htm",
-   "date": "2026-10-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -392,7 +369,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
+   "unit": "物理与电子信息工程学院"
+  },
+  {
+   "id": "8702f59cc79d1069",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子信息工程学院·通知公告",
+   "school": "4135010395",
+   "title": "闽江大学物理与电子信息工程学院、先进制造学院2025-2026学年本科生校内奖学金拟推荐名单",
+   "url": "https://wdxy.mju.edu.cn/2026/1020/c5321a225605/page.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
+   "unit": "物理与电子信息工程学院"
+  },
+  {
+   "id": "d5237645b75ae69c",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子信息工程学院·通知公告",
+   "school": "4135010395",
+   "title": "闽江大学物理与电子信息工程学院、先进制造学院2025-2026学年院级优良学风班拟推荐名单公示",
+   "url": "https://wdxy.mju.edu.cn/2026/1020/c5321a225615/page.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "物理与电子信息工程学院"
   },
   {
@@ -407,7 +414,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新闻传播学院"
   },
   {
@@ -422,7 +429,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新闻传播学院"
   },
   {
@@ -437,7 +444,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新闻传播学院"
   },
   {
@@ -452,7 +459,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新闻传播学院"
   },
   {
@@ -467,8 +474,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新闻传播学院"
+  },
+  {
+   "id": "1456e05eb5c8d17b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010395",
+   "title": "闽江大学2026年本科生转专业接收计划及考核方案一览表",
+   "url": "https://jwc.mju.edu.cn/2026/0423/c391a217590/page.htm",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:03.867Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2ef84f99717aaedd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010395",
+   "title": "闽江大学关于开展2026年本科生转专业工作的通知",
+   "url": "https://jwc.mju.edu.cn/2026/0403/c391a216692/page.htm",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:03.867Z",
+   "unit": "教务"
   },
   {
    "id": "17e30fd41c5ab687",
@@ -482,7 +519,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新闻传播学院"
   },
   {
@@ -497,7 +534,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新闻传播学院"
   },
   {
@@ -512,7 +549,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "计算机与大数据学院"
   },
   {
@@ -527,7 +564,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "计算机与大数据学院"
   },
   {
@@ -542,7 +579,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新华都商学院"
   },
   {
@@ -557,7 +594,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新华都商学院"
   },
   {
@@ -572,7 +609,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新华都商学院"
   },
   {
@@ -587,23 +624,40 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "计算机与大数据学院"
   },
   {
-   "id": "efdd90c40b808453",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
+   "id": "4f0ed2b9e73da824",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4135010395",
-   "title": "关于做好2025-2026学年第二学期通识选修课第一轮选课的通知",
-   "url": "https://fxy.mju.edu.cn/2025/1124/c4111a211786/page.htm",
-   "date": "2025-11-24",
+   "title": "关于2026年上半年全国大学英语四、六级考试报名的温馨提醒",
+   "url": "https://jwc.mju.edu.cn/2026/0309/c391a215426/page.htm",
+   "date": "2026-03-09",
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "deadline": "2026-03-28",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
-   "unit": "法学院"
+   "firstSeenAt": "2026-12-15T05:05:03.867Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fdefb16421fd46ee",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010395",
+   "title": "关于2026年3月全国计算机等级考试（NCRE）报名的通知",
+   "url": "https://jwc.mju.edu.cn/2025/1224/c391a213937/page.htm",
+   "date": "2025-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-03-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:03.867Z",
+   "unit": "教务"
   },
   {
    "id": "1d8587f70af0de76",
@@ -617,7 +671,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "efdd90c40b808453",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4135010395",
+   "title": "关于做好2025-2026学年第二学期通识选修课第一轮选课的通知",
+   "url": "https://fxy.mju.edu.cn/2025/1124/c4111a211786/page.htm",
+   "date": "2025-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "法学院"
   },
   {
@@ -632,7 +701,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新闻传播学院"
   },
   {
@@ -647,7 +716,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新华都商学院"
   },
   {
@@ -662,7 +731,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新华都商学院"
   },
   {
@@ -677,7 +746,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新华都商学院"
   },
   {
@@ -692,7 +761,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "新华都商学院"
   },
   {
@@ -707,7 +776,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:34.742Z",
+   "firstSeenAt": "2026-12-15T05:05:03.346Z",
    "unit": "法学院"
   }
  ]

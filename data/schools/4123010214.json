@@ -3,9 +3,14 @@
  "name": "哈尔滨理工大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-28T20:55:56.722Z",
- "total": 25,
+ "generatedAt": "2026-12-28T20:58:41.612Z",
+ "total": 30,
  "bySource": [
+  {
+   "sourceId": "rc-tzgg",
+   "sourceName": "荣成学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济与管理学院·通知公告",
@@ -17,9 +22,9 @@
    "count": 6
   },
   {
-   "sourceId": "rc-tzgg",
-   "sourceName": "荣成学院·通知公告",
-   "count": 2
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "count": 3
   },
   {
    "sourceId": "jwc-tzgg",
@@ -71,13 +76,15 @@
    "sources": [
     "荣成学院·通知公告"
    ],
-   "count": 2
+   "count": 4
   },
   {
    "id": "建筑工程学院",
    "name": "建筑工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "建筑工程学院·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -170,6 +177,21 @@
  },
  "items": [
   {
+   "id": "97bd3c5ec43acfa2",
+   "sourceId": "rc-tzgg",
+   "sourceName": "荣成学院·通知公告",
+   "school": "4123010214",
+   "title": "荣成学院2026年“筑梦”奖学金推荐学生名单公示",
+   "url": "https://rc.hrbust.edu.cn/info/1071/15715.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T02:22:27.964Z",
+   "unit": "荣成学院"
+  },
+  {
    "id": "d892ee3f77dd09ef",
    "sourceId": "econ-tzgg",
    "sourceName": "经济与管理学院·通知公告",
@@ -181,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "经济与管理学院"
   },
   {
@@ -196,23 +218,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "经济与管理学院"
-  },
-  {
-   "id": "fca504e0a2f23a82",
-   "sourceId": "chem-tzgg",
-   "sourceName": "材料科学与化学工程学院·通知公告",
-   "school": "4123010214",
-   "title": "材料科学与化学工程学院2027年博士生导师招生资格审核初审通过名单公示",
-   "url": "https://clxy.hrbust.edu.cn/2026/1116/c1555a109710/page.htm",
-   "date": "2026-11-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
-   "unit": "材料科学与化学工程学院"
   },
   {
    "id": "062bce9e7e7b6c86",
@@ -226,7 +233,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
+   "unit": "材料科学与化学工程学院"
+  },
+  {
+   "id": "fca504e0a2f23a82",
+   "sourceId": "chem-tzgg",
+   "sourceName": "材料科学与化学工程学院·通知公告",
+   "school": "4123010214",
+   "title": "材料科学与化学工程学院2027年博士生导师招生资格审核初审通过名单公示",
+   "url": "https://clxy.hrbust.edu.cn/2026/1116/c1555a109710/page.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "材料科学与化学工程学院"
   },
   {
@@ -241,7 +263,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "经济与管理学院"
   },
   {
@@ -256,8 +278,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "材料科学与化学工程学院"
+  },
+  {
+   "id": "d1f53c279b8dea57",
+   "sourceId": "rc-tzgg",
+   "sourceName": "荣成学院·通知公告",
+   "school": "4123010214",
+   "title": "2025-2026学年本科生“优良学风班”名单公示",
+   "url": "https://rc.hrbust.edu.cn/info/1071/15243.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
+   "unit": "荣成学院"
   },
   {
    "id": "d58408a2e1921ab8",
@@ -271,8 +308,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "荣成学院"
+  },
+  {
+   "id": "defbf5e6999b53d3",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4123010214",
+   "title": "2025年度黑龙江省科学技术奖提名项目公示",
+   "url": "https://jzxy.hrbust.edu.cn/2026/1010/c1283a109031/page.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
+   "unit": "建筑工程学院"
   },
   {
    "id": "69c99b382036d9bb",
@@ -286,7 +338,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "经济与管理学院"
   },
   {
@@ -301,7 +353,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "经济与管理学院"
   },
   {
@@ -317,7 +369,7 @@
    "alsoIn": [],
    "deadline": "2026-10-15",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "荣成学院"
   },
   {
@@ -332,7 +384,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:59.925Z",
+   "firstSeenAt": "2026-12-15T05:03:02.431Z",
    "unit": "校级"
   },
   {
@@ -347,7 +399,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:59.925Z",
+   "firstSeenAt": "2026-12-15T05:03:02.431Z",
    "unit": "校级"
   },
   {
@@ -363,7 +415,7 @@
    "alsoIn": [],
    "deadline": "2026-06-13",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "材料科学与化学工程学院"
   },
   {
@@ -378,7 +430,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "材料科学与化学工程学院"
   },
   {
@@ -393,7 +445,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "材料科学与化学工程学院"
   },
   {
@@ -408,8 +460,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:59.925Z",
+   "firstSeenAt": "2026-12-15T05:03:02.431Z",
    "unit": "校级"
+  },
+  {
+   "id": "bba795cf8ae90655",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4123010214",
+   "title": "建筑工程学院召开2026版本科人才培养方案论证会",
+   "url": "https://jzxy.hrbust.edu.cn/2026/0415/c1284a104429/page.htm",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "69679c28b8734481",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4123010214",
+   "title": "建筑工程学院研究性学习与学科竞赛学分绩点认定规则",
+   "url": "https://jzxy.hrbust.edu.cn/2025/1022/c1283a100415/page.htm",
+   "date": "2025-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
+   "unit": "建筑工程学院"
   },
   {
    "id": "b55de5b2c1bf08bd",
@@ -423,7 +505,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:59.925Z",
+   "firstSeenAt": "2026-12-15T05:03:02.431Z",
    "unit": "校级"
   },
   {
@@ -438,7 +520,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:59.925Z",
+   "firstSeenAt": "2026-12-15T05:03:02.431Z",
    "unit": "校级"
   },
   {
@@ -453,7 +535,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "电气与电子工程学院"
   },
   {
@@ -468,7 +550,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "电气与电子工程学院"
   },
   {
@@ -483,7 +565,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "电气与电子工程学院"
   },
   {
@@ -498,7 +580,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "电气与电子工程学院"
   },
   {
@@ -513,7 +595,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "电气与电子工程学院"
   },
   {
@@ -528,7 +610,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "电气与电子工程学院"
   },
   {
@@ -543,7 +625,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "firstSeenAt": "2026-12-15T05:03:45.427Z",
    "unit": "电气与电子工程学院"
   }
  ]

@@ -3,8 +3,8 @@
  "name": "中国矿业大学",
  "province": "江苏省",
  "city": "徐州市",
- "generatedAt": "2026-12-28T20:55:56.722Z",
- "total": 22,
+ "generatedAt": "2026-12-28T20:58:48.999Z",
+ "total": 23,
  "bySource": [
   {
    "sourceId": "cace-bks-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "safe-xgdt",
+   "sourceName": "安全工程学院·学工动态",
+   "count": 1
   },
   {
    "sourceId": "math-tzgg",
@@ -66,18 +71,20 @@
    "count": 3
   },
   {
+   "id": "安全工程学院",
+   "name": "安全工程学院",
+   "sources": [
+    "安全工程学院·学工动态"
+   ],
+   "count": 1
+  },
+  {
    "id": "电气工程学院",
    "name": "电气工程学院",
    "sources": [
     "电气工程学院·教学管理通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "安全工程学院",
-   "name": "安全工程学院",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "经济管理学院",
@@ -201,7 +208,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:46:23.085Z",
+   "firstSeenAt": "2026-12-22T10:23:01.949Z",
    "unit": "力学与土木工程学院"
   },
   {
@@ -231,8 +238,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:46:23.085Z",
+   "firstSeenAt": "2026-12-15T05:03:40.786Z",
    "unit": "力学与土木工程学院"
+  },
+  {
+   "id": "e98e67964082b2ce",
+   "sourceId": "safe-xgdt",
+   "sourceName": "安全工程学院·学工动态",
+   "school": "4132010290",
+   "title": "“学风建设”——学院开展2026级大学英语四级模拟考试",
+   "url": "https://safe.cumt.edu.cn/info/1058/13033.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:22:54.793Z",
+   "unit": "安全工程学院"
   },
   {
    "id": "b9f9d05fe863a297",
@@ -351,7 +373,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:46:23.085Z",
+   "firstSeenAt": "2026-12-15T05:03:40.786Z",
    "unit": "力学与土木工程学院"
   },
   {
@@ -381,7 +403,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:46:23.085Z",
+   "firstSeenAt": "2026-12-15T05:03:40.786Z",
    "unit": "力学与土木工程学院"
   },
   {
@@ -426,7 +448,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:46:23.085Z",
+   "firstSeenAt": "2026-12-15T05:03:40.786Z",
    "unit": "数学学院"
   },
   {
@@ -441,22 +463,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:46:23.085Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "cbfeea4f9f6d22d2",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4132010290",
-   "title": "电子信息类学位评定分委会专业学位硕士生导师岗位聘任业务素质标准",
-   "url": "https://math.cumt.edu.cn/35/e3/c9068a669155/page.htm",
-   "date": "2024-07-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:46:23.085Z",
+   "firstSeenAt": "2026-12-15T05:03:40.786Z",
    "unit": "数学学院"
   },
   {
@@ -471,7 +478,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:46:23.085Z",
+   "firstSeenAt": "2026-12-15T05:03:40.786Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "cbfeea4f9f6d22d2",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4132010290",
+   "title": "电子信息类学位评定分委会专业学位硕士生导师岗位聘任业务素质标准",
+   "url": "https://math.cumt.edu.cn/35/e3/c9068a669155/page.htm",
+   "date": "2024-07-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:40.786Z",
    "unit": "数学学院"
   },
   {
@@ -486,7 +508,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:46:23.085Z",
+   "firstSeenAt": "2026-12-15T05:03:40.786Z",
    "unit": "资源与地球科学学院"
   },
   {
@@ -501,7 +523,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:46:23.085Z",
+   "firstSeenAt": "2026-12-15T05:03:40.786Z",
    "unit": "资源与地球科学学院"
   },
   {

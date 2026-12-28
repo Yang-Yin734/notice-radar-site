@@ -3,23 +3,23 @@
  "name": "闽南师范大学",
  "province": "福建省",
  "city": "漳州市",
- "generatedAt": "2026-12-28T20:55:56.722Z",
- "total": 61,
+ "generatedAt": "2026-12-28T20:59:08.561Z",
+ "total": 63,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "history-tzgg",
    "sourceName": "历史地理学院·通知公告",
    "count": 7
   },
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
-  },
-  {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 9
+   "count": 10
   },
   {
    "sourceId": "chemeng-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 9
+   "count": 10
   },
   {
    "id": "化学化工与环境学院",
@@ -97,7 +97,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -204,6 +204,22 @@
  },
  "items": [
   {
+   "id": "677d526ba652f1bc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010402",
+   "title": "关于智慧农业本科专业申请新增学士学位授权专业的公示",
+   "url": "https://jwc.mnnu.edu.cn/info/1030/11306.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T10:24:11.541Z",
+   "unit": "教务"
+  },
+  {
    "id": "a81df8fc77373192",
    "sourceId": "history-tzgg",
    "sourceName": "历史地理学院·通知公告",
@@ -215,23 +231,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "历史地理学院"
-  },
-  {
-   "id": "dea5227060e26b15",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135010402",
-   "title": "关于做好2026-2027学年第一学期期末考试工作的通知",
-   "url": "https://jwc.mnnu.edu.cn/info/1030/11096.htm",
-   "date": "2026-11-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:56.042Z",
-   "unit": "教务"
   },
   {
    "id": "305b91a22809ae19",
@@ -245,7 +246,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "法学院"
   },
   {
@@ -260,8 +261,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "化学化工与环境学院"
+  },
+  {
+   "id": "dea5227060e26b15",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010402",
+   "title": "关于做好2026-2027学年第一学期期末考试工作的通知",
+   "url": "https://jwc.mnnu.edu.cn/info/1030/11096.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:53.152Z",
+   "unit": "教务"
   },
   {
    "id": "935d850bb8552c16",
@@ -275,7 +291,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "物理与信息工程学院"
   },
   {
@@ -290,7 +306,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "法学院"
   },
   {
@@ -305,7 +321,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "法学院"
   },
   {
@@ -320,7 +336,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:56.042Z",
+   "firstSeenAt": "2026-12-15T05:04:53.152Z",
    "unit": "教务"
   },
   {
@@ -335,7 +351,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:56.042Z",
+   "firstSeenAt": "2026-12-15T05:04:53.152Z",
    "unit": "教务"
   },
   {
@@ -350,7 +366,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:56.042Z",
+   "firstSeenAt": "2026-12-15T05:04:53.152Z",
    "unit": "教务"
   },
   {
@@ -365,23 +381,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "历史地理学院"
-  },
-  {
-   "id": "2d6941fb5f30061d",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与信息工程学院·通知公告",
-   "school": "4135010402",
-   "title": "物理与信息工程学院关于钟巍洋同学转专业公示",
-   "url": "https://wxxy.mnnu.edu.cn/info/1032/11400.htm",
-   "date": "2026-09-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
-   "unit": "物理与信息工程学院"
   },
   {
    "id": "0804168aa838bc42",
@@ -395,7 +396,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
+   "unit": "物理与信息工程学院"
+  },
+  {
+   "id": "2d6941fb5f30061d",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与信息工程学院·通知公告",
+   "school": "4135010402",
+   "title": "物理与信息工程学院关于钟巍洋同学转专业公示",
+   "url": "https://wxxy.mnnu.edu.cn/info/1032/11400.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "物理与信息工程学院"
   },
   {
@@ -410,7 +426,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "化学化工与环境学院"
   },
   {
@@ -425,7 +441,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "物理与信息工程学院"
   },
   {
@@ -441,22 +457,7 @@
    "alsoIn": [],
    "deadline": "2026-09-05",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
-   "unit": "历史地理学院"
-  },
-  {
-   "id": "da83f82c8a43de6b",
-   "sourceId": "history-tzgg",
-   "sourceName": "历史地理学院·通知公告",
-   "school": "4135010402",
-   "title": "历史地理学院2027届推免生高水平科研成果公开答辩结果公示",
-   "url": "https://his.mnnu.edu.cn/info/1036/7116.htm",
-   "date": "2026-09-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "历史地理学院"
   },
   {
@@ -471,23 +472,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "化学化工与环境学院"
   },
   {
-   "id": "9cc1a0d4dd94f08c",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与信息工程学院·通知公告",
+   "id": "da83f82c8a43de6b",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史地理学院·通知公告",
    "school": "4135010402",
-   "title": "闽南师范大学物理与信息工程学院关于推荐2027届优秀应届本科毕业生免试攻读硕士学位研究生工作实施细则",
-   "url": "https://wxxy.mnnu.edu.cn/info/1032/11290.htm",
-   "date": "2026-08-28",
+   "title": "历史地理学院2027届推免生高水平科研成果公开答辩结果公示",
+   "url": "https://his.mnnu.edu.cn/info/1036/7116.htm",
+   "date": "2026-09-03",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
-   "unit": "物理与信息工程学院"
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
+   "unit": "历史地理学院"
   },
   {
    "id": "743b0d4dc98290ae",
@@ -501,8 +502,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "历史地理学院"
+  },
+  {
+   "id": "9cc1a0d4dd94f08c",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与信息工程学院·通知公告",
+   "school": "4135010402",
+   "title": "闽南师范大学物理与信息工程学院关于推荐2027届优秀应届本科毕业生免试攻读硕士学位研究生工作实施细则",
+   "url": "https://wxxy.mnnu.edu.cn/info/1032/11290.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
+   "unit": "物理与信息工程学院"
   },
   {
    "id": "cefcd4d7a495a426",
@@ -516,7 +532,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "化学化工与环境学院"
   },
   {
@@ -531,7 +547,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "物理与信息工程学院"
   },
   {
@@ -546,7 +562,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "化学化工与环境学院"
   },
   {
@@ -561,7 +577,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "化学化工与环境学院"
   },
   {
@@ -576,7 +592,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "物理与信息工程学院"
   },
   {
@@ -591,7 +607,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "物理与信息工程学院"
   },
   {
@@ -606,7 +622,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "化学化工与环境学院"
   },
   {
@@ -621,7 +637,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "化学化工与环境学院"
   },
   {
@@ -636,7 +652,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "历史地理学院"
   },
   {
@@ -651,7 +667,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "历史地理学院"
   },
   {
@@ -666,7 +682,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "法学院"
   },
   {
@@ -681,7 +697,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "法学院"
   },
   {
@@ -696,7 +712,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "法学院"
   },
   {
@@ -711,7 +727,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "法学院"
   },
   {
@@ -726,7 +742,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "商学院"
   },
   {
@@ -741,7 +757,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "商学院"
   },
   {
@@ -756,7 +772,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "商学院"
   },
   {
@@ -771,7 +787,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "商学院"
   },
   {
@@ -786,7 +802,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "商学院"
   },
   {
@@ -801,7 +817,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "商学院"
   },
   {
@@ -816,7 +832,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "商学院"
   },
   {
@@ -831,7 +847,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "商学院"
   },
   {
@@ -846,7 +862,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "商学院"
   },
   {
@@ -861,7 +877,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "商学院"
   },
   {
@@ -876,7 +892,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "法学院"
   },
   {
@@ -891,7 +907,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "法学院"
   },
   {
@@ -906,113 +922,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
    "unit": "商学院"
   },
   {
-   "id": "8936c0447937d849",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
+   "id": "21fb83e452ec0b45",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
    "school": "4135010402",
-   "title": "关于2026年外国语学院转专业（转入） 学生名单的公示",
-   "url": "https://dfl.mnnu.edu.cn/info/1043/8096.htm",
-   "date": null,
+   "title": "2023-2024学年第一学期法学院转专业(转入)名单公示",
+   "url": "https://law.mnnu.edu.cn/info/1119/5101.htm",
+   "date": "2023-12-25",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "63e01f52d17cb7e1",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135010402",
-   "title": "外国语学院关于蔡嘉同学转专业公示",
-   "url": "https://dfl.mnnu.edu.cn/info/1043/7896.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "5e2c79bf9e2af4a0",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135010402",
-   "title": "外国语学院2027届推免生高水平科研成果、竞赛获奖公开答辩结果公示",
-   "url": "https://dfl.mnnu.edu.cn/info/1043/7816.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "8dde628dfafa8393",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135010402",
-   "title": "外国语学院关于2027届优秀应届本科毕业生免试攻读硕士学位研究生拟推荐名单及备选名单的公示",
-   "url": "https://dfl.mnnu.edu.cn/info/1043/7776.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "cd4cf448f03b8034",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135010402",
-   "title": "闽南师范大学外国语学院推荐优秀应届本科毕业生免试攻读硕士学位研究生工作办法",
-   "url": "https://dfl.mnnu.edu.cn/info/1043/7766.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "c0eb4b4784d58ee8",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135010402",
-   "title": "关于2025年外国语学院转专业（转入）学生名单的公示",
-   "url": "https://dfl.mnnu.edu.cn/info/1043/6876.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "df2f981bb1c8396c",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135010402",
-   "title": "外国语学院关于2026届优秀应届本科毕业生免试攻读硕士学位研究生拟推荐名单及备选名单的公示",
-   "url": "https://dfl.mnnu.edu.cn/info/1043/6546.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
-   "unit": "外国语学院"
+   "firstSeenAt": "2026-12-15T05:05:36.046Z",
+   "unit": "法学院"
   },
   {
    "id": "05909258171082ac",
@@ -1030,42 +956,12 @@
    "unit": "外国语学院"
   },
   {
-   "id": "469933d4f69fa779",
+   "id": "094c4596280fe76f",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "4135010402",
-   "title": "外国语学院关于2024-2025学年第二学期普通本科毕业生拟授予学士学位的公示",
-   "url": "https://dfl.mnnu.edu.cn/info/1043/6316.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "a5031a8f50933bb0",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135010402",
-   "title": "关于外国语学院2025届本科优秀实习生和优秀实习指导教师的公示",
-   "url": "https://dfl.mnnu.edu.cn/info/1043/6256.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:47:52.440Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "e8ad7c48d2669e96",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135010402",
-   "title": "关于陈贝灵等17位同学拟转入外国语学院相关专业的公示",
-   "url": "https://dfl.mnnu.edu.cn/info/1043/5536.htm",
+   "title": "就业协议书遗失公示",
+   "url": "https://dfl.mnnu.edu.cn/info/1043/4695.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -1090,6 +986,96 @@
    "unit": "外国语学院"
   },
   {
+   "id": "469933d4f69fa779",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4135010402",
+   "title": "外国语学院关于2024-2025学年第二学期普通本科毕业生拟授予学士学位的公示",
+   "url": "https://dfl.mnnu.edu.cn/info/1043/6316.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "5e2c79bf9e2af4a0",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4135010402",
+   "title": "外国语学院2027届推免生高水平科研成果、竞赛获奖公开答辩结果公示",
+   "url": "https://dfl.mnnu.edu.cn/info/1043/7816.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "63e01f52d17cb7e1",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4135010402",
+   "title": "外国语学院关于蔡嘉同学转专业公示",
+   "url": "https://dfl.mnnu.edu.cn/info/1043/7896.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "8936c0447937d849",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4135010402",
+   "title": "关于2026年外国语学院转专业（转入） 学生名单的公示",
+   "url": "https://dfl.mnnu.edu.cn/info/1043/8096.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "8dde628dfafa8393",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4135010402",
+   "title": "外国语学院关于2027届优秀应届本科毕业生免试攻读硕士学位研究生拟推荐名单及备选名单的公示",
+   "url": "https://dfl.mnnu.edu.cn/info/1043/7776.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "a5031a8f50933bb0",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4135010402",
+   "title": "关于外国语学院2025届本科优秀实习生和优秀实习指导教师的公示",
+   "url": "https://dfl.mnnu.edu.cn/info/1043/6256.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "bef9cf1a810e88ff",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -1105,12 +1091,57 @@
    "unit": "外国语学院"
   },
   {
-   "id": "094c4596280fe76f",
+   "id": "c0eb4b4784d58ee8",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "4135010402",
-   "title": "就业协议书遗失公示",
-   "url": "https://dfl.mnnu.edu.cn/info/1043/4695.htm",
+   "title": "关于2025年外国语学院转专业（转入）学生名单的公示",
+   "url": "https://dfl.mnnu.edu.cn/info/1043/6876.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "cd4cf448f03b8034",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4135010402",
+   "title": "闽南师范大学外国语学院推荐优秀应届本科毕业生免试攻读硕士学位研究生工作办法",
+   "url": "https://dfl.mnnu.edu.cn/info/1043/7766.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "df2f981bb1c8396c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4135010402",
+   "title": "外国语学院关于2026届优秀应届本科毕业生免试攻读硕士学位研究生拟推荐名单及备选名单的公示",
+   "url": "https://dfl.mnnu.edu.cn/info/1043/6546.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:52.440Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e8ad7c48d2669e96",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4135010402",
+   "title": "关于陈贝灵等17位同学拟转入外国语学院相关专业的公示",
+   "url": "https://dfl.mnnu.edu.cn/info/1043/5536.htm",
    "date": null,
    "tag": null,
    "category": null,
