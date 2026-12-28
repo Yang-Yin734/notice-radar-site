@@ -3,13 +3,13 @@
  "name": "上海对外经贸大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-27T21:38:42.441Z",
- "total": 8,
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 7,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 8
+   "count": 7
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 8
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T02:35:51.271Z",
-   "lastSuccessAt": "2026-12-14T04:00:32.561Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:45:42.573Z",
+   "lastSuccessAt": "2026-12-28T01:45:42.573Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
@@ -53,11 +53,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-18T08:22:25.884Z",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
    "unit": "教务"
   },
   {
-   "id": "798903672c70a718",
+   "id": "695798c15a95dfbe",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4131010273",
@@ -68,11 +68,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:24.605Z",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
    "unit": "教务"
   },
   {
-   "id": "285ffa2cf1557b8e",
+   "id": "933c8e31daf2d7cf",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4131010273",
@@ -84,11 +84,11 @@
    "alsoIn": [],
    "deadline": "2026-12-15",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:24.605Z",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
    "unit": "教务"
   },
   {
-   "id": "fb432d7fcb8cb170",
+   "id": "826e8f8f734bb56e",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4131010273",
@@ -99,11 +99,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:24.605Z",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
    "unit": "教务"
   },
   {
-   "id": "100faed9c4b86b0d",
+   "id": "11f3778842063c7d",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4131010273",
@@ -115,11 +115,11 @@
    "alsoIn": [],
    "deadline": "2026-11-10",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:24.605Z",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
    "unit": "教务"
   },
   {
-   "id": "f25ad873cd307cf7",
+   "id": "c1b5935e6556c8ad",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4131010273",
@@ -130,11 +130,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:24.605Z",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
    "unit": "教务"
   },
   {
-   "id": "a1189849ad0f43ef",
+   "id": "84c6c1bf69ad14c2",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4131010273",
@@ -145,22 +145,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:24.605Z",
-   "unit": "教务"
-  },
-  {
-   "id": "deb7daf0849b94e8",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4131010273",
-   "title": "关于2025-2026学年第二学期补缓考成绩核实的通知",
-   "url": "https://jwc.suibe.edu.cn/2026/0928/c18759a202721/page.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:24.605Z",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
    "unit": "教务"
   }
  ]

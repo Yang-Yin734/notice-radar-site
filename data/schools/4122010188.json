@@ -3,7 +3,7 @@
  "name": "东北电力大学",
  "province": "吉林省",
  "city": "吉林市",
- "generatedAt": "2026-12-27T21:38:34.099Z",
+ "generatedAt": "2026-12-28T01:46:32.723Z",
  "total": 22,
  "bySource": [
   {
@@ -109,53 +109,53 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T16:41:59.926Z",
-   "lastSuccessAt": "2026-12-14T03:59:21.720Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:41:22.726Z",
+   "lastSuccessAt": "2026-12-28T01:41:22.726Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
   },
   "electrical-tzgg": {
    "name": "电气工程学院·通知公告",
-   "checkedAt": "2026-12-27T16:41:58.803Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:41:21.481Z",
+   "lastSuccessAt": "2026-12-28T01:41:21.481Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
   },
   "art-tzgg": {
    "name": "艺术学院·通知公告",
-   "checkedAt": "2026-12-27T16:41:58.803Z",
-   "lastSuccessAt": "2026-12-26T18:46:10.008Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:41:21.481Z",
+   "lastSuccessAt": "2026-12-28T01:41:21.481Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-27T16:41:58.803Z",
-   "lastSuccessAt": "2026-12-26T18:46:10.008Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:41:21.481Z",
+   "lastSuccessAt": "2026-12-28T01:41:21.481Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 11
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-27T16:41:58.803Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:41:21.481Z",
+   "lastSuccessAt": "2026-12-28T01:41:21.481Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
  "items": [
   {
-   "id": "a4ff5ff02148b6fc",
+   "id": "f7fc6666e70986fd",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4122010188",
-   "title": "关于2026年12月份全国大学外语等级考试考前培训（线下）的通知",
-   "url": "https://jwc.neepu.edu.cn/info/1014/12848.htm",
+   "title": "2026年12月份“全国大学外语等级考试”考生须知",
+   "url": "https://jwc.neepu.edu.cn/info/1014/12858.htm",
    "date": "2026-12-03",
    "tag": null,
    "category": null,
@@ -165,12 +165,12 @@
    "unit": "教务"
   },
   {
-   "id": "f7fc6666e70986fd",
+   "id": "a4ff5ff02148b6fc",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4122010188",
-   "title": "2026年12月份“全国大学外语等级考试”考生须知",
-   "url": "https://jwc.neepu.edu.cn/info/1014/12858.htm",
+   "title": "关于2026年12月份全国大学外语等级考试考前培训（线下）的通知",
+   "url": "https://jwc.neepu.edu.cn/info/1014/12848.htm",
    "date": "2026-12-03",
    "tag": null,
    "category": null,
@@ -206,7 +206,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-26T18:46:10.020Z",
    "unit": "艺术学院"
   },
   {
@@ -236,7 +236,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-26T18:46:10.020Z",
    "unit": "外国语学院"
   },
   {
@@ -251,7 +251,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "经济管理学院"
   },
   {
@@ -266,11 +266,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "电气工程学院"
   },
   {
-   "id": "feb591a2558a83ca",
+   "id": "3cc46e2220b11454",
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "school": "4122010188",
@@ -281,7 +281,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "电气工程学院"
   },
   {
@@ -296,7 +296,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "经济管理学院"
   },
   {
@@ -311,11 +311,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "经济管理学院"
   },
   {
-   "id": "ee01358d8563d9f4",
+   "id": "8a8f13676257522d",
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "school": "4122010188",
@@ -326,11 +326,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "电气工程学院"
   },
   {
-   "id": "360d6fd79db91901",
+   "id": "ea98bf11ab872bcb",
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "school": "4122010188",
@@ -341,7 +341,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "电气工程学院"
   },
   {
@@ -356,11 +356,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "电气工程学院"
   },
   {
-   "id": "0e8847dc5bdf543d",
+   "id": "3dc1130f2aa35821",
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "school": "4122010188",
@@ -371,11 +371,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "电气工程学院"
   },
   {
-   "id": "39897372ea7a6c7b",
+   "id": "ef58ceaf7c3a148c",
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "school": "4122010188",
@@ -386,11 +386,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "电气工程学院"
   },
   {
-   "id": "1fa61127fd4c41ce",
+   "id": "5ef913f92de84657",
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "school": "4122010188",
@@ -401,7 +401,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "电气工程学院"
   },
   {
@@ -416,11 +416,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "经济管理学院"
   },
   {
-   "id": "e291ae3efe5dddbc",
+   "id": "85314f7fa96f6abd",
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "school": "4122010188",
@@ -431,11 +431,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "电气工程学院"
   },
   {
-   "id": "6c3a1d08a654cdc6",
+   "id": "aaed2c4337272129",
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "school": "4122010188",
@@ -447,7 +447,7 @@
    "alsoIn": [],
    "deadline": "2026-04-01",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "电气工程学院"
   },
   {
@@ -462,7 +462,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
    "unit": "经济管理学院"
   },
   {
@@ -477,7 +477,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:59.599Z",
+   "firstSeenAt": "2026-12-26T18:46:10.020Z",
    "unit": "外国语学院"
   }
  ]

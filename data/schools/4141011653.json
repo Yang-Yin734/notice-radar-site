@@ -3,13 +3,13 @@
  "name": "南阳理工学院",
  "province": "河南省",
  "city": "南阳市",
- "generatedAt": "2026-12-27T21:39:27.099Z",
- "total": 47,
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 45,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 10
+   "count": 8
   },
   {
    "sourceId": "info-tzgg",
@@ -47,20 +47,20 @@
    "count": 14
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 10
-  },
-  {
    "id": "信息工程学院",
    "name": "信息工程学院",
    "sources": [
     "信息工程学院·通知公告"
    ],
    "count": 9
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "体育教学部",
@@ -208,7 +208,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-22T10:25:39.752Z",
+   "firstSeenAt": "2026-12-26T06:27:13.399Z",
    "unit": "教务"
   },
   {
@@ -223,8 +223,8 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-12-18",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-16T04:25:43.044Z",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:27:13.399Z",
    "unit": "教务"
   },
   {
@@ -239,7 +239,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:48.511Z",
+   "firstSeenAt": "2026-12-26T06:27:13.399Z",
    "unit": "教务"
   },
   {
@@ -254,7 +254,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "信息工程学院"
   },
   {
@@ -269,7 +269,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.511Z",
+   "firstSeenAt": "2026-12-26T06:27:13.399Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9ab34bb5e79892a2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011653",
+   "title": "关于2026年下半年大学英语四六级考试的温馨提示",
+   "url": "https://jwc.nyist.edu.cn/info/1032/15576.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:27:13.399Z",
    "unit": "教务"
   },
   {
@@ -284,23 +299,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-16T08:25:17.211Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
-  },
-  {
-   "id": "9ab34bb5e79892a2",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141011653",
-   "title": "关于2026年下半年大学英语四六级考试的温馨提示",
-   "url": "https://jwc.nyist.edu.cn/info/1032/15576.htm",
-   "date": "2026-12-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:48.511Z",
-   "unit": "教务"
   },
   {
    "id": "069d28c52205f111",
@@ -314,7 +314,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:48.511Z",
+   "firstSeenAt": "2026-12-26T06:27:13.399Z",
    "unit": "教务"
   },
   {
@@ -329,7 +329,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:48.511Z",
+   "firstSeenAt": "2026-12-26T06:27:13.399Z",
    "unit": "教务"
   },
   {
@@ -344,38 +344,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.511Z",
-   "unit": "教务"
-  },
-  {
-   "id": "3a054ce0fc092642",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141011653",
-   "title": "关于报送2026年下半年大学英语四六级考试及2027年研招考试监考教师的通知",
-   "url": "https://jwc.nyist.edu.cn/info/1032/15396.htm",
-   "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:48.511Z",
-   "unit": "教务"
-  },
-  {
-   "id": "212612334f0e72d4",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141011653",
-   "title": "关于开展2027届预毕业生毕业资格（学位授予）预审核工作的通知",
-   "url": "https://jwc.nyist.edu.cn/info/1032/15346.htm",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-25",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:48.511Z",
+   "firstSeenAt": "2026-12-26T06:27:13.399Z",
    "unit": "教务"
   },
   {
@@ -390,7 +359,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "建筑学院"
   },
   {
@@ -405,7 +374,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "9b2c677a20be0b2b",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4141011653",
+   "title": "建筑学院2026年国家奖学金评审结果公示",
+   "url": "https://jzxy.nyist.edu.cn/info/1176/29323.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "建筑学院"
   },
   {
@@ -420,23 +404,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
-  },
-  {
-   "id": "9b2c677a20be0b2b",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑学院·通知公告",
-   "school": "4141011653",
-   "title": "建筑学院2026年国家奖学金评审结果公示",
-   "url": "https://jzxy.nyist.edu.cn/info/1176/29323.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
-   "unit": "建筑学院"
   },
   {
    "id": "e339d16efdfe99c9",
@@ -451,7 +420,7 @@
    "alsoIn": [],
    "deadline": "2026-09-21",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "建筑学院"
   },
   {
@@ -466,7 +435,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
   },
   {
@@ -481,7 +450,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "土木工程学院"
   },
   {
@@ -496,7 +465,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
   },
   {
@@ -511,22 +480,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
-   "unit": "智能制造学院"
-  },
-  {
-   "id": "7b67de15e9e73eb0",
-   "sourceId": "znzzxy-tzgg",
-   "sourceName": "智能制造学院·通知公告",
-   "school": "4141011653",
-   "title": "智能制造学院2026年度“两优一先”推荐工作情况公示",
-   "url": "https://znzzxy.nyist.edu.cn/info/2101/42061.htm",
-   "date": "2026-06-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
   },
   {
@@ -541,8 +495,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-27T21:31:36.463Z",
    "unit": "体育教学部"
+  },
+  {
+   "id": "7b67de15e9e73eb0",
+   "sourceId": "znzzxy-tzgg",
+   "sourceName": "智能制造学院·通知公告",
+   "school": "4141011653",
+   "title": "智能制造学院2026年度“两优一先”推荐工作情况公示",
+   "url": "https://znzzxy.nyist.edu.cn/info/2101/42061.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
+   "unit": "智能制造学院"
   },
   {
    "id": "49d807efc7bc2667",
@@ -556,7 +525,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "信息工程学院"
   },
   {
@@ -571,7 +540,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
   },
   {
@@ -586,7 +555,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "土木工程学院"
   },
   {
@@ -601,7 +570,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "土木工程学院"
   },
   {
@@ -616,7 +585,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
   },
   {
@@ -631,7 +600,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-27T21:31:36.463Z",
    "unit": "体育教学部"
   },
   {
@@ -646,7 +615,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
   },
   {
@@ -661,7 +630,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "信息工程学院"
   },
   {
@@ -676,7 +645,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
   },
   {
@@ -691,7 +660,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "建筑学院"
   },
   {
@@ -706,7 +675,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "信息工程学院"
   },
   {
@@ -721,7 +690,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "信息工程学院"
   },
   {
@@ -736,23 +705,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "信息工程学院"
-  },
-  {
-   "id": "213cfbac16363a31",
-   "sourceId": "znzzxy-tzgg",
-   "sourceName": "智能制造学院·通知公告",
-   "school": "4141011653",
-   "title": "2025年智能制造学院师德先进个人推荐公示",
-   "url": "https://znzzxy.nyist.edu.cn/info/2101/38761.htm",
-   "date": "2025-06-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
-   "unit": "智能制造学院"
   },
   {
    "id": "38c464827e0b9c04",
@@ -766,7 +720,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
+   "unit": "智能制造学院"
+  },
+  {
+   "id": "213cfbac16363a31",
+   "sourceId": "znzzxy-tzgg",
+   "sourceName": "智能制造学院·通知公告",
+   "school": "4141011653",
+   "title": "2025年智能制造学院师德先进个人推荐公示",
+   "url": "https://znzzxy.nyist.edu.cn/info/2101/38761.htm",
+   "date": "2025-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
   },
   {
@@ -781,7 +750,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
   },
   {
@@ -796,7 +765,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "信息工程学院"
   },
   {
@@ -811,7 +780,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "信息工程学院"
   },
   {
@@ -826,7 +795,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "信息工程学院"
   },
   {
@@ -841,7 +810,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
   },
   {
@@ -856,7 +825,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-27T21:31:36.463Z",
    "unit": "体育教学部"
   },
   {
@@ -871,7 +840,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-27T21:31:36.463Z",
    "unit": "体育教学部"
   },
   {
@@ -886,7 +855,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-27T21:31:36.463Z",
    "unit": "体育教学部"
   },
   {
@@ -901,7 +870,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:31.412Z",
+   "firstSeenAt": "2026-12-27T21:31:36.463Z",
    "unit": "体育教学部"
   }
  ]

@@ -3,13 +3,13 @@
  "name": "上海应用技术大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-27T21:38:41.532Z",
- "total": 18,
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 26,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "校级·通知公告",
-   "count": 6
+   "count": 4
   },
   {
    "sourceId": "marxism-tzgg",
@@ -25,14 +25,24 @@
    "sourceId": "chemeng-tzgg",
    "sourceName": "化工与能源技术学部·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "isc-tzgg",
+   "sourceName": "国际化妆品学院·通知公告",
+   "count": 6
   }
  ],
  "units": [
   {
-   "id": "校级",
-   "name": "校级",
+   "id": "国际化妆品学院",
+   "name": "国际化妆品学院",
    "sources": [
-    "校级·通知公告"
+    "国际化妆品学院·通知公告"
    ],
    "count": 6
   },
@@ -53,24 +63,28 @@
    "count": 4
   },
   {
+   "id": "校级",
+   "name": "校级",
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "艺术与设计学院",
+   "name": "艺术与设计学院",
+   "sources": [
+    "艺术与设计学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "化工与能源技术学部",
    "name": "化工与能源技术学部",
    "sources": [
     "化工与能源技术学部·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "国际化妆品学院",
-   "name": "国际化妆品学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "艺术与设计学院",
-   "name": "艺术与设计学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -114,56 +128,56 @@
  "sourceChecks": {
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-27T02:35:30.628Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:45:18.313Z",
+   "lastSuccessAt": "2026-12-28T01:45:18.313Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "econ-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-27T02:35:30.628Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:45:18.313Z",
+   "lastSuccessAt": "2026-12-28T01:45:18.313Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "chemeng-tzgg": {
    "name": "化工与能源技术学部·通知公告",
-   "checkedAt": "2026-12-27T02:35:30.628Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:45:18.313Z",
+   "lastSuccessAt": "2026-12-28T01:45:18.313Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 48
   },
   "art-tzgg": {
    "name": "艺术与设计学院·通知公告",
-   "checkedAt": "2026-12-27T02:35:30.628Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:45:18.313Z",
+   "lastSuccessAt": "2026-12-28T01:45:18.313Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   },
   "isc-tzgg": {
    "name": "国际化妆品学院·通知公告",
-   "checkedAt": "2026-12-27T02:35:30.628Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:45:18.313Z",
+   "lastSuccessAt": "2026-12-28T01:45:18.313Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "jwc-tzgg": {
    "name": "校级·通知公告",
-   "checkedAt": "2026-12-27T02:35:31.787Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:45:19.575Z",
+   "lastSuccessAt": "2026-12-28T01:45:19.575Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
   {
-   "id": "3682cbc39bbc4227",
+   "id": "421b717f13bff147",
    "sourceId": "jwc-tzgg",
    "sourceName": "校级·通知公告",
    "school": "4131010259",
@@ -174,37 +188,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:22:52.763Z",
-   "unit": "校级"
-  },
-  {
-   "id": "ce916c1e8a507188",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "校级·通知公告",
-   "school": "4131010259",
-   "title": "关于2026年度辅导员考核结果的公示",
-   "url": "https://www.sit.edu.cn/info/1004/250833.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:21.427Z",
-   "unit": "校级"
-  },
-  {
-   "id": "d3138af7ca7748d5",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "校级·通知公告",
-   "school": "4131010259",
-   "title": "拟录用人员公示",
-   "url": "https://info.sit.edu.cn/info/3142/116042.htm",
-   "date": "2026-12-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:21.427Z",
+   "firstSeenAt": "2026-12-28T01:45:19.601Z",
    "unit": "校级"
   },
   {
@@ -219,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:20.476Z",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
    "unit": "马克思主义学院"
   },
   {
@@ -234,7 +218,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:20.476Z",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
    "unit": "经济与管理学院"
   },
   {
@@ -249,23 +233,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:20.476Z",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
    "unit": "经济与管理学院"
-  },
-  {
-   "id": "615db44af541f220",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化工与能源技术学部·通知公告",
-   "school": "4131010259",
-   "title": "上海应用技术大学化工与能源技术学部2027年硕士研究生招生推免生复试工作办法",
-   "url": "https://chenv.sit.edu.cn/info/1511/14238.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:23:03.269Z",
-   "unit": "化工与能源技术学部"
   },
   {
    "id": "93606ebe9059dc96",
@@ -279,8 +248,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:20.476Z",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "615db44af541f220",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化工与能源技术学部·通知公告",
+   "school": "4131010259",
+   "title": "上海应用技术大学化工与能源技术学部2027年硕士研究生招生推免生复试工作办法",
+   "url": "https://chenv.sit.edu.cn/info/1511/14238.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
+   "unit": "化工与能源技术学部"
   },
   {
    "id": "1212ae2acbadef1f",
@@ -294,7 +278,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:23:03.269Z",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
    "unit": "化工与能源技术学部"
   },
   {
@@ -309,11 +293,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:23:03.269Z",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
    "unit": "化工与能源技术学部"
   },
   {
-   "id": "8fb6710cbc3cff2c",
+   "id": "af63f8430673dbed",
    "sourceId": "jwc-tzgg",
    "sourceName": "校级·通知公告",
    "school": "4131010259",
@@ -324,11 +308,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:21.427Z",
+   "firstSeenAt": "2026-12-28T01:45:19.601Z",
    "unit": "校级"
   },
   {
-   "id": "c2aa89a47fdb4103",
+   "id": "520473a4b15c1122",
    "sourceId": "jwc-tzgg",
    "sourceName": "校级·通知公告",
    "school": "4131010259",
@@ -339,7 +323,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:21.427Z",
+   "firstSeenAt": "2026-12-28T01:45:19.601Z",
    "unit": "校级"
   },
   {
@@ -354,7 +338,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:20.476Z",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
    "unit": "马克思主义学院"
   },
   {
@@ -369,7 +353,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:20.476Z",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
    "unit": "马克思主义学院"
   },
   {
@@ -384,11 +368,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:20.476Z",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
    "unit": "经济与管理学院"
   },
   {
-   "id": "75fae63c93149e92",
+   "id": "0f6231472f756569",
    "sourceId": "jwc-tzgg",
    "sourceName": "校级·通知公告",
    "school": "4131010259",
@@ -399,7 +383,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:21.427Z",
+   "firstSeenAt": "2026-12-28T01:45:19.601Z",
    "unit": "校级"
   },
   {
@@ -414,7 +398,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:20.476Z",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
    "unit": "经济与管理学院"
   },
   {
@@ -429,8 +413,159 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:20.476Z",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
    "unit": "经济与管理学院"
+  },
+  {
+   "id": "7ef50c29f209f73a",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4131010259",
+   "title": "上海应用技术大学艺术与设计学院2027年硕士研究生招生推免复试工作办法",
+   "url": "https://artdes.sit.edu.cn/info/1261/8484.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "a93638b64ea82da1",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4131010259",
+   "title": "上海应用技术大学艺术与设计学院2027届拟推免学生名单公示",
+   "url": "https://artdes.sit.edu.cn/info/1261/8444.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "71c4b4f65673aea9",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4131010259",
+   "title": "上海应用技术大学艺术与设计学院推免审核答辩结果公示",
+   "url": "https://artdes.sit.edu.cn/info/1261/8434.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-08",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "c35214ea90f3cdbf",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4131010259",
+   "title": "【推免】艺术与设计学院关于做好2027年推荐优秀应届本科生免试攻读研究生工作的通知",
+   "url": "https://artdes.sit.edu.cn/info/1261/8424.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "475cb6f0108a56cb",
+   "sourceId": "isc-tzgg",
+   "sourceName": "国际化妆品学院·通知公告",
+   "school": "4131010259",
+   "title": "结果公示：第七届“华灼杯”全国高校化妆品产品设计与创新大赛获奖名单",
+   "url": "https://isc.sit.edu.cn/info/1028/2891.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
+   "unit": "国际化妆品学院"
+  },
+  {
+   "id": "f2af5f27dee7f602",
+   "sourceId": "isc-tzgg",
+   "sourceName": "国际化妆品学院·通知公告",
+   "school": "4131010259",
+   "title": "竞赛通知：“华灼杯”第七届全国高校化妆品产品设计与创新大赛",
+   "url": "https://isc.sit.edu.cn/info/1028/2721.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
+   "unit": "国际化妆品学院"
+  },
+  {
+   "id": "42b0bb3d2fa27f6d",
+   "sourceId": "isc-tzgg",
+   "sourceName": "国际化妆品学院·通知公告",
+   "school": "4131010259",
+   "title": "名单：“华灼杯”第六届全国高校化妆品产品设计与创新大赛组委会成员",
+   "url": "https://isc.sit.edu.cn/info/1028/1144.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
+   "unit": "国际化妆品学院"
+  },
+  {
+   "id": "f06623467ef0b714",
+   "sourceId": "isc-tzgg",
+   "sourceName": "国际化妆品学院·通知公告",
+   "school": "4131010259",
+   "title": "竞赛通知：“华灼杯”第六届全国高校化妆品产品设计与创新大赛第二轮通知",
+   "url": "https://isc.sit.edu.cn/info/1028/1140.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
+   "unit": "国际化妆品学院"
+  },
+  {
+   "id": "7b49b78ba855b58c",
+   "sourceId": "isc-tzgg",
+   "sourceName": "国际化妆品学院·通知公告",
+   "school": "4131010259",
+   "title": "竞赛通知：首届“华煦杯”上海应用技术大学化妆品产品设计大赛第一轮通知",
+   "url": "https://isc.sit.edu.cn/info/1028/1139.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
+   "unit": "国际化妆品学院"
+  },
+  {
+   "id": "38a9b98928487b2d",
+   "sourceId": "isc-tzgg",
+   "sourceName": "国际化妆品学院·通知公告",
+   "school": "4131010259",
+   "title": "竞赛通知：“华灼杯”第五届全国高校化妆品产品设计与创新大赛",
+   "url": "https://isc.sit.edu.cn/info/1028/1137.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:18.340Z",
+   "unit": "国际化妆品学院"
   }
  ]
 }

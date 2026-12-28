@@ -3,13 +3,13 @@
  "name": "绥化学院",
  "province": "黑龙江省",
  "city": "绥化市",
- "generatedAt": "2026-12-27T21:38:39.142Z",
- "total": 10,
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 9,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 10
+   "count": 9
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 10
+   "count": 9
   }
  ],
  "sourceCatalog": [
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T02:33:44.783Z",
-   "lastSuccessAt": "2026-12-14T04:00:03.318Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:43:25.432Z",
+   "lastSuccessAt": "2026-12-28T01:43:25.432Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 24
   }
  },
  "items": [
@@ -53,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-18T04:22:12.401Z",
+   "firstSeenAt": "2026-12-28T01:43:25.456Z",
    "unit": "教务"
   },
   {
@@ -114,13 +114,12 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2025-09-05",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:12.221Z",
+   "firstSeenAt": "2026-12-28T01:43:25.456Z",
    "unit": "教务"
   },
   {
-   "id": "b1aebd5334759632",
+   "id": "ebc9b1b2e23025c0",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4123010236",
@@ -131,11 +130,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:12.221Z",
+   "firstSeenAt": "2026-12-28T01:43:25.456Z",
    "unit": "教务"
   },
   {
-   "id": "6926fa0e2bbe24d0",
+   "id": "4b4c703cf188b1eb",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4123010236",
@@ -147,11 +146,11 @@
    "alsoIn": [],
    "deadline": "2025-05-18",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:12.221Z",
+   "firstSeenAt": "2026-12-28T01:43:25.456Z",
    "unit": "教务"
   },
   {
-   "id": "7fbb5e3ed1f5ad56",
+   "id": "3368b1cbe8368da9",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4123010236",
@@ -162,23 +161,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:12.221Z",
-   "unit": "教务"
-  },
-  {
-   "id": "725803599a69a1e9",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4123010236",
-   "title": "关于做好2025年上半年全国计算机等级考试报名工作的通知",
-   "url": "https://jwc.shxy.edu.cn/info/1070/2152.htm",
-   "date": "2025-02-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-03-10",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:12.221Z",
+   "firstSeenAt": "2026-12-28T01:43:25.456Z",
    "unit": "教务"
   },
   {
@@ -193,7 +176,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:12.221Z",
+   "firstSeenAt": "2026-12-28T01:43:25.456Z",
    "unit": "教务"
   }
  ]
