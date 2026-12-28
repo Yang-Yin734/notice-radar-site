@@ -3,13 +3,23 @@
  "name": "湖北美术学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 10,
+ "generatedAt": "2026-12-28T09:54:39.918Z",
+ "total": 18,
  "bySource": [
   {
    "sourceId": "literature-tzgg",
    "sourceName": "艺术人文学院·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
@@ -24,18 +34,22 @@
   {
    "id": "工业设计学院",
    "name": "工业设计学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "工业设计学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "教务",
+   "name": "教务",
    "sources": [],
    "count": 0
   }
@@ -113,7 +127,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:32:06.714Z",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
    "unit": "艺术人文学院"
   },
   {
@@ -128,7 +142,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:32:06.714Z",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
    "unit": "艺术人文学院"
   },
   {
@@ -143,7 +157,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:32:06.714Z",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
    "unit": "艺术人文学院"
   },
   {
@@ -158,7 +172,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:32:06.714Z",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
    "unit": "艺术人文学院"
   },
   {
@@ -173,7 +187,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:32:06.714Z",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
    "unit": "艺术人文学院"
   },
   {
@@ -188,7 +202,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:32:06.714Z",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
    "unit": "艺术人文学院"
   },
   {
@@ -203,7 +217,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:32:06.714Z",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
    "unit": "艺术人文学院"
   },
   {
@@ -218,22 +232,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:32:06.714Z",
-   "unit": "艺术人文学院"
-  },
-  {
-   "id": "c1542eae39077ecc",
-   "sourceId": "literature-tzgg",
-   "sourceName": "艺术人文学院·通知公告",
-   "school": "4142010523",
-   "title": "湖北美术学院艺术人文学院2025-2026学年比亚迪奖学金评选拟推荐学生名单公示",
-   "url": "https://ysrw.hifa.edu.cn/info/1064/7125.htm",
-   "date": "2026-10-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:32:06.714Z",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
    "unit": "艺术人文学院"
   },
   {
@@ -248,8 +247,143 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:32:06.714Z",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
    "unit": "艺术人文学院"
+  },
+  {
+   "id": "c1542eae39077ecc",
+   "sourceId": "literature-tzgg",
+   "sourceName": "艺术人文学院·通知公告",
+   "school": "4142010523",
+   "title": "湖北美术学院艺术人文学院2025-2026学年比亚迪奖学金评选拟推荐学生名单公示",
+   "url": "https://ysrw.hifa.edu.cn/info/1064/7125.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
+   "unit": "艺术人文学院"
+  },
+  {
+   "id": "abf78368a1e3a70b",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4142010523",
+   "title": "关于湖北美术学院“习近平总书记历次视察湖北讲话精神”主题艺术创作大赛获奖结果的公示",
+   "url": "https://mkszyxy.hifa.edu.cn/info/1053/2986.htm",
+   "date": "2025-07-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "50534dbcc11d824c",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4142010523",
+   "title": "湖北美术学院首届大学生评论大赛（文字类）结果公示",
+   "url": "https://mkszyxy.hifa.edu.cn/info/1053/2567.htm",
+   "date": "2023-12-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "e602856a84964c5d",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4142010523",
+   "title": "湖北美术学院2022年“寻觅红色美术中的精神力量”征文评比活动获奖名单",
+   "url": "https://mkszyxy.hifa.edu.cn/info/1053/2019.htm",
+   "date": "2022-06-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "dd1b9deeab79b0c9",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4142010523",
+   "title": "庆祝中国共产党成立100周年征文及艺术作品征集评比活动获奖名单",
+   "url": "https://mkszyxy.hifa.edu.cn/info/1053/1695.htm",
+   "date": "2021-06-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "1f8428987ec16d39",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于确定李依兰等19位同志为入党积极分子的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/4255.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
+   "unit": "工业设计学院"
+  },
+  {
+   "id": "27b7912092a9e5cc",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于确定邱棋等33位同志为入党积极分子的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/4037.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
+   "unit": "工业设计学院"
+  },
+  {
+   "id": "512d8771df0f1508",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于拟确定熊怡等10名同志为发展对象人选的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/4149.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
+   "unit": "工业设计学院"
+  },
+  {
+   "id": "e4b6718778d74964",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于拟确定刘雅平等10名同志为发展对象人选的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/4288.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:21.681Z",
+   "unit": "工业设计学院"
   }
  ]
 }

@@ -3,18 +3,13 @@
  "name": "辽宁石油化工大学",
  "province": "辽宁省",
  "city": "抚顺市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
+ "generatedAt": "2026-12-28T09:53:33.360Z",
  "total": 40,
  "bySource": [
   {
    "sourceId": "cs-tzgg",
    "sourceName": "信息与控制工程学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木工程学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "econ-tzgg",
@@ -25,6 +20,11 @@
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 7
+  },
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "count": 11
   },
   {
    "sourceId": "jwc-tzgg",
@@ -161,23 +161,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "信息与控制工程学院"
   },
   {
-   "id": "c45ebcc0f205b160",
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木工程学院·通知公告",
+   "id": "00838a8bac8b693e",
+   "sourceId": "cs-tzgg",
+   "sourceName": "信息与控制工程学院·通知公告",
    "school": "4121010148",
-   "title": "绿色矿业与资源工程学院关于2026年专业技术职称相关审核和评审结果公示",
-   "url": "https://tmxy.lnpu.edu.cn/info/1012/5086.htm",
+   "title": "学院职称评审例会公示",
+   "url": "https://sice.lnpu.edu.cn/info/1074/16167.htm",
    "date": "2026-12-06",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
-   "unit": "土木工程学院"
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
+   "unit": "信息与控制工程学院"
   },
   {
    "id": "2937fa8cc13c9f70",
@@ -192,7 +192,7 @@
    "alsoIn": [],
    "deadline": "2026-12-11",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "经济管理学院"
   },
   {
@@ -207,23 +207,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "外国语学院"
   },
   {
-   "id": "00838a8bac8b693e",
-   "sourceId": "cs-tzgg",
-   "sourceName": "信息与控制工程学院·通知公告",
+   "id": "c45ebcc0f205b160",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
    "school": "4121010148",
-   "title": "学院职称评审例会公示",
-   "url": "https://sice.lnpu.edu.cn/info/1074/16167.htm",
+   "title": "绿色矿业与资源工程学院关于2026年专业技术职称相关审核和评审结果公示",
+   "url": "https://tmxy.lnpu.edu.cn/info/1012/5086.htm",
    "date": "2026-12-06",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
-   "unit": "信息与控制工程学院"
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "0b0d7f9cee1e6b69",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010148",
+   "title": "外国语学院2026年度职称评审资格审查结果公示",
+   "url": "https://wgyxy.lnpu.edu.cn/info/1881/6683.htm",
+   "date": "2026-11-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
+   "unit": "外国语学院"
   },
   {
    "id": "22b497231444bf2d",
@@ -238,7 +253,7 @@
    "alsoIn": [],
    "deadline": "2026-12-04",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "土木工程学院"
   },
   {
@@ -254,23 +269,8 @@
    "alsoIn": [],
    "deadline": "2026-12-04",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "经济管理学院"
-  },
-  {
-   "id": "0b0d7f9cee1e6b69",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4121010148",
-   "title": "外国语学院2026年度职称评审资格审查结果公示",
-   "url": "https://wgyxy.lnpu.edu.cn/info/1881/6683.htm",
-   "date": "2026-11-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
-   "unit": "外国语学院"
   },
   {
    "id": "d7284ed402af8ad5",
@@ -284,7 +284,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "信息与控制工程学院"
   },
   {
@@ -299,7 +299,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "外国语学院"
   },
   {
@@ -314,7 +314,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
+   "unit": "信息与控制工程学院"
+  },
+  {
+   "id": "d008a310cb12b224",
+   "sourceId": "cs-tzgg",
+   "sourceName": "信息与控制工程学院·通知公告",
+   "school": "4121010148",
+   "title": "学院2026年度师德考核结果公示",
+   "url": "https://sice.lnpu.edu.cn/info/1074/15987.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "信息与控制工程学院"
   },
   {
@@ -329,23 +344,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "土木工程学院"
-  },
-  {
-   "id": "d008a310cb12b224",
-   "sourceId": "cs-tzgg",
-   "sourceName": "信息与控制工程学院·通知公告",
-   "school": "4121010148",
-   "title": "学院2026年度师德考核结果公示",
-   "url": "https://sice.lnpu.edu.cn/info/1074/15987.htm",
-   "date": "2026-11-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
-   "unit": "信息与控制工程学院"
   },
   {
    "id": "c1c2a4a73fa2a7d2",
@@ -359,23 +359,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "b26fde4dcddbb365",
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木工程学院·通知公告",
-   "school": "4121010148",
-   "title": "矿资学院2027届获得推免资格的学生推荐名单公示",
-   "url": "https://tmxy.lnpu.edu.cn/info/1012/5006.htm",
-   "date": "2026-09-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
-   "unit": "土木工程学院"
   },
   {
    "id": "78b78f1b01d8512e",
@@ -389,8 +374,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "信息与控制工程学院"
+  },
+  {
+   "id": "b26fde4dcddbb365",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4121010148",
+   "title": "矿资学院2027届获得推免资格的学生推荐名单公示",
+   "url": "https://tmxy.lnpu.edu.cn/info/1012/5006.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
+   "unit": "土木工程学院"
   },
   {
    "id": "2e5fbfd340f51468",
@@ -404,7 +404,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "信息与控制工程学院"
   },
   {
@@ -419,22 +419,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
-   "unit": "土木工程学院"
-  },
-  {
-   "id": "8780ae279e8f9b39",
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木工程学院·通知公告",
-   "school": "4121010148",
-   "title": "辽宁石油化工大学绿色矿业与资源工程学院2027届优秀本科毕业生推荐免试攻读研究生实施细则",
-   "url": "https://tmxy.lnpu.edu.cn/info/1012/4956.htm",
-   "date": "2026-08-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "土木工程学院"
   },
   {
@@ -449,23 +434,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "经济管理学院"
-  },
-  {
-   "id": "4a841c24b8494407",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4121010148",
-   "title": "辽宁石油化工大学外国语学院推荐2027届优秀本科毕业生免试攻读研究生工作实施办法",
-   "url": "https://wgyxy.lnpu.edu.cn/info/1881/6553.htm",
-   "date": "2026-08-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
-   "unit": "外国语学院"
   },
   {
    "id": "394449c1d7ad4775",
@@ -479,8 +449,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "信息与控制工程学院"
+  },
+  {
+   "id": "4a841c24b8494407",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010148",
+   "title": "辽宁石油化工大学外国语学院推荐2027届优秀本科毕业生免试攻读研究生工作实施办法",
+   "url": "https://wgyxy.lnpu.edu.cn/info/1881/6553.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "8780ae279e8f9b39",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4121010148",
+   "title": "辽宁石油化工大学绿色矿业与资源工程学院2027届优秀本科毕业生推荐免试攻读研究生实施细则",
+   "url": "https://tmxy.lnpu.edu.cn/info/1012/4956.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
+   "unit": "土木工程学院"
   },
   {
    "id": "0bb7ac3ac19f61ba",
@@ -494,7 +494,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "信息与控制工程学院"
   },
   {
@@ -509,7 +509,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "外国语学院"
   },
   {
@@ -524,7 +524,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "土木工程学院"
   },
   {
@@ -539,7 +539,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "外国语学院"
   },
   {
@@ -554,7 +554,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "土木工程学院"
   },
   {
@@ -569,7 +569,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "土木工程学院"
   },
   {
@@ -584,7 +584,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "土木工程学院"
   },
   {
@@ -600,7 +600,7 @@
    "alsoIn": [],
    "deadline": "2025-12-12",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "经济管理学院"
   },
   {
@@ -615,7 +615,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "经济管理学院"
   },
   {
@@ -630,7 +630,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "经济管理学院"
   },
   {
@@ -645,39 +645,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "firstSeenAt": "2026-12-15T05:02:40.269Z",
    "unit": "经济管理学院"
-  },
-  {
-   "id": "6728d033941b1f60",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4121010148",
-   "title": "关于做好2027年3月全国计算机等级考试报名工作的通知",
-   "url": "https://www.lnpu.edu.cn/info/1431/124521.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-03-28",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:05.764Z",
-   "unit": "教务"
-  },
-  {
-   "id": "48607a42c75566b0",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4121010148",
-   "title": "2027年全国硕士研究生招生考试辽宁石油化工大学考点考生须知",
-   "url": "https://www.lnpu.edu.cn/info/1431/124081.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:05.764Z",
-   "unit": "教务"
   },
   {
    "id": "2bf366d5781b34a0",
@@ -695,19 +664,19 @@
    "unit": "教务"
   },
   {
-   "id": "f8800412bcefb2a0",
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木工程学院·通知公告",
+   "id": "46e1cd8d6acba88d",
+   "sourceId": "cs-tzgg",
+   "sourceName": "信息与控制工程学院·通知公告",
    "school": "4121010148",
-   "title": "硕士学位",
-   "url": "https://tmxy.lnpu.edu.cn/xkzy/ssxw.htm",
+   "title": "入学考试大纲",
+   "url": "https://sice.lnpu.edu.cn/yjspy/rxksdg.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T01:39:04.333Z",
-   "unit": "土木工程学院"
+   "unit": "信息与控制工程学院"
   },
   {
    "id": "c884d8c603904748",
@@ -725,21 +694,6 @@
    "unit": "信息与控制工程学院"
   },
   {
-   "id": "46e1cd8d6acba88d",
-   "sourceId": "cs-tzgg",
-   "sourceName": "信息与控制工程学院·通知公告",
-   "school": "4121010148",
-   "title": "入学考试大纲",
-   "url": "https://sice.lnpu.edu.cn/yjspy/rxksdg.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T01:39:04.333Z",
-   "unit": "信息与控制工程学院"
-  },
-  {
    "id": "cf5737b4aca6e447",
    "sourceId": "cs-tzgg",
    "sourceName": "信息与控制工程学院·通知公告",
@@ -753,6 +707,52 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T01:39:04.333Z",
    "unit": "信息与控制工程学院"
+  },
+  {
+   "id": "f8800412bcefb2a0",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4121010148",
+   "title": "硕士学位",
+   "url": "https://tmxy.lnpu.edu.cn/xkzy/ssxw.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:04.333Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "6728d033941b1f60",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010148",
+   "title": "关于做好2027年3月全国计算机等级考试报名工作的通知",
+   "url": "https://www.lnpu.edu.cn/info/1431/124521.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-28",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T04:22:47.616Z",
+   "unit": "教务"
+  },
+  {
+   "id": "48607a42c75566b0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010148",
+   "title": "2027年全国硕士研究生招生考试辽宁石油化工大学考点考生须知",
+   "url": "https://www.lnpu.edu.cn/info/1431/124081.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T06:21:55.335Z",
+   "unit": "教务"
   }
  ]
 }
