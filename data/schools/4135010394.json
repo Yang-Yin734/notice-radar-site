@@ -3,8 +3,8 @@
  "name": "福建师范大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-28T10:34:05.318Z",
- "total": 17,
+ "generatedAt": "2026-12-28T12:39:05.350Z",
+ "total": 19,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -12,14 +12,14 @@
    "count": 3
   },
   {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "count": 3
+  },
+  {
    "sourceId": "info-tzgg",
    "sourceName": "光电与信息工程学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "education-tzgg",
-   "sourceName": "教育学院·通知公告",
-   "count": 1
   },
   {
    "sourceId": "econ-tzgg",
@@ -58,18 +58,18 @@
    "count": 3
   },
   {
-   "id": "教师教育学院",
-   "name": "教师教育学院",
-   "sources": [
-    "教师教育学院·通知公告"
-   ],
-   "count": 1
-  },
-  {
    "id": "教育学院",
    "name": "教育学院",
    "sources": [
     "教育学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "教师教育学院",
+   "name": "教师教育学院",
+   "sources": [
+    "教师教育学院·通知公告"
    ],
    "count": 1
   },
@@ -186,6 +186,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:19:40.053Z",
    "unit": "教务"
+  },
+  {
+   "id": "d2f95d8238a7f12d",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教育学院2027年学术学位博士研究生招生选拔考核进入面试名单",
+   "url": "https://jyxy.fjnu.edu.cn/02/ee/c10367a459502/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T12:25:19.695Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "d5fc234272fde54f",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教育学院2027年学术学位博士研究生招生选拔面试考核工作安排",
+   "url": "https://jyxy.fjnu.edu.cn/02/ed/c10367a459501/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T12:25:19.695Z",
+   "unit": "教育学院"
   },
   {
    "id": "86aa8175bbf95cdf",
