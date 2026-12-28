@@ -3,9 +3,14 @@
  "name": "中央财经大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-28T09:55:37.498Z",
- "total": 61,
+ "generatedAt": "2026-12-28T14:40:34.683Z",
+ "total": 62,
  "bySource": [
+  {
+   "sourceId": "sind-tzgg",
+   "sourceName": "创新发展学院·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "sg-tzgg",
    "sourceName": "政府管理学院·通知公告",
@@ -22,11 +27,6 @@
    "count": 10
   },
   {
-   "sourceId": "sind-tzgg",
-   "sourceName": "创新发展学院·通知公告",
-   "count": 14
-  },
-  {
    "sourceId": "spft-tzgg",
    "sourceName": "财政税务学院·通知公告",
    "count": 5
@@ -39,20 +39,20 @@
  ],
  "units": [
   {
+   "id": "创新发展学院",
+   "name": "创新发展学院",
+   "sources": [
+    "创新发展学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
    "id": "金融学院",
    "name": "金融学院",
    "sources": [
     "金融学院·通知公告"
    ],
    "count": 15
-  },
-  {
-   "id": "创新发展学院",
-   "name": "创新发展学院",
-   "sources": [
-    "创新发展学院·通知公告"
-   ],
-   "count": 14
   },
   {
    "id": "北京学院",
@@ -136,6 +136,21 @@
   }
  },
  "items": [
+  {
+   "id": "e21cfec2860b2c13",
+   "sourceId": "sind-tzgg",
+   "sourceName": "创新发展学院·通知公告",
+   "school": "cufe",
+   "title": "创新发展学院2027年申请考核制博士研究生基础课、外国语笔试成绩",
+   "url": "http://sind.cufe.edu.cn/info/1052/5047.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T14:31:47.303Z",
+   "unit": "创新发展学院"
+  },
   {
    "id": "09ff957c1f9e4caa",
    "sourceId": "sg-tzgg",
