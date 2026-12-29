@@ -3,9 +3,14 @@
  "name": "上海电力大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-29T12:44:02.629Z",
- "total": 19,
+ "generatedAt": "2026-12-29T14:39:04.572Z",
+ "total": 20,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "环境与化学工程学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "ai-tzgg",
    "sourceName": "人工智能学部·通知公告",
@@ -35,14 +40,16 @@
    "count": 3
   },
   {
-   "id": "电气工程学部",
-   "name": "电气工程学部",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "环境与化学工程学院",
    "name": "环境与化学工程学院",
+   "sources": [
+    "环境与化学工程学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "电气工程学部",
+   "name": "电气工程学部",
    "sources": [],
    "count": 0
   },
@@ -96,6 +103,21 @@
   }
  },
  "items": [
+  {
+   "id": "e7ad689de2c34fae",
+   "sourceId": "chem-tzgg",
+   "sourceName": "环境与化学工程学院·通知公告",
+   "school": "4131010256",
+   "title": "2026年上海电力大学环境与化学工程学院研究生“中天科技奖学金”评选结果公示",
+   "url": "https://hhxy.shiep.edu.cn/5c/c9/c5559a285897/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T14:24:11.295Z",
+   "unit": "环境与化学工程学院"
+  },
   {
    "id": "e88a91a1ea79ea8f",
    "sourceId": "ai-tzgg",

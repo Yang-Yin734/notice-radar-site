@@ -3,9 +3,14 @@
  "name": "福建师范大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-29T12:44:42.623Z",
- "total": 43,
+ "generatedAt": "2026-12-29T14:39:44.762Z",
+ "total": 44,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "info-tzgg",
    "sourceName": "光电与信息工程学院·通知公告",
@@ -35,11 +40,6 @@
    "sourceId": "physics-tzgg",
    "sourceName": "物理与能源学院·通知公告",
    "count": 13
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "count": 5
   }
  ],
  "units": [
@@ -68,18 +68,18 @@
    "count": 6
   },
   {
-   "id": "光电与信息工程学院",
-   "name": "光电与信息工程学院",
-   "sources": [
-    "光电与信息工程学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "经济学院",
    "name": "经济学院",
    "sources": [
     "经济学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "光电与信息工程学院",
+   "name": "光电与信息工程学院",
+   "sources": [
+    "光电与信息工程学院·通知公告"
    ],
    "count": 5
   },
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "1518564f9b638cde",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "福建师范大学经济学院2027年博士研究生招生报考资格审核名单",
+   "url": "https://jjxy.fjnu.edu.cn/03/48/c3814a459592/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T14:27:56.438Z",
+   "unit": "经济学院"
+  },
   {
    "id": "86aa8175bbf95cdf",
    "sourceId": "info-tzgg",

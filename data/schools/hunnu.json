@@ -3,9 +3,14 @@
  "name": "湖南师范大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-29T12:47:11.474Z",
- "total": 57,
+ "generatedAt": "2026-12-29T14:42:15.273Z",
+ "total": 58,
  "bySource": [
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "医学部·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "msxy-tzgg",
    "sourceName": "美术学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "fsc-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "med-tzgg",
-   "sourceName": "医学部·通知公告",
-   "count": 7
   },
   {
    "sourceId": "fxy-tzgg",
@@ -76,7 +76,7 @@
    "sources": [
     "医学部·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "美术学院",
@@ -148,6 +148,28 @@
   }
  },
  "items": [
+  {
+   "id": "fd349cf39dc621c1",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学部·通知公告",
+   "school": "hunnu",
+   "title": "2026-2027年度第一学期医学部对申请转入学生考核情况公示",
+   "url": "https://med.hunnu.edu.cn/info/1069/17810.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026-2027年度第一学期医学部对申请转入学生考核情况公示.xlsx",
+     "url": "https://med.hunnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1500154002&wbfileid=15577632"
+    }
+   ],
+   "actionUrl": "https://med.hunnu.edu.cn/info/1069/17800.htm",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T14:35:01.317Z",
+   "unit": "医学部"
+  },
   {
    "id": "6a948ffc7e29b92e",
    "sourceId": "msxy-tzgg",
