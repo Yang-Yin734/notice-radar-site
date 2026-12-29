@@ -3,18 +3,18 @@
  "name": "广州城市理工学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-29T06:50:58.083Z",
- "total": 79,
+ "generatedAt": "2026-12-29T12:29:54.926Z",
+ "total": 78,
  "bySource": [
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 17
+  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 21
-  },
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 18
   },
   {
    "sourceId": "civil-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "马克思主义学院·通知公告"
    ],
-   "count": 18
+   "count": 17
   },
   {
    "id": "建筑学院",
@@ -128,29 +128,54 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:24:20.011Z",
-   "lastSuccessAt": "2026-12-28T11:24:20.011Z",
+   "checkedAt": "2026-12-29T12:21:03.547Z",
+   "lastSuccessAt": "2026-12-29T12:21:03.547Z",
    "outcome": "ok",
    "status": 200,
    "items": 9
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-29T12:21:01.605Z",
+   "lastSuccessAt": "2026-12-29T12:21:01.605Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
+  },
+  "sem-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-29T12:21:01.605Z",
+   "lastSuccessAt": "2026-12-29T12:21:01.605Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 37
+  },
+  "civil-tzgg": {
+   "name": "土木工程学院·通知公告",
+   "checkedAt": "2026-12-29T12:21:01.605Z",
+   "lastSuccessAt": "2026-12-29T12:21:01.605Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
+  },
+  "arch-tzgg": {
+   "name": "建筑学院·通知公告",
+   "checkedAt": "2026-12-29T12:21:01.605Z",
+   "lastSuccessAt": "2026-12-29T12:21:01.605Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
+  },
+  "me-tzgg": {
+   "name": "机械工程学院/机器人工程学院·通知公告",
+   "checkedAt": "2026-12-29T12:21:01.605Z",
+   "lastSuccessAt": "2026-12-29T12:21:01.605Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
-  {
-   "id": "f30651c075b00ccb",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4144012617",
-   "title": "管理学院2026年下半年（学生第七党支部）预备党员转正公示",
-   "url": "https://gl.gcut.edu.cn/2026/1225/c3574a217021/page.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-25T02:26:34.938Z",
-   "unit": "管理学院"
-  },
   {
    "id": "271951592cf2bd83",
    "sourceId": "marxism-tzgg",
@@ -162,9 +187,30 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "马克思主义学院2026-2027学年第二学期教材选用与审核汇总表.xlsx",
+     "url": "https://sxzz.gcut.edu.cn/_upload/article/files/f0/7b/16594f804403a2aedcb0b5c2dbed/f9c0ac33-8abd-4f8b-94b3-a5cefc4d35e4.xlsx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-23T08:28:46.354Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "7a9dbbb5083c5874",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4144012617",
+   "title": "管理学院2026年下半年（学生第七党支部）预备党员转正公示",
+   "url": "https://gl.gcut.edu.cn/2026/1225/c3574a217021/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
+   "unit": "管理学院"
   },
   {
    "id": "eb724fed0ee1f24c",
@@ -178,7 +224,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "土木工程学院"
   },
   {
@@ -193,7 +239,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -208,7 +254,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "土木工程学院"
   },
   {
@@ -223,7 +269,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "土木工程学院"
   },
   {
@@ -238,7 +284,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:35.627Z",
+   "firstSeenAt": "2026-12-28T11:24:20.014Z",
    "unit": "教务"
   },
   {
@@ -253,9 +299,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:35.627Z",
-   "unit": "教务",
-   "deadline": "2027-05-28"
+   "firstSeenAt": "2026-12-28T11:24:20.014Z",
+   "unit": "教务"
   },
   {
    "id": "33a9325372e30126",
@@ -269,7 +314,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "机械工程学院/机器人工程学院"
   },
   {
@@ -284,7 +329,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "机械工程学院/机器人工程学院"
   },
   {
@@ -299,7 +344,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -314,7 +359,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -329,7 +374,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -344,7 +389,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -359,7 +404,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "机械工程学院/机器人工程学院"
   },
   {
@@ -374,7 +419,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "建筑学院"
   },
   {
@@ -388,8 +433,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "马克思主义学院2026-2027学年第一学期教材选用与审核汇总表.xlsx",
+     "url": "https://sxzz.gcut.edu.cn/_upload/article/files/7e/88/f8bcd15a4d0a823741b027b8bff5/2432a976-2b03-48a2-85fd-dd983b039735.xlsx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
   },
   {
@@ -404,7 +455,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -419,7 +470,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -434,7 +485,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "土木工程学院"
   },
   {
@@ -449,7 +500,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -464,22 +515,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "1ec81f53d8163df4",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4144012617",
-   "title": "管理学院2026年上半年（学生第八党支部）入党积极分子公示",
-   "url": "https://gl.gcut.edu.cn/2026/1116/c3574a215948/page.htm",
-   "date": "2026-04-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -494,7 +530,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "1ec81f53d8163df4",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4144012617",
+   "title": "管理学院2026年上半年（学生第八党支部）入党积极分子公示",
+   "url": "https://gl.gcut.edu.cn/2026/1116/c3574a215948/page.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -509,7 +560,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "机械工程学院/机器人工程学院"
   },
   {
@@ -524,7 +575,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -539,7 +590,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "机械工程学院/机器人工程学院"
   },
   {
@@ -554,7 +605,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "机械工程学院/机器人工程学院"
   },
   {
@@ -569,7 +620,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "建筑学院"
   },
   {
@@ -583,8 +634,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "马克思主义学院2025-2026学年第二学期教材选用与审核汇总表.xlsx",
+     "url": "https://sxzz.gcut.edu.cn/_upload/article/files/a4/a9/34a7d41c4398ac2e3031f30caf08/248feaac-52e1-4868-b9b8-eaf786d76e7c.xlsx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
   },
   {
@@ -599,7 +656,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -614,7 +671,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -629,7 +686,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
   },
   {
@@ -644,7 +701,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -659,7 +716,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -674,7 +731,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -689,7 +746,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "土木工程学院"
   },
   {
@@ -704,7 +761,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "土木工程学院"
   },
   {
@@ -719,7 +776,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "建筑学院"
   },
   {
@@ -733,8 +790,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "马克思主义学院2025-2026学年第一学期教材选用与审核汇总表.xlsx",
+     "url": "https://sxzz.gcut.edu.cn/_upload/article/files/27/1f/9d26b7d74c3282b5cf209135ad0a/78766c40-3cf9-4ba4-b13d-8b18afd7b052.xlsx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
   },
   {
@@ -749,7 +812,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "土木工程学院"
   },
   {
@@ -764,7 +827,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -779,23 +842,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
-  },
-  {
-   "id": "10ee83f4ec66bef8",
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木工程学院·通知公告",
-   "school": "4144012617",
-   "title": "土木工程学院2025年奖学金表彰名单公示",
-   "url": "https://tmjt.gcut.edu.cn/2025/0603/c5218a196426/page.htm",
-   "date": "2025-06-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
-   "unit": "土木工程学院"
   },
   {
    "id": "674ab6ba79540b23",
@@ -809,22 +857,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "土木工程学院"
   },
   {
-   "id": "09562f2c500b3bd4",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院/机器人工程学院·通知公告",
+   "id": "10ee83f4ec66bef8",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
    "school": "4144012617",
-   "title": "关于公示授予2025年3月毕业生学士学位的通知",
-   "url": "https://jx.gcut.edu.cn/2025/0508/c405a192588/page.htm",
-   "date": "2025-05-08",
+   "title": "土木工程学院2025年奖学金表彰名单公示",
+   "url": "https://tmjt.gcut.edu.cn/2025/0603/c5218a196426/page.htm",
+   "date": "2025-06-03",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "ae7adc35783d0bcf",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院/机器人工程学院·通知公告",
+   "school": "4144012617",
+   "title": "关于公布2024-2025学年第二学期转专业名单的通知",
+   "url": "https://jx.gcut.edu.cn/2025/0508/c405a192576/page.htm",
+   "date": "2025-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "机械工程学院/机器人工程学院"
   },
   {
@@ -838,9 +901,23 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-03-25",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
+   "unit": "机械工程学院/机器人工程学院"
+  },
+  {
+   "id": "09562f2c500b3bd4",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院/机器人工程学院·通知公告",
+   "school": "4144012617",
+   "title": "关于公示授予2025年3月毕业生学士学位的通知",
+   "url": "https://jx.gcut.edu.cn/2025/0508/c405a192588/page.htm",
+   "date": "2025-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "机械工程学院/机器人工程学院"
   },
   {
@@ -855,22 +932,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
-   "unit": "机械工程学院/机器人工程学院"
-  },
-  {
-   "id": "ae7adc35783d0bcf",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院/机器人工程学院·通知公告",
-   "school": "4144012617",
-   "title": "关于公布2024-2025学年第二学期转专业名单的通知",
-   "url": "https://jx.gcut.edu.cn/2025/0508/c405a192576/page.htm",
-   "date": "2025-05-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "机械工程学院/机器人工程学院"
   },
   {
@@ -885,23 +947,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "机械工程学院/机器人工程学院"
-  },
-  {
-   "id": "338ece562a77b773",
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木工程学院·通知公告",
-   "school": "4144012617",
-   "title": "土木工程学院2025年入团积极分子名单公示",
-   "url": "https://tmjt.gcut.edu.cn/2025/0425/c5218a192111/page.htm",
-   "date": "2025-04-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
-   "unit": "土木工程学院"
   },
   {
    "id": "5b89850447fb4786",
@@ -915,7 +962,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "338ece562a77b773",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4144012617",
+   "title": "土木工程学院2025年入团积极分子名单公示",
+   "url": "https://tmjt.gcut.edu.cn/2025/0425/c5218a192111/page.htm",
+   "date": "2025-04-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "土木工程学院"
   },
   {
@@ -930,7 +992,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "管理学院"
   },
   {
@@ -945,7 +1007,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "机械工程学院/机器人工程学院"
   },
   {
@@ -960,23 +1022,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
-  },
-  {
-   "id": "0086ea3899043468",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑学院·通知公告",
-   "school": "4144012617",
-   "title": "建筑学专业2024级本科人才培养方案",
-   "url": "https://jz.gcut.edu.cn/2025/0307/c1032a182632/page.htm",
-   "date": "2025-03-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
-   "unit": "建筑学院"
   },
   {
    "id": "716bc9beb68f0fcc",
@@ -990,7 +1037,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "0086ea3899043468",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "建筑学专业2024级本科人才培养方案",
+   "url": "https://jz.gcut.edu.cn/2025/0307/c1032a182632/page.htm",
+   "date": "2025-03-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "建筑学院"
   },
   {
@@ -1005,7 +1067,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1019,8 +1081,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "马克思主义学院2024-2025学年第二学期教材选用与审核汇总表.xlsx",
+     "url": "https://sxzz.gcut.edu.cn/_upload/article/files/87/e0/ddf96d0949788507ea655d719ee4/a80b29e1-19cb-4257-aea9-25f3fdad7582.xlsx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1035,23 +1103,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "建筑学院"
-  },
-  {
-   "id": "0254c12c25413fb3",
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木工程学院·通知公告",
-   "school": "4144012617",
-   "title": "关于土木工程学院 2023-2024 学年度“优秀三好学生” “优秀学生干部”的推荐名单公示",
-   "url": "https://tmjt.gcut.edu.cn/2024/0922/c5218a178086/page.htm",
-   "date": "2024-09-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
-   "unit": "土木工程学院"
   },
   {
    "id": "52c297e319e7f124",
@@ -1065,7 +1118,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "0254c12c25413fb3",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4144012617",
+   "title": "关于土木工程学院 2023-2024 学年度“优秀三好学生” “优秀学生干部”的推荐名单公示",
+   "url": "https://tmjt.gcut.edu.cn/2024/0922/c5218a178086/page.htm",
+   "date": "2024-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "土木工程学院"
   },
   {
@@ -1080,7 +1148,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1095,7 +1163,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "建筑学院"
   },
   {
@@ -1109,9 +1177,30 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "24-25-1马克思主义学院教材选用汇总表.xlsx",
+     "url": "https://sxzz.gcut.edu.cn/_upload/article/files/f1/82/b1efd4b04699901e0ff9e43c6a33/3409c874-7a11-4e82-972d-40afb0ef0157.xlsx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "e90a8a1706b9b6fb",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "建筑学专业2023级专升本人才培养方案",
+   "url": "https://jz.gcut.edu.cn/2024/0304/c1032a160977/page.htm",
+   "date": "2024-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
+   "unit": "建筑学院"
   },
   {
    "id": "3dba1d705d094f27",
@@ -1125,7 +1214,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "建筑学院"
   },
   {
@@ -1140,22 +1229,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
-   "unit": "建筑学院"
-  },
-  {
-   "id": "e90a8a1706b9b6fb",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑学院·通知公告",
-   "school": "4144012617",
-   "title": "建筑学专业2023级专升本人才培养方案",
-   "url": "https://jz.gcut.edu.cn/2024/0304/c1032a160977/page.htm",
-   "date": "2024-03-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "建筑学院"
   },
   {
@@ -1170,7 +1244,28 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "6cc557d8d571a7d6",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4144012617",
+   "title": "马克思主义学院2023-2024学年第二学期教材选用公示",
+   "url": "https://sxzz.gcut.edu.cn/2023/1219/c820a157657/page.htm",
+   "date": "2023-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "马院-23-24-2教材征订汇总表.xlsx",
+     "url": "https://sxzz.gcut.edu.cn/_upload/article/files/2c/34/e7311a254d368b56adbde4b4e626/7a6e4d62-f041-4269-9176-f4663c8836b0.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1185,23 +1280,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "建筑学院"
-  },
-  {
-   "id": "6cc557d8d571a7d6",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4144012617",
-   "title": "马克思主义学院2023-2024学年第二学期教材选用公示",
-   "url": "https://sxzz.gcut.edu.cn/2023/1219/c820a157657/page.htm",
-   "date": "2023-12-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
-   "unit": "马克思主义学院"
   },
   {
    "id": "bb522067a9a7a1f8",
@@ -1215,7 +1295,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1230,7 +1310,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "建筑学院"
   },
   {
@@ -1245,7 +1325,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "建筑学院"
   },
   {
@@ -1260,7 +1340,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1275,7 +1355,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1290,22 +1370,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "4a73bd25c3ab263c",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4144012617",
-   "title": "2019-2020年第一学期\"形势与政策\"重修通知",
-   "url": "https://sxzz.gcut.edu.cn/2019/0910/c820a97845/page.htm",
-   "date": "2019-09-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1320,7 +1385,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.425Z",
+   "firstSeenAt": "2026-12-29T12:21:01.658Z",
    "unit": "马克思主义学院"
   }
  ]

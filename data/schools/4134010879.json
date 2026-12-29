@@ -3,23 +3,13 @@
  "name": "安徽科技学院",
  "province": "安徽省",
  "city": "滁州市",
- "generatedAt": "2026-12-29T05:19:02.029Z",
- "total": 14,
+ "generatedAt": "2026-12-29T12:29:54.926Z",
+ "total": 9,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料工程学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
@@ -34,18 +24,14 @@
   {
    "id": "管理学院",
    "name": "管理学院",
-   "sources": [
-    "管理学院·通知公告"
-   ],
-   "count": 4
+   "sources": [],
+   "count": 0
   },
   {
    "id": "化学与材料工程学院",
    "name": "化学与材料工程学院",
-   "sources": [
-    "化学与材料工程学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
   },
   {
    "id": "人文与外国语学院",
@@ -127,7 +113,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T11:23:46.882Z",
    "unit": "教务"
   },
   {
@@ -142,7 +128,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T11:23:46.882Z",
    "unit": "教务"
   },
   {
@@ -157,7 +143,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T11:23:46.882Z",
    "unit": "教务"
   },
   {
@@ -172,7 +158,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T11:23:46.882Z",
    "unit": "教务"
   },
   {
@@ -187,9 +173,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
-   "unit": "教务",
-   "deadline": "2026-08-21"
+   "firstSeenAt": "2026-12-28T11:23:46.882Z",
+   "unit": "教务"
   },
   {
    "id": "25c647d0ebcb5ebe",
@@ -203,7 +188,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T11:23:46.882Z",
    "unit": "教务"
   },
   {
@@ -218,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T11:23:46.882Z",
    "unit": "教务"
   },
   {
@@ -233,7 +218,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T11:23:46.882Z",
    "unit": "教务"
   },
   {
@@ -248,83 +233,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "firstSeenAt": "2026-12-28T11:23:46.882Z",
    "unit": "教务"
-  },
-  {
-   "id": "3a9b42a98009fc44",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4134010879",
-   "title": "管理学院2025年教学助理面试成绩公示",
-   "url": "https://www.ahstu.edu.cn/glxy/info/1048/13175.htm",
-   "date": "2025-08-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:51.220Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "d1503b15daf13784",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4134010879",
-   "title": "研函﹝2025﹞10号——关于做好2025年上半年研究生学位论文预答辩和形式规范检测的通知",
-   "url": "https://www.ahstu.edu.cn/glxy/info/1048/12874.htm",
-   "date": "2025-03-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:51.220Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "e065832f7daacd84",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4134010879",
-   "title": "管理学院2023级农业管理领域研究生学位论文开题报告会安排",
-   "url": "https://www.ahstu.edu.cn/glxy/info/1048/12141.htm",
-   "date": "2024-08-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:51.220Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "485d1e4df0fdc955",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4134010879",
-   "title": "关于2023年安徽科技学院大学生安徽省大学生物流设计大赛校赛选拔获奖公示",
-   "url": "https://www.ahstu.edu.cn/glxy/info/1048/11513.htm",
-   "date": "2023-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:51.220Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "d56609f0164da86d",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料工程学院·通知公告",
-   "school": "4134010879",
-   "title": "关于2026年下半年党费收缴情况的公示",
-   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/15773.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:25:01.641Z",
-   "unit": "化学与材料工程学院"
   }
  ]
 }

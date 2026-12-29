@@ -3,7 +3,7 @@
  "name": "柳州工学院",
  "province": "广西壮族自治区",
  "city": "柳州市",
- "generatedAt": "2026-12-29T06:51:10.420Z",
+ "generatedAt": "2026-12-29T12:29:54.926Z",
  "total": 33,
  "bySource": [
   {
@@ -90,35 +90,35 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:32:43.614Z",
+   "checkedAt": "2026-12-29T12:26:33.464Z",
    "lastSuccessAt": "2026-12-28T11:32:43.614Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 12
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "me-tzgg": {
    "name": "机械工程学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:46.230Z",
+   "checkedAt": "2026-12-29T12:26:22.600Z",
    "lastSuccessAt": "2026-12-28T11:32:46.230Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "math-tzgg": {
    "name": "公共基础教学部·通知公告",
-   "checkedAt": "2026-12-28T11:32:46.230Z",
+   "checkedAt": "2026-12-29T12:26:22.600Z",
    "lastSuccessAt": "2026-12-28T11:32:46.230Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 19
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:46.230Z",
+   "checkedAt": "2026-12-29T12:26:22.600Z",
    "lastSuccessAt": "2026-12-28T11:32:46.230Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -138,12 +138,12 @@
    "unit": "机械工程学院"
   },
   {
-   "id": "22d21481a6d81176",
+   "id": "cb5ea11cf476af9f",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
    "school": "4145013639",
-   "title": "关于开展经济管理学院（标准化学院合署） 第三届学生党支部“ 党课开讲啦” 微党课大赛的通知",
-   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3451.htm",
+   "title": "关于印发《经济管理学院（标准化学院合署） 普通本科学生转专业实施细则》 的通知",
+   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3450.htm",
    "date": "2026-10-27",
    "tag": null,
    "category": null,
@@ -168,12 +168,27 @@
    "unit": "经济管理学院"
   },
   {
-   "id": "43f0378040bed366",
+   "id": "9d5efca712b792d4",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
    "school": "4145013639",
-   "title": "关于印发《 经济管理学院（标准化学院合署） 2026 年学风文明与校园文化建设实施意见》的通知",
-   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3440.htm",
+   "title": "关于经济管理学院（标准化学院合署） 2025 年度教职工师德考核结果的公示",
+   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3447.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "105b074c0462b958",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4145013639",
+   "title": "关于经济管理学院（标准化学院合署） 专业带头人选聘的公示",
+   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3446.htm",
    "date": "2026-10-27",
    "tag": null,
    "category": null,
@@ -198,12 +213,12 @@
    "unit": "经济管理学院"
   },
   {
-   "id": "ff8f5197597a927f",
+   "id": "22d21481a6d81176",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
    "school": "4145013639",
-   "title": "关于印发《柳州工学院经济管理学院 （标准化学院合署）“ 我与领导面对面” 工作制度》 的通知",
-   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3443.htm",
+   "title": "关于开展经济管理学院（标准化学院合署） 第三届学生党支部“ 党课开讲啦” 微党课大赛的通知",
+   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3451.htm",
    "date": "2026-10-27",
    "tag": null,
    "category": null,
@@ -213,48 +228,18 @@
    "unit": "经济管理学院"
   },
   {
-   "id": "105b074c0462b958",
+   "id": "43f0378040bed366",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
    "school": "4145013639",
-   "title": "关于经济管理学院（标准化学院合署） 专业带头人选聘的公示",
-   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3446.htm",
+   "title": "关于印发《 经济管理学院（标准化学院合署） 2026 年学风文明与校园文化建设实施意见》的通知",
+   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3440.htm",
    "date": "2026-10-27",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
-   "unit": "经济管理学院"
-  },
-  {
-   "id": "87654f30c4590894",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "4145013639",
-   "title": "关于成立经济管理学院（标准化学院合署） 2026届硕才奖学金评选工作领导小组的通知",
-   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3444.htm",
-   "date": "2026-10-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
-   "unit": "经济管理学院"
-  },
-  {
-   "id": "9d5efca712b792d4",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "4145013639",
-   "title": "关于经济管理学院（标准化学院合署） 2025 年度教职工师德考核结果的公示",
-   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3447.htm",
-   "date": "2026-10-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
    "unit": "经济管理学院"
   },
   {
@@ -269,22 +254,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
    "unit": "经济管理学院"
   },
   {
-   "id": "cb5ea11cf476af9f",
+   "id": "87654f30c4590894",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
    "school": "4145013639",
-   "title": "关于印发《经济管理学院（标准化学院合署） 普通本科学生转专业实施细则》 的通知",
-   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3450.htm",
+   "title": "关于成立经济管理学院（标准化学院合署） 2026届硕才奖学金评选工作领导小组的通知",
+   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3444.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "ff8f5197597a927f",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4145013639",
+   "title": "关于印发《柳州工学院经济管理学院 （标准化学院合署）“ 我与领导面对面” 工作制度》 的通知",
+   "url": "https://www.lzhit.edu.cn/jjglxy/info/1039/3443.htm",
    "date": "2026-10-27",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
    "unit": "经济管理学院"
   },
   {
@@ -329,7 +329,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
    "unit": "机械工程学院"
   },
   {
@@ -359,7 +359,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
    "unit": "机械工程学院"
   },
   {
@@ -374,7 +374,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
    "unit": "机械工程学院"
   },
   {
@@ -419,7 +419,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
    "unit": "机械工程学院"
   },
   {
@@ -450,16 +450,15 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:43.620Z",
-   "unit": "教务",
-   "deadline": "2026-05-10"
+   "unit": "教务"
   },
   {
-   "id": "17045e5354439df7",
+   "id": "e37bf542c7dd2426",
    "sourceId": "math-tzgg",
    "sourceName": "公共基础教学部·通知公告",
    "school": "4145013639",
-   "title": "关于2025-2026学年第一学期公共基础教学部课程辅导答疑的通知",
-   "url": "https://www.lzhit.edu.cn/sxx/info/1083/1897.htm",
+   "title": "关于2025-2026学年第二学期2025级高等数学分级教学调整的通知",
+   "url": "https://www.lzhit.edu.cn/sxx/info/1083/1898.htm",
    "date": "2025-12-31",
    "tag": null,
    "category": null,
@@ -469,12 +468,12 @@
    "unit": "公共基础教学部"
   },
   {
-   "id": "e37bf542c7dd2426",
+   "id": "17045e5354439df7",
    "sourceId": "math-tzgg",
    "sourceName": "公共基础教学部·通知公告",
    "school": "4145013639",
-   "title": "关于2025-2026学年第二学期2025级高等数学分级教学调整的通知",
-   "url": "https://www.lzhit.edu.cn/sxx/info/1083/1898.htm",
+   "title": "关于2025-2026学年第一学期公共基础教学部课程辅导答疑的通知",
+   "url": "https://www.lzhit.edu.cn/sxx/info/1083/1897.htm",
    "date": "2025-12-31",
    "tag": null,
    "category": null,
@@ -495,7 +494,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
    "unit": "公共基础教学部"
   },
   {
@@ -555,7 +554,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
    "unit": "公共基础教学部"
   },
   {
@@ -570,7 +569,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
    "unit": "公共基础教学部"
   },
   {
@@ -585,7 +584,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
    "unit": "公共基础教学部"
   },
   {
@@ -600,7 +599,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:26.568Z",
+   "firstSeenAt": "2026-12-28T11:32:46.234Z",
    "unit": "公共基础教学部"
   },
   {

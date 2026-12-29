@@ -3,13 +3,13 @@
  "name": "重庆工业职业技术大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-29T05:20:06.601Z",
- "total": 22,
+ "generatedAt": "2026-12-29T12:29:54.926Z",
+ "total": 21,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 4
   },
   {
    "sourceId": "arch-tzgg",
@@ -47,18 +47,18 @@
    "count": 5
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "化学与制药工程学院",
    "name": "化学与制药工程学院",
    "sources": [
     "化学与制药工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
    ],
    "count": 4
   },
@@ -128,11 +128,51 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:24:28.837Z",
-   "lastSuccessAt": "2026-12-28T11:24:28.837Z",
+   "checkedAt": "2026-12-29T12:29:12.409Z",
+   "lastSuccessAt": "2026-12-29T12:29:12.409Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
+  },
+  "electrical-tzgg": {
+   "name": "电气工程学院·通知公告",
+   "checkedAt": "2026-12-29T12:29:10.789Z",
+   "lastSuccessAt": "2026-12-29T12:29:10.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 42
+  },
+  "engineering-tzgg": {
+   "name": "车辆工程学院·通知公告",
+   "checkedAt": "2026-12-29T12:29:10.789Z",
+   "lastSuccessAt": "2026-12-29T12:29:10.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 42
+  },
+  "ai-tzgg": {
+   "name": "人工智能与大数据学院·通知公告",
+   "checkedAt": "2026-12-29T12:29:10.789Z",
+   "lastSuccessAt": "2026-12-29T12:29:10.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 46
+  },
+  "chem-tzgg": {
+   "name": "化学与制药工程学院·通知公告",
+   "checkedAt": "2026-12-29T12:29:10.789Z",
+   "lastSuccessAt": "2026-12-29T12:29:10.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 42
+  },
+  "arch-tzgg": {
+   "name": "建筑工程学院·通知公告",
+   "checkedAt": "2026-12-29T12:29:10.789Z",
+   "lastSuccessAt": "2026-12-29T12:29:10.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 46
   }
  },
  "items": [
@@ -148,7 +188,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-23T04:27:42.650Z",
+   "firstSeenAt": "2026-12-28T11:24:28.839Z",
    "unit": "教务"
   },
   {
@@ -163,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:59.972Z",
+   "firstSeenAt": "2026-12-28T11:24:28.839Z",
    "unit": "教务"
   },
   {
@@ -178,7 +218,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "建筑工程学院"
   },
   {
@@ -193,7 +233,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:59.972Z",
+   "firstSeenAt": "2026-12-28T11:24:28.839Z",
    "unit": "教务"
   },
   {
@@ -207,8 +247,26 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：毕业论文指导教师安排及联系方法.docx",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=64C30A60421B8D61FF50E17FECD109B6"
+    },
+    {
+     "name": "附件2：毕业（设计）论文及任务书.docx",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=D338D3ADBA304CC3EF39F8932217DD09"
+    },
+    {
+     "name": "附件3：毕业论文指导纪要.docx",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=25603CA22196DB84390A40B3B4AB4ABC"
+    },
+    {
+     "name": "附件4：论文格式模板.docx",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=AEA9EBAA764342CA02ABB620C4EC87AE"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "车辆工程学院"
   },
   {
@@ -223,7 +281,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:59.972Z",
+   "firstSeenAt": "2026-12-28T11:24:28.839Z",
    "unit": "教务"
   },
   {
@@ -239,7 +297,7 @@
    "alsoIn": [],
    "deadline": "2026-11-03",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "化学与制药工程学院"
   },
   {
@@ -254,7 +312,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "化学与制药工程学院"
   },
   {
@@ -268,9 +326,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-10-08",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "建筑工程学院"
   },
   {
@@ -285,7 +342,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "人工智能与大数据学院"
   },
   {
@@ -300,7 +357,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "化学与制药工程学院"
   },
   {
@@ -315,7 +372,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "电气工程学院"
   },
   {
@@ -330,7 +387,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "车辆工程学院"
   },
   {
@@ -345,7 +402,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "人工智能与大数据学院"
   },
   {
@@ -360,7 +417,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "建筑工程学院"
   },
   {
@@ -374,8 +431,22 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件3：2026届毕业答辩记录人员分配表(学生记录员).xlsx",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=CE7396F0E9C989E0A558218B6B332DFD"
+    },
+    {
+     "name": "附件1：2026届车辆工程学院毕业论文答辩分组安排表.pdf",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=228242964D647114074441D0A14D388D"
+    },
+    {
+     "name": "附件2：毕业论文成绩统计表.xlsx",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=8749BEE5E5B5E982202453266C86D473"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "车辆工程学院"
   },
   {
@@ -389,8 +460,22 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：第十五届“挑战杯”中国大学生创业计划竞赛校内选拔赛项目申报表.docx",
+     "url": "https://www.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1440112873&wbfileid=19CA3D1D42C19DB3BF019DCF55598A7F"
+    },
+    {
+     "name": "附件2：第十五届“挑战杯”中国大学生创业计划竞赛校内选拔赛XX学院项目推荐汇总表.docx",
+     "url": "https://www.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1440112873&wbfileid=3F0A59F3C875B93B7BEBA253099C9096"
+    },
+    {
+     "name": "附件3：项目自查承诺书.docx",
+     "url": "https://www.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1440112873&wbfileid=AA1802C5FD6FB92EE8F34B87F00FDCAD"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "人工智能与大数据学院"
   },
   {
@@ -405,7 +490,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "车辆工程学院"
   },
   {
@@ -419,9 +504,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2025-11-23",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "化学与制药工程学院"
   },
   {
@@ -436,7 +520,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "人工智能与大数据学院"
   },
   {
@@ -451,23 +535,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:55.573Z",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
    "unit": "车辆工程学院"
-  },
-  {
-   "id": "5a1e16f40bd28fff",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4150012215",
-   "title": "关于公布2026年校级教育教学改革研究项目立项名单的通知",
-   "url": "https://jwc.cqipu.edu.cn/info/1072/4684.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:59.972Z",
-   "unit": "教务"
   }
  ]
 }
