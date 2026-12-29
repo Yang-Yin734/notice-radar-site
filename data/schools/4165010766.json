@@ -3,7 +3,7 @@
  "name": "新疆财经大学",
  "province": "新疆维吾尔自治区",
  "city": "乌鲁木齐市",
- "generatedAt": "2026-12-29T03:55:29.674Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 2,
  "bySource": [
   {
@@ -33,16 +33,16 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:12:43.298Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:49.933Z",
+   "lastSuccessAt": "2026-12-28T11:24:49.933Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   }
  },
  "items": [
   {
-   "id": "6e39b6732dbb088b",
+   "id": "4b2368196892b671",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4165010766",
@@ -53,11 +53,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:28.000Z",
+   "firstSeenAt": "2026-12-28T11:24:49.934Z",
    "unit": "教务"
   },
   {
-   "id": "234d82ab90fd5dba",
+   "id": "9d24e0c55bfa841a",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4165010766",
@@ -67,9 +67,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-06-13",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:28.000Z",
+   "firstSeenAt": "2026-12-28T11:24:49.934Z",
    "unit": "教务"
   }
  ]

@@ -3,7 +3,7 @@
  "name": "甘肃警察学院",
  "province": "甘肃省",
  "city": "兰州市",
- "generatedAt": "2026-12-29T03:55:26.421Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 4,
  "bySource": [
   {
@@ -30,7 +30,16 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:47.012Z",
+   "lastSuccessAt": "2026-12-28T11:24:47.012Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
  "items": [
   {
    "id": "c58b1fd5a1589b94",
@@ -44,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:34.120Z",
+   "firstSeenAt": "2026-12-28T11:24:47.014Z",
    "unit": "教务"
   },
   {
@@ -59,7 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:34.120Z",
+   "firstSeenAt": "2026-12-28T11:24:47.014Z",
    "unit": "教务"
   },
   {
@@ -74,7 +83,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:34.120Z",
+   "firstSeenAt": "2026-12-28T11:24:47.014Z",
    "unit": "教务"
   },
   {
@@ -89,7 +98,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:34.120Z",
+   "firstSeenAt": "2026-12-28T11:24:47.014Z",
    "unit": "教务"
   }
  ]

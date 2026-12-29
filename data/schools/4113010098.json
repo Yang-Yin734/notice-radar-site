@@ -3,7 +3,7 @@
  "name": "河北民族师范学院",
  "province": "河北省",
  "city": "承德市",
- "generatedAt": "2026-12-29T03:53:17.066Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 7,
  "bySource": [
   {
@@ -33,16 +33,16 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T16:34:31.689Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:04.137Z",
+   "lastSuccessAt": "2026-12-28T11:23:04.137Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   }
  },
  "items": [
   {
-   "id": "45986fa0864ed8d5",
+   "id": "7728d008eac8a2bd",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4113010098",
@@ -53,11 +53,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "firstSeenAt": "2026-12-28T11:23:04.140Z",
    "unit": "教务"
   },
   {
-   "id": "6156a4f6a3fdbd44",
+   "id": "fa16632784841e2f",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4113010098",
@@ -68,7 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "firstSeenAt": "2026-12-28T11:23:04.140Z",
    "unit": "教务"
   },
   {
@@ -82,13 +82,12 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-03-30",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "firstSeenAt": "2026-12-28T11:23:04.140Z",
    "unit": "教务"
   },
   {
-   "id": "8626e6aaa35d4138",
+   "id": "a556e4568d985c5a",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4113010098",
@@ -99,11 +98,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "firstSeenAt": "2026-12-28T11:23:04.140Z",
    "unit": "教务"
   },
   {
-   "id": "df2645f1488418f5",
+   "id": "a7a8e84e5fb3f0e5",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4113010098",
@@ -114,11 +113,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "firstSeenAt": "2026-12-28T11:23:04.140Z",
    "unit": "教务"
   },
   {
-   "id": "e75b5d89ce05ecd8",
+   "id": "0c3e1ccf0d791269",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4113010098",
@@ -129,11 +128,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "firstSeenAt": "2026-12-28T11:23:04.140Z",
    "unit": "教务"
   },
   {
-   "id": "771474ce0035c57c",
+   "id": "c8d35a54e556a6d7",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4113010098",
@@ -144,7 +143,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:05.647Z",
+   "firstSeenAt": "2026-12-28T11:23:04.140Z",
    "unit": "教务"
   }
  ]

@@ -3,7 +3,7 @@
  "name": "湘南学院",
  "province": "湖南省",
  "city": "郴州市",
- "generatedAt": "2026-12-29T03:54:44.985Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 5,
  "bySource": [
   {
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:07:47.993Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:13.511Z",
+   "lastSuccessAt": "2026-12-28T11:24:13.511Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
   }
  },
  "items": [
@@ -53,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T04:26:29.634Z",
+   "firstSeenAt": "2026-12-28T11:24:13.513Z",
    "unit": "教务"
   },
   {
@@ -68,23 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:24.075Z",
-   "unit": "教务"
-  },
-  {
-   "id": "0435b4413d07794d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4143010545",
-   "title": "湘南学院2026年专升本招生考试缴费通知",
-   "url": "https://jwc.xnu.edu.cn/2026_03/25_10/content-105819.shtml",
-   "date": "2026-03-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-03-27",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:24.075Z",
+   "firstSeenAt": "2026-12-28T11:24:13.513Z",
    "unit": "教务"
   },
   {
@@ -99,7 +83,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:24.075Z",
+   "firstSeenAt": "2026-12-28T11:24:13.513Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0435b4413d07794d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010545",
+   "title": "湘南学院2026年专升本招生考试缴费通知",
+   "url": "https://jwc.xnu.edu.cn/2026_03/25_10/content-105819.shtml",
+   "date": "2026-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:13.513Z",
    "unit": "教务"
   },
   {
@@ -114,7 +113,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:24.075Z",
+   "firstSeenAt": "2026-12-28T11:24:13.513Z",
    "unit": "教务"
   }
  ]

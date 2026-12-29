@@ -3,7 +3,7 @@
  "name": "武汉晴川学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-29T03:54:39.913Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 3,
  "bySource": [
   {
@@ -33,16 +33,16 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:52:10.403Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:09.110Z",
+   "lastSuccessAt": "2026-12-28T11:24:09.110Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   }
  },
  "items": [
   {
-   "id": "c61ef1f826095121",
+   "id": "03de08478d31b90e",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013188",
@@ -53,11 +53,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:33.596Z",
+   "firstSeenAt": "2026-12-28T11:24:09.112Z",
    "unit": "教务"
   },
   {
-   "id": "34cba904e1dcf593",
+   "id": "0a7f900a4e17d738",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013188",
@@ -68,11 +68,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:33.596Z",
+   "firstSeenAt": "2026-12-28T11:24:09.112Z",
    "unit": "教务"
   },
   {
-   "id": "47bac643c0aed1c3",
+   "id": "4f990e617c8cbb40",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013188",
@@ -82,9 +82,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2027-09-09",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:33.596Z",
+   "firstSeenAt": "2026-12-28T11:24:09.112Z",
    "unit": "教务"
   }
  ]

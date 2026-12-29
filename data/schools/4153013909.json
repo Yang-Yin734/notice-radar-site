@@ -3,7 +3,7 @@
  "name": "云南工商学院",
  "province": "云南省",
  "city": "昆明市",
- "generatedAt": "2026-12-29T03:55:19.427Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 7,
  "bySource": [
   {
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T09:51:57.878Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:39.235Z",
+   "lastSuccessAt": "2026-12-28T11:24:39.235Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   }
  },
  "items": [
@@ -52,13 +52,12 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-12-31",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-24T16:28:10.054Z",
+   "firstSeenAt": "2026-12-28T11:24:39.237Z",
    "unit": "教务"
   },
   {
-   "id": "1ee7632af558281f",
+   "id": "2cfeaa06cca9e27d",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4153013909",
@@ -69,11 +68,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:53.129Z",
+   "firstSeenAt": "2026-12-28T11:24:39.237Z",
    "unit": "教务"
   },
   {
-   "id": "b4c9e44698580737",
+   "id": "f4e14154193928fd",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4153013909",
@@ -84,11 +83,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:53.129Z",
+   "firstSeenAt": "2026-12-28T11:24:39.237Z",
    "unit": "教务"
   },
   {
-   "id": "34512cbbd98f77c6",
+   "id": "ec07c3807fae2048",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4153013909",
@@ -99,27 +98,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:53.129Z",
+   "firstSeenAt": "2026-12-28T11:24:39.237Z",
    "unit": "教务"
   },
   {
-   "id": "d0c1d521d7c8706a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4153013909",
-   "title": "关于做好2026年上半年全国中小学教师资格证（笔试）考试工作的通知",
-   "url": "https://jwc.ytbu.edu.cn/2026/0408/c1790a31873/page.htm",
-   "date": "2026-04-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-03-05",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:53.129Z",
-   "unit": "教务"
-  },
-  {
-   "id": "d1ffb3374e9e264f",
+   "id": "9cddcffb619c9e9b",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4153013909",
@@ -130,11 +113,26 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:53.129Z",
+   "firstSeenAt": "2026-12-28T11:24:39.237Z",
    "unit": "教务"
   },
   {
-   "id": "539df8485985fd80",
+   "id": "2cff343ce33642be",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4153013909",
+   "title": "关于做好2026年上半年全国中小学教师资格证（笔试）考试工作的通知",
+   "url": "https://jwc.ytbu.edu.cn/2026/0408/c1790a31873/page.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:39.237Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c6211a0acb64035c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4153013909",
@@ -144,9 +142,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-12-31",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:53.129Z",
+   "firstSeenAt": "2026-12-28T11:24:39.237Z",
    "unit": "教务"
   }
  ]

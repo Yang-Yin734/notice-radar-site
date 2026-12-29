@@ -3,18 +3,18 @@
  "name": "浙江树人学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-29T03:53:56.215Z",
- "total": 22,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 19,
  "bySource": [
   {
    "sourceId": "cj-tzgg",
    "sourceName": "城建学院·通知公告",
-   "count": 7
+   "count": 5
   },
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息科技学院·通知公告",
-   "count": 7
+   "count": 6
   },
   {
    "sourceId": "foreign-tzgg",
@@ -22,32 +22,32 @@
    "count": 5
   },
   {
-   "sourceId": "cyxy-tzgg",
-   "sourceName": "创新创业学院·通知公告",
-   "count": 2
-  },
-  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 1
+  },
+  {
+   "sourceId": "cyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
-  {
-   "id": "城建学院",
-   "name": "城建学院",
-   "sources": [
-    "城建学院·通知公告"
-   ],
-   "count": 7
-  },
   {
    "id": "信息科技学院",
    "name": "信息科技学院",
    "sources": [
     "信息科技学院·通知公告"
    ],
-   "count": 7
+   "count": 6
+  },
+  {
+   "id": "城建学院",
+   "name": "城建学院",
+   "sources": [
+    "城建学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "人文与外国语学院",
@@ -107,45 +107,45 @@
   }
  ],
  "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-29T05:05:51.414Z",
+   "lastSuccessAt": "2026-12-29T05:05:51.414Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
+  },
   "cj-tzgg": {
    "name": "城建学院·通知公告",
-   "checkedAt": "2026-12-29T03:42:22.788Z",
-   "lastSuccessAt": "2026-12-29T03:42:22.788Z",
+   "checkedAt": "2026-12-29T05:05:49.190Z",
+   "lastSuccessAt": "2026-12-29T05:05:49.190Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "info-tzgg": {
    "name": "信息科技学院·通知公告",
-   "checkedAt": "2026-12-29T03:42:22.788Z",
-   "lastSuccessAt": "2026-12-29T03:42:22.788Z",
+   "checkedAt": "2026-12-29T05:05:49.190Z",
+   "lastSuccessAt": "2026-12-29T05:05:49.190Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "cyxy-tzgg": {
    "name": "创新创业学院·通知公告",
-   "checkedAt": "2026-12-29T03:42:22.788Z",
-   "lastSuccessAt": "2026-12-29T03:42:22.788Z",
+   "checkedAt": "2026-12-29T05:05:49.190Z",
+   "lastSuccessAt": "2026-12-29T05:05:49.190Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
   },
   "foreign-tzgg": {
    "name": "人文与外国语学院·通知公告",
-   "checkedAt": "2026-12-29T03:42:22.788Z",
-   "lastSuccessAt": "2026-12-29T03:42:22.788Z",
+   "checkedAt": "2026-12-29T05:05:49.190Z",
+   "lastSuccessAt": "2026-12-29T05:05:49.190Z",
    "outcome": "ok",
    "status": 200,
    "items": 6
-  },
-  "jwc-tzgg": {
-   "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T03:42:25.023Z",
-   "lastSuccessAt": "2026-12-29T03:42:25.023Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 9
   }
  },
  "items": [
@@ -161,7 +161,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T02:23:22.015Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "城建学院"
   },
   {
@@ -176,7 +176,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-23T06:23:29.626Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "信息科技学院"
   },
   {
@@ -190,24 +190,15 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件2：2027届毕业设计开题答辩老师安排汇总表 (1).xls",
+     "url": "https://xxxy.zjsru.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2096269143&wbfileid=B1F87C238646762168AEA98B2AB15137&deal=1"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T00:23:05.450Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "信息科技学院"
-  },
-  {
-   "id": "f8a4907b29724e3e",
-   "sourceId": "cj-tzgg",
-   "sourceName": "城建学院·通知公告",
-   "school": "4133011842",
-   "title": "城建学院2026年度专业技术职务参评人选推荐排序公示",
-   "url": "https://cj.zjsru.edu.cn/info/1048/8417.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
-   "unit": "城建学院"
   },
   {
    "id": "3b749c161eb2fc49",
@@ -221,23 +212,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "人文与外国语学院"
-  },
-  {
-   "id": "714bb251308baa20",
-   "sourceId": "cj-tzgg",
-   "sourceName": "城建学院·通知公告",
-   "school": "4133011842",
-   "title": "关于城建学院第五届传宸专业导师拟达成双选学子名单的公示",
-   "url": "https://cj.zjsru.edu.cn/info/1048/8037.htm",
-   "date": "2026-10-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
-   "unit": "城建学院"
   },
   {
    "id": "063df51870760c77",
@@ -250,8 +226,22 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2027届毕业生毕业设计工作进程安排表.xlsx",
+     "url": "https://xxxy.zjsru.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2096269143&wbfileid=07049F1B6A35CE66AA9B2F620DF956B3&deal=1"
+    },
+    {
+     "name": "信息学院2027届毕业生毕业设计相关材料汇总下载.zip",
+     "url": "https://xxxy.zjsru.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2096269143&wbfileid=D77756B802326A64D642F0A8067E41B8&deal=1"
+    },
+    {
+     "name": "新版毕设操作手册.zip",
+     "url": "https://xxxy.zjsru.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2096269143&wbfileid=DC983B3AADAC77C378C1DD5BDA2C1318&deal=1"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "信息科技学院"
   },
   {
@@ -266,8 +256,15 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-10-09",
+   "attachments": [
+    {
+     "name": "浙江树人学院学生出国（境）交流学习申请表.docx",
+     "url": "https://cj.zjsru.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1293072213&wbfileid=92EE774E12EEF6330EDC20283B0A0B78&deal=1"
+    }
+   ],
+   "actionUrl": "https://cj.zjsru.edu.cn/info/1048/%3Cspan%20style='color:red;font-size:9pt'%3E%E8%BD%AC%E6%8D%A2%E9%93%BE%E6%8E%A5%E9%94%99%E8%AF%AF%3C/span%3E",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "城建学院"
   },
   {
@@ -282,9 +279,31 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-09-24",
+   "attachments": [
+    {
+     "name": "浙江树人学院城建学院第五届传宸专业导师基本情况登记表.docx",
+     "url": "https://cj.zjsru.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1293072213&wbfileid=624A363CC96423C1F1E8952F6BC3DAB2&deal=1"
+    }
+   ],
+   "actionUrl": "https://cj.zjsru.edu.cn/info/1048/%3Cspan%20style='color:red;font-size:9pt'%3E%E8%BD%AC%E6%8D%A2%E9%93%BE%E6%8E%A5%E9%94%99%E8%AF%AF%3C/span%3E",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "城建学院"
+  },
+  {
+   "id": "b420a84c3797bf02",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011842",
+   "title": "关于第十五届“挑战杯”中国大学生创业计划竞赛推送国赛名单的公示",
+   "url": "https://www.zjsru.edu.cn/info/1143/55298.htm",
+   "date": "2026-06-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:40.590Z",
+   "unit": "教务"
   },
   {
    "id": "cda3344e5a6fa122",
@@ -297,8 +316,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：校优秀毕业设计申报汇总表（信息学院公示）.doc",
+     "url": "https://xxxy.zjsru.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2096269143&wbfileid=7A2D7E5B8AE1B729DD7BB9FA288A8B46&deal=1"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "信息科技学院"
   },
   {
@@ -313,7 +338,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "信息科技学院"
   },
   {
@@ -327,8 +352,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：浙江树人学院信息科技学院毕业设计外审专家评阅表.xlsx",
+     "url": "https://xxxy.zjsru.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2096269143&wbfileid=9102E30D80011284EDDE3CB2C285A3F6&deal=1"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "信息科技学院"
   },
   {
@@ -343,7 +374,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "创新创业学院"
   },
   {
@@ -358,24 +389,10 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-03-12",
+   "actionUrl": "https://cj.zjsru.edu.cn/info/1048/%3Cspan%20style='color:red;font-size:9pt'%3E%E8%BD%AC%E6%8D%A2%E9%93%BE%E6%8E%A5%E9%94%99%E8%AF%AF%3C/span%3E",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "城建学院"
-  },
-  {
-   "id": "df8481dac0d0420b",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息科技学院·通知公告",
-   "school": "4133011842",
-   "title": "信息科技学院2024-2025学年学生出国（境）学习交流资助金申请公示",
-   "url": "https://xxxy.zjsru.edu.cn/info/1310/41821.htm",
-   "date": "2026-01-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
-   "unit": "信息科技学院"
   },
   {
    "id": "b630a7ebc8dd7317",
@@ -389,7 +406,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "城建学院"
   },
   {
@@ -404,7 +421,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "人文与外国语学院"
   },
   {
@@ -419,7 +436,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "创新创业学院"
   },
   {
@@ -434,7 +451,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "人文与外国语学院"
   },
   {
@@ -449,7 +466,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "人文与外国语学院"
   },
   {
@@ -464,23 +481,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:23.504Z",
+   "firstSeenAt": "2026-12-29T05:05:49.225Z",
    "unit": "人文与外国语学院"
-  },
-  {
-   "id": "b420a84c3797bf02",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4133011842",
-   "title": "关于第十五届“挑战杯”中国大学生创业计划竞赛推送国赛名单的公示",
-   "url": "https://www.zjsru.edu.cn/info/1143/55298.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T18:55:20.094Z",
-   "unit": "教务"
   }
  ]
 }

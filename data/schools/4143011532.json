@@ -3,7 +3,7 @@
  "name": "湖南财政经济学院",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-29T03:54:47.008Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 11,
  "bySource": [
   {
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:08:05.081Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:13.866Z",
+   "lastSuccessAt": "2026-12-28T11:24:13.866Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 38
   }
  },
  "items": [
@@ -52,13 +52,12 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-12-25",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-25T10:26:03.666Z",
+   "firstSeenAt": "2026-12-28T11:24:13.868Z",
    "unit": "教务"
   },
   {
-   "id": "a9dd23abcfcb7f74",
+   "id": "dd8491adf4c1673c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4143011532",
@@ -69,11 +68,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:53.343Z",
+   "firstSeenAt": "2026-12-28T11:24:13.868Z",
    "unit": "教务"
   },
   {
-   "id": "2d76f4ec7d2fd66b",
+   "id": "756734a5b68cb0fb",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4143011532",
@@ -84,11 +83,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:53.343Z",
+   "firstSeenAt": "2026-12-28T11:24:13.868Z",
    "unit": "教务"
   },
   {
-   "id": "86cd5add712f4e08",
+   "id": "dcccf136694e6180",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4143011532",
@@ -99,11 +98,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:53.343Z",
+   "firstSeenAt": "2026-12-28T11:24:13.868Z",
    "unit": "教务"
   },
   {
-   "id": "e8d3bec32e7bd834",
+   "id": "3248a17cd8bb6320",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4143011532",
@@ -114,11 +113,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:53.343Z",
+   "firstSeenAt": "2026-12-28T11:24:13.868Z",
    "unit": "教务"
   },
   {
-   "id": "cdeca2eac526f314",
+   "id": "29912866727a4a29",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4143011532",
@@ -128,13 +127,12 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-11-23",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:53.343Z",
+   "firstSeenAt": "2026-12-28T11:24:13.868Z",
    "unit": "教务"
   },
   {
-   "id": "96171422e996f313",
+   "id": "e4a0615a0d89c048",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4143011532",
@@ -145,7 +143,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:53.343Z",
+   "firstSeenAt": "2026-12-28T11:24:13.868Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fdc8de670697d10c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143011532",
+   "title": "学籍学位",
+   "url": "https://www.hufe.edu.cn/jwc/xjgl/xjxw.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:13.868Z",
    "unit": "教务"
   },
   {
@@ -160,11 +173,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:53.343Z",
+   "firstSeenAt": "2026-12-28T11:24:13.868Z",
    "unit": "教务"
   },
   {
-   "id": "4143011532:9f317aff6b1142d4",
+   "id": "9f317aff6b1142d4",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4143011532",
@@ -175,22 +188,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:53.343Z",
-   "unit": "教务"
-  },
-  {
-   "id": "4143011532:fdc8de670697d10c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4143011532",
-   "title": "学籍学位",
-   "url": "https://www.hufe.edu.cn/jwc/xjgl/xjxw.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:53.343Z",
+   "firstSeenAt": "2026-12-28T11:24:13.868Z",
    "unit": "教务"
   },
   {
@@ -205,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:53.343Z",
+   "firstSeenAt": "2026-12-28T11:24:13.868Z",
    "unit": "教务"
   }
  ]

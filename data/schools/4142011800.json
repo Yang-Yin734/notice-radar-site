@@ -3,13 +3,13 @@
  "name": "汉口学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-29T03:54:39.443Z",
- "total": 11,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 10,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 11
+   "count": 10
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 11
+   "count": 10
   }
  ],
  "sourceCatalog": [
@@ -33,16 +33,16 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:51:50.871Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:09.056Z",
+   "lastSuccessAt": "2026-12-28T11:24:09.056Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 32
   }
  },
  "items": [
   {
-   "id": "fe3c2d984614c2ee",
+   "id": "ced31d02e0538414",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142011800",
@@ -53,11 +53,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:33.578Z",
+   "firstSeenAt": "2026-12-28T11:24:09.059Z",
    "unit": "教务"
   },
   {
-   "id": "c8d3a0c39183e6b9",
+   "id": "65a27030fbb6e145",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142011800",
@@ -68,26 +68,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:33.578Z",
+   "firstSeenAt": "2026-12-28T11:24:09.059Z",
    "unit": "教务"
   },
   {
-   "id": "1a1e8912ef835024",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142011800",
-   "title": "关于进一步加强我校2027届毕业生毕业实习工作的通",
-   "url": "http://jwc.hkxy.edu.cn/2026_10/26_09/content-71179.html",
-   "date": "2026-10-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:33.578Z",
-   "unit": "教务"
-  },
-  {
-   "id": "4142011800:d0e71c9dc673f4b3",
+   "id": "a535acbd18fc5122",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142011800",
@@ -98,26 +83,26 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:33.578Z",
+   "firstSeenAt": "2026-12-28T11:24:09.059Z",
    "unit": "教务"
   },
   {
-   "id": "fe1f0cf95d0cdaaa",
+   "id": "bd5054fa1698f260",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142011800",
-   "title": "关于汉口学院2026年课程思政项目拟立项名单的公示",
-   "url": "http://jwc.hkxy.edu.cn/2026_10/14_16/content-71123.html",
-   "date": "2026-10-14",
+   "title": "关于进一步加强我校2027届毕业生毕业实习工作的通",
+   "url": "http://jwc.hkxy.edu.cn/2026_10/26_09/content-71179.html",
+   "date": "2026-10-26",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:33.578Z",
+   "firstSeenAt": "2026-12-28T11:24:09.059Z",
    "unit": "教务"
   },
   {
-   "id": "cbb8322f22331b16",
+   "id": "90b237c92b552712",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142011800",
@@ -128,11 +113,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:33.578Z",
+   "firstSeenAt": "2026-12-28T11:24:09.059Z",
    "unit": "教务"
   },
   {
-   "id": "5c615f82cdbc2122",
+   "id": "988882ec45aec358",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142011800",
@@ -143,11 +128,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:33.578Z",
+   "firstSeenAt": "2026-12-28T11:24:09.059Z",
    "unit": "教务"
   },
   {
-   "id": "5a2d9d7422b1a550",
+   "id": "21d52cd3f8b2aa11",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142011800",
@@ -158,26 +143,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:33.578Z",
+   "firstSeenAt": "2026-12-28T11:24:09.059Z",
    "unit": "教务"
   },
   {
-   "id": "2569d14d29340d7e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142011800",
-   "title": "汉口学院成绩评定及绩点说明",
-   "url": "http://jwc.hkxy.edu.cn/2024_03/21_08/content-58495.html",
-   "date": "2024-03-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:33.578Z",
-   "unit": "教务"
-  },
-  {
-   "id": "9704e831de89a810",
+   "id": "3045067bc50c2341",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142011800",
@@ -188,11 +158,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:33.578Z",
+   "firstSeenAt": "2026-12-28T11:24:09.059Z",
    "unit": "教务"
   },
   {
-   "id": "f07c049260dc5bdf",
+   "id": "8c8b394541e4efc8",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142011800",
@@ -203,7 +173,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:33.578Z",
+   "firstSeenAt": "2026-12-28T11:24:09.059Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9060312dfa8597e8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142011800",
+   "title": "汉口学院成绩评定及绩点说明",
+   "url": "http://jwc.hkxy.edu.cn/2024_03/21_08/content-58495.html",
+   "date": "2024-03-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:09.059Z",
    "unit": "教务"
   }
  ]

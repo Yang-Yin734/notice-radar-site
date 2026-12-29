@@ -3,13 +3,13 @@
  "name": "乐山师范学院",
  "province": "四川省",
  "city": "乐山市",
- "generatedAt": "2026-12-29T03:55:10.233Z",
- "total": 6,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 3,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "校级·通知公告",
-   "count": 6
+   "count": 3
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "校级·通知公告"
    ],
-   "count": 6
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -33,29 +33,14 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "校级·通知公告",
-   "checkedAt": "2026-12-28T09:49:12.434Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:31.219Z",
+   "lastSuccessAt": "2026-12-28T11:24:31.219Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
-  {
-   "id": "7b1109aacb0c4da7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "校级·通知公告",
-   "school": "4151010649",
-   "title": "关于在2027届乐山师范学院优秀毕业生中遴选推荐顶岗支教学生为省级优秀大学毕业生的公示",
-   "url": "https://www.lsnu.edu.cn/info/1039/15451.htm",
-   "date": "2026-12-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T02:27:38.552Z",
-   "unit": "校级"
-  },
   {
    "id": "f6eb97cf0b4e1f20",
    "sourceId": "jwc-tzgg",
@@ -67,9 +52,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2027-01-20",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T02:27:56.540Z",
+   "firstSeenAt": "2026-12-28T11:24:31.221Z",
    "unit": "校级"
   },
   {
@@ -83,9 +67,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-12-28",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-22T02:30:55.721Z",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:31.221Z",
    "unit": "校级"
   },
   {
@@ -100,38 +83,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-16T06:29:38.632Z",
-   "unit": "校级"
-  },
-  {
-   "id": "c8f3ada4e7034c61",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "校级·通知公告",
-   "school": "4151010649",
-   "title": "关于拟推荐2027届“省级优秀毕业生”的公示",
-   "url": "https://www.lsnu.edu.cn/info/1039/14901.htm",
-   "date": "2026-12-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:20.739Z",
-   "unit": "校级"
-  },
-  {
-   "id": "a7aaa03a2195c68d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "校级·通知公告",
-   "school": "4151010649",
-   "title": "乐山师范学院考点2026年下半年中小学教师资格考试（面试）温馨提示",
-   "url": "https://www.lsnu.edu.cn/info/1039/14837.htm",
-   "date": "2026-11-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-06",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:20.739Z",
+   "firstSeenAt": "2026-12-28T11:24:31.221Z",
    "unit": "校级"
   }
  ]

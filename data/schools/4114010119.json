@@ -3,28 +3,13 @@
  "name": "太原师范学院",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2026-12-29T03:53:23.222Z",
- "total": 20,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 14,
  "bySource": [
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机科学与技术学院·通知公告",
-   "count": 1
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
@@ -37,38 +22,32 @@
    "count": 14
   },
   {
-   "id": "文学院",
-   "name": "文学院",
-   "sources": [
-    "文学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "计算机科学与技术学院",
-   "name": "计算机科学与技术学院",
-   "sources": [
-    "计算机科学与技术学院·通知公告"
-   ],
-   "count": 1
-  },
-  {
-   "id": "经济与管理学院",
-   "name": "经济与管理学院",
-   "sources": [
-    "经济与管理学院·通知公告"
-   ],
-   "count": 1
-  },
-  {
    "id": "地理科学学院",
    "name": "地理科学学院",
    "sources": [],
    "count": 0
   },
   {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "教师教育学院",
    "name": "教师教育学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "文学院",
+   "name": "文学院",
    "sources": [],
    "count": 0
   }
@@ -114,69 +93,14 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T01:36:27.835Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
-  },
-  "econ-tzgg": {
-   "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-28T01:36:27.138Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
-  },
-  "literature-tzgg": {
-   "name": "文学院·通知公告",
-   "checkedAt": "2026-12-28T01:36:27.138Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
-  },
-  "geo-tzgg": {
-   "name": "地理科学学院·通知公告",
-   "checkedAt": "2026-12-28T01:36:27.138Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
-  },
-  "education-tzgg": {
-   "name": "教师教育学院·通知公告",
-   "checkedAt": "2026-12-28T01:36:27.138Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
-  },
-  "cs-tzgg": {
-   "name": "计算机科学与技术学院·通知公告",
-   "checkedAt": "2026-12-28T01:36:27.138Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:10.841Z",
+   "lastSuccessAt": "2026-12-28T11:23:10.841Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 57
   }
  },
  "items": [
-  {
-   "id": "ce66c24ca4a0f94b",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机科学与技术学院·通知公告",
-   "school": "4114010119",
-   "title": "聚力科研榜样领航 —计算机科学与技术学院2026年研究生国家奖学金宣讲会圆满举办",
-   "url": "https://jsjx.tynu.edu.cn/info/1070/6100.htm",
-   "date": "2026-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:13.924Z",
-   "unit": "计算机科学与技术学院"
-  },
   {
    "id": "d9f0f8c1233e637d",
    "sourceId": "jwc-tzgg",
@@ -188,9 +112,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2025-10-23",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
   },
   {
@@ -204,9 +127,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2025-09-12",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
   },
   {
@@ -221,7 +143,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
   },
   {
@@ -236,69 +158,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
-  },
-  {
-   "id": "d85ac2a94af8a7e9",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4114010119",
-   "title": "关于评选表彰太原师范学院2025届优秀研究生毕业生的通知",
-   "url": "https://wxy.tynu.edu.cn/info/1078/7197.htm",
-   "date": "2025-05-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.924Z",
-   "unit": "文学院"
-  },
-  {
-   "id": "2370429310c86e81",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4114010119",
-   "title": "关于评选2025届本科优秀毕业生的通知",
-   "url": "https://wxy.tynu.edu.cn/info/1078/7157.htm",
-   "date": "2025-04-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.924Z",
-   "unit": "文学院"
-  },
-  {
-   "id": "cd04737060a53f14",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4114010119",
-   "title": "关于举办2025年度太原师范学院青年教师教学竞赛的通知",
-   "url": "https://wxy.tynu.edu.cn/info/1078/7177.htm",
-   "date": "2025-04-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.924Z",
-   "unit": "文学院"
-  },
-  {
-   "id": "f30357801166a6a7",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4114010119",
-   "title": "关于举办职业精英素养培训班的报名通知",
-   "url": "https://wxy.tynu.edu.cn/info/1078/7147.htm",
-   "date": "2025-04-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-04-29",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.924Z",
-   "unit": "文学院"
   },
   {
    "id": "453266164b51efad",
@@ -312,7 +173,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
   },
   {
@@ -327,7 +188,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
   },
   {
@@ -342,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
   },
   {
@@ -357,7 +218,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
   },
   {
@@ -371,9 +232,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2024-03-20",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
   },
   {
@@ -388,23 +248,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
-  },
-  {
-   "id": "1c8e7c99c8c8390f",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "school": "4114010119",
-   "title": "关于拟吸收张英杰等48名同志为中共预备党员的公示",
-   "url": "https://jgxy.tynu.edu.cn/info/1066/3970.htm",
-   "date": "2023-06-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.924Z",
-   "unit": "经济与管理学院"
   },
   {
    "id": "1c748aff9632fd42",
@@ -418,7 +263,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
   },
   {
@@ -433,7 +278,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
   },
   {
@@ -448,7 +293,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
   },
   {
@@ -463,7 +308,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
   }
  ]

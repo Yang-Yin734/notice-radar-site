@@ -3,13 +3,23 @@
  "name": "榆林学院",
  "province": "陕西省",
  "city": "榆林市",
- "generatedAt": "2026-12-29T04:35:23.108Z",
- "total": 51,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 82,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 1
+   "count": 10
+  },
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 7
   },
   {
    "sourceId": "energy-tzgg",
@@ -19,37 +29,35 @@
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
-   "count": 11
-  },
-  {
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学与化工学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 11
+   "count": 21
   },
   {
    "sourceId": "arch-tzgg",
    "sourceName": "建筑工程学院·通知公告",
-   "count": 15
+   "count": 17
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 13
   }
  ],
  "units": [
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 21
+  },
   {
    "id": "建筑工程学院",
    "name": "建筑工程学院",
    "sources": [
     "建筑工程学院·通知公告"
    ],
-   "count": 15
+   "count": 17
   },
   {
    "id": "管理学院",
@@ -57,23 +65,7 @@
    "sources": [
     "管理学院·通知公告"
    ],
-   "count": 11
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
-   "id": "信息工程学院",
-   "name": "信息工程学院",
-   "sources": [
-    "信息工程学院·通知公告"
-   ],
-   "count": 5
+   "count": 13
   },
   {
    "id": "化学与化工学院",
@@ -81,7 +73,23 @@
    "sources": [
     "化学与化工学院·通知公告"
    ],
-   "count": 4
+   "count": 10
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "信息工程学院",
+   "name": "信息工程学院",
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "能源工程学院",
@@ -90,14 +98,6 @@
     "能源工程学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -147,44 +147,241 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:12:11.429Z",
-   "lastSuccessAt": "2026-12-14T04:12:11.429Z",
+   "checkedAt": "2026-12-28T11:32:53.256Z",
+   "lastSuccessAt": "2026-12-28T11:32:53.256Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:56.565Z",
+   "lastSuccessAt": "2026-12-28T11:32:56.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 61
+  },
+  "sem-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:56.565Z",
+   "lastSuccessAt": "2026-12-28T11:32:56.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "chemeng-tzgg": {
+   "name": "化学与化工学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:56.565Z",
+   "lastSuccessAt": "2026-12-28T11:32:56.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "info-tzgg": {
+   "name": "信息工程学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:56.565Z",
+   "lastSuccessAt": "2026-12-28T11:32:56.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "energy-tzgg": {
+   "name": "能源工程学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:56.565Z",
+   "lastSuccessAt": "2026-12-28T11:32:56.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  },
+  "arch-tzgg": {
+   "name": "建筑工程学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:56.565Z",
+   "lastSuccessAt": "2026-12-28T11:32:56.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
  "items": [
   {
-   "id": "a18de7608bc5f618",
+   "id": "0176564bc70c5164",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4161011395",
-   "title": "2027年上半年陕西省全国计算机等级考试报名公告2026-12-29",
-   "url": "https://jwc.yulinu.edu.cn/info/1215/2900.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-03-29",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T04:28:24.733Z",
-   "unit": "教务"
-  },
-  {
-   "id": "6f84d1baac3e7b34",
-   "sourceId": "energy-tzgg",
-   "sourceName": "能源工程学院·通知公告",
-   "school": "4161011395",
-   "title": "关于榆林大学能源工程学院2026年硕导招生资格结果的公示",
-   "url": "https://nygcxy.yulinu.edu.cn/info/1048/1984.htm",
-   "date": "2026-07-24",
+   "title": "榆林大学2026年现代产业学院和本科教学团队拟立项名单公示2026-12-18",
+   "url": "https://jwc.yulinu.edu.cn/info/1216/2899.htm",
+   "date": "2026-12-18",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "能源工程学院"
+   "firstSeenAt": "2026-12-28T11:32:53.261Z",
+   "unit": "教务"
+  },
+  {
+   "id": "97bd480ba62f4c57",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学2026年课程建设和教材建设项目拟立项名单公示2026-12-18",
+   "url": "https://jwc.yulinu.edu.cn/info/1216/2898.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:53.261Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4cbf155aab1be391",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学2026年本科教育教学改革研究项目拟立项名单公示2026-12-16",
+   "url": "https://jwc.yulinu.edu.cn/info/1216/2896.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:53.261Z",
+   "unit": "教务"
+  },
+  {
+   "id": "15dce8bc3626cc07",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学2026年度课程思政示范课拟立项和认定名单公示2026-12-16",
+   "url": "https://jwc.yulinu.edu.cn/info/1216/2895.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:53.261Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2c240aad17e83baa",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011395",
+   "title": "喜报｜我校教师在陕西省大学数学课程教学创新竞赛中喜获佳绩2026-12-08",
+   "url": "https://jwc.yulinu.edu.cn/info/1216/2893.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:53.261Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bbd76ac2ffc538e1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学关于推荐第七届陕西本科高校教师教学创新大赛参赛名单的公示2026-11-30",
+   "url": "https://jwc.yulinu.edu.cn/info/1216/2891.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:53.261Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ee0934aa2e2d8c32",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学2026年教师教学创新大赛获奖结果的公示2026-11-23",
+   "url": "https://jwc.yulinu.edu.cn/info/1216/2889.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:53.261Z",
+   "unit": "教务"
+  },
+  {
+   "id": "015928ca8bb06277",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学关于2026年微专业拟立项建设名单的公示2026-11-17",
+   "url": "https://jwc.yulinu.edu.cn/info/1216/2883.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:53.261Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c359e3d6ae81fd81",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学关于2026年陕西省课程思政精品课程拟推荐认定名单的公示2026-11-11",
+   "url": "https://jwc.yulinu.edu.cn/info/1216/2881.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:53.261Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a926212dae8c7ef4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011395",
+   "title": "关于举办陕西省高校教师教学创新巡讲活动榆林大学专场的通知2026-10-22",
+   "url": "https://jwc.yulinu.edu.cn/info/1216/2879.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:53.261Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fa962b01724a7fe9",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "4161011395",
+   "title": "化学与化工学院关于做好2026年国庆假期学生安全教育管理工作的通知2026-09-30",
+   "url": "https://hxyhgxy.yulinu.edu.cn/info/1057/5280.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "d9e629a3c822e09d",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4161011395",
+   "title": "关于举办首届榆林市智能体应用开发大赛的通知",
+   "url": "https://xxgc.yulinu.edu.cn/info/1059/2672.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "信息工程学院"
   },
   {
    "id": "7d7fa9598c35d51f",
@@ -198,7 +395,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "能源工程学院"
+  },
+  {
+   "id": "6f84d1baac3e7b34",
+   "sourceId": "energy-tzgg",
+   "sourceName": "能源工程学院·通知公告",
+   "school": "4161011395",
+   "title": "关于榆林大学能源工程学院2026年硕导招生资格结果的公示",
+   "url": "https://nygcxy.yulinu.edu.cn/info/1048/1984.htm",
+   "date": "2026-07-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "能源工程学院"
   },
   {
@@ -213,7 +425,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "外国语学院"
   },
   {
@@ -228,7 +440,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "化学与化工学院"
   },
   {
@@ -243,8 +455,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "化学与化工学院"
+  },
+  {
+   "id": "14a50658f44c52e4",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学2027年土木水利专业硕士入学考试初试自命题科目考试大纲",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4277.htm",
+   "date": "2026-07-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
   },
   {
    "id": "1d41d4e326174da1",
@@ -258,8 +485,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "0c0b59acb87a5ac7",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学2026年土木水利专业硕士学位招生导师信息表",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4273.htm",
+   "date": "2026-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
   },
   {
    "id": "c1befcb4720b99ad",
@@ -273,7 +515,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "化学与化工学院"
   },
   {
@@ -288,7 +530,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "能源工程学院"
   },
   {
@@ -303,8 +545,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "能源工程学院"
+  },
+  {
+   "id": "6f835c5c81e2ff83",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "4161011395",
+   "title": "关于开展榆林大学化学与化工学院2026年硕士研究生导师遴选工作的通知2026-05-08",
+   "url": "https://hxyhgxy.yulinu.edu.cn/info/1057/5176.htm",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "b5938c360fa1a036",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学（原榆林学院）化学与化工学院2026年调剂硕士研究生复试公告（第六批次）2026-04-19",
+   "url": "https://hxyhgxy.yulinu.edu.cn/info/1057/5150.htm",
+   "date": "2026-04-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "化学与化工学院"
   },
   {
    "id": "53375775e9a2d883",
@@ -318,8 +590,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "145096258b4b335e",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学（原榆林学院）化学与化工学院2026年硕士研究生调剂公告（第六批次）2026-04-17",
+   "url": "https://hxyhgxy.yulinu.edu.cn/info/1057/5149.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "化学与化工学院"
   },
   {
    "id": "ffa3e8dc76fee113",
@@ -333,23 +620,68 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "化学与化工学院"
   },
   {
-   "id": "07a8fcbb0cf0b249",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
+   "id": "f054d07b7f915fd7",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
    "school": "4161011395",
-   "title": "信息工程学院2026年硕士研究生第三批“拟录取建议”名单公示",
-   "url": "https://xxgc.yulinu.edu.cn/info/1059/2572.htm",
-   "date": "2026-04-14",
+   "title": "榆林大学（原榆林学院）化学与化工学院2026年调剂硕士研究生复试公告（第五批次）2026-04-17",
+   "url": "https://hxyhgxy.yulinu.edu.cn/info/1057/5145.htm",
+   "date": "2026-04-17",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "信息工程学院"
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "580b9c39f0ca65ba",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学外国语学院2026年第二批调剂硕士研究生复试公告",
+   "url": "https://wgyxy.yulinu.edu.cn/info/1104/5752.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "be9d1a0af4b7670c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学（原榆林学院）外国语学院2026年硕士研究生招生第二批调剂公告",
+   "url": "https://wgyxy.yulinu.edu.cn/info/1104/5751.htm",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "dd9d636eb0585cca",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学（原榆林学院）化学与化工学院2026年硕士研究生调剂公告（第五批次）2026-04-15",
+   "url": "https://hxyhgxy.yulinu.edu.cn/info/1057/5141.htm",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "化学与化工学院"
   },
   {
    "id": "a3706e832c180b4d",
@@ -363,8 +695,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "07a8fcbb0cf0b249",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4161011395",
+   "title": "信息工程学院2026年硕士研究生第三批“拟录取建议”名单公示",
+   "url": "https://xxgc.yulinu.edu.cn/info/1059/2572.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "信息工程学院"
   },
   {
    "id": "1836151c6187572d",
@@ -378,7 +725,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "信息工程学院"
   },
   {
@@ -393,23 +740,68 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "信息工程学院"
   },
   {
-   "id": "74579daa66976a03",
+   "id": "82be79378d669150",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "建筑工程学院2026年研招考试第四轮调剂考生复试名单",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4076.htm",
+   "date": "2026-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "0dfde6d5032233b0",
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
    "school": "4161011395",
-   "title": "榆林学院信息工程学院2026年硕士研究生招生调剂加试结果公示",
-   "url": "https://xxgc.yulinu.edu.cn/info/1059/2577.htm",
-   "date": "2026-04-10",
+   "title": "榆林学院信息工程学院2026年硕士研究生招生第二次调剂公告",
+   "url": "https://xxgc.yulinu.edu.cn/info/1059/2575.htm",
+   "date": "2026-04-11",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "信息工程学院"
+  },
+  {
+   "id": "9c8096c8262134df",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "建筑工程学院2026年硕士研究生复试成绩及“拟录取建议”名单公示（第二批调剂）",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4074.htm",
+   "date": "2026-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "782b72f478c127c8",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "建筑工程学院2026年研招考试第三轮调剂考生复试名单",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4073.htm",
+   "date": "2026-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
   },
   {
    "id": "c4af519433ff2198",
@@ -423,7 +815,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "外国语学院"
   },
   {
@@ -438,8 +830,98 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "信息工程学院"
+  },
+  {
+   "id": "74579daa66976a03",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林学院信息工程学院2026年硕士研究生招生调剂加试结果公示",
+   "url": "https://xxgc.yulinu.edu.cn/info/1059/2577.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "16d2fe33986c0146",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "建筑工程学院2026年硕士研究生复试成绩及“拟录取建议”名单公示（第一批调剂）",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4069.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "067bd744b6662134",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学外国语学院2026年调剂硕士研究生复试公告",
+   "url": "https://wgyxy.yulinu.edu.cn/info/1104/5747.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "09b949148eb4cdb8",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "建筑工程学院2026年研招考试第二轮调剂考生复试名单",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4071.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "38f1146036700b49",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "建筑工程学院2026年研招考试第一轮调剂考生复试名单",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4068.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "1790306083b18540",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学外国语学院2026年硕士研究生调剂公告",
+   "url": "https://wgyxy.yulinu.edu.cn/info/1104/5739.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "外国语学院"
   },
   {
    "id": "0977bf0ad1c80757",
@@ -453,8 +935,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "eddda59efd062426",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林大学（原榆林学院）建筑工程学院2026年硕士研究生调剂公告",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4050.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "16658022a8b0f494",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "建筑工程学院2026年硕士研究生复试成绩及“拟录取建议”名单公示",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4026.htm",
+   "date": "2026-03-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
   },
   {
    "id": "3922d1f7eae510c3",
@@ -468,7 +980,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "外国语学院"
   },
   {
@@ -483,7 +995,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "外国语学院"
   },
   {
@@ -498,7 +1010,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "外国语学院"
   },
   {
@@ -513,8 +1025,158 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "3ccb3bd34202b392",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "建筑工程学院2025年硕士研究生复试成绩及“拟录取建议”名单公示（土木工程第三批调剂）",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/3440.htm",
+   "date": "2025-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "0945b4f2da05bdd9",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "建筑工程学院2025年硕士研究生复试成绩及“拟录取建议”名单公示（第二批调剂）",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/3429.htm",
+   "date": "2025-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "cf05ce0297cbdf3e",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "建筑工程学院2025年研招考试土木工程（085901）第三轮调剂考生复试名单",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/3439.htm",
+   "date": "2025-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "59073267e88e4e0a",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "建筑工程学院2025年研招考试第二轮调剂考生复试名单",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/3419.htm",
+   "date": "2025-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "86876ebb3c5f94d3",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林学院外国语学院2025年调剂硕士研究生复试公告",
+   "url": "https://wgyxy.yulinu.edu.cn/info/1104/5579.htm",
+   "date": "2025-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "f1c6b9ff3fe2c8ab",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "建筑工程学院2025年硕士研究生复试成绩及“拟录取建议”名单公示（第一批调剂）",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/3416.htm",
+   "date": "2025-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "f9af8b7f2f3b0b41",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "建筑工程学院2025年研招考试土木工程（085901）第一轮调剂考生复试名单",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/3415.htm",
+   "date": "2025-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "84d4c73a71c86995",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林学院管理学院2025年硕士研究生招生调剂公告",
+   "url": "https://glxy.yulinu.edu.cn/info/1181/4838.htm",
+   "date": "2025-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "b2d99a1a4d054285",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林学院外国语学院2025年硕士研究生调剂公告",
+   "url": "https://wgyxy.yulinu.edu.cn/info/1104/5558.htm",
+   "date": "2025-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "7c81175b26659fea",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林学院建筑工程学院2025年硕士研究生调剂公告",
+   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/3397.htm",
+   "date": "2025-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "建筑工程学院"
   },
   {
    "id": "e458784b259131fb",
@@ -528,7 +1190,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "管理学院"
   },
   {
@@ -543,7 +1205,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "管理学院"
   },
   {
@@ -558,7 +1220,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "外国语学院"
   },
   {
@@ -573,7 +1235,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "管理学院"
   },
   {
@@ -588,7 +1250,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "管理学院"
   },
   {
@@ -603,7 +1265,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "管理学院"
   },
   {
@@ -618,7 +1280,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "管理学院"
   },
   {
@@ -633,7 +1295,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "99a54e44afea6f31",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4161011395",
+   "title": "榆林学院管理学院2024年硕士研究生招生调剂公告",
+   "url": "https://glxy.yulinu.edu.cn/info/1181/3935.htm",
+   "date": "2024-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "管理学院"
   },
   {
@@ -648,7 +1325,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "管理学院"
   },
   {
@@ -663,7 +1340,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "管理学院"
   },
   {
@@ -678,218 +1355,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "管理学院"
-  },
-  {
-   "id": "0945b4f2da05bdd9",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "建筑工程学院2025年硕士研究生复试成绩及“拟录取建议”名单公示（第二批调剂）",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/3429.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
-  },
-  {
-   "id": "09b949148eb4cdb8",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "建筑工程学院2026年研招考试第二轮调剂考生复试名单",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4071.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
-  },
-  {
-   "id": "0c0b59acb87a5ac7",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "榆林大学2026年土木水利专业硕士学位招生导师信息表",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4273.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
-  },
-  {
-   "id": "14a50658f44c52e4",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "榆林大学2027年土木水利专业硕士入学考试初试自命题科目考试大纲",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4277.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
-  },
-  {
-   "id": "16658022a8b0f494",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "建筑工程学院2026年硕士研究生复试成绩及“拟录取建议”名单公示",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4026.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
-  },
-  {
-   "id": "16d2fe33986c0146",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "建筑工程学院2026年硕士研究生复试成绩及“拟录取建议”名单公示（第一批调剂）",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4069.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
-  },
-  {
-   "id": "38f1146036700b49",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "建筑工程学院2026年研招考试第一轮调剂考生复试名单",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4068.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
-  },
-  {
-   "id": "3ccb3bd34202b392",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "建筑工程学院2025年硕士研究生复试成绩及“拟录取建议”名单公示（土木工程第三批调剂）",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/3440.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
-  },
-  {
-   "id": "59073267e88e4e0a",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "建筑工程学院2025年研招考试第二轮调剂考生复试名单",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/3419.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
-  },
-  {
-   "id": "782b72f478c127c8",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "建筑工程学院2026年研招考试第三轮调剂考生复试名单",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4073.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
-  },
-  {
-   "id": "82be79378d669150",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "建筑工程学院2026年研招考试第四轮调剂考生复试名单",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4076.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
-  },
-  {
-   "id": "9c8096c8262134df",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "建筑工程学院2026年硕士研究生复试成绩及“拟录取建议”名单公示（第二批调剂）",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/4074.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
-  },
-  {
-   "id": "cf05ce0297cbdf3e",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "建筑工程学院2025年研招考试土木工程（085901）第三轮调剂考生复试名单",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/3439.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
-  },
-  {
-   "id": "f1c6b9ff3fe2c8ab",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "school": "4161011395",
-   "title": "建筑工程学院2025年硕士研究生复试成绩及“拟录取建议”名单公示（第一批调剂）",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/3416.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
   },
   {
    "id": "f640d8e8d7abbb37",
@@ -903,23 +1370,68 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
    "unit": "外国语学院"
   },
   {
-   "id": "f9af8b7f2f3b0b41",
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
+   "id": "c190b2a6063321aa",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
    "school": "4161011395",
-   "title": "建筑工程学院2025年研招考试土木工程（085901）第一轮调剂考生复试名单",
-   "url": "https://jzgcxy.yulinu.edu.cn/info/1018/3415.htm",
+   "title": "教学改革",
+   "url": "https://wgyxy.yulinu.edu.cn/newlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1066",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:22.695Z",
-   "unit": "建筑工程学院"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e5e95daff57aaf36",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161011395",
+   "title": "课程建设",
+   "url": "https://wgyxy.yulinu.edu.cn/newlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1067",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "14ef8d7ac7697396",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161011395",
+   "title": "实践教学",
+   "url": "https://wgyxy.yulinu.edu.cn/newlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1068",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e0d785cad5b0e218",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161011395",
+   "title": "研究生通知",
+   "url": "https://wgyxy.yulinu.edu.cn/newlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1104",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:56.572Z",
+   "unit": "外国语学院"
   }
  ]
 }

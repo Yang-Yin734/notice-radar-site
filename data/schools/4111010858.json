@@ -3,7 +3,7 @@
  "name": "北京科技职业大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-29T03:53:09.134Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 7,
  "bySource": [
   {
@@ -30,7 +30,16 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:22:59.917Z",
+   "lastSuccessAt": "2026-12-28T11:22:59.917Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  }
+ },
  "items": [
   {
    "id": "38232839a16cd699",
@@ -44,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T00:20:14.695Z",
+   "firstSeenAt": "2026-12-28T11:22:59.923Z",
    "unit": "教务"
   },
   {
@@ -59,7 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T00:20:14.695Z",
+   "firstSeenAt": "2026-12-28T11:22:59.923Z",
    "unit": "教务"
   },
   {
@@ -74,7 +83,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T00:20:14.695Z",
+   "firstSeenAt": "2026-12-28T11:22:59.923Z",
    "unit": "教务"
   },
   {
@@ -89,7 +98,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T00:20:14.695Z",
+   "firstSeenAt": "2026-12-28T11:22:59.923Z",
    "unit": "教务"
   },
   {
@@ -104,7 +113,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T00:20:14.695Z",
+   "firstSeenAt": "2026-12-28T11:22:59.923Z",
    "unit": "教务"
   },
   {
@@ -119,7 +128,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T00:20:14.695Z",
+   "firstSeenAt": "2026-12-28T11:22:59.923Z",
    "unit": "教务"
   },
   {
@@ -133,9 +142,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-03-11",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T00:20:14.695Z",
+   "firstSeenAt": "2026-12-28T11:22:59.923Z",
    "unit": "教务"
   }
  ]

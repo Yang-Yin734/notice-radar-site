@@ -3,33 +3,38 @@
  "name": "广东金融学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-29T03:54:53.705Z",
- "total": 29,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 56,
  "bySource": [
   {
    "sourceId": "math-tzgg",
    "sourceName": "金融数学与统计学院·通知公告",
-   "count": 7
+   "count": 9
   },
   {
    "sourceId": "cjcm-tzgg",
    "sourceName": "财经与新媒体学院·通知公告",
-   "count": 5
+   "count": 8
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
   },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
-   "count": 13
+   "count": 17
   },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "外国语言与文化学院·通知公告",
-   "count": 3
+   "count": 11
   },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 1
+   "count": 7
   }
  ],
  "units": [
@@ -39,23 +44,7 @@
    "sources": [
     "计算机学院·通知公告"
    ],
-   "count": 13
-  },
-  {
-   "id": "金融数学与统计学院",
-   "name": "金融数学与统计学院",
-   "sources": [
-    "金融数学与统计学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
-   "id": "财经与新媒体学院",
-   "name": "财经与新媒体学院",
-   "sources": [
-    "财经与新媒体学院·通知公告"
-   ],
-   "count": 5
+   "count": 17
   },
   {
    "id": "外国语言与文化学院",
@@ -63,7 +52,23 @@
    "sources": [
     "外国语言与文化学院·通知公告"
    ],
-   "count": 3
+   "count": 11
+  },
+  {
+   "id": "金融数学与统计学院",
+   "name": "金融数学与统计学院",
+   "sources": [
+    "金融数学与统计学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "财经与新媒体学院",
+   "name": "财经与新媒体学院",
+   "sources": [
+    "财经与新媒体学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "法学院",
@@ -71,13 +76,15 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 1
+   "count": 7
   },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -129,40 +136,40 @@
   },
   "cs-tzgg": {
    "name": "计算机学院·通知公告",
-   "checkedAt": "2026-12-28T09:42:10.565Z",
-   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "checkedAt": "2026-12-28T11:32:43.449Z",
+   "lastSuccessAt": "2026-12-28T11:32:43.449Z",
    "outcome": "ok",
    "status": 200,
    "items": 25
   },
   "chem-tzgg": {
    "name": "外国语言与文化学院·通知公告",
-   "checkedAt": "2026-12-28T09:42:10.565Z",
-   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "checkedAt": "2026-12-28T11:32:43.449Z",
+   "lastSuccessAt": "2026-12-28T11:32:43.449Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "math-tzgg": {
    "name": "金融数学与统计学院·通知公告",
-   "checkedAt": "2026-12-28T09:42:10.565Z",
-   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "checkedAt": "2026-12-28T11:32:43.449Z",
+   "lastSuccessAt": "2026-12-28T11:32:43.449Z",
    "outcome": "ok",
    "status": 200,
    "items": 30
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-28T09:42:10.565Z",
-   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "checkedAt": "2026-12-28T11:32:43.449Z",
+   "lastSuccessAt": "2026-12-28T11:32:43.449Z",
    "outcome": "ok",
    "status": 200,
    "items": 44
   },
   "cjcm-tzgg": {
    "name": "财经与新媒体学院·通知公告",
-   "checkedAt": "2026-12-28T09:42:10.565Z",
-   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "checkedAt": "2026-12-28T11:32:43.449Z",
+   "lastSuccessAt": "2026-12-28T11:32:43.449Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
@@ -180,9 +187,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2027-10-31",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "金融数学与统计学院"
   },
   {
@@ -197,8 +203,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "财经与新媒体学院"
+  },
+  {
+   "id": "51effce1805a239f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011540",
+   "title": "【会议通知】第二十七届全国高等学校经管类专业实验室建设暨经济管理实验教学示范中心建设研讨会",
+   "url": "https://www.gduf.edu.cn/info/1040/15011.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:41.049Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5888043388e2de0d",
+   "sourceId": "cjcm-tzgg",
+   "sourceName": "财经与新媒体学院·通知公告",
+   "school": "4144011540",
+   "title": "2026年广东省大学生写作大赛广东金融学院初赛通知",
+   "url": "https://mp.weixin.qq.com/s/qjWdhRZ5u5MouHIEtM47jw",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "财经与新媒体学院"
+  },
+  {
+   "id": "801fe799581b2f69",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011540",
+   "title": "广东省研究生学术论坛——应用经济学分论坛征稿通知",
+   "url": "https://www.gduf.edu.cn/info/1040/14977.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:41.049Z",
+   "unit": "教务"
   },
   {
    "id": "7cf828b586b5034f",
@@ -211,9 +262,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-10-12",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "金融数学与统计学院"
   },
   {
@@ -228,7 +278,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "计算机学院"
   },
   {
@@ -243,8 +293,83 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "计算机学院"
+  },
+  {
+   "id": "c3b1fa58ca7a3055",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言与文化学院·通知公告",
+   "school": "4144011540",
+   "title": "2026年广东省研究生学术论坛暨第四届行业话语与翻译论坛二号通知",
+   "url": "https://wyx.gduf.edu.cn/info/1068/3532.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "外国语言与文化学院"
+  },
+  {
+   "id": "4d1cbafd633b2d41",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011540",
+   "title": "第四届大湾区数字金融年会暨广东金融学院2026年金融高质量发展论坛会议通知暨征文启事（第二轮）",
+   "url": "https://www.gduf.edu.cn/info/1040/14926.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:41.049Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f43018b4e01ea33e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011540",
+   "title": "巡视公告",
+   "url": "https://www.gduf.edu.cn/info/1040/14882.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:41.049Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f3c9fd08c4f08c6a",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言与文化学院·通知公告",
+   "school": "4144011540",
+   "title": "2026年秋季广东金融学院英语强基班招生通知",
+   "url": "https://wyx.gduf.edu.cn/info/1068/3509.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "外国语言与文化学院"
+  },
+  {
+   "id": "545ae3a9c8a85538",
+   "sourceId": "cjcm-tzgg",
+   "sourceName": "财经与新媒体学院·通知公告",
+   "school": "4144011540",
+   "title": "职通车 | 征集实习就业岗位，助力财新学子职场启航！",
+   "url": "https://mp.weixin.qq.com/s/6s7K_fFbZpX3r2R3pCydtw",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "财经与新媒体学院"
   },
   {
    "id": "26e83183c00e9008",
@@ -258,7 +383,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "金融数学与统计学院"
   },
   {
@@ -273,7 +398,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "金融数学与统计学院"
   },
   {
@@ -287,9 +412,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-05-19",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "金融数学与统计学院"
   },
   {
@@ -304,7 +428,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "金融数学与统计学院"
   },
   {
@@ -319,7 +443,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "财经与新媒体学院"
   },
   {
@@ -334,7 +458,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "财经与新媒体学院"
   },
   {
@@ -349,23 +473,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "外国语言与文化学院"
-  },
-  {
-   "id": "07814d3f236f2fbd",
-   "sourceId": "math-tzgg",
-   "sourceName": "金融数学与统计学院·通知公告",
-   "school": "4144011540",
-   "title": "金融数学与统计学院2026年转专业拟同意转入学生名单公示",
-   "url": "https://jrsx.gduf.edu.cn/info/1045/3537.htm",
-   "date": "2026-04-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
-   "unit": "金融数学与统计学院"
   },
   {
    "id": "986bd719e39cae03",
@@ -379,8 +488,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "计算机学院"
+  },
+  {
+   "id": "07814d3f236f2fbd",
+   "sourceId": "math-tzgg",
+   "sourceName": "金融数学与统计学院·通知公告",
+   "school": "4144011540",
+   "title": "金融数学与统计学院2026年转专业拟同意转入学生名单公示",
+   "url": "https://jrsx.gduf.edu.cn/info/1045/3537.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "金融数学与统计学院"
   },
   {
    "id": "f2a0b905c9f25c11",
@@ -394,7 +518,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "财经与新媒体学院"
   },
   {
@@ -409,8 +533,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "财经与新媒体学院"
+  },
+  {
+   "id": "09f2df8ba424bbf6",
+   "sourceId": "cjcm-tzgg",
+   "sourceName": "财经与新媒体学院·通知公告",
+   "school": "4144011540",
+   "title": "融汇廿载·智启新程 | 广东金融学院财经与新媒体学院办学20周年庆典公告（第1号）",
+   "url": "https://mp.weixin.qq.com/s/w4Dnj9HMvR74b-tJbOZVZA",
+   "date": "2026-03-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "财经与新媒体学院"
+  },
+  {
+   "id": "d7277957abae46bf",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言与文化学院·通知公告",
+   "school": "4144011540",
+   "title": "2026年春季广东金融学院英语强基班招生通知",
+   "url": "https://wyx.gduf.edu.cn/info/1068/3365.htm",
+   "date": "2026-03-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "外国语言与文化学院"
+  },
+  {
+   "id": "e80f6d5ec25d925c",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言与文化学院·通知公告",
+   "school": "4144011540",
+   "title": "第二届粤港澳对外经济话语研究暨金融翻译事业发展论坛（二号通知）",
+   "url": "https://wyx.gduf.edu.cn/info/1068/3259.htm",
+   "date": "2025-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "外国语言与文化学院"
   },
   {
    "id": "8da8b658982fb445",
@@ -424,8 +593,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "外国语言与文化学院"
+  },
+  {
+   "id": "16f8e49f31fd987d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言与文化学院·通知公告",
+   "school": "4144011540",
+   "title": "广东金融学院2025年英语强基班招生通知",
+   "url": "https://wyx.gduf.edu.cn/info/1068/3174.htm",
+   "date": "2025-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "外国语言与文化学院"
+  },
+  {
+   "id": "7892d59445b51e25",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4144011540",
+   "title": "法学院2024级涉外法律人才创新实验班补录通知2025-09-04",
+   "url": "https://flx.gduf.edu.cn/info/1140/2853.htm",
+   "date": "2025-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "法学院"
   },
   {
    "id": "1fcd3418210089f4",
@@ -439,7 +638,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "外国语言与文化学院"
+  },
+  {
+   "id": "81d940f2bac1ead3",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言与文化学院·通知公告",
+   "school": "4144011540",
+   "title": "广东金融学院外国语言与文化学院金融专业素养提升课程第二期组织方案",
+   "url": "https://wyx.gduf.edu.cn/info/1068/3094.htm",
+   "date": "2025-06-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "外国语言与文化学院"
   },
   {
@@ -454,7 +668,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "计算机学院"
   },
   {
@@ -469,7 +683,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "计算机学院"
   },
   {
@@ -484,8 +698,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "计算机学院"
+  },
+  {
+   "id": "d9a2a7182b39419c",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言与文化学院·通知公告",
+   "school": "4144011540",
+   "title": "广东金融学院2025年翻译硕士研究生招生 （调剂）复试录取工作安排",
+   "url": "https://wyx.gduf.edu.cn/info/1068/3019.htm",
+   "date": "2025-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "外国语言与文化学院"
+  },
+  {
+   "id": "756867334a58d75d",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4144011540",
+   "title": "广东金融学院 2025 年法律硕士研究生招生调剂复试安排2025-04-07",
+   "url": "https://flx.gduf.edu.cn/info/1140/2813.htm",
+   "date": "2025-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "4c3866a0358d4bee",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言与文化学院·通知公告",
+   "school": "4144011540",
+   "title": "广东金融学院外国语言与文化学院金融专业素养提升课程组织方案",
+   "url": "https://wyx.gduf.edu.cn/info/1068/2933.htm",
+   "date": "2024-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "外国语言与文化学院"
   },
   {
    "id": "2b66f3d7f3d73759",
@@ -499,7 +758,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "2753475db6a29abc",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4144011540",
+   "title": "法学院2023级全日制涉外法律人才创新实验班补录通知2024-08-23",
+   "url": "https://flx.gduf.edu.cn/info/1140/2598.htm",
+   "date": "2024-08-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "法学院"
   },
   {
@@ -514,7 +788,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "计算机学院"
   },
   {
@@ -529,7 +803,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "计算机学院"
   },
   {
@@ -544,7 +818,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "计算机学院"
   },
   {
@@ -559,7 +833,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "计算机学院"
   },
   {
@@ -574,7 +848,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "计算机学院"
   },
   {
@@ -589,7 +863,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "6241f01a090414c8",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "关于申报2019-2020学年第一学期通识选修课的通知",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/2276.htm",
+   "date": "2019-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "8014f45e500d588f",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "北教学楼教师休息室安排情况表",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/2279.htm",
+   "date": "2019-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "计算机学院"
   },
   {
@@ -603,10 +907,114 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2019-09-17",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:31.604Z",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
    "unit": "计算机学院"
+  },
+  {
+   "id": "12d046d9783fbaae",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "关于做好2019-2020学年第一学期教材选用工作的通知",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/2277.htm",
+   "date": "2019-07-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "478f0b77a5a3073e",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "专业教学",
+   "url": "https://xxgc.gduf.edu.cn/zyjx/jxgl.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "110c7bdc5622dc2a",
+   "sourceId": "math-tzgg",
+   "sourceName": "金融数学与统计学院·通知公告",
+   "school": "4144011540",
+   "title": "专业教学",
+   "url": "https://jrsx.gduf.edu.cn/index/%3Cspan%20style='color:red;font-size:9pt'%3E%E8%BD%AC%E6%8D%A2%E9%93%BE%E6%8E%A5%E9%94%99%E8%AF%AF%3C/span%3E",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "金融数学与统计学院"
+  },
+  {
+   "id": "27951e7601074c7d",
+   "sourceId": "math-tzgg",
+   "sourceName": "金融数学与统计学院·通知公告",
+   "school": "4144011540",
+   "title": "通知公告",
+   "url": "https://jrsx.gduf.edu.cn/index/tzgg.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "金融数学与统计学院"
+  },
+  {
+   "id": "ab8233113ca99b2a",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4144011540",
+   "title": "专业教学",
+   "url": "https://flx.gduf.edu.cn/zyjx.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "79a4726e6eeeca30",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4144011540",
+   "title": "通知公告",
+   "url": "https://flx.gduf.edu.cn/tzgg/tzgg.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "5a40b67cb2b478ea",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4144011540",
+   "title": "社会实践",
+   "url": "https://flx.gduf.edu.cn/yjsjy/shsj.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:43.455Z",
+   "unit": "法学院"
   }
  ]
 }

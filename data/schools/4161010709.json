@@ -3,23 +3,28 @@
  "name": "西安工程大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-29T03:55:21.188Z",
- "total": 29,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 45,
  "bySource": [
   {
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
-   "count": 5
+   "count": 3
   },
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息学院·通知公告",
-   "count": 11
+   "count": 12
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 9
   },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 9
+   "count": 17
   },
   {
    "sourceId": "cs-tzgg",
@@ -29,28 +34,28 @@
  ],
  "units": [
   {
-   "id": "电子信息学院",
-   "name": "电子信息学院",
-   "sources": [
-    "电子信息学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
    "sources": [
     "马克思主义学院·通知公告"
    ],
-   "count": 9
+   "count": 17
   },
   {
-   "id": "管理学院",
-   "name": "管理学院",
+   "id": "电子信息学院",
+   "name": "电子信息学院",
    "sources": [
-    "管理学院·通知公告"
+    "电子信息学院·通知公告"
    ],
-   "count": 5
+   "count": 12
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "计算机科学学院",
@@ -61,10 +66,12 @@
    "count": 4
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -102,29 +109,46 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:11:52.645Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:49.607Z",
+   "lastSuccessAt": "2026-12-28T11:32:49.607Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "ee-tzgg": {
+   "name": "电子信息学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:51.253Z",
+   "lastSuccessAt": "2026-12-28T11:32:51.253Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 26
+  },
+  "sem-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:51.253Z",
+   "lastSuccessAt": "2026-12-28T11:32:51.253Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 11
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:51.253Z",
+   "lastSuccessAt": "2026-12-28T11:32:51.253Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 59
+  },
+  "cs-tzgg": {
+   "name": "计算机科学学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:51.253Z",
+   "lastSuccessAt": "2026-12-28T11:32:51.253Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
-  {
-   "id": "93b5f673cf92a235",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4161010709",
-   "title": "公示",
-   "url": "https://guanlixy.xpu.edu.cn/info/1418/45891.htm",
-   "date": "2026-12-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-22T06:28:41.251Z",
-   "unit": "管理学院"
-  },
   {
    "id": "3b24a523b3d206a8",
    "sourceId": "sem-tzgg",
@@ -137,11 +161,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T08:28:41.862Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "管理学院"
   },
   {
-   "id": "5897a849d7b5374a",
+   "id": "db30fcd7f752f782",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息学院·通知公告",
    "school": "4161010709",
@@ -151,9 +175,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-12-07",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "电子信息学院"
   },
   {
@@ -161,18 +184,18 @@
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4161010709",
-   "title": "2027年全国高校商业精英挑战赛品牌策划竞赛西安工程大学校内选拔赛通知",
+   "title": "全国高校商业精英挑战赛品牌策划竞赛校内选拔赛通知",
    "url": "https://guanlixy.xpu.edu.cn/info/1418/14941.htm",
    "date": "2026-11-23",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "管理学院"
   },
   {
-   "id": "47cacee4c90158f0",
+   "id": "5d31d49b407c7ad4",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息学院·通知公告",
    "school": "4161010709",
@@ -182,13 +205,12 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-11-19",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "电子信息学院"
   },
   {
-   "id": "248bd3501030d35a",
+   "id": "64c8e299ec1e9602",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息学院·通知公告",
    "school": "4161010709",
@@ -199,27 +221,26 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "电子信息学院"
   },
   {
-   "id": "bff1213584cbafa9",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子信息学院·通知公告",
+   "id": "a3056851f1724b92",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4161010709",
-   "title": "关于2026-2027学年本科生国家助学金评审名单公示",
-   "url": "https://dxxy.xpu.edu.cn/info/1076/7311.htm",
-   "date": "2026-10-30",
+   "title": "关于金花校区采暖试水的通知",
+   "url": "https://www.xpu.edu.cn/info/1020/29549.htm",
+   "date": "2026-11-02",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-11-03",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
-   "unit": "电子信息学院"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:49.611Z",
+   "unit": "教务"
   },
   {
-   "id": "d10bb1e8fcadee31",
+   "id": "dac08e1975add3d7",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息学院·通知公告",
    "school": "4161010709",
@@ -230,11 +251,41 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "电子信息学院"
   },
   {
-   "id": "60bb97374c69f396",
+   "id": "cd0674879168de73",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息学院·通知公告",
+   "school": "4161010709",
+   "title": "关于2026-2027学年本科生国家助学金评审名单公示",
+   "url": "https://dxxy.xpu.edu.cn/info/1076/7311.htm",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "电子信息学院"
+  },
+  {
+   "id": "d22af9fc57e1c942",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "关于2026年研究生学业奖学金评审结果的公示",
+   "url": "https://mkszy.xpu.edu.cn/info/1061/3558.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "cd13b1d020c18656",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息学院·通知公告",
    "school": "4161010709",
@@ -244,10 +295,24 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-11-03",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "电子信息学院"
+  },
+  {
+   "id": "fef4d41963cc3143",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010709",
+   "title": "关于临潼校区采暖试水检漏的通知",
+   "url": "https://www.xpu.edu.cn/info/1020/29548.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:49.611Z",
+   "unit": "教务"
   },
   {
    "id": "fc9bec8f0b2aab65",
@@ -261,27 +326,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "管理学院"
   },
   {
-   "id": "190025e09691712f",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4161010709",
-   "title": "2027 年研考西安工程大学考点（6117）网上报名公告",
-   "url": "https://yzw.xpu.edu.cn/info/1033/2913.htm",
-   "date": "2026-10-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-20",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "74f7d8c98318007a",
+   "id": "d9732281672df98d",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息学院·通知公告",
    "school": "4161010709",
@@ -292,11 +341,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "电子信息学院"
   },
   {
-   "id": "0e049b7618777f93",
+   "id": "df117291c18d954b",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息学院·通知公告",
    "school": "4161010709",
@@ -306,13 +355,12 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-09-23",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "电子信息学院"
   },
   {
-   "id": "25d4797ae1280621",
+   "id": "c1a54d208d5c22fc",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息学院·通知公告",
    "school": "4161010709",
@@ -323,8 +371,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "电子信息学院"
+  },
+  {
+   "id": "f7ba83885ae8eadd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010709",
+   "title": "关于2026年中秋节、国庆节放假安排的通知",
+   "url": "https://www.xpu.edu.cn/info/1020/29210.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:49.611Z",
+   "unit": "教务"
   },
   {
    "id": "6a7e8940c2d9f441",
@@ -338,11 +401,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "电子信息学院"
   },
   {
-   "id": "c5a7acd203de30d0",
+   "id": "452662698ed9c687",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息学院·通知公告",
    "school": "4161010709",
@@ -353,8 +416,308 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "电子信息学院"
+  },
+  {
+   "id": "15c8d777ac447efc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010709",
+   "title": "关于征集第十五届西北联大与中国高等教育发展论坛参会论文的通知",
+   "url": "https://www.xpu.edu.cn/info/1020/29022.htm",
+   "date": "2026-08-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:49.611Z",
+   "unit": "教务"
+  },
+  {
+   "id": "71c4e7fad1c6394d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010709",
+   "title": "关于2026年暑期轮休及相关工作安排的通知",
+   "url": "https://www.xpu.edu.cn/info/1020/28863.htm",
+   "date": "2026-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:49.611Z",
+   "unit": "教务"
+  },
+  {
+   "id": "120505005f9388c9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010709",
+   "title": "西安工程大学第十五届“挑战杯”中国大学生创业计划竞赛作品校内公示",
+   "url": "https://www.xpu.edu.cn/info/1020/28655.htm",
+   "date": "2026-06-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:49.611Z",
+   "unit": "教务"
+  },
+  {
+   "id": "be0dc0c7b95e7200",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010709",
+   "title": "关于2026年端午节放假安排的通知",
+   "url": "https://www.xpu.edu.cn/info/1020/28565.htm",
+   "date": "2026-06-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:49.611Z",
+   "unit": "教务"
+  },
+  {
+   "id": "06eb0eb5584e658e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010709",
+   "title": "关于开展第二届“兰台筑梦·西工程大记忆”档案与校史知识竞答的通知",
+   "url": "https://www.xpu.edu.cn/info/1020/28516.htm",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:49.611Z",
+   "unit": "教务"
+  },
+  {
+   "id": "aebfd00a8a26e670",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010709",
+   "title": "关于校医院启用实名制就诊的通知",
+   "url": "https://www.xpu.edu.cn/info/1020/28452.htm",
+   "date": "2026-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:49.611Z",
+   "unit": "教务"
+  },
+  {
+   "id": "31fed4a977c1154e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "马克思主义学院2026年硕士研究生复试结果公示",
+   "url": "https://mkszy.xpu.edu.cn/info/1061/3329.htm",
+   "date": "2026-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "3c648f6cf68df8e5",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "关于2025年研究生学业奖学金评审结果的公示",
+   "url": "https://mkszy.xpu.edu.cn/info/1061/3200.htm",
+   "date": "2025-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "18b753aeff0b6cd3",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "关于马克思主义学院2024—2025学年研究生国家奖学金拟推选结果公示",
+   "url": "https://mkszy.xpu.edu.cn/info/1061/3158.htm",
+   "date": "2025-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "48b429d0ccfcf4aa",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "马克思主义学院2025年硕士研究生复试结果公示",
+   "url": "https://mkszy.xpu.edu.cn/info/1061/2976.htm",
+   "date": "2025-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "6b34bbd5b2a29a96",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "关于2024年研究生学业奖学金评审结果的公示",
+   "url": "https://mkszy.xpu.edu.cn/info/1061/2874.htm",
+   "date": "2024-11-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "44fe7a6d9db6faeb",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "马克思主义学院硕士研究生招生考试大纲（适用于2025级考生）",
+   "url": "https://mkszy.xpu.edu.cn/info/1061/2846.htm",
+   "date": "2024-10-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "6e7308de8dcc5381",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "关于印发《西安工程大学差旅费管理办法（修订版）》的通知",
+   "url": "https://mkszy.xpu.edu.cn/info/1061/2239.htm",
+   "date": "2022-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "9630764db06de3e8",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息学院·通知公告",
+   "school": "4161010709",
+   "title": "新闻公告",
+   "url": "https://dxxy.xpu.edu.cn/xwgg/xyxw.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "电子信息学院"
+  },
+  {
+   "id": "e34f9bf40e9cbafc",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "教学工作",
+   "url": "https://mkszy.xpu.edu.cn/jxgz1.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "2fa5f87861eb3e03",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "教学动态",
+   "url": "https://mkszy.xpu.edu.cn/jxgz1/jxdt.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "5ae22d7f915a40e7",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "课程建设",
+   "url": "https://mkszy.xpu.edu.cn/jxgz1/kcjs.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "0bc19bb1573dc3c0",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "教学项目成果",
+   "url": "https://mkszy.xpu.edu.cn/jxgz1/jxxmcg.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "85c4949c0ddf4962",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "教学获奖及荣誉",
+   "url": "https://mkszy.xpu.edu.cn/jxgz1/jxhjjry.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "911d78400d926ac6",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010709",
+   "title": "精品课程",
+   "url": "https://mkszy.xpu.edu.cn/jxgz1/jpkc.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "0edab45963978f0d",
@@ -368,22 +731,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:29:28.412Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "18b753aeff0b6cd3",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4161010709",
-   "title": "关于马克思主义学院2024—2025学年研究生国家奖学金拟推选结果公示",
-   "url": "https://mkszy.xpu.edu.cn/info/1061/3158.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:29:28.412Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "马克思主义学院"
   },
   {
@@ -398,116 +746,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:29:28.412Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "马克思主义学院"
   },
   {
-   "id": "31fed4a977c1154e",
+   "id": "9fe35cbad4d0c1b3",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "school": "4161010709",
-   "title": "马克思主义学院2026年硕士研究生复试结果公示",
-   "url": "https://mkszy.xpu.edu.cn/info/1061/3329.htm",
+   "title": "通知公告",
+   "url": "https://mkszy.xpu.edu.cn/xwdt/tzgg.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:29:28.412Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "马克思主义学院"
   },
   {
-   "id": "3c648f6cf68df8e5",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4161010709",
-   "title": "关于2025年研究生学业奖学金评审结果的公示",
-   "url": "https://mkszy.xpu.edu.cn/info/1061/3200.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-11-04",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:29:28.412Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "44fe7a6d9db6faeb",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4161010709",
-   "title": "马克思主义学院硕士研究生招生考试大纲（适用于2025级考生）",
-   "url": "https://mkszy.xpu.edu.cn/info/1061/2846.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:29:28.412Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "48b429d0ccfcf4aa",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4161010709",
-   "title": "马克思主义学院2025年硕士研究生复试结果公示",
-   "url": "https://mkszy.xpu.edu.cn/info/1061/2976.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:29:28.412Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "6b34bbd5b2a29a96",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4161010709",
-   "title": "关于2024年研究生学业奖学金评审结果的公示",
-   "url": "https://mkszy.xpu.edu.cn/info/1061/2874.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-28",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:29:28.412Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "d22af9fc57e1c942",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4161010709",
-   "title": "关于2026年研究生学业奖学金评审结果的公示",
-   "url": "https://mkszy.xpu.edu.cn/info/1061/3558.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-11-04",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:29:28.412Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "67865acf4f275564",
+   "id": "8a098fbb20f84cc0",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学学院·通知公告",
    "school": "4161010709",
-   "title": "计算机科学学院2025-2026学年研究生学业奖学金评审结果公示",
-   "url": "https://jsjxy.xpu.edu.cn/info/1266/6865.htm",
+   "title": "计算机科学学院2026年研究生标志性学术成果奖励评审结果公示",
+   "url": "https://jsjxy.xpu.edu.cn/info/1266/6884.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2027-11-03",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "计算机科学学院"
   },
   {
@@ -522,23 +791,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
-   "unit": "计算机科学学院"
-  },
-  {
-   "id": "8a098fbb20f84cc0",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机科学学院·通知公告",
-   "school": "4161010709",
-   "title": "计算机科学学院2026年研究生标志性学术成果奖励评审结果公示",
-   "url": "https://jsjxy.xpu.edu.cn/info/1266/6884.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-11",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "计算机科学学院"
   },
   {
@@ -553,7 +806,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:01.319Z",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
+   "unit": "计算机科学学院"
+  },
+  {
+   "id": "67865acf4f275564",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学学院·通知公告",
+   "school": "4161010709",
+   "title": "计算机科学学院2025-2026学年研究生学业奖学金评审结果公示",
+   "url": "https://jsjxy.xpu.edu.cn/info/1266/6865.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:51.257Z",
    "unit": "计算机科学学院"
   }
  ]

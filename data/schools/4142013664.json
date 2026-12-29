@@ -3,7 +3,7 @@
  "name": "武汉工程科技学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-29T03:54:43.199Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 7,
  "bySource": [
   {
@@ -30,10 +30,19 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:12.102Z",
+   "lastSuccessAt": "2026-12-28T11:24:12.102Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
+  }
+ },
  "items": [
   {
-   "id": "61268e7572a6338f",
+   "id": "d3f41abb2fd5c1b6",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013664",
@@ -43,13 +52,12 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-11-22",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:46.781Z",
+   "firstSeenAt": "2026-12-28T11:24:12.105Z",
    "unit": "教务"
   },
   {
-   "id": "48e6fabd6330bc0c",
+   "id": "624b86fb54a6dc2b",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013664",
@@ -59,13 +67,12 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-09-11",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:46.781Z",
+   "firstSeenAt": "2026-12-28T11:24:12.105Z",
    "unit": "教务"
   },
   {
-   "id": "ada3bccd13c84888",
+   "id": "253e40c1132df461",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013664",
@@ -76,11 +83,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:46.781Z",
+   "firstSeenAt": "2026-12-28T11:24:12.105Z",
    "unit": "教务"
   },
   {
-   "id": "73cb294de8ee42fb",
+   "id": "b1aefa37422c2662",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013664",
@@ -91,11 +98,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:46.781Z",
+   "firstSeenAt": "2026-12-28T11:24:12.105Z",
    "unit": "教务"
   },
   {
-   "id": "29d5d981516fe173",
+   "id": "1077bf6c604b1a10",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013664",
@@ -105,13 +112,12 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-08-26",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:46.781Z",
+   "firstSeenAt": "2026-12-28T11:24:12.105Z",
    "unit": "教务"
   },
   {
-   "id": "6523fa340f7c8668",
+   "id": "3e9c9ad523e49f94",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013664",
@@ -122,11 +128,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:46.781Z",
+   "firstSeenAt": "2026-12-28T11:24:12.105Z",
    "unit": "教务"
   },
   {
-   "id": "974ee3cff525d31a",
+   "id": "45c319876d523067",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013664",
@@ -137,7 +143,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:46.781Z",
+   "firstSeenAt": "2026-12-28T11:24:12.105Z",
    "unit": "教务"
   }
  ]

@@ -3,13 +3,13 @@
  "name": "青海民族大学",
  "province": "青海省",
  "city": "西宁市",
- "generatedAt": "2026-12-29T03:55:27.475Z",
- "total": 10,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 9,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 10
+   "count": 9
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 10
+   "count": 9
   }
  ],
  "sourceCatalog": [
@@ -30,7 +30,16 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:47.671Z",
+   "lastSuccessAt": "2026-12-28T11:24:47.671Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
  "items": [
   {
    "id": "99f200db20003747",
@@ -44,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T02:28:26.531Z",
+   "firstSeenAt": "2026-12-28T11:24:47.674Z",
    "unit": "教务"
   },
   {
@@ -59,22 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:17.586Z",
-   "unit": "教务"
-  },
-  {
-   "id": "10296657c84fab40",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4163010748",
-   "title": "青海民族大学2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生名单公示",
-   "url": "https://jwc.qhmu.edu.cn/info/1045/1950.htm",
-   "date": "2026-09-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:17.586Z",
+   "firstSeenAt": "2026-12-28T11:24:47.674Z",
    "unit": "教务"
   },
   {
@@ -89,7 +83,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:17.586Z",
+   "firstSeenAt": "2026-12-28T11:24:47.674Z",
+   "unit": "教务"
+  },
+  {
+   "id": "10296657c84fab40",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4163010748",
+   "title": "青海民族大学2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生名单公示",
+   "url": "https://jwc.qhmu.edu.cn/info/1045/1950.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:47.674Z",
    "unit": "教务"
   },
   {
@@ -104,7 +113,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:17.586Z",
+   "firstSeenAt": "2026-12-28T11:24:47.674Z",
    "unit": "教务"
   },
   {
@@ -119,7 +128,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:17.586Z",
+   "firstSeenAt": "2026-12-28T11:24:47.674Z",
    "unit": "教务"
   },
   {
@@ -134,7 +143,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:17.586Z",
+   "firstSeenAt": "2026-12-28T11:24:47.674Z",
    "unit": "教务"
   },
   {
@@ -148,9 +157,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-06-23",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:17.586Z",
+   "firstSeenAt": "2026-12-28T11:24:47.674Z",
    "unit": "教务"
   },
   {
@@ -164,24 +172,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-05-20",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:17.586Z",
-   "unit": "教务"
-  },
-  {
-   "id": "6dab77f8f5d2f1a4",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4163010748",
-   "title": "青海民族大学拟推荐申报普通高等教育本科国家级规划教材公示",
-   "url": "https://jwc.qhmu.edu.cn/info/1045/1850.htm",
-   "date": "2026-01-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:17.586Z",
+   "firstSeenAt": "2026-12-28T11:24:47.674Z",
    "unit": "教务"
   }
  ]

@@ -3,51 +3,64 @@
  "name": "华东政法大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-29T03:53:45.025Z",
- "total": 37,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 71,
  "bySource": [
   {
    "sourceId": "jjjc-tzgg",
    "sourceName": "纪检监察学院·通知公告",
-   "count": 9
+   "count": 11
   },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 12
+   "count": 14
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 13
   },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外语学院·通知公告",
-   "count": 5
+   "count": 11
   },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法律学院·通知公告",
-   "count": 9
+   "count": 17
   },
   {
    "sourceId": "xssf-tzgg",
    "sourceName": "刑事法学院·通知公告",
-   "count": 2
+   "count": 5
   }
  ],
  "units": [
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 12
-  },
   {
    "id": "法律学院",
    "name": "法律学院",
    "sources": [
     "法律学院·通知公告"
    ],
-   "count": 9
+   "count": 17
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 14
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 13
   },
   {
    "id": "纪检监察学院",
@@ -55,7 +68,7 @@
    "sources": [
     "纪检监察学院·通知公告"
    ],
-   "count": 9
+   "count": 11
   },
   {
    "id": "外语学院",
@@ -63,7 +76,7 @@
    "sources": [
     "外语学院·通知公告"
    ],
-   "count": 5
+   "count": 11
   },
   {
    "id": "刑事法学院",
@@ -71,17 +84,11 @@
    "sources": [
     "刑事法学院·通知公告"
    ],
-   "count": 2
+   "count": 5
   },
   {
    "id": "公共法律服务学院",
    "name": "公共法律服务学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   }
@@ -133,62 +140,92 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T03:37:17.782Z",
-   "lastSuccessAt": "2026-12-28T01:45:55.228Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:04.010Z",
+   "lastSuccessAt": "2026-12-28T11:32:04.010Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "law-tzgg": {
    "name": "法律学院·通知公告",
-   "checkedAt": "2026-12-29T03:37:16.594Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.314Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.314Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 33
   },
   "foreign-tzgg": {
    "name": "外语学院·通知公告",
-   "checkedAt": "2026-12-29T03:37:16.594Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.314Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.314Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
   },
   "xssf-tzgg": {
    "name": "刑事法学院·通知公告",
-   "checkedAt": "2026-12-29T03:37:16.594Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.314Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.314Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-29T03:37:16.594Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.314Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.314Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "ggflfw-tzgg": {
    "name": "公共法律服务学院·通知公告",
-   "checkedAt": "2026-12-29T03:37:16.594Z",
-   "lastSuccessAt": null,
-   "outcome": "error",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.314Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.314Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "jjjc-tzgg": {
    "name": "纪检监察学院·通知公告",
-   "checkedAt": "2026-12-29T03:37:16.594Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.314Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.314Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
+  {
+   "id": "e11c020b38c81810",
+   "sourceId": "jjjc-tzgg",
+   "sourceName": "纪检监察学院·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学纪检监察学院党内法规专业2027年招收“申请-考核”制博士研究生综合考核公告",
+   "url": "https://jjjc.ecupl.edu.cn/2026/1225/c13610a230857/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "纪检监察学院"
+  },
+  {
+   "id": "ce5484dd64689e6d",
+   "sourceId": "jjjc-tzgg",
+   "sourceName": "纪检监察学院·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学纪检监察学院纪检监察学专业2027年招收“申请-考核”制博士研究生综合考核公告",
+   "url": "https://jjjc.ecupl.edu.cn/2026/1222/c13610a230740/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "纪检监察学院"
+  },
   {
    "id": "310bfc0e4f234309",
    "sourceId": "jjjc-tzgg",
@@ -201,7 +238,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-22T08:23:46.797Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "纪检监察学院"
   },
   {
@@ -216,7 +253,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "7109c3fe55035c10",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010276",
+   "title": "西澳大学-亚洲法学院协会（UWA-ALSA）2027年环境与可持续发展国际会议参会及征稿通知",
+   "url": "https://www.ecupl.edu.cn/2026/1123/c13521a229724/page.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:04.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8b76b1813ada3f3e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学第十一期青年马克思主义理论骨干研修班招生公告",
+   "url": "https://zzllb.ecupl.edu.cn/2026/1118/c13835a229547/page.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "马克思主义学院"
   },
   {
@@ -231,7 +298,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "马克思主义学院"
   },
   {
@@ -246,7 +313,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "马克思主义学院"
   },
   {
@@ -261,7 +328,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "e13b89f8b70e2e37",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4131010276",
+   "title": "高校中国共产党伟大建党精神研究中心华东政法大学分中心2026年度专项课题申报通知",
+   "url": "https://zzllb.ecupl.edu.cn/2026/1021/c13835a228595/page.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "马克思主义学院"
   },
   {
@@ -276,7 +358,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "马克思主义学院"
   },
   {
@@ -291,7 +373,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "马克思主义学院"
   },
   {
@@ -306,22 +388,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
-   "unit": "纪检监察学院"
-  },
-  {
-   "id": "3fa5b73c19f0debd",
-   "sourceId": "jjjc-tzgg",
-   "sourceName": "纪检监察学院·通知公告",
-   "school": "4131010276",
-   "title": "华东政法大学纪检监察学院2027年招收推荐免试硕士研究生（党内法规专业）复试考生名单公布",
-   "url": "https://jjjc.ecupl.edu.cn/2026/0915/c13610a227858/page.htm",
-   "date": "2026-09-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "纪检监察学院"
   },
   {
@@ -336,8 +403,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "3fa5b73c19f0debd",
+   "sourceId": "jjjc-tzgg",
+   "sourceName": "纪检监察学院·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学纪检监察学院2027年招收推荐免试硕士研究生（党内法规专业）复试考生名单公布",
+   "url": "https://jjjc.ecupl.edu.cn/2026/0915/c13610a227858/page.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "纪检监察学院"
   },
   {
    "id": "0d8953c29788d80e",
@@ -351,7 +433,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "纪检监察学院"
   },
   {
@@ -366,7 +448,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "外语学院"
   },
   {
@@ -381,7 +463,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "马克思主义学院"
   },
   {
@@ -396,7 +478,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "马克思主义学院"
   },
   {
@@ -411,7 +493,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "马克思主义学院"
   },
   {
@@ -426,7 +508,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "马克思主义学院"
   },
   {
@@ -441,8 +523,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "504a05ecdd200e29",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学松江校区打印店房屋租赁项目比选结果公告",
+   "url": "https://www.ecupl.edu.cn/2026/0408/c13521a225375/page.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:04.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cb833f26b593fb5f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学松江校区超市房屋租赁项目比选结果公告",
+   "url": "https://www.ecupl.edu.cn/2026/0408/c13521a225376/page.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:04.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9b72c7f5f52cecc4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学松江、长宁校区通讯基站房屋租赁项目招租结果公告",
+   "url": "https://www.ecupl.edu.cn/2026/0408/c13521a225377/page.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:04.014Z",
+   "unit": "教务"
   },
   {
    "id": "c06d45d70d059014",
@@ -455,9 +582,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-03-20",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "纪检监察学院"
   },
   {
@@ -472,7 +598,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "纪检监察学院"
+  },
+  {
+   "id": "1997bb2cbfe2cd0b",
+   "sourceId": "jjjc-tzgg",
+   "sourceName": "纪检监察学院·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学纪检监察学院党内法规专业2026年招收“申请-考核”制博士研究生综合考核公告",
+   "url": "https://jjjc.ecupl.edu.cn/2026/0312/c13610a224825/page.htm",
+   "date": "2026-03-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "纪检监察学院"
   },
   {
@@ -487,23 +628,83 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "纪检监察学院"
   },
   {
-   "id": "0d915002cdcb2a2c",
+   "id": "3edfeb65d6c00171",
    "sourceId": "jjjc-tzgg",
    "sourceName": "纪检监察学院·通知公告",
    "school": "4131010276",
-   "title": "华东政法大学纪检监察学院关于硕士研究生导师选聘结果的公示",
-   "url": "https://jjjc.ecupl.edu.cn/2025/1211/c13610a223663/page.htm",
-   "date": "2025-12-11",
+   "title": "华东政法大学纪检监察学院纪检监察学2026年招收“申请-考核”制博士研究生综合考核公告",
+   "url": "https://jjjc.ecupl.edu.cn/2026/0311/c13610a224781/page.htm",
+   "date": "2026-03-11",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "纪检监察学院"
+  },
+  {
+   "id": "737e3bbac5a04148",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010276",
+   "title": "关于调整校党政班子成员分工的通知",
+   "url": "https://www.ecupl.edu.cn/2026/0202/c13521a224525/page.htm",
+   "date": "2026-02-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:04.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "660089043f5d3fb7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学松江、长宁校区部分房屋租赁项目第二次公开招租公告",
+   "url": "https://www.ecupl.edu.cn/2026/0116/c13521a224290/page.htm",
+   "date": "2026-01-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:04.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3b0b9db8ba1bdc11",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学松江、长宁校区部分房屋租赁项目公开招租公告",
+   "url": "https://www.ecupl.edu.cn/2025/1216/c13521a223795/page.htm",
+   "date": "2025-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:04.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "40aa73c089b88858",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学松江、长宁校区通讯基站房屋租赁项目公开招租公告",
+   "url": "https://www.ecupl.edu.cn/2025/1216/c13521a223794/page.htm",
+   "date": "2025-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:04.014Z",
+   "unit": "教务"
   },
   {
    "id": "0a7067a8cc1aacf1",
@@ -516,25 +717,99 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2025-12-05",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "法律学院"
   },
   {
-   "id": "1f5479f05de3817f",
-   "sourceId": "jjjc-tzgg",
-   "sourceName": "纪检监察学院·通知公告",
+   "id": "b609ba67a1b94648",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4131010276",
-   "title": "首届全国纪检监察学青年学者论坛征文获奖名单公布",
-   "url": "https://jjjc.ecupl.edu.cn/2025/1114/c13610a223040/page.htm",
-   "date": "2025-11-14",
+   "title": "华东政法大学松江校区眼镜店房屋租赁项目比选结果公告",
+   "url": "https://www.ecupl.edu.cn/2025/1110/c13521a222840/page.htm",
+   "date": "2025-11-10",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
-   "unit": "纪检监察学院"
+   "firstSeenAt": "2026-12-28T11:32:04.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bc56c759c1360dcc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学松江校区水果店房屋租赁项目比选结果公告",
+   "url": "https://www.ecupl.edu.cn/2025/1110/c13521a222841/page.htm",
+   "date": "2025-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:04.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "674fb28c960894c4",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外语学院·通知公告",
+   "school": "4131010276",
+   "title": "外语学院招生30周年活动公告（第三号）",
+   "url": "https://wyxy.ecupl.edu.cn/2025/1015/c4236a222409/page.htm",
+   "date": "2025-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "外语学院"
+  },
+  {
+   "id": "239e59ded0d3acb2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学松江校区水果店房屋租赁项目第二次公开招租公告",
+   "url": "https://www.ecupl.edu.cn/2025/1013/c13521a222358/page.htm",
+   "date": "2025-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:04.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "19a9541c8cdc187e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学松江校区眼镜店房屋租赁项目第二次公开招租公告",
+   "url": "https://www.ecupl.edu.cn/2025/1013/c13521a222359/page.htm",
+   "date": "2025-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:04.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "79178bbb81d9a737",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外语学院·通知公告",
+   "school": "4131010276",
+   "title": "外语学院招生30周年活动公告（第二号）",
+   "url": "https://wyxy.ecupl.edu.cn/2025/0919/c4236a222011/page.htm",
+   "date": "2025-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "外语学院"
   },
   {
    "id": "5e3935bca27e70dd",
@@ -548,7 +823,52 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "外语学院"
+  },
+  {
+   "id": "095177a0698410be",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010276",
+   "title": "关于第十九届“挑战杯”全国大学生课外学术科技作品竞赛“人工智能+”专项赛推报跨校团队作品的公示",
+   "url": "https://www.ecupl.edu.cn/2025/0724/c13521a221396/page.htm",
+   "date": "2025-07-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:04.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3b91a5493a0a62cc",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外语学院·通知公告",
+   "school": "4131010276",
+   "title": "第十六届“华政杯”全国法律翻译大赛决赛暨颁奖典礼通知",
+   "url": "https://wyxy.ecupl.edu.cn/2025/0610/c4236a220736/page.htm",
+   "date": "2025-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "外语学院"
+  },
+  {
+   "id": "fc7e6ba835d7a542",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外语学院·通知公告",
+   "school": "4131010276",
+   "title": "华东政法大学2025年第十届法律语言与翻译夏令营（线上）招生通知",
+   "url": "https://wyxy.ecupl.edu.cn/2025/0508/c4236a220087/page.htm",
+   "date": "2025-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "外语学院"
   },
   {
@@ -563,8 +883,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "法律学院"
+  },
+  {
+   "id": "4dbddeb816f16a8e",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外语学院·通知公告",
+   "school": "4131010276",
+   "title": "第十六届“华政杯”全国法律翻译大赛通知",
+   "url": "https://wyxy.ecupl.edu.cn/2025/0403/c4236a219638/page.htm",
+   "date": "2025-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "外语学院"
   },
   {
    "id": "99bf5c12f286d240",
@@ -578,7 +913,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "外语学院"
   },
   {
@@ -593,7 +928,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "外语学院"
   },
   {
@@ -608,7 +943,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "外语学院"
+  },
+  {
+   "id": "a3d2ba4131e827ff",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外语学院·通知公告",
+   "school": "4131010276",
+   "title": "第十五届“华政杯”全国法律翻译大赛通知",
+   "url": "https://wyxy.ecupl.edu.cn/2024/0414/c4236a213369/page.htm",
+   "date": "2024-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "外语学院"
   },
   {
@@ -623,7 +973,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "法律学院"
+  },
+  {
+   "id": "34bbfa517b26c047",
+   "sourceId": "law-tzgg",
+   "sourceName": "法律学院·通知公告",
+   "school": "4131010276",
+   "title": "2023年上半年硕士预答辩安排（第二批）",
+   "url": "https://flxy.ecupl.edu.cn/2023/0227/c3434a196263/page.htm",
+   "date": "2023-02-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "法律学院"
   },
   {
@@ -638,7 +1003,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "刑事法学院"
   },
   {
@@ -653,7 +1018,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "刑事法学院"
   },
   {
@@ -668,7 +1033,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "法律学院"
   },
   {
@@ -683,7 +1048,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "法律学院"
+  },
+  {
+   "id": "c041a288b883e067",
+   "sourceId": "law-tzgg",
+   "sourceName": "法律学院·通知公告",
+   "school": "4131010276",
+   "title": "法律学院“崇法沙龙”运营团队招募通知",
+   "url": "https://flxy.ecupl.edu.cn/2019/1109/c3434a146521/page.htm",
+   "date": "2019-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "法律学院"
   },
   {
@@ -698,7 +1078,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "法律学院"
   },
   {
@@ -713,7 +1093,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "法律学院"
   },
   {
@@ -728,7 +1108,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "法律学院"
   },
   {
@@ -743,8 +1123,143 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:15.257Z",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
    "unit": "法律学院"
+  },
+  {
+   "id": "5d11effc4b8ad40d",
+   "sourceId": "law-tzgg",
+   "sourceName": "法律学院·通知公告",
+   "school": "4131010276",
+   "title": "法律学院2019年度研究生学术研究资助申报通知",
+   "url": "https://flxy.ecupl.edu.cn/2019/1017/c3434a144629/page.htm",
+   "date": "2019-10-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "法律学院"
+  },
+  {
+   "id": "c36119f04d95d215",
+   "sourceId": "law-tzgg",
+   "sourceName": "法律学院·通知公告",
+   "school": "4131010276",
+   "title": "教学机构",
+   "url": "https://flxy.ecupl.edu.cn/3431/list.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "法律学院"
+  },
+  {
+   "id": "af1c4ae5fb3f0f65",
+   "sourceId": "law-tzgg",
+   "sourceName": "法律学院·通知公告",
+   "school": "4131010276",
+   "title": "培养方案",
+   "url": "https://flxy.ecupl.edu.cn/3433/list.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "法律学院"
+  },
+  {
+   "id": "4c12f3a5bd351345",
+   "sourceId": "law-tzgg",
+   "sourceName": "法律学院·通知公告",
+   "school": "4131010276",
+   "title": "教务通知",
+   "url": "https://flxy.ecupl.edu.cn/3434/list.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "法律学院"
+  },
+  {
+   "id": "32f531d954554805",
+   "sourceId": "law-tzgg",
+   "sourceName": "法律学院·通知公告",
+   "school": "4131010276",
+   "title": "毕业与学位",
+   "url": "https://flxy.ecupl.edu.cn/3435/list.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "法律学院"
+  },
+  {
+   "id": "38800194260ae037",
+   "sourceId": "law-tzgg",
+   "sourceName": "法律学院·通知公告",
+   "school": "4131010276",
+   "title": "教学奖项",
+   "url": "https://flxy.ecupl.edu.cn/3437/list.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "法律学院"
+  },
+  {
+   "id": "ab5c91d328d0c5d7",
+   "sourceId": "xssf-tzgg",
+   "sourceName": "刑事法学院·通知公告",
+   "school": "4131010276",
+   "title": "教学管理",
+   "url": "https://xssf.ecupl.edu.cn/2439/list.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "刑事法学院"
+  },
+  {
+   "id": "c4a5e91cafc7ebe7",
+   "sourceId": "xssf-tzgg",
+   "sourceName": "刑事法学院·通知公告",
+   "school": "4131010276",
+   "title": "公示板",
+   "url": "https://xssf.ecupl.edu.cn/2495/list.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "刑事法学院"
+  },
+  {
+   "id": "2131b83f649002c0",
+   "sourceId": "xssf-tzgg",
+   "sourceName": "刑事法学院·通知公告",
+   "school": "4131010276",
+   "title": "刑事法学院研支团报名汇总情况公示（公示时间：9月9日 - 9月11日）",
+   "url": "https://xssf.ecupl.edu.cn/_upload/article/files/6a/5e/166b2d0d4d7a8f96743c42562f21/47a4d299-2a39-4ea9-8954-4e398bba6411.xls",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.318Z",
+   "unit": "刑事法学院"
   }
  ]
 }

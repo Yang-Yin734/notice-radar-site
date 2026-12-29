@@ -3,7 +3,7 @@
  "name": "川北医学院",
  "province": "四川省",
  "city": "南充市",
- "generatedAt": "2026-12-29T03:55:08.691Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 12,
  "bySource": [
   {
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T09:48:47.467Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:29.655Z",
+   "lastSuccessAt": "2026-12-28T11:24:29.655Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 47
   }
  },
  "items": [
@@ -53,37 +53,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-25T10:27:53.809Z",
+   "firstSeenAt": "2026-12-28T11:24:29.657Z",
    "unit": "教务"
   },
   {
-   "id": "72145b9bf7aa1366",
+   "id": "99ace53ddb7fc10b",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4151010634",
-   "title": "【学籍管理科】川北医学院学生复学申请表",
-   "url": "https://www.nsmc.edu.cn/jwc/info/1161/45749.htm",
-   "date": "2026-11-26",
+   "title": "关于做好我校2026年上半年全国计算机等级考试报名工作有关事宜的通知",
+   "url": "https://www.nsmc.edu.cn/jwc/info/1141/53759.htm",
+   "date": "2026-12-24",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:03.685Z",
-   "unit": "教务"
-  },
-  {
-   "id": "a71b0404e6d58018",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4151010634",
-   "title": "【学籍管理科】川北医学院学生复学进校清单",
-   "url": "https://www.nsmc.edu.cn/jwc/info/1161/45689.htm",
-   "date": "2026-11-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:03.685Z",
+   "firstSeenAt": "2026-12-28T11:24:29.657Z",
    "unit": "教务"
   },
   {
@@ -98,7 +83,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:03.685Z",
+   "firstSeenAt": "2026-12-28T11:24:29.657Z",
    "unit": "教务"
   },
   {
@@ -113,7 +98,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:03.685Z",
+   "firstSeenAt": "2026-12-28T11:24:29.657Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a71b0404e6d58018",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010634",
+   "title": "【学籍管理科】川北医学院学生复学进校清单",
+   "url": "https://www.nsmc.edu.cn/jwc/info/1161/45689.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:29.657Z",
+   "unit": "教务"
+  },
+  {
+   "id": "72145b9bf7aa1366",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010634",
+   "title": "【学籍管理科】川北医学院学生复学申请表",
+   "url": "https://www.nsmc.edu.cn/jwc/info/1161/45749.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:29.657Z",
    "unit": "教务"
   },
   {
@@ -127,9 +142,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-11-24",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:03.685Z",
+   "firstSeenAt": "2026-12-28T11:24:29.657Z",
    "unit": "教务"
   },
   {
@@ -143,9 +157,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-04-16",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:03.685Z",
+   "firstSeenAt": "2026-12-28T11:24:29.657Z",
    "unit": "教务"
   },
   {
@@ -159,9 +172,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-05-19",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:03.685Z",
+   "firstSeenAt": "2026-12-28T11:24:29.657Z",
    "unit": "教务"
   },
   {
@@ -176,7 +188,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:03.685Z",
+   "firstSeenAt": "2026-12-28T11:24:29.657Z",
    "unit": "教务"
   },
   {
@@ -191,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:03.685Z",
+   "firstSeenAt": "2026-12-28T11:24:29.657Z",
    "unit": "教务"
   },
   {
@@ -206,24 +218,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:03.685Z",
-   "unit": "教务"
-  },
-  {
-   "id": "99ace53ddb7fc10b",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4151010634",
-   "title": "关于做好我校2026年上半年全国计算机等级考试报名工作有关事宜的通知",
-   "url": "https://www.nsmc.edu.cn/jwc/info/1141/53759.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-03-30",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:03.685Z",
-   "dateSuspect": "2026-12-24",
+   "firstSeenAt": "2026-12-28T11:24:29.657Z",
    "unit": "教务"
   }
  ]

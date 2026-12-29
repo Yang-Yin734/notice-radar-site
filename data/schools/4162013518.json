@@ -3,13 +3,13 @@
  "name": "武威职业技术大学",
  "province": "甘肃省",
  "city": "武威市",
- "generatedAt": "2026-12-29T03:55:27.258Z",
- "total": 13,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 11,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 13
+   "count": 11
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 13
+   "count": 11
   }
  ],
  "sourceCatalog": [
@@ -30,7 +30,16 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:47.257Z",
+   "lastSuccessAt": "2026-12-28T11:24:47.257Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  }
+ },
  "items": [
   {
    "id": "435410309577ea7c",
@@ -44,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T04:30:55.017Z",
+   "firstSeenAt": "2026-12-28T11:24:47.267Z",
    "unit": "教务"
   },
   {
@@ -59,11 +68,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T04:30:55.017Z",
+   "firstSeenAt": "2026-12-28T11:24:47.267Z",
    "unit": "教务"
   },
   {
-   "id": "efe9ba77c89c5c48",
+   "id": "5f1ac5a00f595040",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4162013518",
@@ -74,11 +83,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:32.683Z",
+   "firstSeenAt": "2026-12-28T11:24:47.267Z",
    "unit": "教务"
   },
   {
-   "id": "de62731883165732",
+   "id": "0bc0cd0c977dc36e",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4162013518",
@@ -89,11 +98,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:32.683Z",
+   "firstSeenAt": "2026-12-28T11:24:47.267Z",
    "unit": "教务"
   },
   {
-   "id": "7843f72776c7d491",
+   "id": "6f33d37c57c038c6",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4162013518",
@@ -104,26 +113,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:32.683Z",
+   "firstSeenAt": "2026-12-28T11:24:47.267Z",
    "unit": "教务"
   },
   {
-   "id": "8ad5593f3d659e7f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4162013518",
-   "title": "关于2026年校级职业教育教学改革研究项目立项评审结果的公示",
-   "url": "https://jwc.wwvtu.edu.cn/xwgg/tzgg/content_30981",
-   "date": "2026-06-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:32.683Z",
-   "unit": "教务"
-  },
-  {
-   "id": "b0353c58749cfe51",
+   "id": "9a7bf4df464ee809",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4162013518",
@@ -134,11 +128,26 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:32.683Z",
+   "firstSeenAt": "2026-12-28T11:24:47.267Z",
    "unit": "教务"
   },
   {
-   "id": "38d614bae98b22a2",
+   "id": "ac3a2d46b9482b22",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4162013518",
+   "title": "关于2026年校级职业教育教学改革研究项目立项评审结果的公示",
+   "url": "https://jwc.wwvtu.edu.cn/xwgg/tzgg/content_30981",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:47.267Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f4011bc6ec28de09",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4162013518",
@@ -149,11 +158,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:32.683Z",
+   "firstSeenAt": "2026-12-28T11:24:47.267Z",
    "unit": "教务"
   },
   {
-   "id": "8374531eb53699fa",
+   "id": "5e57cca9b782e648",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4162013518",
@@ -164,11 +173,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:32.683Z",
+   "firstSeenAt": "2026-12-28T11:24:47.267Z",
    "unit": "教务"
   },
   {
-   "id": "0c72fc45ef5d03d4",
+   "id": "996c393c6cc02d71",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4162013518",
@@ -179,11 +188,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:32.683Z",
+   "firstSeenAt": "2026-12-28T11:24:47.267Z",
    "unit": "教务"
   },
   {
-   "id": "f98dddf45d218a1d",
+   "id": "52776c8cca23cfb7",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4162013518",
@@ -194,37 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:32.683Z",
-   "unit": "教务"
-  },
-  {
-   "id": "9c26f61cce165931",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4162013518",
-   "title": "关于2026年春季学期甘肃高等教育智慧教育平台线上课程选课的通知",
-   "url": "https://jwc.wwvtu.edu.cn/xwgg/tzgg/content_29040",
-   "date": "2026-03-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:32.683Z",
-   "unit": "教务"
-  },
-  {
-   "id": "53b9ef4083f3b6fb",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4162013518",
-   "title": "2025-2026学年第一学期期末考试学生违纪作弊通报（十七）",
-   "url": "https://jwc.wwvtu.edu.cn/xwgg/tzgg/content_24846",
-   "date": "2026-01-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:32.683Z",
+   "firstSeenAt": "2026-12-28T11:24:47.267Z",
    "unit": "教务"
   }
  ]

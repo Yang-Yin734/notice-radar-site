@@ -3,13 +3,18 @@
  "name": "南京审计大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-29T03:53:49.940Z",
- "total": 52,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 68,
  "bySource": [
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
-   "count": 15
+   "count": 14
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·纪检监察学院·通知公告",
+   "count": 20
   },
   {
    "sourceId": "math-tzgg",
@@ -17,14 +22,14 @@
    "count": 14
   },
   {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·纪检监察学院·通知公告",
-   "count": 21
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
   },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
-   "count": 2
+   "count": 14
   }
  ],
  "units": [
@@ -34,15 +39,15 @@
    "sources": [
     "法学院·纪检监察学院·通知公告"
    ],
-   "count": 21
+   "count": 20
   },
   {
-   "id": "文学院",
-   "name": "文学院",
+   "id": "经济学院",
+   "name": "经济学院",
    "sources": [
-    "文学院·通知公告"
+    "经济学院·通知公告"
    ],
-   "count": 15
+   "count": 14
   },
   {
    "id": "数学学院",
@@ -53,18 +58,20 @@
    "count": 14
   },
   {
-   "id": "经济学院",
-   "name": "经济学院",
+   "id": "文学院",
+   "name": "文学院",
    "sources": [
-    "经济学院·通知公告"
+    "文学院·通知公告"
    ],
-   "count": 2
+   "count": 14
   },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -102,43 +109,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T03:39:12.879Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:08.020Z",
+   "lastSuccessAt": "2026-12-28T11:32:08.020Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "law-tzgg": {
    "name": "法学院·纪检监察学院·通知公告",
-   "checkedAt": "2026-12-29T03:39:11.770Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.522Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.522Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "literature-tzgg": {
    "name": "文学院·通知公告",
-   "checkedAt": "2026-12-29T03:39:11.770Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.522Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.522Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-29T03:39:11.770Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.522Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.522Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-29T03:39:11.770Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.522Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.522Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
@@ -154,23 +161,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T02:23:07.588Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "文学院"
-  },
-  {
-   "id": "7f700eaa95d8ee78",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4132011287",
-   "title": "数学学院2027年春学期教材推荐公示",
-   "url": "https://sxxy.nau.edu.cn/2026/1225/c9263a165271/page.htm",
-   "date": "2026-12-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-25T10:22:33.443Z",
-   "unit": "数学学院"
   },
   {
    "id": "6b4b3d4407fd9536",
@@ -184,8 +176,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-25T08:22:36.232Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
+  },
+  {
+   "id": "7f700eaa95d8ee78",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4132011287",
+   "title": "数学学院2027年春学期教材推荐公示",
+   "url": "https://sxxy.nau.edu.cn/2026/1225/c9263a165271/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "数学学院"
   },
   {
    "id": "77a72f8cc5f6e715",
@@ -199,7 +206,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-25T04:22:36.419Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
@@ -214,7 +221,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-23T02:23:59.427Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "文学院"
   },
   {
@@ -229,7 +236,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T06:23:24.672Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "数学学院"
   },
   {
@@ -244,7 +251,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T06:23:24.672Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "数学学院"
   },
   {
@@ -259,7 +266,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T08:23:50.516Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
@@ -274,7 +281,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T10:22:54.984Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "文学院"
   },
   {
@@ -289,7 +296,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T02:22:35.668Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "数学学院"
   },
   {
@@ -304,7 +311,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
@@ -319,7 +326,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "文学院"
   },
   {
@@ -334,7 +341,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "文学院"
   },
   {
@@ -349,22 +356,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "文学院"
   },
   {
-   "id": "be0870a47cd3979a",
+   "id": "17789023a10a6959",
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "school": "4132011287",
-   "title": "数学学院关于第十五届“校长奖学金”拟推荐名单公示",
-   "url": "https://sxxy.nau.edu.cn/2026/1207/c9263a164617/page.htm",
-   "date": "2026-12-07",
+   "title": "数学学院关于数学类课程举行期末辅导答疑的通知",
+   "url": "https://sxxy.nau.edu.cn/2026/1208/c9263a164665/page.htm",
+   "date": "2026-12-08",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:23:18.716Z",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "数学学院"
   },
   {
@@ -379,8 +386,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
+  },
+  {
+   "id": "be0870a47cd3979a",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4132011287",
+   "title": "数学学院关于第十五届“校长奖学金”拟推荐名单公示",
+   "url": "https://sxxy.nau.edu.cn/2026/1207/c9263a164617/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "数学学院"
   },
   {
    "id": "a0418dd4193dc70b",
@@ -394,37 +416,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "文学院"
   },
   {
-   "id": "309f4e6b9062f0d8",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
+   "id": "498c07741cb6bb43",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
    "school": "4132011287",
-   "title": "数学学院关于2026年大地慈善奖助学金推荐人选的公示",
-   "url": "https://sxxy.nau.edu.cn/2026/1127/c9263a164339/page.htm",
-   "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:23:18.716Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "4324ce0516c47a1f",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4132011287",
-   "title": "数学学院关于拟推荐参评2025-2026学年校级三好学生标兵人选的公示",
-   "url": "https://sxxy.nau.edu.cn/2026/1127/c9263a164338/page.htm",
-   "date": "2026-11-27",
+   "title": "关于开展文学院2026年秋学期发展党员材料预审工作的通知",
+   "url": "https://wxy.nau.edu.cn/2026/1203/c10100a164525/page.htm",
+   "date": "2026-12-03",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:18.716Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "44e48fbba186c3e3",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4132011287",
+   "title": "数学学院团委关于2026年秋学期入团发展对象考察推荐的通知",
+   "url": "https://sxxy.nau.edu.cn/2026/1202/c9263a164506/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "数学学院"
   },
   {
@@ -439,7 +461,52 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "309f4e6b9062f0d8",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4132011287",
+   "title": "数学学院关于2026年大地慈善奖助学金推荐人选的公示",
+   "url": "https://sxxy.nau.edu.cn/2026/1127/c9263a164339/page.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "4324ce0516c47a1f",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4132011287",
+   "title": "数学学院关于拟推荐参评2025-2026学年校级三好学生标兵人选的公示",
+   "url": "https://sxxy.nau.edu.cn/2026/1127/c9263a164338/page.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "ebe34fa0f170d0d7",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·纪检监察学院·通知公告",
+   "school": "4132011287",
+   "title": "法学院·纪检监察学院2025-2026学年本科生单项奖学金评选结果公示",
+   "url": "https://law.nau.edu.cn/2026/1124/c1126a164221/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
@@ -454,23 +521,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "文学院"
-  },
-  {
-   "id": "ebe34fa0f170d0d7",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·纪检监察学院·通知公告",
-   "school": "4132011287",
-   "title": "法学院·纪检监察学院2025-2026学年本科生单项奖学金评选结果公示",
-   "url": "https://law.nau.edu.cn/2026/1124/c1126a164221/page.htm",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
-   "unit": "法学院"
   },
   {
    "id": "deb3053e8680a74c",
@@ -484,7 +536,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:23:18.716Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "数学学院"
   },
   {
@@ -498,9 +550,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-11-24",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
@@ -515,8 +566,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "文学院"
+  },
+  {
+   "id": "65d56998e65fb329",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011287",
+   "title": "南京审计大学关于秋假期间开通中小学生入校申请通道的公告",
+   "url": "https://www.nau.edu.cn/2026/1113/c5730a163900/page.htm",
+   "date": "2026-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:08.024Z",
+   "unit": "教务"
   },
   {
    "id": "f9d5176e3e3c8c5b",
@@ -530,7 +596,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "81795fd8757cec3e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011287",
+   "title": "关于举办全国首届“国家安全与审计治理”学术研讨会的通知",
+   "url": "https://www.nau.edu.cn/2026/1109/c5730a163714/page.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:08.024Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2c8e584900207d61",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4132011287",
+   "title": "关于文学院2026年秋学期入党发展对象名单的公示",
+   "url": "https://wxy.nau.edu.cn/2026/1106/c10100a163629/page.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "文学院"
   },
   {
@@ -545,22 +641,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:18.716Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "数学学院"
   },
   {
-   "id": "2c8e584900207d61",
+   "id": "c92dd3958b9ca788",
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
    "school": "4132011287",
-   "title": "关于文学院2026年秋学期入党发展对象名单的公示",
-   "url": "https://wxy.nau.edu.cn/2026/1106/c10100a163629/page.htm",
-   "date": "2026-11-06",
+   "title": "文学院2025-2026学年先进集体拟推荐名单公示",
+   "url": "https://wxy.nau.edu.cn/2026/1105/c10100a163592/page.htm",
+   "date": "2026-11-05",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "b42bee777a228e5a",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4132011287",
+   "title": "文学院2025-2026学年综合奖学金、专业学习奖学金和先进个人拟推荐名单公示",
+   "url": "https://wxy.nau.edu.cn/2026/1105/c10100a163591/page.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "文学院"
   },
   {
@@ -575,52 +686,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:23:18.716Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "b42bee777a228e5a",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4132011287",
-   "title": "文学院2025-2026学年综合奖学金、专业学习奖学金和先进个人拟推荐名单公示",
-   "url": "https://wxy.nau.edu.cn/2026/1105/c10100a163591/page.htm",
-   "date": "2026-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
-   "unit": "文学院"
-  },
-  {
-   "id": "c92dd3958b9ca788",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4132011287",
-   "title": "文学院2025-2026学年先进集体拟推荐名单公示",
-   "url": "https://wxy.nau.edu.cn/2026/1105/c10100a163592/page.htm",
-   "date": "2026-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
-   "unit": "文学院"
-  },
-  {
-   "id": "16200a236e0b0355",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4132011287",
-   "title": "数学学院关于2026年度南京审计大学校园文化建设先进个人等先进典型推荐名单的公示",
-   "url": "https://sxxy.nau.edu.cn/2026/1103/c9263a163507/page.htm",
-   "date": "2026-11-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:18.716Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "数学学院"
   },
   {
@@ -635,82 +701,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
-   "id": "daf35212ad54b981",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
+   "id": "16200a236e0b0355",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
    "school": "4132011287",
-   "title": "关于文学院2026校园文化建设先进个人等先进典型拟推荐名单公示",
-   "url": "https://wxy.nau.edu.cn/2026/1102/c10100a163450/page.htm",
+   "title": "数学学院关于2026年度南京审计大学校园文化建设先进个人等先进典型推荐名单的公示",
+   "url": "https://sxxy.nau.edu.cn/2026/1103/c9263a163507/page.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "1f21b28c9d00dda5",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4132011287",
+   "title": "数学学院关于数学类课程举行期中辅导答疑的通知",
+   "url": "https://sxxy.nau.edu.cn/2026/1102/c9263a163451/page.htm",
    "date": "2026-11-02",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
-   "unit": "文学院"
-  },
-  {
-   "id": "473dee65d9edcf20",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4132011287",
-   "title": "文学院优秀新生助理辅导员公示",
-   "url": "https://wxy.nau.edu.cn/2026/1029/c10100a163354/page.htm",
-   "date": "2026-10-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
-   "unit": "文学院"
-  },
-  {
-   "id": "e54df6cc44208f38",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4132011287",
-   "title": "关于数学类课程举行期中考试的通知",
-   "url": "https://sxxy.nau.edu.cn/2026/1023/c9263a163069/page.htm",
-   "date": "2026-10-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:23:18.716Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "737fd79515fb41bb",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4132011287",
-   "title": "数学学院党建助理团成员选拔结果公示",
-   "url": "https://sxxy.nau.edu.cn/2026/1021/c9263a162971/page.htm",
-   "date": "2026-10-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:23:18.716Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "5107580a20040a96",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4132011287",
-   "title": "关于公布学院组班重修考试安排的通知",
-   "url": "https://sxxy.nau.edu.cn/2026/1016/c9263a162681/page.htm",
-   "date": "2026-10-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:23:18.716Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "数学学院"
   },
   {
@@ -725,7 +746,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
@@ -740,7 +761,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
@@ -755,7 +776,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
@@ -770,8 +791,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
+  },
+  {
+   "id": "0931b005a67d17bc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011287",
+   "title": "关于举办“振兴杯”江苏省青少年心理健康服务技能专项赛暨青少年心理健康教育骨干训练营的通知",
+   "url": "https://www.nau.edu.cn/2026/0917/c5730a161826/page.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:08.024Z",
+   "unit": "教务"
   },
   {
    "id": "18911eb214d0de6b",
@@ -785,7 +821,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "354bb96629f704e1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011287",
+   "title": "中国审计学会审计教育专业委员会2026年学术研讨会会议通知",
+   "url": "https://www.nau.edu.cn/2026/0828/c5730a161038/page.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:08.024Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6bf8480560e02b38",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·纪检监察学院·通知公告",
+   "school": "4132011287",
+   "title": "中国法学会法理学研究会2026年年会第二轮通知",
+   "url": "https://law.nau.edu.cn/2026/0831/c1126a161145/page.htm",
+   "date": "2026-08-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
@@ -800,7 +866,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
@@ -815,7 +881,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
@@ -830,7 +896,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
@@ -845,53 +911,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
-   "id": "1f222555af8fe6fd",
+   "id": "f420bedcdfd63956",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·纪检监察学院·通知公告",
    "school": "4132011287",
-   "title": "关于法学院·纪检监察学院2026年江苏省研究生科研与实践创新计划项目评审结果公示",
-   "url": "https://law.nau.edu.cn/2026/0618/c1126a159320/page.htm",
-   "date": "2026-06-18",
+   "title": "关于公布2023级学年论文互选结果的通知",
+   "url": "https://law.nau.edu.cn/2026/0626/c1126a160077/page.htm",
+   "date": "2026-06-26",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "法学院"
   },
   {
-   "id": "971015e27334f254",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·纪检监察学院·通知公告",
+   "id": "daff5fa2737b0867",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4132011287",
-   "title": "关于2026届本科毕业论文推优的公示",
-   "url": "https://law.nau.edu.cn/2026/0617/c1126a159104/page.htm",
-   "date": "2026-06-17",
+   "title": "南京审计大学关于2026年高等教育（本科）国家教学成果奖申报拟推荐名单的公示",
+   "url": "https://www.nau.edu.cn/2026/0622/c5730a159591/page.htm",
+   "date": "2026-06-22",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
-   "unit": "法学院"
+   "firstSeenAt": "2026-12-28T11:32:08.024Z",
+   "unit": "教务"
   },
   {
-   "id": "8689563d7c88ecbc",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·纪检监察学院·通知公告",
+   "id": "ab0dd29f33a67376",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
    "school": "4132011287",
-   "title": "关于法学院2026届研究生优秀毕业生拟推荐人选的公示",
-   "url": "https://law.nau.edu.cn/2026/0602/c1126a158320/page.htm",
-   "date": "2026-06-02",
+   "title": "关于做好经济学院2026年春学期发展党员工作的通知",
+   "url": "https://jjxy.nau.edu.cn/2026/0601/c10434a158869/page.htm",
+   "date": "2026-06-01",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
-   "unit": "法学院"
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "经济学院"
   },
   {
    "id": "b41b4e94c51d39af",
@@ -905,7 +971,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "4bb63e11f13f8007",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4132011287",
+   "title": "经济学院关于组织开展2026年大学生暑期社会实践活动团队项目申报的预通知",
+   "url": "https://jjxy.nau.edu.cn/2026/0514/c10434a158872/page.htm",
+   "date": "2026-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "917c6d491b9fde78",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4132011287",
+   "title": "经济学院关于开展“学习回信精神，勇担青春使命”主题团日活动的通知",
+   "url": "https://jjxy.nau.edu.cn/2026/0514/c10434a158871/page.htm",
+   "date": "2026-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "经济学院"
   },
   {
@@ -920,7 +1016,157 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:41.710Z",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "8ae4dfe29a92e764",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4132011287",
+   "title": "经济学院关于开展“筑牢安全意识防线，践行青年担当使命”主题团日活动的通知",
+   "url": "https://jjxy.nau.edu.cn/2026/0420/c10434a158874/page.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "1b07a577eef8a6ca",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4132011287",
+   "title": "经济学院关于开展2026年春学期共青团推优入党发展对象的通知",
+   "url": "https://jjxy.nau.edu.cn/2026/0416/c10434a158875/page.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "27a5cf8a7d1bebb5",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4132011287",
+   "title": "关于举办第四届全国大学生职业规划大赛暨江苏省第二十一届大学生职业规划大赛院级初赛的通知",
+   "url": "https://jjxy.nau.edu.cn/2026/0414/c10434a158876/page.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "913185bf79a9e65a",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4132011287",
+   "title": "经济学院关于开展2026年春学期青年共产主义学校实践课程的通知",
+   "url": "https://jjxy.nau.edu.cn/2026/0409/c10434a158877/page.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "0d5683726a4ea20b",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4132011287",
+   "title": "关于开展南京审计大学2026年简历大赛院赛选拔的通知",
+   "url": "https://jjxy.nau.edu.cn/2026/0320/c10434a155158/page.htm",
+   "date": "2026-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "6837f84a6a23686e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011287",
+   "title": "关于开展“我与南审”专题征稿的通知",
+   "url": "https://www.nau.edu.cn/2026/0317/c5730a154972/page.htm",
+   "date": "2026-03-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:08.024Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3b4464b6e46d1297",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4132011287",
+   "title": "第十六届全国大学生电子商务“创新、创意及创业”挑战赛江苏赛区南京审计大学选拔赛参赛通知",
+   "url": "https://jjxy.nau.edu.cn/2025/1222/c10434a152548/page.htm",
+   "date": "2025-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "ab833b95a3eb1cd3",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4132011287",
+   "title": "关于做好经济学院2025年秋学期发展党员工作的通知",
+   "url": "https://jjxy.nau.edu.cn/2025/1209/c10434a152549/page.htm",
+   "date": "2025-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "7a06c217b4f77627",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4132011287",
+   "title": "经济学院关于开展“青春学宪守初心法治同行担使命”主题团日活动的通知",
+   "url": "https://jjxy.nau.edu.cn/2025/1204/c10434a152550/page.htm",
+   "date": "2025-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "f7bc859187057cb2",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4132011287",
+   "title": "经济学院关于开展“守护校园安全践行生命至上”主题团日活动的通知",
+   "url": "https://jjxy.nau.edu.cn/2025/1114/c10434a152546/page.htm",
+   "date": "2025-11-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.530Z",
    "unit": "经济学院"
   }
  ]

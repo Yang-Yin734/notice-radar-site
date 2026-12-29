@@ -3,51 +3,56 @@
  "name": "河海大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-29T03:55:41.239Z",
- "total": 27,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 59,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 14
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
-   "count": 7
+   "count": 13
   },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机与软件学院·通知公告",
-   "count": 8
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "count": 7
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 4
+   "count": 13
   },
   {
    "sourceId": "civil-tzgg",
    "sourceName": "土木与交通学院·通知公告",
-   "count": 1
+   "count": 5
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·新闻动态",
+   "count": 5
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 9
   }
  ],
  "units": [
-  {
-   "id": "计算机与软件学院",
-   "name": "计算机与软件学院",
-   "sources": [
-    "计算机与软件学院·通知公告"
-   ],
-   "count": 8
-  },
   {
    "id": "商学院",
    "name": "商学院",
    "sources": [
     "商学院·通知公告"
    ],
-   "count": 7
+   "count": 14
+  },
+  {
+   "id": "计算机与软件学院",
+   "name": "计算机与软件学院",
+   "sources": [
+    "计算机与软件学院·通知公告"
+   ],
+   "count": 13
   },
   {
    "id": "数学学院",
@@ -55,7 +60,7 @@
    "sources": [
     "数学学院·通知公告"
    ],
-   "count": 7
+   "count": 13
   },
   {
    "id": "外国语学院",
@@ -63,7 +68,15 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 4
+   "count": 9
+  },
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·新闻动态"
+   ],
+   "count": 5
   },
   {
    "id": "土木与交通学院",
@@ -71,17 +84,11 @@
    "sources": [
     "土木与交通学院·通知公告"
    ],
-   "count": 1
+   "count": 5
   },
   {
    "id": "公共管理学院",
    "name": "公共管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
    "sources": [],
    "count": 0
   }
@@ -133,62 +140,107 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·新闻动态",
-   "checkedAt": "2026-12-26T13:41:25.896Z",
-   "lastSuccessAt": "2026-12-13T07:36:05.871Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:05.918Z",
+   "lastSuccessAt": "2026-12-28T11:32:05.918Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "public-admin-tzgg": {
    "name": "公共管理学院·通知公告",
-   "checkedAt": "2026-12-26T13:41:24.885Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.061Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.061Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "sem-tzgg": {
    "name": "商学院·通知公告",
-   "checkedAt": "2026-12-26T13:41:24.885Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.061Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.061Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 33
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-26T13:41:24.885Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.061Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.061Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "cs-tzgg": {
    "name": "计算机与软件学院·通知公告",
-   "checkedAt": "2026-12-26T13:41:24.885Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.061Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.061Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-26T13:41:24.885Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.061Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.061Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "civil-tzgg": {
    "name": "土木与交通学院·通知公告",
-   "checkedAt": "2026-12-26T13:41:24.885Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:09.061Z",
+   "lastSuccessAt": "2026-12-28T11:32:09.061Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
+  {
+   "id": "557ee90369723211",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "案例与课程开发中心",
+   "url": "https://ccdc.hhu.edu.cn/",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "1a2cb32d66ba0d23",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "“水系统数学建模与智能计算”江苏省高校重点实验室开放课题基金申请通知",
+   "url": "https://math.hhu.edu.cn/2026/1201/c18392a338407/page.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "ab05a9d78e6ab084",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "2026年数学学院基层教学组织教研活动：基于“方法主线”的《高等代数》教学转化与能力培育",
+   "url": "https://math.hhu.edu.cn/2026/1120/c18392a337991/page.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "数学学院"
+  },
   {
    "id": "b398be3772c64c56",
    "sourceId": "math-tzgg",
@@ -201,7 +253,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "数学学院"
   },
   {
@@ -216,7 +268,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "计算机与软件学院"
   },
   {
@@ -231,7 +283,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "计算机与软件学院"
   },
   {
@@ -246,7 +298,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "331ba358611e2276",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "河海大学数学学院接收 2027 年推荐免试研究生（含直博生）综合考核细则及时间安排",
+   "url": "https://math.hhu.edu.cn/2026/0913/c18392a334790/page.htm",
+   "date": "2026-09-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "数学学院"
   },
   {
@@ -261,8 +328,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "计算机与软件学院"
+  },
+  {
+   "id": "4f804b8216aab2f2",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木与交通学院·通知公告",
+   "school": "hhu",
+   "title": "暑期“三下乡”｜土木与交通学院2026年暑期社会实践简报（十二）",
+   "url": "https://ccte.hhu.edu.cn/2026/0822/c16118a333166/page.htm",
+   "date": "2026-08-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "土木与交通学院"
+  },
+  {
+   "id": "8794c64639ebc40f",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木与交通学院·通知公告",
+   "school": "hhu",
+   "title": "暑期“三下乡”｜土木与交通学院2026年暑期社会实践简报（十）",
+   "url": "https://ccte.hhu.edu.cn/2026/0809/c16118a332916/page.htm",
+   "date": "2026-08-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "土木与交通学院"
+  },
+  {
+   "id": "686dac1731f19bd8",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木与交通学院·通知公告",
+   "school": "hhu",
+   "title": "暑期“三下乡”｜土木与交通学院2026年暑期社会实践简报（九）",
+   "url": "https://ccte.hhu.edu.cn/2026/0802/c16118a332375/page.htm",
+   "date": "2026-08-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "土木与交通学院"
   },
   {
    "id": "7c8234e3910e4772",
@@ -276,7 +388,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "计算机与软件学院"
+  },
+  {
+   "id": "8d02a9ff7d1a9e1f",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "河海大学数学学院 2026 年全国优秀大学生校园开放日及有关安排的通知",
+   "url": "https://math.hhu.edu.cn/2026/0615/c18392a328009/page.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "289e7ef35410b2ae",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
+   "school": "hhu",
+   "title": "河海大学计算机与软件学院2026年全国优秀大学生校园开放日及有关安排的通知",
+   "url": "https://cies.hhu.edu.cn/2026/0612/c4093a327908/page.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "计算机与软件学院"
   },
   {
@@ -291,7 +433,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "计算机与软件学院"
   },
   {
@@ -306,11 +448,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "数学学院"
   },
   {
-   "id": "3ae10a0a1ccb8653",
+   "id": "9bc9a7956757e680",
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "school": "hhu",
@@ -321,7 +463,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "bbb610ac6f2d91f0",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "2025-2026学年第二学期本科课程成绩录入工作通知",
+   "url": "https://hhbs.hhu.edu.cn/2026/0430/c23113a325939/page.htm",
+   "date": "2026-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "商学院"
   },
   {
@@ -336,23 +493,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "计算机与软件学院"
-  },
-  {
-   "id": "740b6d20184a329c",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "hhu",
-   "title": "2025-2026学年第二学期本科课程成绩录入工作通知",
-   "url": "https://hhbs.hhu.edu.cn/2026/0430/c23113a325939/page.htm",
-   "date": "2026-04-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
-   "unit": "商学院"
   },
   {
    "id": "92186b1d0fc41f40",
@@ -366,22 +508,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "5cbd600b3d1695ea",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "hhu",
-   "title": "前沿交叉科学研究院（数学专业、应用统计专业）2026年硕士研究生调剂建议录取名单公示",
-   "url": "https://math.hhu.edu.cn/2026/0416/c18392a324789/page.htm",
-   "date": "2026-04-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "数学学院"
   },
   {
@@ -396,8 +523,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "计算机与软件学院"
+  },
+  {
+   "id": "5cbd600b3d1695ea",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "前沿交叉科学研究院（数学专业、应用统计专业）2026年硕士研究生调剂建议录取名单公示",
+   "url": "https://math.hhu.edu.cn/2026/0416/c18392a324789/page.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "数学学院"
   },
   {
    "id": "65cdfd85f8a9c855",
@@ -411,22 +553,52 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "数学学院"
   },
   {
-   "id": "164da1c8f9215fb4",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
+   "id": "4f9cdce8157153cd",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
    "school": "hhu",
-   "title": "数学学院2026年硕士研究生建议录取名单公示",
-   "url": "https://math.hhu.edu.cn/2026/0403/c18392a324271/page.htm",
-   "date": "2026-04-03",
+   "title": "计算机与软件学院2026年硕士研究生调剂复试安排",
+   "url": "https://cies.hhu.edu.cn/2026/0408/c4093a324454/page.htm",
+   "date": "2026-04-08",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "计算机与软件学院"
+  },
+  {
+   "id": "693d1c8b1c738a04",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
+   "school": "hhu",
+   "title": "计算机与软件学院2026年硕士研究生调剂通知",
+   "url": "https://cies.hhu.edu.cn/2026/0407/c4093a324348/page.htm",
+   "date": "2026-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "计算机与软件学院"
+  },
+  {
+   "id": "b25ce26a6fd788d1",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "前沿交叉科学研究院（数学专业、应用统计专业）2026年硕士研究生调剂复试细则及安排通知",
+   "url": "https://math.hhu.edu.cn/2026/0407/c18392a324377/page.htm",
+   "date": "2026-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "数学学院"
   },
   {
@@ -441,26 +613,116 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "计算机与软件学院"
   },
   {
-   "id": "71acf4b6ea8e7ece",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
+   "id": "85ea9e5b7a3e1ca5",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
    "school": "hhu",
-   "title": "关于2025-2026-1学期河海大学超星尔雅网络视频课程学习和考试安排的通知",
-   "url": "https://hhbs.hhu.edu.cn/2025/0926/c23113a307858/page.htm",
-   "date": "2025-09-26",
+   "title": "前沿交叉科学研究院（数学专业、应用统计专业）2026年硕士研究生调剂通知",
+   "url": "https://math.hhu.edu.cn/2026/0403/c18392a324293/page.htm",
+   "date": "2026-04-03",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "164da1c8f9215fb4",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hhu",
+   "title": "数学学院2026年硕士研究生建议录取名单公示",
+   "url": "https://math.hhu.edu.cn/2026/0403/c18392a324271/page.htm",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "b7ee9b2220022d0b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
+   "school": "hhu",
+   "title": "计算机与软件学院关于2026年博士研究生申请审核制招生综合考核工作的通知",
+   "url": "https://cies.hhu.edu.cn/2026/0401/c4093a324165/page.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "计算机与软件学院"
+  },
+  {
+   "id": "08fd7befdbbd7bce",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与软件学院·通知公告",
+   "school": "hhu",
+   "title": "计算机与软件学院2026年硕士研究生复试细则及安排",
+   "url": "https://cies.hhu.edu.cn/2026/0324/c4093a323909/page.htm",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "计算机与软件学院"
+  },
+  {
+   "id": "9923eb1bdddb1a5b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·新闻动态",
+   "school": "hhu",
+   "title": "河海大学召开2026年本科教学重点工作布置会",
+   "url": "https://jwc.hhu.edu.cn/2026/0312/c3114a323511/page.htm",
+   "date": "2026-03-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:05.922Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "057b49b4795c7033",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·新闻动态",
+   "school": "hhu",
+   "title": "河海大学召开2025年本科教学工作总结暨“十五五”本科教学专项规划工作推进会",
+   "url": "https://jwc.hhu.edu.cn/2026/0122/c3114a320857/page.htm",
+   "date": "2026-01-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:05.922Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "085f7737f3912257",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "讲座通知：基于深度强化学习的空间平台对地观测任务规划",
+   "url": "https://hhbs.hhu.edu.cn/2025/1022/c23113a308816/page.htm",
+   "date": "2025-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "商学院"
   },
   {
-   "id": "fe351b6df3d001fc",
+   "id": "0eb387a8aecaaad6",
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "school": "hhu",
@@ -471,11 +733,86 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "商学院"
   },
   {
-   "id": "096fbfab807f7f3f",
+   "id": "792594ccf0a10809",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "关于2025-2026-1学期河海大学超星尔雅网络视频课程学习和考试安排的通知",
+   "url": "https://hhbs.hhu.edu.cn/2025/0926/c23113a307858/page.htm",
+   "date": "2025-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "07d1cd231f4bbeef",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·新闻动态",
+   "school": "hhu",
+   "title": "河海大学召开2025-2026学年第一学期本科教学重点工作布置会",
+   "url": "https://jwc.hhu.edu.cn/2025/0920/c3114a307614/page.htm",
+   "date": "2025-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:05.922Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "c2f9befc3c4b9298",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·新闻动态",
+   "school": "hhu",
+   "title": "河海大学教师在第五届全国高校教师教学创新大赛中获佳绩",
+   "url": "https://jwc.hhu.edu.cn/2025/0819/c3114a306356/page.htm",
+   "date": "2025-08-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:05.922Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "256638b7d62a7f76",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·新闻动态",
+   "school": "hhu",
+   "title": "河海大学在第五届江苏省高校教师教学创新大赛中获佳绩",
+   "url": "https://jwc.hhu.edu.cn/2025/0522/c3114a303236/page.htm",
+   "date": "2025-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:05.922Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "8c44b0ccd0daffb2",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "会计学系召开2025年教师教学专项培训暨基层教学组织教研活动",
+   "url": "https://hhbs.hhu.edu.cn/2025/0509/c23113a302670/page.htm",
+   "date": "2025-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "3f1e300b6971e670",
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "school": "hhu",
@@ -486,11 +823,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "商学院"
   },
   {
-   "id": "da02515edacb9ae4",
+   "id": "bc2cffdbe71ff612",
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "school": "hhu",
@@ -501,11 +838,56 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "商学院"
   },
   {
-   "id": "992b3c0f970876cd",
+   "id": "485297fbfc394537",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "关于2024-2025-2学期河海大学试卷取送点工作时间、地点的通知",
+   "url": "https://hhbs.hhu.edu.cn/2025/0318/c23113a299716/page.htm",
+   "date": "2025-03-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "00cc953433c53d9f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "关于2024-2025学年第二学期教材发放工作即将结束的通知",
+   "url": "https://hhbs.hhu.edu.cn/2025/0317/c23113a299689/page.htm",
+   "date": "2025-03-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "2cc71b35c8a1f44c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "关于2024-2025-2学期本科通识选修课教学安排通知",
+   "url": "https://hhbs.hhu.edu.cn/2025/0314/c23113a299564/page.htm",
+   "date": "2025-03-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "41f82c626e7df87e",
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "school": "hhu",
@@ -516,7 +898,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "商学院"
   },
   {
@@ -531,7 +913,52 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "fb87aa7f3eb71000",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hhu",
+   "title": "河海大学外国语学院接收2019年推荐免试研究生复试细则及时间安排",
+   "url": "https://wgyxy.hhu.edu.cn/2018/0921/c6626a178715/page.htm",
+   "date": "2018-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "f38aa8d24b598f5c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hhu",
+   "title": "2016年《当代外国文学》国际学术研讨会通知",
+   "url": "https://wgyxy.hhu.edu.cn/2016/0710/c6626a108137/page.htm",
+   "date": "2016-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "82a48ee2226f1c14",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hhu",
+   "title": "河海大学外国语学院 2015年推荐免试研究生复试细则及时间安排",
+   "url": "https://wgyxy.hhu.edu.cn/2014/0930/c6626a108134/page.htm",
+   "date": "2014-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "外国语学院"
   },
   {
@@ -546,7 +973,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "外国语学院"
   },
   {
@@ -561,7 +988,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ebac4f05c6e358a8",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hhu",
+   "title": "关于启动2025年度河海大学大学生创新训练计划项目立项申报工作的通知",
+   "url": "https://hhbs.hhu.edu.cn/_upload/article/files/4d/64/c4d0114540a4a0bca9ba2df05d9e/3b586941-f31f-48bb-94e6-dbd53cfb5984.zip",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "4ce2f5a902809999",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hhu",
+   "title": "学院公告",
+   "url": "https://wgyxy.hhu.edu.cn/6626/list.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "外国语学院"
   },
   {
@@ -576,7 +1033,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "4b2327b2bee753dd",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hhu",
+   "title": "关于外国语学院领导分工的通知",
+   "url": "https://wgyxy.hhu.edu.cn/_upload/article/files/96/34/b4f8522f4beb996a27b2f892dc18/f5642949-1759-4425-921e-100aac165736.doc",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "外国语学院"
   },
   {
@@ -591,7 +1063,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.244Z",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
+   "unit": "土木与交通学院"
+  },
+  {
+   "id": "1d92576dcdcbce09",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木与交通学院·通知公告",
+   "school": "hhu",
+   "title": "河海大学实验教学中心",
+   "url": "https://ccte.hhu.edu.cn/_redirect?siteId=134&columnId=6264&articleId=176807",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.064Z",
    "unit": "土木与交通学院"
   }
  ]

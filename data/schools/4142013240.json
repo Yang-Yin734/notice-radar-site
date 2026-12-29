@@ -3,13 +3,13 @@
  "name": "武汉纺织大学外经贸学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-29T03:54:40.995Z",
- "total": 8,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 6,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 8
+   "count": 6
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 8
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:53:28.992Z",
-   "lastSuccessAt": null,
-   "outcome": "error",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:10.195Z",
+   "lastSuccessAt": "2026-12-28T11:24:10.195Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
@@ -53,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T06:26:06.488Z",
+   "firstSeenAt": "2026-12-28T11:24:10.198Z",
    "unit": "教务"
   },
   {
@@ -68,26 +68,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-22T02:28:41.445Z",
+   "firstSeenAt": "2026-12-28T11:24:10.198Z",
    "unit": "教务"
   },
   {
-   "id": "579d259a12c6a7ef",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013240",
-   "title": "关于我校2025-2026学年度本科毕业论文（设计）抽检评议结果的通报",
-   "url": "https://jwc.whcibe.com/info/1055/10297.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T08:26:20.469Z",
-   "unit": "教务"
-  },
-  {
-   "id": "a81d30e7aa9bdd1f",
+   "id": "813aacf076eaa4ba",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013240",
@@ -98,11 +83,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:34.806Z",
+   "firstSeenAt": "2026-12-28T11:24:10.198Z",
    "unit": "教务"
   },
   {
-   "id": "72b4a2e65afcd354",
+   "id": "84197102867d5392",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013240",
@@ -113,11 +98,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:34.806Z",
+   "firstSeenAt": "2026-12-28T11:24:10.198Z",
    "unit": "教务"
   },
   {
-   "id": "722f63feb37206b6",
+   "id": "022ad504cbeccfe8",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013240",
@@ -128,11 +113,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:34.806Z",
+   "firstSeenAt": "2026-12-28T11:24:10.198Z",
    "unit": "教务"
   },
   {
-   "id": "79c9f19290a47748",
+   "id": "42c92da12cb18b81",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013240",
@@ -143,22 +128,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:34.806Z",
-   "unit": "教务"
-  },
-  {
-   "id": "0068949f4a42594f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013240",
-   "title": "关于做好2026年12月学士学位补授工作的通知",
-   "url": "https://jwc.whcibe.com/info/1055/10037.htm",
-   "date": "2026-11-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:34.806Z",
+   "firstSeenAt": "2026-12-28T11:24:10.198Z",
    "unit": "教务"
   }
  ]
