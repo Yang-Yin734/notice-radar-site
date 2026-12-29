@@ -3,13 +3,13 @@
  "name": "山东工商学院",
  "province": "山东省",
  "city": "烟台市",
- "generatedAt": "2026-12-28T20:59:22.831Z",
- "total": 26,
+ "generatedAt": "2026-12-29T03:47:54.390Z",
+ "total": 23,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 6
+   "count": 5
   },
   {
    "sourceId": "sem-tzgg",
@@ -17,19 +17,19 @@
    "count": 5
   },
   {
-   "sourceId": "gs-tzgg",
-   "sourceName": "国际商学院·通知公告",
-   "count": 5
-  },
-  {
    "sourceId": "statistics-tzgg",
    "sourceName": "统计学院·通知公告",
-   "count": 7
+   "count": 6
   },
   {
    "sourceId": "accounting-tzgg",
    "sourceName": "会计学院·通知公告",
    "count": 1
+  },
+  {
+   "sourceId": "gs-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "count": 4
   },
   {
    "sourceId": "journalism-tzgg",
@@ -44,14 +44,6 @@
    "sources": [
     "统计学院·通知公告"
    ],
-   "count": 7
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
    "count": 6
   },
   {
@@ -63,12 +55,20 @@
    "count": 5
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "国际商学院",
    "name": "国际商学院",
    "sources": [
     "国际商学院·通知公告"
    ],
-   "count": 5
+   "count": 4
   },
   {
    "id": "人文与传播学院",
@@ -209,7 +209,7 @@
    "alsoIn": [],
    "deadline": "2026-12-25",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-22T10:25:10.827Z",
+   "firstSeenAt": "2026-12-27T21:27:45.696Z",
    "unit": "教务"
   },
   {
@@ -224,37 +224,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:04.611Z",
-   "unit": "教务"
-  },
-  {
-   "id": "c91d9718e45453d1",
-   "sourceId": "sem-tzgg",
-   "sourceName": "工商管理学院·通知公告",
-   "school": "4137011688",
-   "title": "工商管理硕士（MBA）学位论文答辩公告",
-   "url": "https://gsgl.sdtbu.edu.cn/info/1003/10244.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
-   "unit": "工商管理学院"
-  },
-  {
-   "id": "0ed49412fab2d6c1",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4137011688",
-   "title": "关于做好2026-2027-1学期期末考试安排的通知",
-   "url": "https://jwc.sdtbu.edu.cn/info/1887/12012.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:04.611Z",
+   "firstSeenAt": "2026-12-27T21:27:45.696Z",
    "unit": "教务"
   },
   {
@@ -269,23 +239,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:04.611Z",
+   "firstSeenAt": "2026-12-27T21:27:45.696Z",
    "unit": "教务"
   },
   {
-   "id": "65bf184dd9b765f8",
+   "id": "0ed49412fab2d6c1",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4137011688",
-   "title": "2026年下半年全国大学英语四六级考试考生须知",
-   "url": "https://jwc.sdtbu.edu.cn/info/1887/11992.htm",
-   "date": "2026-12-01",
+   "title": "关于做好2026-2027-1学期期末考试安排的通知",
+   "url": "https://jwc.sdtbu.edu.cn/info/1887/12012.htm",
+   "date": "2026-12-03",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:04.611Z",
+   "firstSeenAt": "2026-12-27T21:27:45.696Z",
    "unit": "教务"
+  },
+  {
+   "id": "c91d9718e45453d1",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "4137011688",
+   "title": "工商管理硕士（MBA）学位论文答辩公告",
+   "url": "https://gsgl.sdtbu.edu.cn/info/1003/10244.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "工商管理学院"
   },
   {
    "id": "4b862eb58fe1a9a3",
@@ -299,23 +284,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:04.611Z",
+   "firstSeenAt": "2026-12-27T21:27:45.696Z",
    "unit": "教务"
-  },
-  {
-   "id": "33f37649dcc704b9",
-   "sourceId": "gs-tzgg",
-   "sourceName": "国际商学院·通知公告",
-   "school": "4137011688",
-   "title": "2026年度国际商学院高、中级职称申报材料公示",
-   "url": "https://gs.sdtbu.edu.cn/info/1006/6341.htm",
-   "date": "2026-11-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
-   "unit": "国际商学院"
   },
   {
    "id": "ad3510706fce1bb9",
@@ -329,7 +299,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "统计学院"
   },
   {
@@ -344,7 +314,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "会计学院"
   },
   {
@@ -359,38 +329,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "工商管理学院"
-  },
-  {
-   "id": "36242c6ee2f560cc",
-   "sourceId": "journalism-tzgg",
-   "sourceName": "人文与传播学院·通知公告",
-   "school": "4137011688",
-   "title": "关于人文与传播学院2026年大学生创新创业训练计划推荐校赛项目名单的公示",
-   "url": "https://rw.sdtbu.edu.cn/info/2236/7707.htm",
-   "date": "2026-05-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
-   "unit": "人文与传播学院"
-  },
-  {
-   "id": "3f66acf13f02b821",
-   "sourceId": "gs-tzgg",
-   "sourceName": "国际商学院·通知公告",
-   "school": "4137011688",
-   "title": "2026年大学生创新创业训练计划国际商学院校级重点项目推荐名单",
-   "url": "https://gs.sdtbu.edu.cn/info/1006/5826.htm",
-   "date": "2026-05-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
-   "unit": "国际商学院"
   },
   {
    "id": "856e6ae82901b29b",
@@ -404,8 +344,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "工商管理学院"
+  },
+  {
+   "id": "3f66acf13f02b821",
+   "sourceId": "gs-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "4137011688",
+   "title": "2026年大学生创新创业训练计划国际商学院校级重点项目推荐名单",
+   "url": "https://gs.sdtbu.edu.cn/info/1006/5826.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "36242c6ee2f560cc",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "人文与传播学院·通知公告",
+   "school": "4137011688",
+   "title": "关于人文与传播学院2026年大学生创新创业训练计划推荐校赛项目名单的公示",
+   "url": "https://rw.sdtbu.edu.cn/info/2236/7707.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "人文与传播学院"
   },
   {
    "id": "9007fc970c59489a",
@@ -419,7 +389,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "工商管理学院"
   },
   {
@@ -434,7 +404,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "统计学院"
   },
   {
@@ -449,7 +419,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "国际商学院"
   },
   {
@@ -464,7 +434,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "统计学院"
   },
   {
@@ -479,7 +449,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "国际商学院"
   },
   {
@@ -494,7 +464,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "工商管理学院"
   },
   {
@@ -509,7 +479,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "统计学院"
   },
   {
@@ -524,7 +494,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "统计学院"
   },
   {
@@ -539,7 +509,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "国际商学院"
   },
   {
@@ -554,22 +524,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
-   "unit": "统计学院"
-  },
-  {
-   "id": "301840ca67603d6f",
-   "sourceId": "statistics-tzgg",
-   "sourceName": "统计学院·通知公告",
-   "school": "4137011688",
-   "title": "统计学院2022-2023学年国家、省政府奖学金拟推荐人选公示",
-   "url": "https://tj.sdtbu.edu.cn/info/1558/5415.htm",
-   "date": "2023-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:05.667Z",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
    "unit": "统计学院"
   },
   {

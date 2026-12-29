@@ -3,13 +3,13 @@
  "name": "安徽中医药大学",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-28T20:59:02.564Z",
- "total": 16,
+ "generatedAt": "2026-12-29T03:47:54.390Z",
+ "total": 13,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 7
+   "count": 4
   },
   {
    "sourceId": "nursing-tzgg",
@@ -29,20 +29,20 @@
  ],
  "units": [
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 7
-  },
-  {
    "id": "护理学院",
    "name": "护理学院",
    "sources": [
     "护理学院·通知公告"
    ],
    "count": 6
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "体育健康学院",
@@ -90,35 +90,35 @@
  "sourceChecks": {
   "nursing-tzgg": {
    "name": "护理学院·通知公告",
-   "checkedAt": "2026-12-28T20:44:49.090Z",
+   "checkedAt": "2026-12-29T03:44:06.266Z",
    "lastSuccessAt": "2026-12-28T20:44:49.090Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 51
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "sports-tzgg": {
    "name": "体育健康学院·通知公告",
-   "checkedAt": "2026-12-28T20:44:49.090Z",
+   "checkedAt": "2026-12-29T03:44:06.266Z",
    "lastSuccessAt": "2026-12-28T20:44:49.090Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 14
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-28T20:44:49.090Z",
+   "checkedAt": "2026-12-29T03:44:06.266Z",
    "lastSuccessAt": "2026-12-28T20:44:49.090Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 13
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T20:44:50.652Z",
+   "checkedAt": "2026-12-29T03:44:07.362Z",
    "lastSuccessAt": "2026-12-28T20:44:50.652Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 6
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -134,7 +134,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T06:24:02.726Z",
+   "firstSeenAt": "2026-12-28T20:44:50.677Z",
    "unit": "教务"
   },
   {
@@ -150,7 +150,7 @@
    "alsoIn": [],
    "deadline": "2026-12-25",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-18T08:23:22.326Z",
+   "firstSeenAt": "2026-12-28T20:44:50.677Z",
    "unit": "教务"
   },
   {
@@ -165,22 +165,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-16T08:23:27.786Z",
-   "unit": "教务"
-  },
-  {
-   "id": "ec3e33b573d90b52",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134010369",
-   "title": "2026年度校级教学案例库建设项目拟立项名单的公示",
-   "url": "https://jwc.ahtcm.edu.cn/info/1281/27511.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-16T04:23:45.646Z",
+   "firstSeenAt": "2026-12-28T20:44:50.677Z",
    "unit": "教务"
   },
   {
@@ -195,37 +180,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:29.670Z",
-   "unit": "教务"
-  },
-  {
-   "id": "35b4d089e71d14e4",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134010369",
-   "title": "教材编写信息公示（2026.12.3）",
-   "url": "https://jwc.ahtcm.edu.cn/info/1281/27401.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:29.670Z",
-   "unit": "教务"
-  },
-  {
-   "id": "df7be185c1af17fe",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134010369",
-   "title": "教材编写信息公示（2026.11.27）",
-   "url": "https://jwc.ahtcm.edu.cn/info/1281/27311.htm",
-   "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:29.670Z",
+   "firstSeenAt": "2026-12-28T20:44:50.677Z",
    "unit": "教务"
   },
   {
@@ -240,7 +195,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.107Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "护理学院"
   },
   {
@@ -255,7 +210,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.107Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "护理学院"
   },
   {
@@ -270,7 +225,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.107Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "护理学院"
   },
   {
@@ -285,7 +240,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.107Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "护理学院"
   },
   {
@@ -300,7 +255,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.107Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "护理学院"
   },
   {
@@ -315,7 +270,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.107Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "护理学院"
   },
   {
@@ -360,7 +315,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T14:23:29.979Z",
+   "firstSeenAt": "2026-12-28T20:44:49.117Z",
    "unit": "马克思主义学院"
   }
  ]

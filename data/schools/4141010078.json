@@ -3,18 +3,13 @@
  "name": "华北水利水电大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-29T02:34:28.298Z",
- "total": 50,
+ "generatedAt": "2026-12-29T03:47:54.390Z",
+ "total": 41,
  "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 6
-  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "公共管理学院·通知公告",
-   "count": 5
+   "count": 4
   },
   {
    "sourceId": "ee-tzgg",
@@ -22,23 +17,28 @@
    "count": 6
   },
   {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  },
+  {
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
-   "count": 6
+   "count": 5
   },
   {
    "sourceId": "materials-tzgg",
    "sourceName": "材料学院·通知公告",
-   "count": 17
-  },
-  {
-   "sourceId": "energy-tzgg",
-   "sourceName": "能源与动力工程学院·通知公告",
-   "count": 5
+   "count": 13
   },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "energy-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
    "count": 5
   }
  ],
@@ -49,15 +49,7 @@
    "sources": [
     "材料学院·通知公告"
    ],
-   "count": 17
-  },
-  {
-   "id": "电气工程学院",
-   "name": "电气工程学院",
-   "sources": [
-    "电气工程学院·通知公告"
-   ],
-   "count": 6
+   "count": 13
   },
   {
    "id": "电子工程学院",
@@ -68,18 +60,10 @@
    "count": 6
   },
   {
-   "id": "教务",
-   "name": "教务",
+   "id": "电气工程学院",
+   "name": "电气工程学院",
    "sources": [
-    "教务·通知公告"
-   ],
-   "count": 6
-  },
-  {
-   "id": "公共管理学院",
-   "name": "公共管理学院",
-   "sources": [
-    "公共管理学院·通知公告"
+    "电气工程学院·通知公告"
    ],
    "count": 5
   },
@@ -98,6 +82,22 @@
     "数学与统计学院·通知公告"
    ],
    "count": 5
+  },
+  {
+   "id": "公共管理学院",
+   "name": "公共管理学院",
+   "sources": [
+    "公共管理学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -204,21 +204,6 @@
  },
  "items": [
   {
-   "id": "b6a5256fd3ea16d6",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141010078",
-   "title": "关于严肃考风考纪和考试工作的通知 12-29",
-   "url": "https://www2.ncwu.edu.cn/jiaowu/info/1008/3055.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T02:25:24.825Z",
-   "unit": "教务"
-  },
-  {
    "id": "706b478e5e572822",
    "sourceId": "sem-tzgg",
    "sourceName": "公共管理学院·通知公告",
@@ -230,7 +215,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T08:25:19.367Z",
+   "firstSeenAt": "2026-12-28T20:54:35.786Z",
    "unit": "公共管理学院"
   },
   {
@@ -245,7 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T04:24:51.645Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "电子工程学院"
   },
   {
@@ -260,7 +245,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T02:27:18.506Z",
+   "firstSeenAt": "2026-12-27T21:29:24.135Z",
    "unit": "教务"
   },
   {
@@ -276,7 +261,7 @@
    "alsoIn": [],
    "deadline": "2026-12-22",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T08:25:37.435Z",
+   "firstSeenAt": "2026-12-27T21:29:24.135Z",
    "unit": "教务"
   },
   {
@@ -291,23 +276,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T04:24:44.168Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "电气工程学院"
-  },
-  {
-   "id": "900eabfded8eefa2",
-   "sourceId": "sem-tzgg",
-   "sourceName": "公共管理学院·通知公告",
-   "school": "4141010078",
-   "title": "河南省休闲文化协会理事底数和会员底数的公示",
-   "url": "https://www2.ncwu.edu.cn/gongguan/info/1043/3452.htm",
-   "date": "2026-12-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T06:25:32.155Z",
-   "unit": "公共管理学院"
   },
   {
    "id": "7fe866ec6a2f6b91",
@@ -321,23 +291,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "电子工程学院"
-  },
-  {
-   "id": "e58902e6d66d450b",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4141010078",
-   "title": "华北水利水电大学电气工程学院海冠“电气梦”专项奖学金评选方案 12-07",
-   "url": "https://www2.ncwu.edu.cn/dianqi/info/1008/3624.htm",
-   "date": "2026-12-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
-   "unit": "电气工程学院"
   },
   {
    "id": "58e2690a12176bcb",
@@ -351,23 +306,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:28.516Z",
+   "firstSeenAt": "2026-12-27T21:29:24.135Z",
    "unit": "教务"
   },
   {
-   "id": "323543a6cb6cd0f9",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料学院·通知公告",
+   "id": "e58902e6d66d450b",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
    "school": "4141010078",
-   "title": "2026年度自立自强风采展示-国家奖学金获得者田子娴",
-   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2817.htm",
-   "date": "2026-12-04",
+   "title": "华北水利水电大学电气工程学院海冠“电气梦”专项奖学金评选方案 12-07",
+   "url": "https://www2.ncwu.edu.cn/dianqi/info/1008/3624.htm",
+   "date": "2026-12-07",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T08:25:22.825Z",
-   "unit": "材料学院"
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
+   "unit": "电气工程学院"
   },
   {
    "id": "45721db11462c678",
@@ -381,37 +336,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T08:25:22.825Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "材料学院"
   },
   {
-   "id": "baa2cdb02631107d",
+   "id": "323543a6cb6cd0f9",
    "sourceId": "materials-tzgg",
    "sourceName": "材料学院·通知公告",
    "school": "4141010078",
-   "title": "2026年度自立自强风采展示-国家奖学金获得者李园园",
-   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2815.htm",
+   "title": "2026年度自立自强风采展示-国家奖学金获得者田子娴",
+   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2817.htm",
    "date": "2026-12-04",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T08:25:22.825Z",
-   "unit": "材料学院"
-  },
-  {
-   "id": "d86472090e673a8f",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料学院·通知公告",
-   "school": "4141010078",
-   "title": "2026年度自立自强风采展示-国家奖学金获得者韩忆童",
-   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2814.htm",
-   "date": "2026-12-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-21T08:25:22.825Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "材料学院"
   },
   {
@@ -426,7 +366,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T08:25:22.825Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "baa2cdb02631107d",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "4141010078",
+   "title": "2026年度自立自强风采展示-国家奖学金获得者李园园",
+   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2815.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "d86472090e673a8f",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "4141010078",
+   "title": "2026年度自立自强风采展示-国家奖学金获得者韩忆童",
+   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2814.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "材料学院"
   },
   {
@@ -441,39 +411,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "电子工程学院"
-  },
-  {
-   "id": "5a62711b828bfbf8",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141010078",
-   "title": "关于做好2027届本科毕业设计（论文）工作的通知 11-13",
-   "url": "https://www2.ncwu.edu.cn/jiaowu/info/1008/3014.htm",
-   "date": "2026-11-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:28.516Z",
-   "unit": "教务"
-  },
-  {
-   "id": "4f7d50d5e1f52c0e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141010078",
-   "title": "2027年新增学士学位授予专业授予资格审核公示 11-09",
-   "url": "https://www2.ncwu.edu.cn/jiaowu/info/1008/3012.htm",
-   "date": "2026-11-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-11",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:28.516Z",
-   "unit": "教务"
   },
   {
    "id": "fdd58ec9834ce19f",
@@ -487,23 +426,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "公共管理学院"
-  },
-  {
-   "id": "ca05be69dab0d4ff",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料学院·通知公告",
-   "school": "4141010078",
-   "title": "关于材料学院2025-2026学年本科学生奖学金评定名单公示的通知",
-   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2801.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
-   "unit": "材料学院"
   },
   {
    "id": "3f9acd87aea86e3a",
@@ -517,7 +441,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "电气工程学院"
   },
   {
@@ -532,7 +456,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "材料学院"
   },
   {
@@ -548,7 +472,7 @@
    "alsoIn": [],
    "deadline": "2026-09-28",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "材料学院"
   },
   {
@@ -563,38 +487,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-17T10:27:19.003Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "电气工程学院"
-  },
-  {
-   "id": "0f6866e20e07e415",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料学院·通知公告",
-   "school": "4141010078",
-   "title": "关于材料学院2026年本科生国家助学金初评结果公示的通知",
-   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2797.htm",
-   "date": "2026-09-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
-   "unit": "材料学院"
-  },
-  {
-   "id": "c78ad180fcc86968",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料学院·通知公告",
-   "school": "4141010078",
-   "title": "材料学院2026年暑期社会实践表彰推荐名单公示",
-   "url": "https://www2.ncwu.edu.cn/cailiao/info/1031/2790.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
-   "unit": "材料学院"
   },
   {
    "id": "f9da9d2db2952927",
@@ -608,38 +502,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
-   "unit": "电子工程学院"
-  },
-  {
-   "id": "56276310f8a3fb9e",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料学院·通知公告",
-   "school": "4141010078",
-   "title": "关于材料学院2026级新生和老生新增家庭经济困难学生认定结果公示的通知",
-   "url": "https://www2.ncwu.edu.cn/cailiao/info/1034/2787.htm",
-   "date": "2026-09-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-09-18",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
-   "unit": "材料学院"
-  },
-  {
-   "id": "42e245582273b3df",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子工程学院·通知公告",
-   "school": "4141010078",
-   "title": "关于拟推荐2027届优秀本科毕业生免试攻读研究生的公示",
-   "url": "https://www2.ncwu.edu.cn/wuli/info/1022/2810.htm",
-   "date": "2026-09-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "电子工程学院"
   },
   {
@@ -654,7 +517,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "材料学院"
   },
   {
@@ -669,8 +532,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "电气工程学院"
+  },
+  {
+   "id": "42e245582273b3df",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "4141010078",
+   "title": "关于拟推荐2027届优秀本科毕业生免试攻读研究生的公示",
+   "url": "https://www2.ncwu.edu.cn/wuli/info/1022/2810.htm",
+   "date": "2026-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
+   "unit": "电子工程学院"
   },
   {
    "id": "06571a3ff5825556",
@@ -684,7 +562,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "材料学院"
   },
   {
@@ -699,52 +577,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
-   "unit": "公共管理学院"
-  },
-  {
-   "id": "1ff923ea1c6370a3",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子工程学院·通知公告",
-   "school": "4141010078",
-   "title": "关于公布电子工程学院2027年推荐优秀应届本科毕业生免试攻读硕士研究生实施细则的通知",
-   "url": "https://www2.ncwu.edu.cn/wuli/info/1022/2808.htm",
-   "date": "2026-09-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
-   "unit": "电子工程学院"
-  },
-  {
-   "id": "4e38dec749a88dc4",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4141010078",
-   "title": "华北水利水电大学电气工程学院 2027年推荐免试攻读硕士学位研究生实施细则 09-02",
-   "url": "https://www2.ncwu.edu.cn/dianqi/info/1008/3519.htm",
-   "date": "2026-09-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "c0704e61f39e6b7a",
-   "sourceId": "sem-tzgg",
-   "sourceName": "公共管理学院·通知公告",
-   "school": "4141010078",
-   "title": "华北水利水电大学公共管理学院2027届推荐免试攻读硕士学位研究生实施细则",
-   "url": "https://www2.ncwu.edu.cn/gongguan/info/1043/3361.htm",
-   "date": "2026-09-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "公共管理学院"
   },
   {
@@ -759,8 +592,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "材料学院"
+  },
+  {
+   "id": "c0704e61f39e6b7a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "4141010078",
+   "title": "华北水利水电大学公共管理学院2027届推荐免试攻读硕士学位研究生实施细则",
+   "url": "https://www2.ncwu.edu.cn/gongguan/info/1043/3361.htm",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "1ff923ea1c6370a3",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "4141010078",
+   "title": "关于公布电子工程学院2027年推荐优秀应届本科毕业生免试攻读硕士研究生实施细则的通知",
+   "url": "https://www2.ncwu.edu.cn/wuli/info/1022/2808.htm",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
+   "unit": "电子工程学院"
   },
   {
    "id": "d2f267e85947c736",
@@ -775,7 +638,7 @@
    "alsoIn": [],
    "deadline": "2026-05-16",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "材料学院"
   },
   {
@@ -790,7 +653,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "材料学院"
   },
   {
@@ -806,68 +669,8 @@
    "alsoIn": [],
    "deadline": "2025-09-30",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:13.213Z",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
    "unit": "材料学院"
-  },
-  {
-   "id": "06bd2b4744bb5638",
-   "sourceId": "energy-tzgg",
-   "sourceName": "能源与动力工程学院·通知公告",
-   "school": "4141010078",
-   "title": "能源与动力工程学院2025-2026学年“慧核助学金”评审结果公示 2026年11月19日",
-   "url": "https://www2.ncwu.edu.cn/nydl/info/1040/2630.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:29:22.744Z",
-   "unit": "能源与动力工程学院"
-  },
-  {
-   "id": "0d90d0eac59db7ec",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "school": "4141010078",
-   "title": "数学与统计学院2027年拟推荐免试攻读硕士学位研究生名单公示",
-   "url": "https://www2.ncwu.edu.cn/shuxue/info/1113/5052.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:29:22.744Z",
-   "unit": "数学与统计学院"
-  },
-  {
-   "id": "247272cbf56f894c",
-   "sourceId": "energy-tzgg",
-   "sourceName": "能源与动力工程学院·通知公告",
-   "school": "4141010078",
-   "title": "关于做好2025-2026学年“慧核助学金”评定的通知 2026年11月16日",
-   "url": "https://www2.ncwu.edu.cn/nydl/info/1040/2625.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:29:22.744Z",
-   "unit": "能源与动力工程学院"
-  },
-  {
-   "id": "3f6acd979f26dd19",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "school": "4141010078",
-   "title": "关于参加第十八届全国大学生数学竞赛的通知",
-   "url": "https://www2.ncwu.edu.cn/shuxue/info/1113/4992.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:29:22.744Z",
-   "unit": "数学与统计学院"
   },
   {
    "id": "54edddf7b248ce90",
@@ -885,12 +688,72 @@
    "unit": "数学与统计学院"
   },
   {
-   "id": "683fdea912610b4c",
+   "id": "0d90d0eac59db7ec",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010078",
+   "title": "数学与统计学院2027年拟推荐免试攻读硕士学位研究生名单公示",
+   "url": "https://www2.ncwu.edu.cn/shuxue/info/1113/5052.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "b6f8296c98f6eebb",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010078",
+   "title": "数学与统计学院2027年推荐免试硕士研究生特殊学术专长成果认定公示",
+   "url": "https://www2.ncwu.edu.cn/shuxue/info/1113/4997.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "3f6acd979f26dd19",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010078",
+   "title": "关于参加第十八届全国大学生数学竞赛的通知",
+   "url": "https://www2.ncwu.edu.cn/shuxue/info/1113/4992.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "bef4fc36caa8ed8a",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010078",
+   "title": "关于“数学与统计学院2027年推荐免试攻读硕士学位研究生实施细则”的公示",
+   "url": "https://www2.ncwu.edu.cn/shuxue/info/1113/4991.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "06bd2b4744bb5638",
    "sourceId": "energy-tzgg",
    "sourceName": "能源与动力工程学院·通知公告",
    "school": "4141010078",
-   "title": "能源与动力工程学院2025-2026学年本科生国家奖学金和国家励志奖学金学生名单公示 2026年09月22日",
-   "url": "https://www2.ncwu.edu.cn/nydl/info/1040/2618.htm",
+   "title": "能源与动力工程学院2025-2026学年“慧核助学金”评审结果公示 2026年11月19日",
+   "url": "https://www2.ncwu.edu.cn/nydl/info/1040/2630.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -915,34 +778,34 @@
    "unit": "能源与动力工程学院"
   },
   {
-   "id": "b6f8296c98f6eebb",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
+   "id": "247272cbf56f894c",
+   "sourceId": "energy-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
    "school": "4141010078",
-   "title": "数学与统计学院2027年推荐免试硕士研究生特殊学术专长成果认定公示",
-   "url": "https://www2.ncwu.edu.cn/shuxue/info/1113/4997.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:29:22.744Z",
-   "unit": "数学与统计学院"
-  },
-  {
-   "id": "bef4fc36caa8ed8a",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "school": "4141010078",
-   "title": "关于“数学与统计学院2027年推荐免试攻读硕士学位研究生实施细则”的公示",
-   "url": "https://www2.ncwu.edu.cn/shuxue/info/1113/4991.htm",
+   "title": "关于做好2025-2026学年“慧核助学金”评定的通知 2026年11月16日",
+   "url": "https://www2.ncwu.edu.cn/nydl/info/1040/2625.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-27T21:29:22.744Z",
-   "unit": "数学与统计学院"
+   "unit": "能源与动力工程学院"
+  },
+  {
+   "id": "683fdea912610b4c",
+   "sourceId": "energy-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
+   "school": "4141010078",
+   "title": "能源与动力工程学院2025-2026学年本科生国家奖学金和国家励志奖学金学生名单公示 2026年09月22日",
+   "url": "https://www2.ncwu.edu.cn/nydl/info/1040/2618.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:22.744Z",
+   "unit": "能源与动力工程学院"
   },
   {
    "id": "d1ee6ce967552858",
