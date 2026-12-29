@@ -3,7 +3,7 @@
  "name": "北京外国语大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-29T05:20:31.833Z",
+ "generatedAt": "2026-12-29T08:47:00.900Z",
  "total": 60,
  "bySource": [
   {
@@ -15,6 +15,11 @@
    "sourceId": "chem2-tzgg",
    "sourceName": "欧洲语言文化学院·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "count": 4
   },
   {
    "sourceId": "info-tzgg",
@@ -30,11 +35,6 @@
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "国际商学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "jwc-tzgg",
@@ -279,6 +279,21 @@
    "unit": "欧洲语言文化学院"
   },
   {
+   "id": "b5ee5a75bfa7a630",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "bfsu",
+   "title": "2027年北京外国语大学国际商学院推免考试准考名单公示",
+   "url": "http://ibs.bfsu.edu.cn/info/1491/47901.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:53.187Z",
+   "unit": "国际商学院"
+  },
+  {
    "id": "3f59efb1ec2b452e",
    "sourceId": "info-tzgg",
    "sourceName": "信息科学技术学院·通知公告",
@@ -322,6 +337,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:12:55.352Z",
    "unit": "教育学院"
+  },
+  {
+   "id": "3c05e2a301abde8f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "bfsu",
+   "title": "北京外国语大学国际商学院2027年推免工作方案",
+   "url": "http://ibs.bfsu.edu.cn/info/1491/47771.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:53.187Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "410b0b7bbdbb3797",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "bfsu",
+   "title": "2027年国际商学院接收推免生（含直博生）工作方案",
+   "url": "http://ibs.bfsu.edu.cn/info/1491/47761.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:53.187Z",
+   "unit": "国际商学院"
   },
   {
    "id": "10c48f26e9406db3",
@@ -862,51 +907,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:10:53.187Z",
    "unit": "马克思主义学院"
-  },
-  {
-   "id": "3c05e2a301abde8f",
-   "sourceId": "sem-tzgg",
-   "sourceName": "国际商学院·通知公告",
-   "school": "bfsu",
-   "title": "北京外国语大学国际商学院2027年推免工作方案",
-   "url": "http://ibs.bfsu.edu.cn/info/1491/47771.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:53.187Z",
-   "unit": "国际商学院"
-  },
-  {
-   "id": "410b0b7bbdbb3797",
-   "sourceId": "sem-tzgg",
-   "sourceName": "国际商学院·通知公告",
-   "school": "bfsu",
-   "title": "2027年国际商学院接收推免生（含直博生）工作方案",
-   "url": "http://ibs.bfsu.edu.cn/info/1491/47761.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:53.187Z",
-   "unit": "国际商学院"
-  },
-  {
-   "id": "b5ee5a75bfa7a630",
-   "sourceId": "sem-tzgg",
-   "sourceName": "国际商学院·通知公告",
-   "school": "bfsu",
-   "title": "2027年北京外国语大学国际商学院推免考试准考名单公示（专项计划）",
-   "url": "http://ibs.bfsu.edu.cn/info/1491/47901.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:53.187Z",
-   "unit": "国际商学院"
   },
   {
    "id": "bf64a9744a568be7",

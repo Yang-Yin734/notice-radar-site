@@ -3,13 +3,18 @@
  "name": "贵州医科大学",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-29T05:20:14.394Z",
+ "generatedAt": "2026-12-29T08:46:28.200Z",
  "total": 44,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 7
   },
   {
    "sourceId": "marxism-tzgg",
@@ -35,11 +40,6 @@
    "sourceId": "lcyxy-tzgg",
    "sourceName": "临床医学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "pharm-tzgg",
-   "sourceName": "药学院·通知公告",
-   "count": 7
   }
  ],
  "units": [
@@ -202,6 +202,21 @@
    "unit": "教务"
   },
   {
+   "id": "dc36c0cb6972f7e0",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4152010660",
+   "title": "贵州医科大学药学院拟推免2027年硕士研究生名单公示",
+   "url": "https://yxy.gmc.edu.cn/info/1138/3471.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:34.741Z",
+   "unit": "药学院"
+  },
+  {
    "id": "7dd751df42605cd7",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -217,6 +232,21 @@
    "unit": "马克思主义学院"
   },
   {
+   "id": "b65a2820b505fddf",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4152010660",
+   "title": "药学院2026届应届毕业生求职创业补贴名单公示",
+   "url": "https://yxy.gmc.edu.cn/info/1138/2348.htm",
+   "date": "2025-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:34.741Z",
+   "unit": "药学院"
+  },
+  {
    "id": "143eb9c449bee9ae",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -230,6 +260,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:10:34.741Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "dd9ee78d57d29f9f",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4152010660",
+   "title": "贵州医科大学药学院拟推免2026年硕士研究生名单公示",
+   "url": "https://yxy.gmc.edu.cn/info/1138/2342.htm",
+   "date": "2025-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:34.741Z",
+   "unit": "药学院"
   },
   {
    "id": "a754a731cb2f9017",
@@ -595,21 +640,6 @@
    "unit": "外国语学院"
   },
   {
-   "id": "b65a2820b505fddf",
-   "sourceId": "pharm-tzgg",
-   "sourceName": "药学院·通知公告",
-   "school": "4152010660",
-   "title": "药学院2026届应届毕业生求职创业补贴名单公示",
-   "url": "https://yxy.gmc.edu.cn/info/1138/2348.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:34.741Z",
-   "unit": "药学院"
-  },
-  {
    "id": "b75a7d1d74703fe0",
    "sourceId": "pharm-tzgg",
    "sourceName": "药学院·通知公告",
@@ -655,21 +685,6 @@
    "unit": "外国语学院"
   },
   {
-   "id": "dc36c0cb6972f7e0",
-   "sourceId": "pharm-tzgg",
-   "sourceName": "药学院·通知公告",
-   "school": "4152010660",
-   "title": "贵州医科大学药学院拟推免2027年硕士研究生名单公示",
-   "url": "https://yxy.gmc.edu.cn/info/1138/3471.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:34.741Z",
-   "unit": "药学院"
-  },
-  {
    "id": "dd5236d801243546",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -684,21 +699,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:10:34.741Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "dd9ee78d57d29f9f",
-   "sourceId": "pharm-tzgg",
-   "sourceName": "药学院·通知公告",
-   "school": "4152010660",
-   "title": "贵州医科大学药学院拟推免2026年硕士研究生名单公示",
-   "url": "https://yxy.gmc.edu.cn/info/1138/2342.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:34.741Z",
-   "unit": "药学院"
   },
   {
    "id": "e45dd543a02720c5",

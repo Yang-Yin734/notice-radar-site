@@ -3,13 +3,13 @@
  "name": "黄山学院",
  "province": "安徽省",
  "city": "黄山市",
- "generatedAt": "2026-12-29T06:49:34.708Z",
- "total": 20,
+ "generatedAt": "2026-12-29T08:44:32.979Z",
+ "total": 21,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 6
+   "count": 7
   },
   {
    "sourceId": "education-tzgg",
@@ -42,7 +42,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "外国语学院",
@@ -123,6 +123,32 @@
  },
  "items": [
   {
+   "id": "a341438091d6e2ba",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2026-2027学年第二学期公共课程正式选课的通知",
+   "url": "https://www.hsu.edu.cn/60/c4/c3718a221380/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-29",
+   "attachments": [
+    {
+     "name": "附件：黄山学院学生选课操作手册",
+     "url": "https://jw.hsu.edu.cn/_upload/article/files/9b/e3/f357eccb421e9e5553db2f0dde1e/a3dd58ae-e6a2-4467-bbb6-b2613a2bb074.doc"
+    },
+    {
+     "name": "附件：黄山学院学生选课操作手册.doc",
+     "url": "https://www.hsu.edu.cn/_upload/article/files/8c/5d/7840dfdc426c84e82a6073ba670c/c4b8ab1e-a4ad-4135-91d5-eace887dc796.doc"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T08:25:31.973Z",
+   "unit": "教务"
+  },
+  {
    "id": "2f159b67a1ac8992",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -161,10 +187,12 @@
    "school": "4134010375",
    "title": "关于2027年全国大学生英语竞赛黄山学院（初赛）报名通知",
    "url": "https://www.hsu.edu.cn/5f/d0/c3718a221136/page.htm",
-   "date": "2026-12-24",
+   "date": "2026-12-23",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "外国语学院·通知公告"
+   ],
    "tier": "digest",
    "firstSeenAt": "2026-12-24T02:23:28.272Z",
    "unit": "教务",

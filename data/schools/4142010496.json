@@ -3,13 +3,13 @@
  "name": "武汉轻工大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-29T05:19:35.532Z",
- "total": 43,
+ "generatedAt": "2026-12-29T08:45:27.495Z",
+ "total": 45,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 11
+   "count": 12
   },
   {
    "sourceId": "foreign-tzgg",
@@ -20,6 +20,11 @@
    "sourceId": "ee-tzgg",
    "sourceName": "电气与电子工程学院·通知公告",
    "count": 14
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 1
   },
   {
    "sourceId": "marxism-tzgg",
@@ -42,6 +47,14 @@
    "count": 14
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
@@ -50,20 +63,20 @@
    "count": 12
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 11
-  },
-  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
    "sources": [
     "马克思主义学院·通知公告"
    ],
    "count": 5
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "数学与计算机学院",
@@ -76,12 +89,6 @@
   {
    "id": "化学与环境工程学院",
    "name": "化学与环境工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济学院",
-   "name": "经济学院",
    "sources": [],
    "count": 0
   }
@@ -141,6 +148,21 @@
   }
  },
  "items": [
+  {
+   "id": "a6015e22c8ae4f69",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010496",
+   "title": "关于拟同意张弛等13名学生特殊情况转专业申请的公示",
+   "url": "https://jwc.whpu.edu.cn/info/1055/5311.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T08:28:41.191Z",
+   "unit": "教务"
+  },
   {
    "id": "366164a5e57e74c3",
    "sourceId": "jwc-tzgg",
@@ -606,6 +628,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:58.354Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "07a2c4efbdf35be6",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4142010496",
+   "title": "经济学院2026年应用经济学硕士研究生招生调剂复试名单公示",
+   "url": "https://jjxy.whpu.edu.cn/info/1030/4503.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T08:30:12.122Z",
+   "unit": "经济学院"
   },
   {
    "id": "3c55edfd27694512",

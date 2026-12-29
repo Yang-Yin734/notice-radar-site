@@ -3,13 +3,18 @@
  "name": "吉林农业大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-29T05:20:44.837Z",
+ "generatedAt": "2026-12-29T08:47:13.877Z",
  "total": 46,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 12
   },
   {
    "sourceId": "env-tzgg",
@@ -25,11 +30,6 @@
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "education-tzgg",
@@ -222,6 +222,21 @@
    "unit": "教务处"
   },
   {
+   "id": "43a00b9b02c30da1",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jlau",
+   "title": "吉林农业大学外国语学院2023级教育管理专业学位硕士研究生下半年答辩公告",
+   "url": "http://waiyu.jlau.edu.cn/info/1037/2191.htm",
+   "date": "2026-11-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:49.129Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "3c7b6b5f60a4e6e4",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -311,6 +326,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T23:34:21.592Z",
    "unit": "教务处"
+  },
+  {
+   "id": "b796acd760aff70c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jlau",
+   "title": "吉林农业大学外国语学院2024级学科教学（英语）专业学位硕士研究生中期考核汇报会公告",
+   "url": "http://waiyu.jlau.edu.cn/info/1037/2086.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:49.129Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "65519a6ff038b5f9",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jlau",
+   "title": "吉林农业大学外国语学院2024级教育管理专业学位硕士研究生中期考核汇报会公告",
+   "url": "http://waiyu.jlau.edu.cn/info/1037/2085.htm",
+   "date": "2026-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:49.129Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "c59300c26f7b83aa",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jlau",
+   "title": "吉林农业大学外国语学院2023级教育管理专业学位硕士研究生下半年预答辩公告",
+   "url": "http://waiyu.jlau.edu.cn/info/1037/2087.htm",
+   "date": "2026-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:49.129Z",
+   "unit": "外国语学院"
   },
   {
    "id": "d34ede0848430467",
@@ -551,7 +611,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-25T04:29:58.012Z",
-   "unit": "外国语学院"
+   "unit": "外国语学院",
+   "dateSuspect": "2026-12-26"
   },
   {
    "id": "8cf6d516e2a8bfba",
@@ -566,7 +627,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-24T10:34:55.348Z",
-   "unit": "外国语学院"
+   "unit": "外国语学院",
+   "dateSuspect": "2026-12-26"
   },
   {
    "id": "14192f52acbb7a91",
@@ -614,21 +676,6 @@
    "unit": "外国语学院"
   },
   {
-   "id": "43a00b9b02c30da1",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "jlau",
-   "title": "吉林农业大学外国语学院2023级教育管理专业学位硕士研究生下半年答辩公告",
-   "url": "http://waiyu.jlau.edu.cn/info/1037/2191.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:49.129Z",
-   "unit": "外国语学院"
-  },
-  {
    "id": "51aff8a3a2a9fe21",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -657,21 +704,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:11:49.129Z",
    "unit": "国际教育交流学院"
-  },
-  {
-   "id": "65519a6ff038b5f9",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "jlau",
-   "title": "吉林农业大学外国语学院2024级教育管理专业学位硕士研究生中期考核汇报会公告",
-   "url": "http://waiyu.jlau.edu.cn/info/1037/2085.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:49.129Z",
-   "unit": "外国语学院"
   },
   {
    "id": "6c16b53bc263899e",
@@ -735,21 +767,6 @@
    "unit": "国际教育交流学院"
   },
   {
-   "id": "b796acd760aff70c",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "jlau",
-   "title": "吉林农业大学外国语学院2024级学科教学（英语）专业学位硕士研究生中期考核汇报会公告",
-   "url": "http://waiyu.jlau.edu.cn/info/1037/2086.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:49.129Z",
-   "unit": "外国语学院"
-  },
-  {
    "id": "bdc5343be277e80a",
    "sourceId": "education-tzgg",
    "sourceName": "国际教育交流学院·通知公告",
@@ -778,21 +795,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:11:49.129Z",
    "unit": "国际教育交流学院"
-  },
-  {
-   "id": "c59300c26f7b83aa",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "jlau",
-   "title": "吉林农业大学外国语学院2023级教育管理专业学位硕士研究生下半年预答辩公告",
-   "url": "http://waiyu.jlau.edu.cn/info/1037/2087.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:49.129Z",
-   "unit": "外国语学院"
   },
   {
    "id": "c8c35086721d33fe",

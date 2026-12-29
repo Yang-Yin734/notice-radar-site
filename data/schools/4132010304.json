@@ -3,9 +3,14 @@
  "name": "南通大学",
  "province": "江苏省",
  "city": "南通市",
- "generatedAt": "2026-12-29T06:49:10.171Z",
- "total": 95,
+ "generatedAt": "2026-12-29T08:44:08.665Z",
+ "total": 96,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "count": 22
+  },
   {
    "sourceId": "pharm-tzgg",
    "sourceName": "药学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·通知公告",
-   "count": 21
   },
   {
    "sourceId": "literature-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "物理科学与技术学院·通知公告"
    ],
-   "count": 21
+   "count": 22
   },
   {
    "id": "数学与统计学院",
@@ -148,6 +148,27 @@
   }
  },
  "items": [
+  {
+   "id": "62a27e906ce7d920",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4132010304",
+   "title": "26-27-1期末考试、重修考试试卷编号（普本、杏林）",
+   "url": "https://phys.ntu.edu.cn/2026/1229/c8522a305724/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "26-27-1期末考试、重修考试试卷编号（普本、杏林）.xlsx",
+     "url": "https://phys.ntu.edu.cn/_upload/article/files/20/71/238a864c45dd8d73131ef914d399/0e2bc0e3-fbe3-4499-a56f-6152bd4df373.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T08:24:29.937Z",
+   "unit": "物理科学与技术学院"
+  },
   {
    "id": "f8d3dc5d5a7cb22c",
    "sourceId": "pharm-tzgg",

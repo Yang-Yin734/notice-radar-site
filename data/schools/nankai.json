@@ -3,9 +3,14 @@
  "name": "南开大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-29T05:20:46.225Z",
- "total": 84,
+ "generatedAt": "2026-12-29T08:47:15.625Z",
+ "total": 85,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 14
   },
   {
    "sourceId": "physics-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "经济学院",
@@ -203,6 +203,22 @@
   }
  },
  "items": [
+  {
+   "id": "a1d1eaac1a453067",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "法学院2027年少数民族高层次骨干人才计划“申请-考核”制博士招生综合考核结果公示",
+   "url": "https://law.nankai.edu.cn/2026/1229/c33634a609948/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://webplus3.nankai.edu.cn/_s77/_t176/main.psp",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T08:34:26.992Z",
+   "unit": "法学院"
+  },
   {
    "id": "dc080c1ed8bb697d",
    "sourceId": "math-tzgg",

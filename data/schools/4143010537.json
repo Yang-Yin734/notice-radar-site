@@ -3,9 +3,14 @@
  "name": "湖南农业大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-29T06:50:42.620Z",
- "total": 77,
+ "generatedAt": "2026-12-29T08:45:41.425Z",
+ "total": 78,
  "bySource": [
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "动物医学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -35,11 +40,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "med-tzgg",
-   "sourceName": "动物医学院·通知公告",
-   "count": 6
   }
  ],
  "units": [
@@ -89,7 +89,7 @@
    "sources": [
     "动物医学院·通知公告"
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "教务",
@@ -155,6 +155,21 @@
   }
  },
  "items": [
+  {
+   "id": "cd207ea70308e602",
+   "sourceId": "med-tzgg",
+   "sourceName": "动物医学院·通知公告",
+   "school": "4143010537",
+   "title": "关于动物医学院2026年秋季学期转专业拟转入名单的公示",
+   "url": "https://dwyxy.hunau.edu.cn/tzgg/202612/t20261229_538723.html",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T08:29:24.846Z",
+   "unit": "动物医学院"
+  },
   {
    "id": "17b904e80cf692e6",
    "sourceId": "jwc-tzgg",

@@ -3,9 +3,14 @@
  "name": "中原工学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-29T05:19:26.527Z",
- "total": 26,
+ "generatedAt": "2026-12-29T08:45:13.495Z",
+ "total": 27,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -63,8 +68,10 @@
   {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -142,6 +149,21 @@
   }
  },
  "items": [
+  {
+   "id": "5ccd2bbdd2d86dcc",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010465",
+   "title": "外国语学院2026年度岗位履职绩效及年度增量绩效发放方案的公示",
+   "url": "https://wgy.zut.edu.cn/info/1012/14314.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T08:28:27.545Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "17c16e2c40b0e9bc",
    "sourceId": "law-tzgg",

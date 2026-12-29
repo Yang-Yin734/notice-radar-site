@@ -3,9 +3,14 @@
  "name": "甘肃农业大学",
  "province": "甘肃省",
  "city": "兰州市",
- "generatedAt": "2026-12-29T05:20:38.461Z",
- "total": 63,
+ "generatedAt": "2026-12-29T08:47:07.551Z",
+ "total": 64,
  "bySource": [
+  {
+   "sourceId": "agriculture-tzgg",
+   "sourceName": "农学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "life-tzgg",
    "sourceName": "生命科学技术学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "agriculture-tzgg",
-   "sourceName": "农学院·通知公告",
-   "count": 5
   }
  ],
  "units": [
@@ -84,7 +84,7 @@
    "sources": [
     "农学院·通知公告"
    ],
-   "count": 5
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -136,6 +136,28 @@
   }
  },
  "items": [
+  {
+   "id": "99ed5cdce1904a5a",
+   "sourceId": "agriculture-tzgg",
+   "sourceName": "农学院·通知公告",
+   "school": "gsau",
+   "title": "272026-12农学院2026-2027学年第二学期本科教材预定申请公示",
+   "url": "https://nxy.gsau.edu.cn/info/1980/17242.htm",
+   "date": "2026-12-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-31",
+   "attachments": [
+    {
+     "name": "附件2.教材选用汇总表2026-2027-2学期.xlsx",
+     "url": "https://nxy.gsau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1086738552&wbfileid=CC4E6474F5D1151D22608D2A8A7AE90B"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T08:34:11.902Z",
+   "unit": "农学院"
+  },
   {
    "id": "1334fdadf34bee99",
    "sourceId": "jwc-tzgg",

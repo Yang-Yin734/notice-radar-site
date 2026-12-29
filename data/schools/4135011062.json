@@ -3,13 +3,13 @@
  "name": "厦门理工学院",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-29T05:19:06.250Z",
- "total": 77,
+ "generatedAt": "2026-12-29T08:44:44.173Z",
+ "total": 78,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 14
+   "count": 15
   },
   {
    "sourceId": "comm-eng-tzgg",
@@ -44,20 +44,20 @@
  ],
  "units": [
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 15
+  },
+  {
    "id": "数学与统计学院",
    "name": "数学与统计学院",
    "sources": [
     "数学与统计学院·通知公告"
    ],
    "count": 15
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 14
   },
   {
    "id": "光电与通信工程学院",
@@ -203,6 +203,27 @@
   }
  },
  "items": [
+  {
+   "id": "d32c32a0e427ee82",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135011062",
+   "title": "关于做好我校2026-2027-1学期期末考试巡视工作的通知",
+   "url": "https://jwc.xmut.edu.cn/info/1057/10844.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "26-27-1学期期末考试巡视表.xlsx",
+     "url": "https://jwc.xmut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1612741106&wbfileid=51CB2030FCDF5BCF169D2B36C7AC40AB"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T08:26:33.499Z",
+   "unit": "教务"
+  },
   {
    "id": "7d3c75bc4530682d",
    "sourceId": "jwc-tzgg",

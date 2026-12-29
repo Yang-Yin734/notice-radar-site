@@ -3,7 +3,7 @@
  "name": "南京信息工程大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-29T05:20:48.072Z",
+ "generatedAt": "2026-12-29T08:47:17.435Z",
  "total": 93,
  "bySource": [
   {
@@ -17,14 +17,14 @@
    "count": 12
   },
   {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与公共管理学院、应急管理学院·通知公告",
-   "count": 15
-  },
-  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 11
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学与公共管理学院、应急管理学院·通知公告",
+   "count": 15
   },
   {
    "sourceId": "physics-tzgg",
@@ -199,6 +199,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:04:36.841Z",
    "unit": "自动化学院"
+  },
+  {
+   "id": "njuat:851cf5665fb9bbfc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "njuat",
+   "title": "实践教学",
+   "url": "https://jwc.nuist.edu.cn/xxtz/sjjx.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:01.494Z",
+   "unit": "教务"
   },
   {
    "id": "675e1d22425ed982",
@@ -1511,7 +1526,8 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:13:01.494Z",
-   "unit": "教务"
+   "unit": "教务",
+   "dateSuspect": "2026-12-16"
   },
   {
    "id": "a37e2cc3cb816fd4",
@@ -1526,7 +1542,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:13:01.494Z",
-   "unit": "教务"
+   "unit": "教务",
+   "dateSuspect": "2026-12-21"
   },
   {
    "id": "dc4ed150ea1da1d5",
@@ -1535,21 +1552,6 @@
    "school": "njuat",
    "title": "教学研究",
    "url": "https://jwc.nuist.edu.cn/xxtz/jxyj.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:01.494Z",
-   "unit": "教务"
-  },
-  {
-   "id": "njuat:851cf5665fb9bbfc",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "njuat",
-   "title": "实践教学",
-   "url": "https://jwc.nuist.edu.cn/xxtz/sjjx.htm",
    "date": null,
    "tag": null,
    "category": null,

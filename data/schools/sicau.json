@@ -3,8 +3,8 @@
  "name": "四川农业大学",
  "province": "四川省",
  "city": "雅安市",
- "generatedAt": "2026-12-29T06:52:23.092Z",
- "total": 61,
+ "generatedAt": "2026-12-29T08:47:23.099Z",
+ "total": 62,
  "bySource": [
   {
    "sourceId": "law-tzgg",
@@ -17,14 +17,14 @@
    "count": 7
   },
   {
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木工程学院·通知公告",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境学院·通知公告",
    "count": 12
   },
   {
-   "sourceId": "env-tzgg",
-   "sourceName": "环境学院·通知公告",
-   "count": 11
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "count": 12
   },
   {
    "sourceId": "jwc-tzgg",
@@ -42,20 +42,20 @@
    "count": 26
   },
   {
+   "id": "环境学院",
+   "name": "环境学院",
+   "sources": [
+    "环境学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "土木工程学院",
    "name": "土木工程学院",
    "sources": [
     "土木工程学院·通知公告"
    ],
    "count": 12
-  },
-  {
-   "id": "环境学院",
-   "name": "环境学院",
-   "sources": [
-    "环境学院·通知公告"
-   ],
-   "count": 11
   },
   {
    "id": "公共管理学院",
@@ -178,6 +178,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-29T02:31:24.305Z",
    "unit": "公共管理学院"
+  },
+  {
+   "id": "cc54e74b5e489026",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境学院·通知公告",
+   "school": "sicau",
+   "title": "环境学院2027年硕博连读、申请审核制博士（第一批）复试结果及推荐拟录取公示2026-12-28",
+   "url": "https://hjxy.sicau.edu.cn/info/1013/19223.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T08:35:05.761Z",
+   "unit": "环境学院"
   },
   {
    "id": "67a9ea406bbc1991",

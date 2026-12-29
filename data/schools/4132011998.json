@@ -3,9 +3,14 @@
  "name": "徐州工程学院",
  "province": "江苏省",
  "city": "徐州市",
- "generatedAt": "2026-12-29T06:49:14.070Z",
- "total": 21,
+ "generatedAt": "2026-12-29T08:44:12.545Z",
+ "total": 22,
  "bySource": [
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -53,18 +58,20 @@
    "count": 1
   },
   {
+   "id": "土木工程学院",
+   "name": "土木工程学院",
+   "sources": [
+    "土木工程学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "土木工程学院",
-   "name": "土木工程学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -110,6 +117,27 @@
   }
  },
  "items": [
+  {
+   "id": "b8317cc82f732bcf",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4132011998",
+   "title": "土木工程学院关于开展2026-2027学年第2学期教材选用结果公示",
+   "url": "https://tmxy.xzit.edu.cn/33/47/c2156a209735/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：土木工程学院26-27-2教材征订汇总表.pdf",
+     "url": "https://tmxy.xzit.edu.cn/_upload/article/files/c4/5d/a265822e4d70a9eede7cda40404e/24c2271e-c1e4-450b-844d-ae1180439eea.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T08:24:32.503Z",
+   "unit": "土木工程学院"
+  },
   {
    "id": "461655cb9fd37eff",
    "sourceId": "jwc-tzgg",

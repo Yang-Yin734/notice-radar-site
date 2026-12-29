@@ -3,13 +3,13 @@
  "name": "华中科技大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-29T06:52:12.973Z",
- "total": 93,
+ "generatedAt": "2026-12-29T08:47:12.970Z",
+ "total": 94,
  "bySource": [
   {
    "sourceId": "aia-tzgg",
    "sourceName": "人工智能与自动化学院·通知公告",
-   "count": 9
+   "count": 10
   },
   {
    "sourceId": "ugs-tzgg",
@@ -76,20 +76,20 @@
    "count": 11
   },
   {
+   "id": "人工智能与自动化学院",
+   "name": "人工智能与自动化学院",
+   "sources": [
+    "人工智能与自动化学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "数学与统计学院",
    "name": "数学与统计学院",
    "sources": [
     "数学与统计学院·本科生通知公告"
    ],
    "count": 10
-  },
-  {
-   "id": "人工智能与自动化学院",
-   "name": "人工智能与自动化学院",
-   "sources": [
-    "人工智能与自动化学院·通知公告"
-   ],
-   "count": 9
   },
   {
    "id": "计算机科学与技术学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "16cc4cdb95025909",
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "school": "hust",
+   "title": "任前公示",
+   "url": "https://aia.hust.edu.cn/info/1175/11818.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T08:35:42.260Z",
+   "unit": "人工智能与自动化学院"
+  },
   {
    "id": "a53c22acc6309afe",
    "sourceId": "aia-tzgg",
