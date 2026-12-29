@@ -3,9 +3,14 @@
  "name": "四川民族学院",
  "province": "四川省",
  "city": "甘孜藏族自治州",
- "generatedAt": "2026-12-29T05:20:11.594Z",
- "total": 59,
+ "generatedAt": "2026-12-29T10:41:19.563Z",
+ "total": 60,
  "bySource": [
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "agriculture-tzgg",
    "sourceName": "生态与农学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "count": 14
   },
   {
    "sourceId": "law-tzgg",
@@ -39,18 +39,18 @@
  ],
  "units": [
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 14
-  },
-  {
    "id": "文学院",
    "name": "文学院",
    "sources": [
     "文学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
    ],
    "count": 14
   },
@@ -136,6 +136,21 @@
   }
  },
  "items": [
+  {
+   "id": "3e9143887d976bf5",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4151011661",
+   "title": "文学院2026年筑梦奖学金和中银天府启航奖学金评审结果公示",
+   "url": "https://wxy.scun.edu.cn/info/1022/8611.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T10:30:32.192Z",
+   "unit": "文学院"
+  },
   {
    "id": "ed34dbeb8a207dde",
    "sourceId": "jwc-tzgg",

@@ -3,9 +3,14 @@
  "name": "厦门大学",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-29T05:21:00.742Z",
- "total": 84,
+ "generatedAt": "2026-12-29T10:42:28.214Z",
+ "total": 85,
  "bySource": [
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "history-tzgg",
    "sourceName": "历史与文化遗产学院·通知公告",
@@ -35,11 +40,6 @@
    "sourceId": "auto-tzgg",
    "sourceName": "航空航天学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "pharm-tzgg",
-   "sourceName": "药学院·通知公告",
-   "count": 4
   }
  ],
  "units": [
@@ -97,7 +97,7 @@
    "sources": [
     "药学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,23 @@
   }
  },
  "items": [
+  {
+   "id": "c7182410b9235679",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "xmu",
+   "title": "关于2027年寒假新加坡国立大学寒假访学项目的报名通知",
+   "url": "https://pharm.xmu.edu.cn/info/1047/113841.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-06",
+   "actionUrl": "http://10.26.2.94:99/jsyy/",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T10:34:34.579Z",
+   "unit": "药学院"
+  },
   {
    "id": "b8edb516d550582d",
    "sourceId": "history-tzgg",

@@ -3,9 +3,14 @@
  "name": "黄冈师范学院",
  "province": "湖北省",
  "city": "黄冈市",
- "generatedAt": "2026-12-29T05:19:36.439Z",
- "total": 25,
+ "generatedAt": "2026-12-29T10:40:26.470Z",
+ "total": 26,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与人工智能学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "pharm-tzgg",
@@ -42,6 +42,14 @@
    "count": 9
   },
   {
+   "id": "计算机与人工智能学院",
+   "name": "计算机与人工智能学院",
+   "sources": [
+    "计算机与人工智能学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
@@ -56,14 +64,6 @@
     "李时珍中医药学院·通知公告"
    ],
    "count": 5
-  },
-  {
-   "id": "计算机与人工智能学院",
-   "name": "计算机与人工智能学院",
-   "sources": [
-    "计算机与人工智能学院·通知公告"
-   ],
-   "count": 4
   },
   {
    "id": "外国语学院",
@@ -149,6 +149,21 @@
   }
  },
  "items": [
+  {
+   "id": "d813fa62978dab96",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4142010514",
+   "title": "2026年黄冈师范学院计算机与人工智能学院转专业学生考试成绩公示",
+   "url": "https://computer.hgnu.edu.cn/2026/1229/c2229a132182/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T10:27:46.726Z",
+   "unit": "计算机与人工智能学院"
+  },
   {
    "id": "8b3e4bd2a99ed55b",
    "sourceId": "marxism-tzgg",

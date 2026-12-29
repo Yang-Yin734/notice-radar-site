@@ -3,9 +3,14 @@
  "name": "浙江工业大学之江学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-29T05:18:56.017Z",
- "total": 23,
+ "generatedAt": "2026-12-29T10:39:24.374Z",
+ "total": 24,
  "bySource": [
+  {
+   "sourceId": "tourism-tzgg",
+   "sourceName": "旅游学院·通知公告",
+   "count": 2
+  },
   {
    "sourceId": "arch-tzgg",
    "sourceName": "建筑学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "cxcy-tzgg",
    "sourceName": "创业学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "tourism-tzgg",
-   "sourceName": "旅游学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
@@ -71,7 +71,7 @@
    "sources": [
     "旅游学院·通知公告"
    ],
-   "count": 1
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -149,6 +149,31 @@
   }
  },
  "items": [
+  {
+   "id": "fdc23d1574c79baf",
+   "sourceId": "tourism-tzgg",
+   "sourceName": "旅游学院·通知公告",
+   "school": "4133013275",
+   "title": "旅游学院2026-2027（2）学期教材征订情况公示",
+   "url": "https://tour.zzjc.edu.cn/info/1017/1720.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：2627-2旅游学院教材征订单.pdf",
+     "url": "https://tour.zzjc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1599195445&wbfileid=2541451"
+    },
+    {
+     "name": "附件2：教材审查工作汇总表.pdf",
+     "url": "https://tour.zzjc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1599195445&wbfileid=2541452"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T10:24:08.829Z",
+   "unit": "旅游学院"
+  },
   {
    "id": "58d6ecf9d246fd68",
    "sourceId": "arch-tzgg",

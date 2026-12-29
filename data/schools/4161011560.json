@@ -3,9 +3,14 @@
  "name": "西安财经大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-29T05:20:23.725Z",
- "total": 68,
+ "generatedAt": "2026-12-29T10:41:40.130Z",
+ "total": 69,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "count": 12
   }
  ],
  "units": [
@@ -47,18 +47,18 @@
    "count": 18
   },
   {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 12
-  },
-  {
    "id": "经济学院",
    "name": "经济学院",
    "sources": [
     "经济学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
    ],
    "count": 12
   },
@@ -136,6 +136,21 @@
   }
  },
  "items": [
+  {
+   "id": "58a3a5be6b53df8d",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4161011560",
+   "title": "经济学院2026年度教师师德和教职工年度考核结果公示",
+   "url": "https://jingji.xaufe.edu.cn/info/1072/9069.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T10:31:26.734Z",
+   "unit": "经济学院"
+  },
   {
    "id": "fc89f46049e904b7",
    "sourceId": "jwc-tzgg",
