@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-29T00:06:30.980Z",
- "total": 21865,
+ "generatedAt": "2026-12-29T00:36:03.972Z",
+ "total": 21883,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5735
+   "count": 5742
   },
   {
    "sourceId": "sem-tzgg",
@@ -40,7 +40,7 @@
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
-   "count": 554
+   "count": 555
   },
   {
    "sourceId": "cs-tzgg",
@@ -58,14 +58,14 @@
    "count": 479
   },
   {
+   "sourceId": "info-tzgg",
+   "sourceName": "自动化与信息工程学院·通知公告",
+   "count": 415
+  },
+  {
    "sourceId": "literature-tzgg",
    "sourceName": "文学与传媒学院·通知公告",
    "count": 414
-  },
-  {
-   "sourceId": "info-tzgg",
-   "sourceName": "自动化与信息工程学院·通知公告",
-   "count": 411
   },
   {
    "sourceId": "me-tzgg",
@@ -90,7 +90,7 @@
   {
    "sourceId": "art-tzgg",
    "sourceName": "艺术学院·通知公告",
-   "count": 297
+   "count": 298
   },
   {
    "sourceId": "civil-tzgg",
@@ -553,6 +553,11 @@
    "count": 16
   },
   {
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "count": 16
+  },
+  {
    "sourceId": "sind-tzgg",
    "sourceName": "创新发展学院·通知公告",
    "count": 15
@@ -585,11 +590,6 @@
   {
    "sourceId": "sfs-tzgg",
    "sourceName": "外国语学院·通知公告",
-   "count": 15
-  },
-  {
-   "sourceId": "sf-tzgg",
-   "sourceName": "金融学院·通知公告",
    "count": 15
   },
   {
@@ -1498,6 +1498,11 @@
    "count": 4
   },
   {
+   "sourceId": "chuban-tzgg",
+   "sourceName": "出版学院·通知公告",
+   "count": 4
+  },
+  {
    "sourceId": "ibschool-bksgg",
    "sourceName": "工商管理学院·本科生公告",
    "count": 4
@@ -1814,6 +1819,20 @@
   }
  ],
  "items": [
+  {
+   "id": "64b10465ffe1b8f8",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "shu",
+   "title": "【2027届毕业研究生相关】生命科学学院2027届毕业研究生预答辩、盲审、答辩、学位申请流程地图",
+   "url": "https://bio.shu.edu.cn/info/1145/74898.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T00:30:41.727Z"
+  },
   {
    "id": "c88db25529c0ca2b",
    "sourceId": "jwc-tzgg",
@@ -115552,6 +115571,20 @@
    "firstSeenAt": "2026-09-28T12:00:56.521Z"
   },
   {
+   "id": "3637dbf69eb66049",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4111010015",
+   "title": "北京印刷学院2027届毕业生秋季综合双选会",
+   "url": "https://mie.bigc.edu.cn/tzgg/619a7244c52c4b53bb6f865ed8b4a894.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z"
+  },
+  {
    "id": "1e53fb882d812ebf",
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -152472,6 +152505,20 @@
    "firstSeenAt": "2026-10-03T07:29:14.156Z"
   },
   {
+   "id": "d8aa03ef3448a8ff",
+   "sourceId": "chuban-tzgg",
+   "sourceName": "出版学院·通知公告",
+   "school": "4111010015",
+   "title": "出版学院 2023级硕士研究生毕业（学位）论文答辩工作安排（第二批次）",
+   "url": "https://chuban.bigc.edu.cn/tzgg/65f4e7c7c3e34388abfed8f7ce05e5a3.htm",
+   "date": "2026-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z"
+  },
+  {
    "id": "127a6c508ef789c9",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -155660,6 +155707,20 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:37:32.493Z"
+  },
+  {
+   "id": "948481d079175b1e",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4111010015",
+   "title": "学生学科竞赛—多模态机器人作品展示",
+   "url": "https://mie.bigc.edu.cn/tzgg/831662e6b4114b15b4314bc2162f197e.htm",
+   "date": "2026-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z"
   },
   {
    "id": "e93bc19df9d42c6b",
@@ -163848,6 +163909,20 @@
    "tier": "urgent"
   },
   {
+   "id": "f82953e91c284f04",
+   "sourceId": "chuban-tzgg",
+   "sourceName": "出版学院·通知公告",
+   "school": "4111010015",
+   "title": "出版学院 2023级硕士研究生毕业（学位）论文答辩工作安排(第一批次)",
+   "url": "https://chuban.bigc.edu.cn/tzgg/ab2ccd427bf54a2091bbd2ed4704b236.htm",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z"
+  },
+  {
    "id": "d306a312df6a7e8e",
    "sourceId": "civil-tzgg",
    "sourceName": "土木工程与建筑学院·通知公告",
@@ -164171,6 +164246,20 @@
    "alsoIn": [],
    "firstSeenAt": "2026-09-28T12:00:56.521Z",
    "deadline": "2026-05-28"
+  },
+  {
+   "id": "4bd8aee014b90115",
+   "sourceId": "art-tzgg",
+   "sourceName": "设计艺术学院·通知公告",
+   "school": "4111010015",
+   "title": "通知公告就业宝典 | 毕业生常用求职网站使用指南",
+   "url": "https://art.bigc.edu.cn/tzgg/02b766a7c62943fcba5000965dcc10d3.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z"
   },
   {
    "id": "7e22232dde890ea8",
@@ -169245,6 +169334,20 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:01:46.074Z"
+  },
+  {
+   "id": "38232839a16cd699",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010858",
+   "title": "北京信息科技大学2026年高端技术技能人才贯通培养试验项目专升本转段考试方案",
+   "url": "https://www.bpu.edu.cn/jwc/info/1022/1571.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T00:20:14.695Z"
   },
   {
    "id": "e700674984a17585",
@@ -178556,6 +178659,20 @@
    "firstSeenAt": "2026-09-28T12:00:56.521Z"
   },
   {
+   "id": "2f818aa3418f80b1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010858",
+   "title": "北方工业大学2026 年北京市高端技术技能人才贯通培养试验项目专升本转段考试工作方案",
+   "url": "https://www.bpu.edu.cn/jwc/info/1022/1561.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T00:20:14.695Z"
+  },
+  {
    "id": "96fd0075f6fc503b",
    "sourceId": "sem-tzgg",
    "sourceName": "公共管理学院·通知公告",
@@ -181106,6 +181223,20 @@
    "firstSeenAt": "2026-12-14T04:12:55.352Z"
   },
   {
+   "id": "f2320f04081f341f",
+   "sourceId": "chuban-tzgg",
+   "sourceName": "出版学院·通知公告",
+   "school": "4111010015",
+   "title": "关于2026年拟参加出版专博综合考核考生名单的公示",
+   "url": "https://chuban.bigc.edu.cn/tzgg/4877a3f134f848dcbd31d267752c1db5.htm",
+   "date": "2026-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z"
+  },
+  {
    "id": "f96daeff7c470062",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -181403,6 +181534,20 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:37:46.591Z"
+  },
+  {
+   "id": "501a6452fdd68d06",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010858",
+   "title": "北京石油化工学院2026年高端技术技能人才贯通培养项目专升本转段考试方案",
+   "url": "https://www.bpu.edu.cn/jwc/info/1022/1551.htm",
+   "date": "2026-03-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T00:20:14.695Z"
   },
   {
    "id": "6555e6598c4a8ce0",
@@ -183644,6 +183789,20 @@
    "firstSeenAt": "2026-11-08T18:59:50.120Z"
   },
   {
+   "id": "65495ab0278a0595",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4111010015",
+   "title": "转发：【邀请函】“京彩就业心有山海”北京印刷学院2026届毕业生春季双选会",
+   "url": "https://mie.bigc.edu.cn/tzgg/55137356d03349a48ff4994cb7e017c4.htm",
+   "date": "2026-03-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z"
+  },
+  {
    "id": "cfaa378848be43a7",
    "sourceId": "texcol-tzgg",
    "sourceName": "纺织学院·通知公告",
@@ -184249,6 +184408,48 @@
    "firstSeenAt": "2026-12-14T03:03:56.566Z"
   },
   {
+   "id": "001a5a03d0ec204c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010858",
+   "title": "关于对陈怡潞进行学籍处理的公示",
+   "url": "https://www.bpu.edu.cn/jwc/info/1022/1544.htm",
+   "date": "2026-03-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T00:20:14.695Z"
+  },
+  {
+   "id": "ccedefc75c93101b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010858",
+   "title": "关于对休学期满逾期未复学中职学生进行学籍处理的公示",
+   "url": "https://www.bpu.edu.cn/jwc/info/1022/1543.htm",
+   "date": "2026-03-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T00:20:14.695Z"
+  },
+  {
+   "id": "ff2a56f91e53a513",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010858",
+   "title": "关于对休学期满逾期未复学高职学生进行学籍处理的公示",
+   "url": "https://www.bpu.edu.cn/jwc/info/1022/1542.htm",
+   "date": "2026-03-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T00:20:14.695Z"
+  },
+  {
    "id": "41761837618753ac",
    "sourceId": "hjxy-tzgg",
    "sourceName": "北京林业大学环境科学与工程学院·通知公告",
@@ -184486,6 +184687,21 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:35:40.343Z"
+  },
+  {
+   "id": "3d5a074b45afd10a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010858",
+   "title": "北京科技职业大学2026年高职升本科取得考试推荐资格考生名单公示",
+   "url": "https://www.bpu.edu.cn/jwc/info/1022/1531.htm",
+   "date": "2026-03-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-03-11",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T00:20:14.695Z"
   },
   {
    "id": "7c4d8c7c7c5dec54",
@@ -195819,6 +196035,20 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:02:33.380Z"
+  },
+  {
+   "id": "43028a9e01b06ae2",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4111010015",
+   "title": "北京印刷学院2026届毕业生秋季双选会",
+   "url": "https://mie.bigc.edu.cn/tzgg/808a941a04a04df4be92c494fae7f98a.htm",
+   "date": "2025-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z"
   },
   {
    "id": "0c4d965897f7d18a",
@@ -207661,6 +207891,20 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:02:13.484Z"
+  },
+  {
+   "id": "6a52b5eded5b1c2c",
+   "sourceId": "chuban-tzgg",
+   "sourceName": "出版学院·通知公告",
+   "school": "4111010015",
+   "title": "出版学院关于2025届夏季毕业硕士研究生优秀学位论文奖候选人名单的公示",
+   "url": "https://chuban.bigc.edu.cn/tzgg/d1f84b034729479687505f12404248b5.htm",
+   "date": "2025-06-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z"
   },
   {
    "id": "2a47214a7c979217",
@@ -245873,6 +246117,20 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-15T06:21:21.352Z"
+  },
+  {
+   "id": "f2a5c7167d9fcf83",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "【更新复试名单】金融学院2027年第一批次申请考核制博士研究生招生考核安排",
+   "url": "http://sf.cufe.edu.cn/info/1104/16282.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T00:29:19.280Z"
   },
   {
    "id": "44b63be10cf38d74",
