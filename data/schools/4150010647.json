@@ -3,28 +3,28 @@
  "name": "长江师范学院",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-29T03:47:54.390Z",
- "total": 50,
+ "generatedAt": "2026-12-29T03:55:05.109Z",
+ "total": 53,
  "bySource": [
   {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "count": 11
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "count": 17
   },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
-   "count": 8
+   "count": 9
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 12
   },
   {
    "sourceId": "civil-tzgg",
    "sourceName": "土木建筑工程学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "count": 16
   },
   {
    "sourceId": "music-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "化学化工学院·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "土木建筑工程学院",
@@ -55,7 +55,7 @@
    "sources": [
     "数学与统计学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "外国语学院",
@@ -63,7 +63,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "音乐学院",
@@ -170,19 +170,20 @@
  },
  "items": [
   {
-   "id": "57d358f8f381b65c",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
+   "id": "8f9f414e629f50a2",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
    "school": "4150010647",
-   "title": "关于2026年岗位晋升竞聘遴选推荐人员公示",
-   "url": "https://stxy.yznu.edu.cn/2026/1228/c4782a292159/page.htm",
+   "title": "化学化工学院关于2026年岗位竞聘评审通过专技五级及以下教师岗位结果的公示",
+   "url": "https://huaxue.yznu.edu.cn/2026/1228/c1085a292202/page.htm",
    "date": "2026-12-28",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
-   "unit": "数学与统计学院"
+   "deadline": "2026-12-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T12:30:21.342Z",
+   "unit": "化学化工学院"
   },
   {
    "id": "58a20d7a0c6c410b",
@@ -196,7 +197,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-28T08:27:09.867Z",
    "unit": "外国语学院"
   },
   {
@@ -210,9 +211,25 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T08:27:09.867Z",
+   "unit": "外国语学院",
+   "deadline": "2026-12-30"
+  },
+  {
+   "id": "57d358f8f381b65c",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4150010647",
+   "title": "关于2026年岗位晋升竞聘遴选推荐人员公示",
+   "url": "https://stxy.yznu.edu.cn/2026/1228/c4782a292159/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
-   "unit": "外国语学院"
+   "firstSeenAt": "2026-12-28T02:27:49.333Z",
+   "unit": "数学与统计学院"
   },
   {
    "id": "96999039489047e4",
@@ -226,7 +243,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-25T10:27:04.554Z",
    "unit": "土木建筑工程学院"
   },
   {
@@ -241,7 +258,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "土木建筑工程学院"
   },
   {
@@ -258,7 +275,7 @@
     "外国语学院·通知公告"
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "化学化工学院"
   },
   {
@@ -273,7 +290,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "外国语学院"
   },
   {
@@ -290,22 +307,7 @@
     "外国语学院·通知公告"
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
-   "unit": "化学化工学院"
-  },
-  {
-   "id": "5a7c123f450eade6",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4150010647",
-   "title": "2026年化学化工学院课程考核和毕业论文指导优秀拟推荐名单公示",
-   "url": "https://huaxue.yznu.edu.cn/2026/1119/c1085a289383/page.htm",
-   "date": "2026-11-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "化学化工学院"
   },
   {
@@ -320,8 +322,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "5a7c123f450eade6",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4150010647",
+   "title": "2026年化学化工学院课程考核和毕业论文指导优秀拟推荐名单公示",
+   "url": "https://huaxue.yznu.edu.cn/2026/1119/c1085a289383/page.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
+   "unit": "化学化工学院"
   },
   {
    "id": "40666ec31742606f",
@@ -335,7 +352,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "外国语学院"
   },
   {
@@ -350,7 +367,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "音乐学院"
   },
   {
@@ -365,38 +382,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "土木建筑工程学院"
-  },
-  {
-   "id": "acd75d77efbbd05f",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4150010647",
-   "title": "化学化工学院关于2026年岗位竞聘符合申报资格人员名单的公示",
-   "url": "https://huaxue.yznu.edu.cn/2026/1016/c1085a287140/page.htm",
-   "date": "2026-10-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
-   "unit": "化学化工学院"
-  },
-  {
-   "id": "d3823c6d7cfd8e56",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4150010647",
-   "title": "化学化工学院关于2026年“双师双能型”教师资格认定及考核结果公示",
-   "url": "https://huaxue.yznu.edu.cn/2026/1016/c1085a287133/page.htm",
-   "date": "2026-10-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
-   "unit": "化学化工学院"
   },
   {
    "id": "2446995a4ef459a5",
@@ -410,7 +397,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "外国语学院"
   },
   {
@@ -425,8 +412,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "土木建筑工程学院"
+  },
+  {
+   "id": "acd75d77efbbd05f",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4150010647",
+   "title": "化学化工学院关于2026年岗位竞聘符合申报资格人员名单的公示",
+   "url": "https://huaxue.yznu.edu.cn/2026/1016/c1085a287140/page.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "d3823c6d7cfd8e56",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4150010647",
+   "title": "化学化工学院关于2026年“双师双能型”教师资格认定及考核结果公示",
+   "url": "https://huaxue.yznu.edu.cn/2026/1016/c1085a287133/page.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
+   "unit": "化学化工学院"
   },
   {
    "id": "e382c9439b0c7758",
@@ -440,7 +457,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "数学与统计学院"
   },
   {
@@ -456,7 +473,7 @@
    "alsoIn": [],
    "deadline": "2026-10-16",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "数学与统计学院"
   },
   {
@@ -471,7 +488,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "外国语学院"
   },
   {
@@ -486,7 +503,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "化学化工学院"
   },
   {
@@ -501,7 +518,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "化学化工学院"
   },
   {
@@ -516,7 +533,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "化学化工学院"
   },
   {
@@ -531,7 +548,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "土木建筑工程学院"
   },
   {
@@ -546,7 +563,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "化学化工学院"
   },
   {
@@ -561,7 +578,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "数学与统计学院"
   },
   {
@@ -576,7 +593,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "土木建筑工程学院"
   },
   {
@@ -591,23 +608,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "3d5c90fa413a70b1",
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木建筑工程学院·通知公告",
-   "school": "4150010647",
-   "title": "土木建筑工程学院2026届毕业论文（设计）推优通知",
-   "url": "https://tumu.yznu.edu.cn/2026/0623/c1243a283054/page.htm",
-   "date": "2026-06-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
-   "unit": "土木建筑工程学院"
   },
   {
    "id": "2fa2d1dc19136a51",
@@ -621,7 +623,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
+   "unit": "土木建筑工程学院"
+  },
+  {
+   "id": "3d5c90fa413a70b1",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑工程学院·通知公告",
+   "school": "4150010647",
+   "title": "土木建筑工程学院2026届毕业论文（设计）推优通知",
+   "url": "https://tumu.yznu.edu.cn/2026/0623/c1243a283054/page.htm",
+   "date": "2026-06-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "土木建筑工程学院"
   },
   {
@@ -636,7 +653,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "化学化工学院"
   },
   {
@@ -651,8 +668,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "数学与统计学院"
+  },
+  {
+   "id": "ef798c1e8c3f3715",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4150010647",
+   "title": "外国语学院关于赴四川外国语大学交换学习申请者成绩的公示",
+   "url": "https://wgyxy.yznu.edu.cn/2026/0616/c1297a282620/page.htm",
+   "date": "2026-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
+   "unit": "外国语学院"
   },
   {
    "id": "0203d38f8b22b9c7",
@@ -666,7 +698,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "数学与统计学院"
   },
   {
@@ -681,22 +713,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
-   "unit": "化学化工学院"
-  },
-  {
-   "id": "ef43ae58f32ca5d7",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4150010647",
-   "title": "化学化工学院关于推荐2026届本科生校级优秀毕业设计（论文）的公示",
-   "url": "https://huaxue.yznu.edu.cn/2026/0522/c1085a279284/page.htm",
-   "date": "2026-05-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "化学化工学院"
   },
   {
@@ -711,8 +728,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "土木建筑工程学院"
+  },
+  {
+   "id": "ef43ae58f32ca5d7",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4150010647",
+   "title": "化学化工学院关于推荐2026届本科生校级优秀毕业设计（论文）的公示",
+   "url": "https://huaxue.yznu.edu.cn/2026/0522/c1085a279284/page.htm",
+   "date": "2026-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
+   "unit": "化学化工学院"
   },
   {
    "id": "bd16871b2dae1756",
@@ -726,7 +758,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "土木建筑工程学院"
   },
   {
@@ -741,7 +773,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "数学与统计学院"
   },
   {
@@ -756,7 +788,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "化学化工学院"
   },
   {
@@ -771,7 +803,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "土木建筑工程学院"
   },
   {
@@ -786,7 +818,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "数学与统计学院"
   },
   {
@@ -801,8 +833,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "数学与统计学院"
+  },
+  {
+   "id": "149ff5947299da17",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4150010647",
+   "title": "化学化工学院关于2026年度本科教育教学改革研究项目申报推荐公示",
+   "url": "https://huaxue.yznu.edu.cn/2026/0320/c1085a276081/page.htm",
+   "date": "2026-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
+   "unit": "化学化工学院"
   },
   {
    "id": "2bdc1f639f6ff957",
@@ -817,22 +864,7 @@
    "alsoIn": [],
    "deadline": "2026-03-20",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
-   "unit": "数学与统计学院"
-  },
-  {
-   "id": "d390131690f5a2cf",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "school": "4150010647",
-   "title": "数学与统计学院关于2026届师范生教育教学能力考核名单公示",
-   "url": "https://stxy.yznu.edu.cn/2026/0320/c4782a276064/page.htm",
-   "date": "2026-03-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "数学与统计学院"
   },
   {
@@ -847,23 +879,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "化学化工学院"
   },
   {
-   "id": "149ff5947299da17",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
+   "id": "d390131690f5a2cf",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
    "school": "4150010647",
-   "title": "化学化工学院关于2026年度本科教育教学改革研究项目申报推荐公示",
-   "url": "https://huaxue.yznu.edu.cn/2026/0320/c1085a276081/page.htm",
+   "title": "数学与统计学院关于2026届师范生教育教学能力考核名单公示",
+   "url": "https://stxy.yznu.edu.cn/2026/0320/c4782a276064/page.htm",
    "date": "2026-03-20",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
-   "unit": "化学化工学院"
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "60d6f6fd82fed94c",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4150010647",
+   "title": "数学与统计学院2025年秋期拟接收转专业学生名单公示",
+   "url": "https://stxy.yznu.edu.cn/2026/0131/c4782a274250/page.htm",
+   "date": "2026-01-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
+   "unit": "数学与统计学院"
   },
   {
    "id": "ac09e805c8cd51cd",
@@ -877,7 +924,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "化学化工学院"
   },
   {
@@ -892,7 +939,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "土木建筑工程学院"
   },
   {
@@ -907,7 +954,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "土木建筑工程学院"
   },
   {
@@ -922,7 +969,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:47:23.687Z",
+   "firstSeenAt": "2026-12-15T05:08:56.190Z",
    "unit": "土木建筑工程学院"
   }
  ]

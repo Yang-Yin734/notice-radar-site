@@ -3,15 +3,23 @@
  "name": "长沙学院",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-29T03:47:54.390Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T03:54:46.333Z",
+ "total": 8,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 8
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 8
   }
  ],
  "sourceCatalog": [
@@ -32,5 +40,127 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "8adf8086d436c270",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143011077",
+   "title": "2027年上半年（第79次）全国计算机等级考试报名通知",
+   "url": "https://jwc.ccsu.cn/info/1313/7874.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-09",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T08:26:04.615Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e26c61285d2d5837",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143011077",
+   "title": "关于《2026-2027学年第二学期教材使用计划表》的公示",
+   "url": "https://jwc.ccsu.cn/info/1317/7854.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T06:26:07.206Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ff2e264707121e46",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143011077",
+   "title": "关于《2026-2027-2教材使用计划审批表》的公示",
+   "url": "https://jwc.ccsu.cn/info/1317/7854.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T04:25:56.853Z",
+   "unit": "教务"
+  },
+  {
+   "id": "16b63a7abd1caa1f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143011077",
+   "title": "关于2026-2027学年第一学期期末考试的通知",
+   "url": "https://jwc.ccsu.cn/info/1313/7844.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T08:26:41.104Z",
+   "unit": "教务"
+  },
+  {
+   "id": "251478010deadfc5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143011077",
+   "title": "关于开展2026年实验室安全知识学习及考试的通知",
+   "url": "https://jwc.ccsu.cn/info/1314/7814.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T06:28:07.316Z",
+   "unit": "教务"
+  },
+  {
+   "id": "69e3d0ba43ea7f98",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143011077",
+   "title": "2027年长沙学院教师教学创新大赛暨2027年湖南省普通高校教师教学创新大赛校级选拔赛复赛结果公示",
+   "url": "https://jwc.ccsu.cn/info/1311/7804.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:37.616Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7386562255272852",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143011077",
+   "title": "考试管理",
+   "url": "https://jwc.ccsu.cn/jxgl/ksgl.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:37.616Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b63e50fc140b5ea7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143011077",
+   "title": "学籍管理",
+   "url": "https://jwc.ccsu.cn/jxgl/xjgl.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:37.616Z",
+   "unit": "教务"
+  }
+ ]
 }

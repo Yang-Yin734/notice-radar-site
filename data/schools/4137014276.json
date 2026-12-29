@@ -3,13 +3,13 @@
  "name": "齐鲁师范学院",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-29T03:47:54.390Z",
- "total": 23,
+ "generatedAt": "2026-12-29T03:54:24.499Z",
+ "total": 25,
  "bySource": [
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学与化工学院·通知公告",
-   "count": 2
+   "count": 4
   },
   {
    "sourceId": "jwc-tzgg",
@@ -52,6 +52,14 @@
    "count": 10
   },
   {
+   "id": "化学与化工学院",
+   "name": "化学与化工学院",
+   "sources": [
+    "化学与化工学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "体育学院",
    "name": "体育学院",
    "sources": [
@@ -66,14 +74,6 @@
     "教师教育学院·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "化学与化工学院",
-   "name": "化学与化工学院",
-   "sources": [
-    "化学与化工学院·通知公告"
-   ],
-   "count": 2
   },
   {
    "id": "教务",
@@ -215,7 +215,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-23T14:24:42.162Z",
    "unit": "化学与化工学院"
   },
   {
@@ -230,7 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:54:18.659Z",
+   "firstSeenAt": "2026-12-18T04:24:57.970Z",
    "unit": "教务"
   },
   {
@@ -245,7 +245,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "数学学院"
   },
   {
@@ -260,7 +260,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "化学与化工学院"
   },
   {
@@ -275,7 +275,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "外国语学院"
   },
   {
@@ -291,7 +291,7 @@
    "alsoIn": [],
    "deadline": "2026-10-31",
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "体育学院"
   },
   {
@@ -306,23 +306,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "2eed9fae1d143421",
-   "sourceId": "sports-tzgg",
-   "sourceName": "体育学院·通知公告",
-   "school": "4137014276",
-   "title": "关于举办第十八届全国大学生数学竞赛暨第十七届山东省大学生数学竞赛的通知",
-   "url": "https://tyxyn.qlnu.edu.cn/info/1120/6593.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
-   "unit": "体育学院"
   },
   {
    "id": "2d4b2749c35348f6",
@@ -337,8 +322,54 @@
    "alsoIn": [],
    "deadline": "2026-10-18",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "体育学院"
+  },
+  {
+   "id": "2eed9fae1d143421",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4137014276",
+   "title": "关于举办第十八届全国大学生数学竞赛暨第十七届山东省大学生数学竞赛的通知",
+   "url": "https://tyxyn.qlnu.edu.cn/info/1120/6593.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "2576c685f0e17240",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "4137014276",
+   "title": "关于开展 2026-2027 学年第一学期课程重修的通知",
+   "url": "https://hxhgn.qlnu.edu.cn/info/1047/19692.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "52a6d29099665bc0",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "4137014276",
+   "title": "关于2026-2027学年度第一学期本科生（不含专升本）“四史”通识必修课程的选课通知",
+   "url": "https://hxhgn.qlnu.edu.cn/info/1047/19642.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-01",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "化学与化工学院"
   },
   {
    "id": "561d053d6304c7ec",
@@ -352,7 +383,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:54:16.736Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "地理与旅游学院"
   },
   {
@@ -367,7 +398,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "外国语学院"
   },
   {
@@ -382,7 +413,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "外国语学院"
   },
   {
@@ -397,7 +428,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "外国语学院"
   },
   {
@@ -412,7 +443,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "外国语学院"
   },
   {
@@ -427,7 +458,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "外国语学院"
   },
   {
@@ -442,7 +473,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "外国语学院"
   },
   {
@@ -457,7 +488,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "外国语学院"
   },
   {
@@ -472,7 +503,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:28:59.160Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "外国语学院"
   },
   {
@@ -487,7 +518,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:54:16.736Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "教师教育学院"
   },
   {
@@ -502,7 +533,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:54:16.736Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "教师教育学院"
   },
   {
@@ -517,7 +548,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:54:16.736Z",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
    "unit": "教师教育学院"
   },
   {

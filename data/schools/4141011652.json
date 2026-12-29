@@ -3,15 +3,23 @@
  "name": "河南财政金融学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-29T03:47:54.390Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T03:54:30.082Z",
+ "total": 8,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 8
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 8
   }
  ],
  "sourceCatalog": [
@@ -32,5 +40,127 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "9c5c0cc1f07e612b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011652",
+   "title": "我校举办毕业论文（设计）写作指导讲座",
+   "url": "https://jwc.hafu.edu.cn/info/1135/8318.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T04:25:43.512Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c2e32e8d7db9a066",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011652",
+   "title": "我校顺利完成2027年全国硕士研究生招生考试组考工作",
+   "url": "https://jwc.hafu.edu.cn/info/1135/8316.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T10:26:24.171Z",
+   "unit": "教务"
+  },
+  {
+   "id": "27db797568c29a3a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011652",
+   "title": "关于举办《毕业论文（设计）撰写指导》讲座的通知",
+   "url": "https://jwc.hafu.edu.cn/info/1363/8311.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-20T10:25:33.377Z",
+   "unit": "教务"
+  },
+  {
+   "id": "606920d317436321",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011652",
+   "title": "关于2025年秋季学期高考小语种学生《大学日语》《大学俄语》课程修读报名的通知",
+   "url": "https://jwc.hafu.edu.cn/info/1342/7662.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:21.173Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8bc30f315f5da585",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011652",
+   "title": "关于2026-2027学年第1学期辅修学士学位专业和微专业教学任务落实和排课工作的通知",
+   "url": "https://jwc.hafu.edu.cn/info/1342/8229.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:21.173Z",
+   "unit": "教务"
+  },
+  {
+   "id": "907cbb1d52e89575",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011652",
+   "title": "关于2025-2026学年第1学期通识教育选修课程的第1轮选课通知",
+   "url": "https://jwc.hafu.edu.cn/info/1342/7660.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-10-10",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:21.173Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bb6b161c5b2c8e81",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011652",
+   "title": "我校10篇本科学位论文（设计）荣获2025年河南省优秀学士学位论文",
+   "url": "https://jwc.hafu.edu.cn/info/1135/8240.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:21.173Z",
+   "unit": "教务"
+  },
+  {
+   "id": "edffc47fe5b8955f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011652",
+   "title": "以查促改强规范压实教学质量关——学校组织开展2026届本科毕业论文（设计）及试卷归档专项检查",
+   "url": "https://jwc.hafu.edu.cn/info/1135/8241.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:21.173Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,13 +3,13 @@
  "name": "山东管理学院",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-29T03:47:54.390Z",
- "total": 12,
+ "generatedAt": "2026-12-29T03:54:25.179Z",
+ "total": 14,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 2
+   "count": 4
   },
   {
    "sourceId": "literature-tzgg",
@@ -29,6 +29,14 @@
  ],
  "units": [
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
    "sources": [
@@ -43,14 +51,6 @@
     "人文学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 2
   },
   {
    "id": "艺术学院",
@@ -135,7 +135,7 @@
    "alsoIn": [],
    "deadline": "2026-12-22",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:29:12.116Z",
+   "firstSeenAt": "2026-12-25T04:24:45.241Z",
    "unit": "教务"
   },
   {
@@ -150,7 +150,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:29:12.116Z",
+   "firstSeenAt": "2026-12-21T02:24:50.690Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a60db32465bf844e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014438",
+   "title": "关于组织2026-2027学年春季学期通识选修课和大学英语模块课选课的通知",
+   "url": "https://jwc.sdmu.edu.cn/info/1053/7996.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-15",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T04:24:54.527Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6d5af13ded3865dc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014438",
+   "title": "山东管理学院2026年12月全国大学英语四六级考试工作方案",
+   "url": "https://jwc.sdmu.edu.cn/info/1053/7956.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-24T04:24:54.527Z",
    "unit": "教务"
   },
   {
@@ -165,7 +196,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:29:08.958Z",
+   "firstSeenAt": "2026-12-15T05:06:21.673Z",
    "unit": "人文学院"
   },
   {
@@ -180,7 +211,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:29:08.958Z",
+   "firstSeenAt": "2026-12-15T05:06:21.673Z",
    "unit": "人文学院"
   },
   {
@@ -195,7 +226,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:29:08.958Z",
+   "firstSeenAt": "2026-12-15T05:06:21.673Z",
    "unit": "人文学院"
   },
   {
@@ -210,7 +241,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:29:08.958Z",
+   "firstSeenAt": "2026-12-15T05:06:21.673Z",
    "unit": "人文学院"
   },
   {
@@ -225,7 +256,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:29:08.958Z",
+   "firstSeenAt": "2026-12-15T05:06:21.673Z",
    "unit": "马克思主义学院"
   },
   {
@@ -240,7 +271,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:29:08.958Z",
+   "firstSeenAt": "2026-12-15T05:06:21.673Z",
    "unit": "马克思主义学院"
   },
   {
@@ -255,7 +286,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:29:08.958Z",
+   "firstSeenAt": "2026-12-15T05:06:21.673Z",
    "unit": "马克思主义学院"
   },
   {
@@ -270,16 +301,16 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:29:08.958Z",
+   "firstSeenAt": "2026-12-15T05:06:21.673Z",
    "unit": "马克思主义学院"
   },
   {
-   "id": "c268da669e0d7d04",
+   "id": "80587b6a280bc7a6",
    "sourceId": "art-tzgg",
    "sourceName": "艺术学院·通知公告",
    "school": "4137014438",
-   "title": "艺术学院文化产业管理专业/艺术管理专业 2026年全日制学生转专业工作方案",
-   "url": "https://ysxy.sdmu.edu.cn/info/1055/7598.htm",
+   "title": "艺术学院2025年全日制学生转专业工作方案",
+   "url": "https://ysxy.sdmu.edu.cn/info/1055/6853.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -289,12 +320,12 @@
    "unit": "艺术学院"
   },
   {
-   "id": "80587b6a280bc7a6",
+   "id": "c268da669e0d7d04",
    "sourceId": "art-tzgg",
    "sourceName": "艺术学院·通知公告",
    "school": "4137014438",
-   "title": "艺术学院2025年全日制学生转专业工作方案",
-   "url": "https://ysxy.sdmu.edu.cn/info/1055/6853.htm",
+   "title": "艺术学院文化产业管理专业/艺术管理专业 2026年全日制学生转专业工作方案",
+   "url": "https://ysxy.sdmu.edu.cn/info/1055/7598.htm",
    "date": null,
    "tag": null,
    "category": null,

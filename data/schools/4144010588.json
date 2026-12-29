@@ -3,33 +3,33 @@
  "name": "广东技术师范大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-29T03:47:54.390Z",
- "total": 113,
+ "generatedAt": "2026-12-29T03:54:52.122Z",
+ "total": 129,
  "bySource": [
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学与传媒学院·通知公告",
-   "count": 14
+   "count": 17
   },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 14
   },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学与知识产权学院·通知公告",
-   "count": 12
+   "count": 13
   },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 12
+   "count": 13
   },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
-   "count": 25
+   "count": 27
   },
   {
    "sourceId": "electrical-tzgg",
@@ -57,7 +57,15 @@
    "sources": [
     "管理学院·通知公告"
    ],
-   "count": 25
+   "count": 27
+  },
+  {
+   "id": "文学与传媒学院",
+   "name": "文学与传媒学院",
+   "sources": [
+    "文学与传媒学院·通知公告"
+   ],
+   "count": 17
   },
   {
    "id": "财经学院",
@@ -68,10 +76,10 @@
    "count": 16
   },
   {
-   "id": "文学与传媒学院",
-   "name": "文学与传媒学院",
+   "id": "教务",
+   "name": "教务",
    "sources": [
-    "文学与传媒学院·通知公告"
+    "教务·通知公告"
    ],
    "count": 14
   },
@@ -81,7 +89,7 @@
    "sources": [
     "法学与知识产权学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "马克思主义学院",
@@ -89,15 +97,7 @@
    "sources": [
     "马克思主义学院·通知公告"
    ],
-   "count": 12
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 5
+   "count": 13
   }
  ],
  "sourceCatalog": [
@@ -204,18 +204,33 @@
  },
  "items": [
   {
+   "id": "35f46569674b3836",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与传媒学院·通知公告",
+   "school": "4144010588",
+   "title": "广东技术师范大学文学与传媒学院关于在职教师校外兼职的公示",
+   "url": "https://wxycb.gpnu.edu.cn/info/1179/7679.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T12:29:33.449Z",
+   "unit": "文学与传媒学院"
+  },
+  {
    "id": "4523b69c68944d46",
    "sourceId": "literature-tzgg",
    "sourceName": "文学与传媒学院·通知公告",
    "school": "4144010588",
    "title": "文学与传媒学院关于2022-2025年聘期期满考核结果的公示",
    "url": "https://wxycb.gpnu.edu.cn/info/1179/7678.htm",
-   "date": "2026-12-28",
+   "date": "2026-12-25",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-28T04:27:07.299Z",
    "unit": "文学与传媒学院"
   },
   {
@@ -230,7 +245,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:21.153Z",
+   "firstSeenAt": "2026-12-25T14:26:44.360Z",
    "unit": "教务"
   },
   {
@@ -245,7 +260,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-24T08:27:37.712Z",
    "unit": "法学与知识产权学院"
   },
   {
@@ -260,7 +275,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:21.153Z",
+   "firstSeenAt": "2026-12-22T08:28:49.432Z",
    "unit": "教务"
   },
   {
@@ -275,7 +290,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:21.153Z",
+   "firstSeenAt": "2026-12-22T08:28:49.432Z",
    "unit": "教务"
   },
   {
@@ -290,7 +305,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-22T02:29:37.167Z",
    "unit": "文学与传媒学院"
   },
   {
@@ -305,7 +320,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-21T04:26:39.773Z",
    "unit": "马克思主义学院"
   },
   {
@@ -320,7 +335,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:21.153Z",
+   "firstSeenAt": "2026-12-18T12:27:47.876Z",
    "unit": "教务"
   },
   {
@@ -336,7 +351,7 @@
    "alsoIn": [],
    "deadline": "2027-03-12",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T09:41:21.153Z",
+   "firstSeenAt": "2026-12-16T08:26:41.172Z",
    "unit": "教务"
   },
   {
@@ -351,8 +366,115 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-16T02:27:28.760Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "7d1156eca02e2024",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010588",
+   "title": "关于2026年下半年全国大学英语四、六级考试考生须知的通知",
+   "url": "https://jwc.gpnu.edu.cn/info/1165/13371.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:28.962Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bf0c851a7403390d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010588",
+   "title": "关于“人工智能+教育”行动2026年度“最佳实践”案例评审推荐结果的公示",
+   "url": "https://jwc.gpnu.edu.cn/info/1165/13377.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-15",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:28.962Z",
+   "unit": "教务"
+  },
+  {
+   "id": "013f8485f0404187",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010588",
+   "title": "关于召开2026年下半年全国大学英语四、六级考试考务培训会的通知",
+   "url": "https://jwc.gpnu.edu.cn/info/1165/13358.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:28.962Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3d17ab1d76dd3396",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010588",
+   "title": "关于2026年下半年全国大学英语四、六级考试考场封闭管理的通知",
+   "url": "https://jwc.gpnu.edu.cn/info/1165/13354.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:28.962Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7b3c515f996d47b2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010588",
+   "title": "关于2026年第七届教师教学创新大赛省赛拟推荐参赛教师名单的公示",
+   "url": "https://jwc.gpnu.edu.cn/info/1165/13359.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:28.962Z",
+   "unit": "教务"
+  },
+  {
+   "id": "88ee7bb687fed8fc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010588",
+   "title": "关于我校2027年职业本科拟新增招生专业设置申报名单的公示",
+   "url": "https://jwc.gpnu.edu.cn/info/1165/13360.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-08",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:28.962Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e9a03bb87c51cc40",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010588",
+   "title": "关于做好2026年下半年全国大学英语四、六级考试考生诚信教育的通知",
+   "url": "https://jwc.gpnu.edu.cn/info/1165/13357.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:28.962Z",
+   "unit": "教务"
   },
   {
    "id": "e62ad1654ac74c82",
@@ -366,7 +488,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
   },
   {
@@ -381,23 +503,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
   },
   {
-   "id": "e1eed1e295be7eb9",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
+   "id": "3df3b565eeac0aa6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4144010588",
-   "title": "公示|关于管理学院2026-2027学年同意拟转出专业学生名单的公示",
-   "url": "https://glxy.gpnu.edu.cn/info/1187/7083.htm",
-   "date": "2026-12-01",
+   "title": "关于2026年下半年全国大学英语四、六级考试听力试音的通知",
+   "url": "https://jwc.gpnu.edu.cn/info/1165/13332.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:28.962Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7314ce84a1cba66f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010588",
+   "title": "关于2026年师范生师德师风主题系列活动第二批获奖名单的公示",
+   "url": "https://jwc.gpnu.edu.cn/info/1165/13333.htm",
+   "date": "2026-12-03",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "管理学院"
+   "firstSeenAt": "2026-12-15T05:08:28.962Z",
+   "unit": "教务"
   },
   {
    "id": "0bbf063d91a0ccbf",
@@ -411,7 +548,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -427,8 +564,23 @@
    "alsoIn": [],
    "deadline": "2026-12-03",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "文学与传媒学院"
+  },
+  {
+   "id": "e1eed1e295be7eb9",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4144010588",
+   "title": "公示|关于管理学院2026-2027学年同意拟转出专业学生名单的公示",
+   "url": "https://glxy.gpnu.edu.cn/info/1187/7083.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "管理学院"
   },
   {
    "id": "3cee7fd9d3ab9a88",
@@ -442,7 +594,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
   },
   {
@@ -457,7 +609,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -472,7 +624,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "马克思主义学院"
   },
   {
@@ -487,7 +639,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
   },
   {
@@ -502,7 +654,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "马克思主义学院"
   },
   {
@@ -517,7 +669,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
   },
   {
@@ -532,7 +684,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "马克思主义学院"
   },
   {
@@ -547,7 +699,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
   },
   {
@@ -562,7 +714,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
   },
   {
@@ -577,7 +729,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   },
   {
@@ -592,7 +744,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "马克思主义学院"
   },
   {
@@ -607,7 +759,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -622,7 +774,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -637,7 +789,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "马克思主义学院"
   },
   {
@@ -652,23 +804,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
-  },
-  {
-   "id": "c953327247193ca4",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4144010588",
-   "title": "关于杨瑾如等23名同学确定为入党积极分子的公示",
-   "url": "https://mksxy.gpnu.edu.cn/info/1044/3646.htm",
-   "date": "2026-10-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "马克思主义学院"
   },
   {
    "id": "6c05d24931d2d3e6",
@@ -682,7 +819,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "c953327247193ca4",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4144010588",
+   "title": "关于杨瑾如等23名同学确定为入党积极分子的公示",
+   "url": "https://mksxy.gpnu.edu.cn/info/1044/3646.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "马克思主义学院"
   },
   {
@@ -697,7 +849,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "文学与传媒学院"
   },
   {
@@ -712,7 +864,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "法学与知识产权学院"
   },
   {
@@ -727,7 +879,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -743,38 +895,8 @@
    "alsoIn": [],
    "deadline": "2026-10-19",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
-  },
-  {
-   "id": "e289acb74cc3d562",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与传媒学院·通知公告",
-   "school": "4144010588",
-   "title": "文学与传媒学院分工会新一届工会（教代会）代表候选人提名公示",
-   "url": "https://wxycb.gpnu.edu.cn/info/1179/7471.htm",
-   "date": "2026-10-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "文学与传媒学院"
-  },
-  {
-   "id": "91cd8001ad3ffe51",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4144010588",
-   "title": "马克思主义学院2026年全日制研究生学业奖学金拟推荐名单公示",
-   "url": "https://mksxy.gpnu.edu.cn/info/1044/3631.htm",
-   "date": "2026-10-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "马克思主义学院"
   },
   {
    "id": "27bcb1e9c32badf3",
@@ -788,8 +910,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "91cd8001ad3ffe51",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4144010588",
+   "title": "马克思主义学院2026年全日制研究生学业奖学金拟推荐名单公示",
+   "url": "https://mksxy.gpnu.edu.cn/info/1044/3631.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "e289acb74cc3d562",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与传媒学院·通知公告",
+   "school": "4144010588",
+   "title": "文学与传媒学院分工会新一届工会（教代会）代表候选人提名公示",
+   "url": "https://wxycb.gpnu.edu.cn/info/1179/7471.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "文学与传媒学院"
   },
   {
    "id": "910f2163a9809701",
@@ -803,7 +955,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
   },
   {
@@ -818,23 +970,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
-  },
-  {
-   "id": "a7c544426e6cf5d5",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与传媒学院·通知公告",
-   "school": "4144010588",
-   "title": "文学与传媒学院2026-2027学年全日制硕士研究生国家助学金名单公示",
-   "url": "https://wxycb.gpnu.edu.cn/info/1179/7466.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "文学与传媒学院"
   },
   {
    "id": "5979bdbb19682b17",
@@ -848,7 +985,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "文学与传媒学院"
+  },
+  {
+   "id": "a7c544426e6cf5d5",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与传媒学院·通知公告",
+   "school": "4144010588",
+   "title": "文学与传媒学院2026-2027学年全日制硕士研究生国家助学金名单公示",
+   "url": "https://wxycb.gpnu.edu.cn/info/1179/7466.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "文学与传媒学院"
   },
   {
@@ -863,23 +1015,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "马克思主义学院"
-  },
-  {
-   "id": "8c4fd99083639ec3",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与传媒学院·通知公告",
-   "school": "4144010588",
-   "title": "文学教工党支部拟确定周笛为入党积极分子的公示",
-   "url": "https://wxycb.gpnu.edu.cn/info/1179/7464.htm",
-   "date": "2026-09-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "文学与传媒学院"
   },
   {
    "id": "0c7afffb0c2b132b",
@@ -893,7 +1030,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "文学与传媒学院"
+  },
+  {
+   "id": "3a64d4a66005effc",
+   "sourceId": "cjxy-tzgg",
+   "sourceName": "财经学院·通知公告",
+   "school": "4144010588",
+   "title": "2026年下半年入党申请人员名单公示",
+   "url": "https://cjxy.gpnu.edu.cn/info/1314/9512.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "财经学院"
+  },
+  {
+   "id": "8c4fd99083639ec3",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与传媒学院·通知公告",
+   "school": "4144010588",
+   "title": "文学教工党支部拟确定周笛为入党积极分子的公示",
+   "url": "https://wxycb.gpnu.edu.cn/info/1179/7464.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "文学与传媒学院"
   },
   {
@@ -908,22 +1075,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "财经学院"
-  },
-  {
-   "id": "3a64d4a66005effc",
-   "sourceId": "cjxy-tzgg",
-   "sourceName": "财经学院·通知公告",
-   "school": "4144010588",
-   "title": "2026年下半年入党申请人员名单公示",
-   "url": "https://cjxy.gpnu.edu.cn/info/1314/9512.htm",
-   "date": "2026-09-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   },
   {
@@ -938,52 +1090,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "588d8376c3f9c922",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4144010588",
-   "title": "公示丨管理学院出席广东技术师范大学第二十七次学生代表大会代表人选公示",
-   "url": "https://glxy.gpnu.edu.cn/info/1187/6870.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "8ae40753202bf602",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4144010588",
-   "title": "公示丨管理学院出席共青团广东技术师范大学第二次代表大会代表人选公示",
-   "url": "https://glxy.gpnu.edu.cn/info/1187/6869.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "66468d08aabf7885",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4144010588",
-   "title": "公示丨管理学院2026-2027学年度全日制硕士研究生国家助学金拟发放名单公示",
-   "url": "https://glxy.gpnu.edu.cn/info/1187/6868.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
   },
   {
@@ -998,7 +1105,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "588d8376c3f9c922",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4144010588",
+   "title": "公示丨管理学院出席广东技术师范大学第二十七次学生代表大会代表人选公示",
+   "url": "https://glxy.gpnu.edu.cn/info/1187/6870.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "66468d08aabf7885",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4144010588",
+   "title": "公示丨管理学院2026-2027学年度全日制硕士研究生国家助学金拟发放名单公示",
+   "url": "https://glxy.gpnu.edu.cn/info/1187/6868.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
   },
   {
@@ -1014,8 +1151,23 @@
    "alsoIn": [],
    "deadline": "2026-10-08",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
+  },
+  {
+   "id": "8ae40753202bf602",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4144010588",
+   "title": "公示丨管理学院出席共青团广东技术师范大学第二次代表大会代表人选公示",
+   "url": "https://glxy.gpnu.edu.cn/info/1187/6869.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "管理学院"
   },
   {
    "id": "a96ba398b79450ae",
@@ -1029,7 +1181,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1044,7 +1196,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "文学与传媒学院"
   },
   {
@@ -1059,8 +1211,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "文学与传媒学院"
+  },
+  {
+   "id": "e8140c5d58eaab85",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4144010588",
+   "title": "马克思主义学院推荐我校学术委员会委员候选人公示",
+   "url": "https://mksxy.gpnu.edu.cn/info/1044/3616.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "40fdc5be37302d9d",
@@ -1074,7 +1241,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "文学与传媒学院"
   },
   {
@@ -1089,38 +1256,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
-  },
-  {
-   "id": "c80b1e353c05276e",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与传媒学院·通知公告",
-   "school": "4144010588",
-   "title": "文学与传媒学院分工会委员会候选人公示",
-   "url": "https://wxycb.gpnu.edu.cn/info/1179/7447.htm",
-   "date": "2026-09-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "文学与传媒学院"
-  },
-  {
-   "id": "1dbc63185508d1f0",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与传媒学院·通知公告",
-   "school": "4144010588",
-   "title": "关于《广东技术师范大学文学与传媒学院2026年度研究生学业奖学金评审细则》的公示",
-   "url": "https://wxycb.gpnu.edu.cn/info/1179/7446.htm",
-   "date": "2026-09-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "文学与传媒学院"
   },
   {
    "id": "16df7b9f48755eac",
@@ -1134,8 +1271,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "法学与知识产权学院"
+  },
+  {
+   "id": "1dbc63185508d1f0",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与传媒学院·通知公告",
+   "school": "4144010588",
+   "title": "关于《广东技术师范大学文学与传媒学院2026年度研究生学业奖学金评审细则》的公示",
+   "url": "https://wxycb.gpnu.edu.cn/info/1179/7446.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "文学与传媒学院"
   },
   {
    "id": "9e740e0a088eb2d9",
@@ -1149,8 +1301,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "法学与知识产权学院"
+  },
+  {
+   "id": "c80b1e353c05276e",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与传媒学院·通知公告",
+   "school": "4144010588",
+   "title": "文学与传媒学院分工会委员会候选人公示",
+   "url": "https://wxycb.gpnu.edu.cn/info/1179/7447.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "文学与传媒学院"
+  },
+  {
+   "id": "e2b1120dea07d31e",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与传媒学院·通知公告",
+   "school": "4144010588",
+   "title": "文学与传媒学院关于2026-2027学年第一学期本科课程教材选用情况的公示",
+   "url": "https://wxycb.gpnu.edu.cn/info/1179/7425.htm",
+   "date": "2026-07-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "文学与传媒学院"
   },
   {
    "id": "8805629261590e4b",
@@ -1164,7 +1346,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "法学与知识产权学院"
+  },
+  {
+   "id": "0f0b28d0eb4b2c01",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学与知识产权学院·通知公告",
+   "school": "4144010588",
+   "title": "法学院知识产权学院关于2026年秋季学期本科课程教材选用情况的公示",
+   "url": "https://fzxy.gpnu.edu.cn/info/1237/8315.htm",
+   "date": "2026-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "法学与知识产权学院"
   },
   {
@@ -1179,23 +1376,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
-  },
-  {
-   "id": "0f0b28d0eb4b2c01",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与知识产权学院·通知公告",
-   "school": "4144010588",
-   "title": "法学院知识产权学院关于2026年秋季学期本科课程教材选用情况的公示",
-   "url": "https://fzxy.gpnu.edu.cn/info/1237/8315.htm",
-   "date": "2026-07-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "法学与知识产权学院"
   },
   {
    "id": "54aa42d4df2e6e10",
@@ -1209,8 +1391,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "47eaf64068c2d5df",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与传媒学院·通知公告",
+   "school": "4144010588",
+   "title": "关于文学与传媒学院2025级汉语言文学（师范）专业卓越班拟录取名单的公示",
+   "url": "https://wxycb.gpnu.edu.cn/info/1179/7416.htm",
+   "date": "2026-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "文学与传媒学院"
   },
   {
    "id": "49e63253ea0a37e1",
@@ -1224,7 +1421,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "法学与知识产权学院"
+  },
+  {
+   "id": "10c0a5b64aaa0bff",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学与知识产权学院·通知公告",
+   "school": "4144010588",
+   "title": "关于赵小静校外兼职的公示",
+   "url": "https://fzxy.gpnu.edu.cn/info/1237/8289.htm",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "法学与知识产权学院"
   },
   {
@@ -1239,23 +1451,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
-  },
-  {
-   "id": "10c0a5b64aaa0bff",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与知识产权学院·通知公告",
-   "school": "4144010588",
-   "title": "关于赵小静校外兼职的公示",
-   "url": "https://fzxy.gpnu.edu.cn/info/1237/8289.htm",
-   "date": "2026-06-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "法学与知识产权学院"
   },
   {
    "id": "de45365bce69a9cf",
@@ -1269,7 +1466,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1284,22 +1481,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "ae448dc6320891e0",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4144010588",
-   "title": "关于推荐2026届优秀毕业研究生名单的公示",
-   "url": "https://glxy.gpnu.edu.cn/info/1187/6671.htm",
-   "date": "2026-05-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
   },
   {
@@ -1314,8 +1496,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
+  },
+  {
+   "id": "ae448dc6320891e0",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4144010588",
+   "title": "关于推荐2026届优秀毕业研究生名单的公示",
+   "url": "https://glxy.gpnu.edu.cn/info/1187/6671.htm",
+   "date": "2026-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "管理学院"
   },
   {
    "id": "f2695b2a3f824433",
@@ -1329,7 +1526,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "法学与知识产权学院"
   },
   {
@@ -1344,7 +1541,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "b87dd5d72b91d2c7",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4144010588",
+   "title": "公示|关于管理学院2026年同意拟转出专业学生名单的公示",
+   "url": "https://glxy.gpnu.edu.cn/info/1187/6661.htm",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "f9856f802d2ca57a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4144010588",
+   "title": "管理学院毕业学年不及格课程辅导管理办法",
+   "url": "https://glxy.gpnu.edu.cn/info/1187/6638.htm",
+   "date": "2026-04-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "管理学院"
   },
   {
@@ -1359,7 +1586,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1374,7 +1601,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1390,7 +1617,7 @@
    "alsoIn": [],
    "deadline": "2026-04-17",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "法学与知识产权学院"
   },
   {
@@ -1405,7 +1632,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "法学与知识产权学院"
   },
   {
@@ -1420,7 +1647,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1435,7 +1662,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   },
   {
@@ -1451,7 +1678,7 @@
    "alsoIn": [],
    "deadline": "2026-03-22",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   },
   {
@@ -1467,7 +1694,22 @@
    "alsoIn": [],
    "deadline": "2026-03-05",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "法学与知识产权学院"
+  },
+  {
+   "id": "a3509faef0305e8b",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学与知识产权学院·通知公告",
+   "school": "4144010588",
+   "title": "法学与知识产权学院2025年度考核学院优秀公示",
+   "url": "https://fzxy.gpnu.edu.cn/info/1237/8144.htm",
+   "date": "2026-01-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "法学与知识产权学院"
   },
   {
@@ -1482,22 +1724,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
-   "unit": "财经学院"
-  },
-  {
-   "id": "d3925566f582d25b",
-   "sourceId": "cjxy-tzgg",
-   "sourceName": "财经学院·通知公告",
-   "school": "4144010588",
-   "title": "公示|财经学院2025年下半年预备党员转正公示",
-   "url": "https://cjxy.gpnu.edu.cn/info/1314/9144.htm",
-   "date": "2025-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   },
   {
@@ -1512,7 +1739,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
+   "unit": "财经学院"
+  },
+  {
+   "id": "d3925566f582d25b",
+   "sourceId": "cjxy-tzgg",
+   "sourceName": "财经学院·通知公告",
+   "school": "4144010588",
+   "title": "公示|财经学院2025年下半年预备党员转正公示",
+   "url": "https://cjxy.gpnu.edu.cn/info/1314/9144.htm",
+   "date": "2025-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   },
   {
@@ -1527,7 +1769,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   },
   {
@@ -1542,7 +1784,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1557,7 +1799,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1572,7 +1814,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1587,7 +1829,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   },
   {
@@ -1602,7 +1844,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1617,7 +1859,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1633,7 +1875,7 @@
    "alsoIn": [],
    "deadline": "2025-10-14",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1648,7 +1890,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   },
   {
@@ -1663,7 +1905,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   },
   {
@@ -1678,7 +1920,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1693,7 +1935,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1708,7 +1950,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   },
   {
@@ -1723,7 +1965,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   },
   {
@@ -1738,7 +1980,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1753,7 +1995,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1768,7 +2010,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1784,7 +2026,7 @@
    "alsoIn": [],
    "deadline": "2025-04-07",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1799,7 +2041,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   },
   {
@@ -1814,7 +2056,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1829,7 +2071,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1844,7 +2086,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1859,7 +2101,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1874,7 +2116,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1889,7 +2131,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "自动化与电气工程学院"
   },
   {
@@ -1904,7 +2146,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:18.572Z",
+   "firstSeenAt": "2026-12-15T05:09:18.019Z",
    "unit": "财经学院"
   }
  ]
