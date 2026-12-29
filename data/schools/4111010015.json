@@ -3,8 +3,8 @@
  "name": "北京印刷学院",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-29T03:53:06.710Z",
- "total": 13,
+ "generatedAt": "2026-12-29T04:33:07.522Z",
+ "total": 16,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 3
   },
   {
    "sourceId": "chuban-tzgg",
@@ -53,18 +58,20 @@
    "count": 4
   },
   {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "设计艺术学院",
    "name": "设计艺术学院",
    "sources": [
     "设计艺术学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -186,6 +193,52 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:55:41.637Z",
    "unit": "教务"
+  },
+  {
+   "id": "a46e207eb0061bf3",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4111010015",
+   "title": "关于开展2026届硕士毕业生培养质量评价的通知",
+   "url": "https://shekebu.bigc.edu.cn/skbtz/981a9e5d8b5147c79aef9435d687d508.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T04:20:07.649Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "a637e2097b98ba6f",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4111010015",
+   "title": "关于2026年上半年全国大学英语四、六级考试使用智能安检门的通知",
+   "url": "https://shekebu.bigc.edu.cn/skbtz/6719c2fc28b946f09408e20d04017ed6.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T04:20:07.649Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "ca2b4269fd1553ef",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4111010015",
+   "title": "关于2026年夏季拟申请学位硕士研究生填报《学位信息备案表》的通知",
+   "url": "https://shekebu.bigc.edu.cn/skbtz/e71fa08848694a949b01a3ba46649e19.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-06-15",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T04:20:07.649Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "d8aa03ef3448a8ff",

@@ -3,9 +3,14 @@
  "name": "山西科技学院",
  "province": "山西省",
  "city": "晋城市",
- "generatedAt": "2026-12-29T03:53:25.180Z",
- "total": 49,
+ "generatedAt": "2026-12-29T04:33:25.616Z",
+ "total": 50,
  "bySource": [
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "环境科学与工程学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "engineering-tzgg",
    "sourceName": "光机电工程学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "大数据与计算机科学学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "env-tzgg",
-   "sourceName": "环境科学与工程学院·通知公告",
-   "count": 2
   },
   {
    "sourceId": "marxism-tzgg",
@@ -68,6 +68,14 @@
    "count": 11
   },
   {
+   "id": "环境科学与工程学院",
+   "name": "环境科学与工程学院",
+   "sources": [
+    "环境科学与工程学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
@@ -88,14 +96,6 @@
    "name": "材料科学与工程学院",
    "sources": [
     "材料科学与工程学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
-   "id": "环境科学与工程学院",
-   "name": "环境科学与工程学院",
-   "sources": [
-    "环境科学与工程学院·通知公告"
    ],
    "count": 2
   }
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "7d0705afe383a8a2",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境科学与工程学院·通知公告",
+   "school": "4114013597",
+   "title": "关于拟将黄若璠、孙庆玲、闫超超3名同志转为中共正式党员的公示",
+   "url": "https://hjxy.sxist.edu.cn/info/1332/7141.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T04:21:11.749Z",
+   "unit": "环境科学与工程学院"
+  },
   {
    "id": "15cbae7b983f3839",
    "sourceId": "engineering-tzgg",

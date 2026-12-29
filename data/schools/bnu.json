@@ -3,18 +3,18 @@
  "name": "北京师范大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-29T03:55:32.282Z",
- "total": 89,
+ "generatedAt": "2026-12-29T04:35:32.940Z",
+ "total": 90,
  "bySource": [
+  {
+   "sourceId": "jwb-tzgg",
+   "sourceName": "教务部·通知公告",
+   "count": 41
+  },
   {
    "sourceId": "psych-tzgg",
    "sourceName": "心理学部·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "jwb-tzgg",
-   "sourceName": "教务部·通知公告",
-   "count": 40
   },
   {
    "sourceId": "literature-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "教务部·通知公告"
    ],
-   "count": 40
+   "count": 41
   },
   {
    "id": "哲学院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "5c36ffe887017682",
+   "sourceId": "jwb-tzgg",
+   "sourceName": "教务部·通知公告",
+   "school": "bnu",
+   "title": "【国际交流】 关于启动2027年匈牙利互换奖学金（学位生）项目遴选工作的通知",
+   "url": "https://jwb.bnu.edu.cn/pygc/gjjl/gjgpxmxsl/38821b02b4784e42a942c7c201f4e59b.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T04:28:56.723Z",
+   "unit": "教务部"
+  },
   {
    "id": "ffbf42c66ae436de",
    "sourceId": "psych-tzgg",

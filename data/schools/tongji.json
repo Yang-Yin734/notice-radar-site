@@ -3,9 +3,14 @@
  "name": "同济大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-29T03:55:56.046Z",
- "total": 57,
+ "generatedAt": "2026-12-29T04:35:57.113Z",
+ "total": 58,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与技术学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "sfs-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 7
   },
   {
    "sourceId": "caup-tzgg",
@@ -70,7 +70,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "计算机科学与技术学院",
@@ -230,6 +230,22 @@
   }
  },
  "items": [
+  {
+   "id": "b03bc0b59727e05f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "tongji",
+   "title": "2027春季《国际化拔尖创新人才科研训练》课程选课通知",
+   "url": "https://jwc.tongji.edu.cn/69/4e/c30359a420174/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-21",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T04:31:23.842Z",
+   "unit": "教务处"
+  },
   {
    "id": "1ececde8fe62b509",
    "sourceId": "cs-tzgg",
