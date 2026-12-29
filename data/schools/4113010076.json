@@ -3,9 +3,14 @@
  "name": "河北工程大学",
  "province": "河北省",
  "city": "邯郸市",
- "generatedAt": "2026-12-28T20:58:16.552Z",
- "total": 304,
+ "generatedAt": "2026-12-29T02:33:17.779Z",
+ "total": 305,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与食品工程学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "info-tzgg",
    "sourceName": "信息与电气工程学院·通知公告",
    "count": 88
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 8
   },
   {
    "sourceId": "env-tzgg",
@@ -81,7 +81,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "能源与环境工程学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "3c33bea2da967104",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010076",
+   "title": "关于开展2027届预计毕业生本科教学质量问卷调查的通知",
+   "url": "https://jiaowu.hebeu.edu.cn/info/1026/11613.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T02:20:52.154Z",
+   "unit": "教务"
+  },
   {
    "id": "1db32816fbef52cf",
    "sourceId": "life-tzgg",

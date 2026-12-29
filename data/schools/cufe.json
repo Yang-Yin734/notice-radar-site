@@ -3,9 +3,14 @@
  "name": "中央财经大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-29T00:35:36.719Z",
- "total": 63,
+ "generatedAt": "2026-12-29T02:36:03.104Z",
+ "total": 64,
  "bySource": [
+  {
+   "sourceId": "spft-tzgg",
+   "sourceName": "财政税务学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "sind-tzgg",
    "sourceName": "创新发展学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "bjc-tzgg",
    "sourceName": "北京学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "spft-tzgg",
-   "sourceName": "财政税务学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "sf-tzgg",
@@ -84,7 +84,7 @@
    "sources": [
     "财政税务学院·通知公告"
    ],
-   "count": 5
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -136,6 +136,21 @@
   }
  },
  "items": [
+  {
+   "id": "7a342d058066778d",
+   "sourceId": "spft-tzgg",
+   "sourceName": "财政税务学院·通知公告",
+   "school": "cufe",
+   "title": "财政税务学院2027年第一批次申请考核制博士进入复试名单",
+   "url": "http://spft.cufe.edu.cn/info/1021/7578.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T02:29:10.314Z",
+   "unit": "财政税务学院"
+  },
   {
    "id": "e21cfec2860b2c13",
    "sourceId": "sind-tzgg",

@@ -3,9 +3,14 @@
  "name": "华北水利水电大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-28T20:59:27.156Z",
- "total": 49,
+ "generatedAt": "2026-12-29T02:34:28.298Z",
+ "total": 50,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "公共管理学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "ee-tzgg",
    "sourceName": "电子工程学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 5
   },
   {
    "sourceId": "electrical-tzgg",
@@ -68,18 +68,18 @@
    "count": 6
   },
   {
-   "id": "公共管理学院",
-   "name": "公共管理学院",
-   "sources": [
-    "公共管理学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "公共管理学院",
+   "name": "公共管理学院",
+   "sources": [
+    "公共管理学院·通知公告"
    ],
    "count": 5
   },
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "b6a5256fd3ea16d6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010078",
+   "title": "关于严肃考风考纪和考试工作的通知 12-29",
+   "url": "https://www2.ncwu.edu.cn/jiaowu/info/1008/3055.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T02:25:24.825Z",
+   "unit": "教务"
+  },
   {
    "id": "706b478e5e572822",
    "sourceId": "sem-tzgg",

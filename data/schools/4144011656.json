@@ -3,13 +3,13 @@
  "name": "广东石油化工学院",
  "province": "广东省",
  "city": "茂名市",
- "generatedAt": "2026-12-28T20:59:55.046Z",
- "total": 31,
+ "generatedAt": "2026-12-29T02:35:01.111Z",
+ "total": 32,
  "bySource": [
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学工程学院·通知公告",
-   "count": 11
+   "count": 12
   },
   {
    "sourceId": "www-tzgg",
@@ -24,20 +24,20 @@
  ],
  "units": [
   {
+   "id": "化学工程学院",
+   "name": "化学工程学院",
+   "sources": [
+    "化学工程学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "化学学院",
    "name": "化学学院",
    "sources": [
     "化学学院·通知公告"
    ],
    "count": 12
-  },
-  {
-   "id": "化学工程学院",
-   "name": "化学工程学院",
-   "sources": [
-    "化学工程学院·通知公告"
-   ],
-   "count": 11
   },
   {
    "id": "计算机学院",
@@ -115,6 +115,21 @@
   }
  },
  "items": [
+  {
+   "id": "6c74ff173ec08251",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "school": "4144011656",
+   "title": "关于申请解约的学生名单公示（2026年12月29日更新）",
+   "url": "https://gdupt.edu.cn/hxgc/info/1084/5013.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T02:26:48.246Z",
+   "unit": "化学工程学院"
+  },
   {
    "id": "c9352f92e9afba9b",
    "sourceId": "chem-tzgg",

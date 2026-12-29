@@ -3,18 +3,18 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-28T21:01:03.342Z",
- "total": 245,
+ "generatedAt": "2026-12-29T02:36:29.997Z",
+ "total": 247,
  "bySource": [
+  {
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "count": 52
+  },
   {
    "sourceId": "lifesci-tzgg",
    "sourceName": "生命科学学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "news",
-   "sourceName": "新闻网·综合",
-   "count": 50
   },
   {
    "sourceId": "rsc-tzgg",
@@ -83,6 +83,14 @@
    "count": 62
   },
   {
+   "id": "新闻网",
+   "name": "新闻网",
+   "sources": [
+    "新闻网·综合"
+   ],
+   "count": 52
+  },
+  {
    "id": "教务部",
    "name": "教务部",
    "sources": [
@@ -90,14 +98,6 @@
     "教务部·通知公告"
    ],
    "count": 51
-  },
-  {
-   "id": "新闻网",
-   "name": "新闻网",
-   "sources": [
-    "新闻网·综合"
-   ],
-   "count": 50
   },
   {
    "id": "人事部",
@@ -351,6 +351,36 @@
   }
  },
  "items": [
+  {
+   "id": "2dd132fdd784e466",
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "school": "zzu",
+   "title": "郑州大学主办第五届河南高质量发展高层论坛暨中国（河南）自由贸易试验区蓝皮书发布会",
+   "url": "https://www.zzu.edu.cn/info/1217/89784.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": "综合",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T02:30:58.687Z",
+   "unit": "新闻网"
+  },
+  {
+   "id": "798e0d93dbcd402a",
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "school": "zzu",
+   "title": "中国工程科技发展战略河南研究院召开2026年学术委员会会议",
+   "url": "https://www.zzu.edu.cn/info/1217/89788.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": "综合",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T02:30:58.687Z",
+   "unit": "新闻网"
+  },
   {
    "id": "27c1be3a31af970e",
    "sourceId": "lifesci-tzgg",

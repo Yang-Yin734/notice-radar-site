@@ -3,9 +3,14 @@
  "name": "九江学院",
  "province": "江西省",
  "city": "九江市",
- "generatedAt": "2026-12-28T20:59:14.986Z",
- "total": 21,
+ "generatedAt": "2026-12-29T02:34:16.013Z",
+ "total": 22,
  "bySource": [
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "资源环境学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "env-tzgg",
-   "sourceName": "资源环境学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "cs-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "资源环境学院·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "经济学院",
@@ -149,6 +149,21 @@
   }
  },
  "items": [
+  {
+   "id": "f812856fa7134dee",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源环境学院·通知公告",
+   "school": "4136011843",
+   "title": "资源环境学院本科生毕业论文（设计）工作规范",
+   "url": "https://zhxy.jju.edu.cn/info/1087/4405.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T02:24:28.255Z",
+   "unit": "资源环境学院"
+  },
   {
    "id": "5cdc2430208a032a",
    "sourceId": "jwc-tzgg",

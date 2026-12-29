@@ -3,13 +3,13 @@
  "name": "北京印刷学院",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-29T00:33:07.348Z",
- "total": 12,
+ "generatedAt": "2026-12-29T02:33:09.226Z",
+ "total": 13,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 3
+   "count": 4
   },
   {
    "sourceId": "info-tzgg",
@@ -37,20 +37,20 @@
    "count": 4
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "信息工程学院",
    "name": "信息工程学院",
    "sources": [
     "信息工程学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 3
   },
   {
    "id": "设计艺术学院",
@@ -110,6 +110,22 @@
   }
  },
  "items": [
+  {
+   "id": "40082fb4727fb4c3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010015",
+   "title": "关于本科生2026-2027学年春季学期选课的通知",
+   "url": "https://jwc.bigc.edu.cn/jwgg/jxyx/10ab3eebdf114c4f8aaff91a61fc72b9.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T02:20:09.677Z",
+   "unit": "教务"
+  },
   {
    "id": "8fa50ca68fd3b709",
    "sourceId": "jwc-tzgg",

@@ -3,13 +3,18 @@
  "name": "中山大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-28T21:00:57.380Z",
- "total": 88,
+ "generatedAt": "2026-12-29T02:36:24.007Z",
+ "total": 89,
  "bySource": [
   {
    "sourceId": "gp-yjs-tzgg",
    "sourceName": "地理科学与规划学院·研究生通知",
    "count": 17
+  },
+  {
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "count": 15
   },
   {
    "sourceId": "phys-bks-tzgg",
@@ -30,11 +35,6 @@
    "sourceId": "jwb-tzgg",
    "sourceName": "教务部·通知通告",
    "count": 4
-  },
-  {
-   "sourceId": "seit-xs-tzgg",
-   "sourceName": "电子与信息工程学院·学生通知",
-   "count": 14
   },
   {
    "sourceId": "arts-xs-tzgg",
@@ -75,7 +75,7 @@
    "sources": [
     "电子与信息工程学院·学生通知"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "物理学院",
@@ -272,6 +272,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T10:30:48.654Z",
    "unit": "地理科学与规划学院"
+  },
+  {
+   "id": "4afd5cfe03f6cc11",
+   "sourceId": "seit-xs-tzgg",
+   "sourceName": "电子与信息工程学院·学生通知",
+   "school": "sysu",
+   "title": "学院关于2026学年研究生获推思林杰、镇泰奖学金、镇泰励志奖学金的名单公示",
+   "url": "http://seit.sysu.edu.cn/article/3133",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T02:30:23.009Z",
+   "unit": "电子与信息工程学院"
   },
   {
    "id": "5a16f8d2710405eb",

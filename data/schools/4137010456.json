@@ -3,13 +3,13 @@
  "name": "山东财经大学",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-28T20:59:21.509Z",
- "total": 33,
+ "generatedAt": "2026-12-29T02:34:22.576Z",
+ "total": 34,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 3
+   "count": 4
   },
   {
    "sourceId": "sem-tzgg",
@@ -76,18 +76,18 @@
    "count": 5
   },
   {
-   "id": "创新创业教育学院",
-   "name": "创新创业教育学院",
-   "sources": [
-    "创新创业教育学院·通知公告"
-   ],
-   "count": 3
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "创新创业教育学院",
+   "name": "创新创业教育学院",
+   "sources": [
+    "创新创业教育学院·通知公告"
    ],
    "count": 3
   },
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "d11d53bcdd2f5121",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010456",
+   "title": "关于2027年3月全国计算机等级考试相关事项的通知",
+   "url": "https://www.sdufe.edu.cn/info/1068/36153.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T02:24:57.842Z",
+   "unit": "教务"
+  },
   {
    "id": "93eb42115682e388",
    "sourceId": "jwc-tzgg",

@@ -3,8 +3,8 @@
  "name": "吉林大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-28T21:00:45.976Z",
- "total": 116,
+ "generatedAt": "2026-12-29T02:36:12.990Z",
+ "total": 117,
  "bySource": [
   {
    "sourceId": "chem-tzgg",
@@ -32,14 +32,14 @@
    "count": 11
   },
   {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 16
+  },
+  {
    "sourceId": "phy-tzgg",
    "sourceName": "物理学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 15
   }
  ],
  "units": [
@@ -73,7 +73,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 15
+   "count": 16
   },
   {
    "id": "汽车工程学院",
@@ -1632,6 +1632,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:11:50.833Z",
    "unit": "教务处"
+  },
+  {
+   "id": "888f766d1e57cf5d",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于2023级本科生毕业论文工作的通知",
+   "url": "https://law.jlu.edu.cn/info/1087/25838.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T02:30:06.157Z",
+   "unit": "法学院"
   },
   {
    "id": "1a307529f02d009c",
