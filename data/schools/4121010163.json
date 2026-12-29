@@ -3,13 +3,18 @@
  "name": "沈阳药科大学",
  "province": "辽宁省",
  "city": "沈阳市",
- "generatedAt": "2026-12-29T05:18:31.446Z",
- "total": 23,
+ "generatedAt": "2026-12-29T06:48:46.724Z",
+ "total": 27,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 16
+  },
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "制药工程学院·通知公告",
+   "count": 4
   },
   {
    "sourceId": "pharm-tzgg",
@@ -35,14 +40,16 @@
    "count": 7
   },
   {
-   "id": "工商管理学院",
-   "name": "工商管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "制药工程学院",
    "name": "制药工程学院",
+   "sources": [
+    "制药工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "工商管理学院",
+   "name": "工商管理学院",
    "sources": [],
    "count": 0
   }
@@ -160,6 +167,21 @@
    "unit": "教务"
   },
   {
+   "id": "5c360985b9f883d0",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "制药工程学院·通知公告",
+   "school": "4121010163",
+   "title": "制药工程学院2027年推免考核实施细则",
+   "url": "https://spe.syphu.edu.cn/info/1003/12843.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:23:35.094Z",
+   "unit": "制药工程学院"
+  },
+  {
    "id": "0c8468fbc2655503",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -189,6 +211,39 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:31:44.714Z",
    "unit": "教务"
+  },
+  {
+   "id": "7870466c21f91e2c",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "制药工程学院·通知公告",
+   "school": "4121010163",
+   "title": "制药工程学院关于2027年推荐优秀应届本科毕业生免试攻读研究生工作管理办法",
+   "url": "https://spe.syphu.edu.cn/info/1003/12833.htm",
+   "date": "2026-08-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件2：制药工程学院推荐2027年免试研究生工作领导小组组成.docx",
+     "url": "https://spe.syphu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2111052330&wbfileid=CF1BE103D7A1B18CE6BB99BFDF5D6314"
+    },
+    {
+     "name": "附件3：沈阳药科大学免试推荐研究生申请表.doc",
+     "url": "https://spe.syphu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2111052330&wbfileid=81D8C40281E1AAAC6F0420F7C16E4EA1"
+    },
+    {
+     "name": "附件4：成绩单模板（新）.doc",
+     "url": "https://spe.syphu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2111052330&wbfileid=D0E2C037E4F925CCB02BD5DEBE00F224"
+    },
+    {
+     "name": "附件5：保研承诺书.docx",
+     "url": "https://spe.syphu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2111052330&wbfileid=411CDBC53B83FA2B7A3F42DDDF0DF16A"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:23:35.094Z",
+   "unit": "制药工程学院"
   },
   {
    "id": "169a8db3effa190e",
@@ -235,6 +290,22 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:31:44.714Z",
    "unit": "教务"
+  },
+  {
+   "id": "3e6bbd224253963b",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "制药工程学院·通知公告",
+   "school": "4121010163",
+   "title": "制药工程学院2026年博士研究生招生考试（统考学博和申请考核制专博）复试及考核实施细则",
+   "url": "https://spe.syphu.edu.cn/info/1003/12823.htm",
+   "date": "2026-06-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://sso.syphu.edu.cn/sso/login?service=https://portal.syphu.edu.cn/user/simpleSSOLogin",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:23:35.094Z",
+   "unit": "制药工程学院"
   },
   {
    "id": "67e8780bfab6f721",
@@ -328,6 +399,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:31:44.714Z",
    "unit": "教务"
+  },
+  {
+   "id": "8038d4807c0525f8",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "制药工程学院·通知公告",
+   "school": "4121010163",
+   "title": "2025级制药工程专业本科人才培养方案",
+   "url": "https://spe.syphu.edu.cn/info/1151/12863.htm",
+   "date": "2025-05-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:23:35.094Z",
+   "unit": "制药工程学院"
   },
   {
    "id": "069d3e4fd724492a",

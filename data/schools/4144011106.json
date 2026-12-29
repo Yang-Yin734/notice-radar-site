@@ -3,9 +3,14 @@
  "name": "广州航海学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-29T05:19:53.748Z",
+ "generatedAt": "2026-12-29T06:50:55.219Z",
  "total": 26,
  "bySource": [
+  {
+   "sourceId": "hy-tzgg",
+   "sourceName": "航运学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "ai-tzgg",
    "sourceName": "人工智能学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "hy-tzgg",
-   "sourceName": "航运学院·通知公告",
-   "count": 13
   },
   {
    "sourceId": "foreign-tzgg",
@@ -149,6 +149,21 @@
  },
  "items": [
   {
+   "id": "459d0051a8cd3f52",
+   "sourceId": "hy-tzgg",
+   "sourceName": "航运学院·通知公告",
+   "school": "4144011106",
+   "title": "关于2025-2026学年中远海运卓越奖学金拟推荐名单的公示",
+   "url": "https://hy.gzmtu.edu.cn/info/1084/5882.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T08:27:07.097Z",
+   "unit": "航运学院"
+  },
+  {
    "id": "793afb7ca00dfa0d",
    "sourceId": "ai-tzgg",
    "sourceName": "人工智能学院·通知公告",
@@ -254,6 +269,36 @@
    "unit": "教务"
   },
   {
+   "id": "083a44cb55ddddde",
+   "sourceId": "hy-tzgg",
+   "sourceName": "航运学院·通知公告",
+   "school": "4144011106",
+   "title": "2026年航运学院第二轮转专业（转入）拟同意名单公示",
+   "url": "https://hy.gzmtu.edu.cn/info/1084/5605.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:49.568Z",
+   "unit": "航运学院"
+  },
+  {
+   "id": "2452ee939485c799",
+   "sourceId": "hy-tzgg",
+   "sourceName": "航运学院·通知公告",
+   "school": "4144011106",
+   "title": "2026年航运学院转专业（转入）拟同意名单公示",
+   "url": "https://hy.gzmtu.edu.cn/info/1084/5597.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:49.568Z",
+   "unit": "航运学院"
+  },
+  {
    "id": "e63122c496205fca",
    "sourceId": "transport-tzgg",
    "sourceName": "未来交通学院·通知公告",
@@ -267,21 +312,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:08:49.568Z",
    "unit": "未来交通学院"
-  },
-  {
-   "id": "459d0051a8cd3f52",
-   "sourceId": "hy-tzgg",
-   "sourceName": "航运学院·通知公告",
-   "school": "4144011106",
-   "title": "关于2025-2026学年中远海运卓越奖学金拟推荐名单的公示",
-   "url": "https://hy.gzmtu.edu.cn/info/1084/5882.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T08:27:07.097Z",
-   "unit": "航运学院"
   },
   {
    "id": "69f79af4717ea243",
@@ -341,7 +371,8 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-24T02:27:16.157Z",
-   "unit": "航运学院"
+   "unit": "航运学院",
+   "dateSuspect": "2026-12-25"
   },
   {
    "id": "6e5f978a685ea0db",
@@ -386,7 +417,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-18T00:27:23.245Z",
-   "unit": "航运学院"
+   "unit": "航运学院",
+   "dateSuspect": "2026-12-25"
   },
   {
    "id": "988c051df2a84f97",
@@ -401,7 +433,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-18T00:27:23.245Z",
-   "unit": "航运学院"
+   "unit": "航运学院",
+   "dateSuspect": "2026-12-25"
   },
   {
    "id": "131bcdb277c8cd94",
@@ -431,36 +464,6 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-16T06:28:47.765Z",
-   "unit": "航运学院"
-  },
-  {
-   "id": "083a44cb55ddddde",
-   "sourceId": "hy-tzgg",
-   "sourceName": "航运学院·通知公告",
-   "school": "4144011106",
-   "title": "2026年航运学院第二轮转专业（转入）拟同意名单公示",
-   "url": "https://hy.gzmtu.edu.cn/info/1084/5605.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:49.568Z",
-   "unit": "航运学院"
-  },
-  {
-   "id": "2452ee939485c799",
-   "sourceId": "hy-tzgg",
-   "sourceName": "航运学院·通知公告",
-   "school": "4144011106",
-   "title": "2026年航运学院转专业（转入）拟同意名单公示",
-   "url": "https://hy.gzmtu.edu.cn/info/1084/5597.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:49.568Z",
    "unit": "航运学院"
   },
   {
@@ -536,7 +539,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:08:49.568Z",
-   "unit": "航运学院"
+   "unit": "航运学院",
+   "dateSuspect": "2026-12-25"
   }
  ]
 }

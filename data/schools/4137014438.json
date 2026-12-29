@@ -3,13 +3,18 @@
  "name": "山东管理学院",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-29T05:19:25.417Z",
- "total": 12,
+ "generatedAt": "2026-12-29T06:50:14.041Z",
+ "total": 14,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "count": 2
   },
   {
    "sourceId": "literature-tzgg",
@@ -50,8 +55,10 @@
   {
    "id": "艺术学院",
    "name": "艺术学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "艺术学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -178,6 +185,21 @@
    "unit": "教务"
   },
   {
+   "id": "c268da669e0d7d04",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4137014438",
+   "title": "艺术学院文化产业管理专业/艺术管理专业 2026年全日制学生转专业工作方案",
+   "url": "https://ysxy.sdmu.edu.cn/info/1055/7598.htm",
+   "date": "2026-04-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:30:28.107Z",
+   "unit": "艺术学院"
+  },
+  {
    "id": "abe9f976082141c0",
    "sourceId": "literature-tzgg",
    "sourceName": "人文学院·通知公告",
@@ -191,6 +213,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:06:21.673Z",
    "unit": "人文学院"
+  },
+  {
+   "id": "80587b6a280bc7a6",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4137014438",
+   "title": "艺术学院2025年全日制学生转专业工作方案",
+   "url": "https://ysxy.sdmu.edu.cn/info/1055/6853.htm",
+   "date": "2025-04-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:30:28.107Z",
+   "unit": "艺术学院"
   },
   {
    "id": "7758781741485a73",

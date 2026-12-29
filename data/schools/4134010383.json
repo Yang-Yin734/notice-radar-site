@@ -3,9 +3,19 @@
  "name": "铜陵学院",
  "province": "安徽省",
  "city": "铜陵市",
- "generatedAt": "2026-12-29T05:19:01.577Z",
- "total": 49,
+ "generatedAt": "2026-12-29T06:49:36.051Z",
+ "total": 51,
  "bySource": [
+  {
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "materials-tzgg",
    "sourceName": "材料科学与工程学院·通知公告",
@@ -17,16 +27,6 @@
    "count": 11
   },
   {
-   "sourceId": "ai-tzgg",
-   "sourceName": "人工智能学院·通知公告",
-   "count": 12
-  },
-  {
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "count": 4
-  },
-  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 10
@@ -34,18 +34,18 @@
  ],
  "units": [
   {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [
-    "材料科学与工程学院·通知公告"
-   ],
-   "count": 12
-  },
-  {
    "id": "人工智能学院",
    "name": "人工智能学院",
    "sources": [
     "人工智能学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [
+    "材料科学与工程学院·通知公告"
    ],
    "count": 12
   },
@@ -71,7 +71,7 @@
    "sources": [
     "会计学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -149,6 +149,36 @@
   }
  },
  "items": [
+  {
+   "id": "aa694f28aabb2c62",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4134010383",
+   "title": "干部考察公示",
+   "url": "https://kjx.tlu.edu.cn/2026/1229/c666a137506/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:28:05.134Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "cb7f2711b63ccfcc",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4134010383",
+   "title": "干部考察公示",
+   "url": "https://ai.tlu.edu.cn/2026/1229/c761a137505/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:28:05.134Z",
+   "unit": "人工智能学院"
+  },
   {
    "id": "e0946054a9367247",
    "sourceId": "materials-tzgg",

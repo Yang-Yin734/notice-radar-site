@@ -3,9 +3,14 @@
  "name": "北京农学院",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-29T05:18:07.646Z",
- "total": 11,
+ "generatedAt": "2026-12-29T06:48:11.459Z",
+ "total": 15,
  "bySource": [
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "med-tzgg",
    "sourceName": "动物科学技术学院·通知公告",
@@ -20,14 +25,17 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "engineering-tzgg",
-   "sourceName": "智能科学与工程学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
+  {
+   "id": "智能科学与工程学院",
+   "name": "智能科学与工程学院",
+   "sources": [
+    "智能科学与工程学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "园林学院",
    "name": "园林学院",
@@ -51,14 +59,6 @@
     "教务·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "智能科学与工程学院",
-   "name": "智能科学与工程学院",
-   "sources": [
-    "智能科学与工程学院·通知公告"
-   ],
-   "count": 1
   },
   {
    "id": "文法与城乡发展学院",
@@ -110,6 +110,21 @@
   }
  },
  "items": [
+  {
+   "id": "ef9304c7b040f42a",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "喜报！智能学院一项目入选北京市自然科学基金青年项目拟资助名单",
+   "url": "https://jsjxy.bua.edu.cn/info/1086/3739.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:20:23.624Z",
+   "unit": "智能科学与工程学院"
+  },
   {
    "id": "96fb8892ea2ed4b7",
    "sourceId": "med-tzgg",
@@ -214,6 +229,57 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:01:21.868Z",
    "unit": "动物科学技术学院"
+  },
+  {
+   "id": "576d00f60a8002c4",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "智能科学与工程学院2025年冬季硕士研究生学位论文答辩通告",
+   "url": "https://jsjxy.bua.edu.cn/info/1131/3408.htm",
+   "date": "2025-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:20:23.624Z",
+   "unit": "智能科学与工程学院"
+  },
+  {
+   "id": "999d1dc4f6c297f8",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "北京农学院2025级农业机器人微专业录取学生名单公示",
+   "url": "https://jsjxy.bua.edu.cn/info/1131/3326.htm",
+   "date": "2025-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:20:23.624Z",
+   "unit": "智能科学与工程学院"
+  },
+  {
+   "id": "6b6e7d345c0200ed",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "2025年北京农学院第一届大学生AI数智素养创新大赛获奖名单公示",
+   "url": "https://jsjxy.bua.edu.cn/info/1131/3264.htm",
+   "date": "2025-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2025年北京农学院第一届大学生AI数智素养创新大赛获奖名单2025.07.14.xlsx",
+     "url": "https://jsjxy.bua.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1469054211&wbfileid=16012107"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:20:23.624Z",
+   "unit": "智能科学与工程学院"
   },
   {
    "id": "411244501730cab0",

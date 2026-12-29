@@ -3,8 +3,8 @@
  "name": "沈阳工业大学",
  "province": "辽宁省",
  "city": "沈阳市",
- "generatedAt": "2026-12-29T05:18:28.787Z",
- "total": 14,
+ "generatedAt": "2026-12-29T06:48:43.566Z",
+ "total": 16,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 2
   },
   {
    "sourceId": "chem-tzgg",
@@ -40,18 +45,20 @@
    "count": 4
   },
   {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [
+    "材料科学与工程学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
    "id": "环境与化学工程学院",
    "name": "环境与化学工程学院",
    "sources": [
     "环境与化学工程学院·通知公告"
    ],
    "count": 2
-  },
-  {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "电气工程学院",
@@ -264,6 +271,21 @@
    "unit": "管理学院"
   },
   {
+   "id": "430c4e65923b8a95",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4121010142",
+   "title": "材料科学与工程学院关于2025级学业优秀学生转专业考核通知",
+   "url": "https://clxy.sut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1143&wbnewsid=7776",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:23:43.466Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
    "id": "76c2765da3227309",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
@@ -307,6 +329,28 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:02:34.439Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "bd901da78511a0b4",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4121010142",
+   "title": "材料科学与工程学院2025级学生转专业工作实施方案",
+   "url": "https://clxy.sut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1143&wbnewsid=7756",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-10",
+   "attachments": [
+    {
+     "name": "附件1沈阳工业大学学生转专业审批表.docx",
+     "url": "https://clxy.sut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1320253802&wbfileid=804673AFED6EEAF8A998F4EB040A75A8"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:23:43.466Z",
+   "unit": "材料科学与工程学院"
   },
   {
    "id": "b4a2d7f4b4663c17",

@@ -3,8 +3,8 @@
  "name": "大连大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-29T05:18:33.172Z",
- "total": 10,
+ "generatedAt": "2026-12-29T06:48:49.147Z",
+ "total": 19,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -12,8 +12,18 @@
    "count": 7
   },
   {
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "count": 6
+  },
+  {
    "sourceId": "life-tzgg",
    "sourceName": "生命健康学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
    "count": 3
   }
  ],
@@ -27,6 +37,14 @@
    "count": 7
   },
   {
+   "id": "软件工程学院",
+   "name": "软件工程学院",
+   "sources": [
+    "软件工程学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "生命健康学院",
    "name": "生命健康学院",
    "sources": [
@@ -35,16 +53,12 @@
    "count": 3
   },
   {
-   "id": "软件工程学院",
-   "name": "软件工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "信息工程学院",
    "name": "信息工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -190,6 +204,27 @@
    "unit": "教务"
   },
   {
+   "id": "a1b166db6bac37e4",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4121011258",
+   "title": "关于印发《软件工程学院2027届优秀应届本科毕业生免试攻读研究生推荐工作细则》的通知",
+   "url": "https://se.dlu.edu.cn/info/1010/1630.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附表.rar",
+     "url": "https://se.dlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1657800445&wbfileid=15141779"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:23:49.500Z",
+   "unit": "软件工程学院"
+  },
+  {
    "id": "8a950bce113a90b2",
    "sourceId": "life-tzgg",
    "sourceName": "生命健康学院·通知公告",
@@ -205,6 +240,95 @@
    "unit": "生命健康学院"
   },
   {
+   "id": "bbb0857174a6c199",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4121011258",
+   "title": "关于成立信息工程学院2027届优秀应届本科毕业生免试攻读研究生专家审核小组的通知",
+   "url": "https://xxgc.dlu.edu.cn/info/1072/2358.htm",
+   "date": "2026-08-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:23:49.500Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "c7967ed9f965ff0e",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4121011258",
+   "title": "关于印发《信息工程学院2027届优秀应届本科毕业生免试攻读研究生推荐工作细则》的通知",
+   "url": "https://xxgc.dlu.edu.cn/info/1072/2357.htm",
+   "date": "2026-08-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附表1.推荐优秀应届本科毕业生免试攻读研究生个人申请表.docx",
+     "url": "https://xxgc.dlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1316387586&wbfileid=15141591"
+    },
+    {
+     "name": "附表2.学院本科毕业生申请免试入学攻读研究生资格审查及计分排序表.docx",
+     "url": "https://xxgc.dlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1316387586&wbfileid=15141589"
+    },
+    {
+     "name": "附表3.学院推免生候选人推荐名单.docx",
+     "url": "https://xxgc.dlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1316387586&wbfileid=15141590"
+    },
+    {
+     "name": "附表4.学院2027年推免生推荐名单汇总表.docx",
+     "url": "https://xxgc.dlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1316387586&wbfileid=15141592"
+    },
+    {
+     "name": "附表5.推免生思想政治与品德素质考核表.docx",
+     "url": "https://xxgc.dlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1316387586&wbfileid=15141594"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:23:49.500Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "ca5a861c39dae6a1",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4121011258",
+   "title": "软件工程学2026年推荐优秀应届本科毕业生免试攻读研究生实施方案",
+   "url": "https://se.dlu.edu.cn/info/1010/1538.htm",
+   "date": "2025-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1.大连大学优秀应届本科毕业生免试攻读研究生推荐和接收工作实施办法（试行）.pdf",
+     "url": "https://se.dlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1657800445&wbfileid=15099051"
+    },
+    {
+     "name": "附件2.大连大学2026年推荐优秀应届本科毕业生免试攻读研究生名额分配方案（校发104号）.pdf",
+     "url": "https://se.dlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1657800445&wbfileid=15099052"
+    },
+    {
+     "name": "附件3.软件工程学院推荐优秀应届本科毕业生免试攻读研究生工作细则.pdf",
+     "url": "https://se.dlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1657800445&wbfileid=15099053"
+    },
+    {
+     "name": "附表4.推荐优秀应届本科毕业生免试攻读研究生个人申请表.docx",
+     "url": "https://se.dlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1657800445&wbfileid=15099054"
+    },
+    {
+     "name": "附表5.软件工程学院本科毕业生申请免试入学攻读研究生资格审查及计分排序表.docx",
+     "url": "https://se.dlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1657800445&wbfileid=15099062"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:23:49.500Z",
+   "unit": "软件工程学院"
+  },
+  {
    "id": "7b142c7a0cc47e89",
    "sourceId": "life-tzgg",
    "sourceName": "生命健康学院·通知公告",
@@ -218,6 +342,91 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:02:51.856Z",
    "unit": "生命健康学院"
+  },
+  {
+   "id": "268e118a1d4487d1",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4121011258",
+   "title": "关于成立信息工程学院优秀应届本科毕业生免试攻读研究生遴选工作领导小组的通知",
+   "url": "https://xxgc.dlu.edu.cn/info/1072/2356.htm",
+   "date": "2025-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:23:49.500Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "bd6ee2c1b9c9b224",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4121011258",
+   "title": "软件工程学院2025届硕士研究生学位论文答辩通知",
+   "url": "https://se.dlu.edu.cn/info/1010/1501.htm",
+   "date": "2025-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件2.学位论文答辩日程_二组.doc",
+     "url": "https://se.dlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1657800445&wbfileid=15093705"
+    },
+    {
+     "name": "附件1.学位论文答辩日程_一组.doc",
+     "url": "https://se.dlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1657800445&wbfileid=15093706"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:23:49.500Z",
+   "unit": "软件工程学院"
+  },
+  {
+   "id": "66405188868d138c",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4121011258",
+   "title": "2021年大连大学硕士学位授权点建设年度报告",
+   "url": "https://se.dlu.edu.cn/info/1010/1473.htm",
+   "date": "2025-03-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:23:49.500Z",
+   "unit": "软件工程学院"
+  },
+  {
+   "id": "8b80cad21246e2d2",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4121011258",
+   "title": "2022年大连大学硕士学位授权点建设年度报告",
+   "url": "https://se.dlu.edu.cn/info/1010/1474.htm",
+   "date": "2025-03-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:23:49.500Z",
+   "unit": "软件工程学院"
+  },
+  {
+   "id": "dd29597b9edc3c00",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件工程学院·通知公告",
+   "school": "4121011258",
+   "title": "2023年大连大学硕士学位授权点建设年度报告",
+   "url": "https://se.dlu.edu.cn/info/1010/1475.htm",
+   "date": "2025-03-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:23:49.500Z",
+   "unit": "软件工程学院"
   },
   {
    "id": "30dc10dc3df6be88",

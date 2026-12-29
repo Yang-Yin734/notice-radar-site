@@ -3,13 +3,18 @@
  "name": "贵州师范学院",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-29T05:20:16.765Z",
+ "generatedAt": "2026-12-29T06:51:32.666Z",
  "total": 35,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 7
+  },
+  {
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "count": 3
   },
   {
    "sourceId": "education-tzgg",
@@ -25,11 +30,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "化学与材料学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "data-tzgg",
-   "sourceName": "数学与大数据学院·通知公告",
-   "count": 3
   }
  ],
  "units": [
@@ -143,6 +143,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:11:15.460Z",
    "unit": "教务"
+  },
+  {
+   "id": "adac37c8c197061e",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4152014223",
+   "title": "关于举办贵州师范学院数学与大数据学院第一届程序设计竞赛的通知",
+   "url": "https://mcs.gznc.edu.cn/info/1092/13459.htm",
+   "date": "2026-12-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "unit": "数学与大数据学院"
   },
   {
    "id": "3ee0e85b2924497c",
@@ -295,6 +310,21 @@
    "unit": "教育科学学院"
   },
   {
+   "id": "93942a8f9c386ec5",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4152014223",
+   "title": "数学与大数据学院2026年硕士研究生复试成绩（调剂第一轮）",
+   "url": "https://mcs.gznc.edu.cn/info/1092/12847.htm",
+   "date": "2026-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "unit": "数学与大数据学院"
+  },
+  {
    "id": "fa9d8c50d6b590eb",
    "sourceId": "education-tzgg",
    "sourceName": "教育科学学院·通知公告",
@@ -308,6 +338,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:09:50.961Z",
    "unit": "教育科学学院"
+  },
+  {
+   "id": "aebdb5ff426c5ef4",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院数学与大数据学院2026年硕士研究生调剂考生进入复试名单（第一轮）",
+   "url": "https://mcs.gznc.edu.cn/info/1092/12836.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:50.961Z",
+   "unit": "数学与大数据学院"
   },
   {
    "id": "b7991c7105c952e5",
@@ -522,21 +567,6 @@
    "unit": "化学与材料学院"
   },
   {
-   "id": "93942a8f9c386ec5",
-   "sourceId": "data-tzgg",
-   "sourceName": "数学与大数据学院·通知公告",
-   "school": "4152014223",
-   "title": "数学与大数据学院2026年硕士研究生复试成绩（调剂第一轮）",
-   "url": "https://mcs.gznc.edu.cn/info/1092/12847.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "数学与大数据学院"
-  },
-  {
    "id": "9e84fd7cb4701de5",
    "sourceId": "chem-tzgg",
    "sourceName": "化学与材料学院·通知公告",
@@ -550,36 +580,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:09:50.961Z",
    "unit": "化学与材料学院"
-  },
-  {
-   "id": "adac37c8c197061e",
-   "sourceId": "data-tzgg",
-   "sourceName": "数学与大数据学院·通知公告",
-   "school": "4152014223",
-   "title": "关于举办贵州师范学院数学与大数据学院第一届程序设计竞赛的通知",
-   "url": "https://mcs.gznc.edu.cn/info/1092/13459.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "数学与大数据学院"
-  },
-  {
-   "id": "aebdb5ff426c5ef4",
-   "sourceId": "data-tzgg",
-   "sourceName": "数学与大数据学院·通知公告",
-   "school": "4152014223",
-   "title": "贵州师范学院数学与大数据学院2026年硕士研究生调剂考生进入复试名单（第一轮）",
-   "url": "https://mcs.gznc.edu.cn/info/1092/12836.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:50.961Z",
-   "unit": "数学与大数据学院"
   },
   {
    "id": "b0fe571de61be229",

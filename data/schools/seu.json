@@ -3,9 +3,14 @@
  "name": "东南大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-29T05:20:52.821Z",
- "total": 41,
+ "generatedAt": "2026-12-29T06:52:22.208Z",
+ "total": 42,
  "bySource": [
+  {
+   "sourceId": "automation-zxtz",
+   "sourceName": "自动化学院·最新通知",
+   "count": 8
+  },
   {
    "sourceId": "me-jwtz",
    "sourceName": "机械工程学院·教务通知",
@@ -20,11 +25,6 @@
    "sourceId": "notice-list",
    "sourceName": "教务处·教务信息",
    "count": 15
-  },
-  {
-   "sourceId": "automation-zxtz",
-   "sourceName": "自动化学院·最新通知",
-   "count": 7
   },
   {
    "sourceId": "em-rctz",
@@ -50,18 +50,18 @@
    "count": 11
   },
   {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [
-    "机械工程学院·教务通知"
-   ],
-   "count": 7
-  },
-  {
    "id": "自动化学院",
    "name": "自动化学院",
    "sources": [
     "自动化学院·最新通知"
+   ],
+   "count": 8
+  },
+  {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·教务通知"
    ],
    "count": 7
   },
@@ -189,6 +189,21 @@
   }
  },
  "items": [
+  {
+   "id": "2f2d1ffd6acaaeb9",
+   "sourceId": "automation-zxtz",
+   "sourceName": "自动化学院·最新通知",
+   "school": "seu",
+   "title": "2027年自动化学院全日制博士生考核成绩公示",
+   "url": "https://automation.seu.edu.cn/2026/1229/c24460a595470/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:44:25.288Z",
+   "unit": "自动化学院"
+  },
   {
    "id": "d5cebd9bea84d8a6",
    "sourceId": "me-jwtz",

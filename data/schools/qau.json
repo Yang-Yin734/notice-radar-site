@@ -3,9 +3,14 @@
  "name": "青岛农业大学",
  "province": "山东省",
  "city": "青岛市",
- "generatedAt": "2026-12-29T05:20:50.543Z",
- "total": 70,
+ "generatedAt": "2026-12-29T06:52:19.956Z",
+ "total": 71,
  "bySource": [
+  {
+   "sourceId": "ocean-tzgg",
+   "sourceName": "海洋科学与工程学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·学生通知",
@@ -19,11 +24,6 @@
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学与药学院·通知公告",
-   "count": 8
-  },
-  {
-   "sourceId": "ocean-tzgg",
-   "sourceName": "海洋科学与工程学院·通知公告",
    "count": 8
   },
   {
@@ -52,7 +52,7 @@
    "sources": [
     "海洋科学与工程学院·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "化学与药学院",
@@ -156,6 +156,43 @@
   }
  },
  "items": [
+  {
+   "id": "c9b32c4f43a295e4",
+   "sourceId": "ocean-tzgg",
+   "sourceName": "海洋科学与工程学院·通知公告",
+   "school": "qau",
+   "title": "海洋科学与工程学院本科人才培养方案",
+   "url": "https://hykxygc.qau.edu.cn/content/tongzhigonggao/b08f1466cbd249789992c3681a3fac5b",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "海洋资源与环境专业本科人才培养方案",
+     "url": "https://hykxygc.qau.edu.cn/userfiles/files/hykx/2026/12/20261229142319.docx"
+    },
+    {
+     "name": "水产养殖学专业（公费农科生）本科人才培养方案",
+     "url": "https://hykxygc.qau.edu.cn/userfiles/files/hykx/2026/12/20261229142219.docx"
+    },
+    {
+     "name": "水产养殖学专业本科人才培养方案（试点专业）",
+     "url": "https://hykxygc.qau.edu.cn/userfiles/files/hykx/2026/12/20261229142405.docx"
+    },
+    {
+     "name": "水生动物医学专业本科人才培养方案",
+     "url": "https://hykxygc.qau.edu.cn/userfiles/files/hykx/2026/12/20261229142446.docx"
+    },
+    {
+     "name": "水族科学与技术专业本科人才培养方案",
+     "url": "https://hykxygc.qau.edu.cn/userfiles/files/hykx/2026/12/20261229142530.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:42:39.621Z",
+   "unit": "海洋科学与工程学院"
+  },
   {
    "id": "5844efd0246c905c",
    "sourceId": "jwc-tzgg",

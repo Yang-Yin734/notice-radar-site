@@ -3,9 +3,14 @@
  "name": "华中师范大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-29T05:20:33.655Z",
- "total": 55,
+ "generatedAt": "2026-12-29T06:52:02.689Z",
+ "total": 56,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "physics-tzgg",
@@ -71,20 +71,20 @@
    "count": 8
   },
   {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [
+    "计算机学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "数学与统计学学院",
    "name": "数学与统计学学院",
    "sources": [
     "数学与统计学学院·通知公告"
    ],
    "count": 5
-  },
-  {
-   "id": "计算机学院",
-   "name": "计算机学院",
-   "sources": [
-    "计算机学院·通知公告"
-   ],
-   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -176,6 +176,27 @@
   }
  },
  "items": [
+  {
+   "id": "d3ae907c20dbb7d7",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "ccnu",
+   "title": "计算机学院2027年博士研究生“申请-考核”制招生入围综合考核考生名单公示",
+   "url": "https://cs.ccnu.edu.cn/info/1056/15816.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "计算机学院2027年博士研究生“申请-考核”制招生入围综合考核人员名单公示.pdf",
+     "url": "https://cs.ccnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1830108542&wbfileid=09F2E66378C6FE96C2E39780A14620A5"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:40:48.801Z",
+   "unit": "计算机学院"
+  },
   {
    "id": "003b9e68994404c4",
    "sourceId": "jwc-tzgg",

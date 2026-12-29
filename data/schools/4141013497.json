@@ -3,18 +3,18 @@
  "name": "郑州财经学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-29T05:19:31.581Z",
- "total": 77,
+ "generatedAt": "2026-12-29T06:50:23.421Z",
+ "total": 78,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "engineering-tzgg",
    "sourceName": "智能工程学院·通知公告",
    "count": 20
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 6
   },
   {
    "sourceId": "foreign-tzgg",
@@ -76,6 +76,14 @@
    "count": 7
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
    "sources": [
@@ -90,14 +98,6 @@
     "文化与传媒学院·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,28 @@
   }
  },
  "items": [
+  {
+   "id": "43ab3f693affaa72",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141013497",
+   "title": "2027年上半年（第79次）全国计算机等级考试报名通知",
+   "url": "http://jwc.zzife.edu.cn/2026_12/29_12/content-83073.html",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-28",
+   "attachments": [
+    {
+     "name": "计算机等级考试报名流程.docx",
+     "url": "http://jwc.zzife.edu.cn/attachment/sites/item/2026_12/29_12/5d362ec6594257c3.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:30:52.505Z",
+   "unit": "教务"
+  },
   {
    "id": "96819d7b920fd975",
    "sourceId": "engineering-tzgg",

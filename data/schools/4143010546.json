@@ -3,13 +3,18 @@
  "name": "衡阳师范学院",
  "province": "湖南省",
  "city": "衡阳市",
- "generatedAt": "2026-12-29T05:19:45.330Z",
- "total": 11,
+ "generatedAt": "2026-12-29T06:50:43.473Z",
+ "total": 13,
  "bySource": [
   {
    "sourceId": "education-tzgg",
    "sourceName": "教育科学学院·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理与旅游学院·通知公告",
+   "count": 2
   },
   {
    "sourceId": "jwc-tzgg",
@@ -37,8 +42,10 @@
   {
    "id": "地理与旅游学院",
    "name": "地理与旅游学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "地理与旅游学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "外国语学院",
@@ -173,6 +180,42 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:33.504Z",
    "unit": "教育科学学院"
+  },
+  {
+   "id": "6a60d963be88274a",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理与旅游学院·通知公告",
+   "school": "4143010546",
+   "title": "2026年湖南省“地方营建：传统聚落与生活遗产”研究生暑期学校招生名单",
+   "url": "https://clxy.hynu.edu.cn/info/1055/9146.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:34:46.271Z",
+   "unit": "地理与旅游学院"
+  },
+  {
+   "id": "d1f2dfc4c0c14cd6",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理与旅游学院·通知公告",
+   "school": "4143010546",
+   "title": "地理与旅游学院2026年硕士研究生新增拟录取名单公示",
+   "url": "https://clxy.hynu.edu.cn/info/1055/8756.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "地理与旅游学院-补录-附件18 2026年衡阳师范学院-地理与旅游-学院硕士研究生（补录）调剂拟录取名单汇总表.公示xl",
+     "url": "https://clxy.hynu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1583860105&wbfileid=6FE97286246E0745077E026741AB0895"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:34:46.271Z",
+   "unit": "地理与旅游学院"
   },
   {
    "id": "29c9dbf8c1bd8397",

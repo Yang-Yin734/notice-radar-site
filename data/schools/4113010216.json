@@ -3,9 +3,14 @@
  "name": "燕山大学",
  "province": "河北省",
  "city": "秦皇岛市",
- "generatedAt": "2026-12-29T05:18:18.433Z",
- "total": 53,
+ "generatedAt": "2026-12-29T06:48:26.771Z",
+ "total": 54,
  "bySource": [
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "chem-tzgg",
@@ -63,20 +63,20 @@
    "count": 7
   },
   {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
    "sources": [
     "马克思主义学院·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [
-    "机械工程学院·通知公告"
-   ],
-   "count": 6
   },
   {
    "id": "电气工程学院",
@@ -148,6 +148,21 @@
   }
  },
  "items": [
+  {
+   "id": "e0806441cd533845",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4113010216",
+   "title": "关于举办第五届机械设计课程设计基本功竞赛暨全国机械设计基础类课程实践作品竞赛校内选拔赛的通知",
+   "url": "https://mec.ysu.edu.cn/info/1130/21277.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:21:56.308Z",
+   "unit": "机械工程学院"
+  },
   {
    "id": "0c31a3793c897fe3",
    "sourceId": "jwc-tzgg",

@@ -3,8 +3,8 @@
  "name": "内蒙古师范大学",
  "province": "内蒙古自治区",
  "city": "呼和浩特市",
- "generatedAt": "2026-12-29T05:18:26.342Z",
- "total": 15,
+ "generatedAt": "2026-12-29T06:48:39.804Z",
+ "total": 16,
  "bySource": [
   {
    "sourceId": "life-tzgg",
@@ -12,14 +12,19 @@
    "count": 3
   },
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
    "count": 1
   },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学与环境科学学院·通知公告",
    "count": 11
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -40,18 +45,20 @@
    "count": 3
   },
   {
+   "id": "地理科学学院",
+   "name": "地理科学学院",
+   "sources": [
+    "地理科学学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "地理科学学院",
-   "name": "地理科学学院",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "数学科学学院",
@@ -134,19 +141,19 @@
    "unit": "生命科学与技术学院"
   },
   {
-   "id": "64d23551d6d7274d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "4dd6676b5da46d7e",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
    "school": "4115010135",
-   "title": "关于做好2025—2026学年第一学期期末考试工作的通知",
-   "url": "https://jwc.imnu.edu.cn/info/1172/1511.htm",
-   "date": "2026-11-14",
+   "title": "我院学科教学（地理）专业硕士研究生在2026年全国“田家炳杯”全日制教育硕士专业学位研究生教学技能大赛中喜获佳绩",
+   "url": "https://geo.imnu.edu.cn/info/1046/5242.htm",
+   "date": "2026-11-05",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:25.441Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-29T06:22:45.964Z",
+   "unit": "地理科学学院"
   },
   {
    "id": "f83128264b08332c",
@@ -193,6 +200,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:02:19.654Z",
    "unit": "化学与环境科学学院"
+  },
+  {
+   "id": "64d23551d6d7274d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115010135",
+   "title": "关于做好2025—2026学年第一学期期末考试工作的通知",
+   "url": "https://jwc.imnu.edu.cn/info/1172/1511.htm",
+   "date": "2025-11-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:25.441Z",
+   "unit": "教务"
   },
   {
    "id": "6be34cab8443a07d",

@@ -3,8 +3,8 @@
  "name": "上海应用技术大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-29T05:18:43.011Z",
- "total": 18,
+ "generatedAt": "2026-12-29T06:49:04.262Z",
+ "total": 21,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -20,6 +20,11 @@
    "sourceId": "econ-tzgg",
    "sourceName": "经济与管理学院·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "count": 3
   },
   {
    "sourceId": "chemeng-tzgg",
@@ -61,14 +66,16 @@
    "count": 3
   },
   {
-   "id": "国际化妆品学院",
-   "name": "国际化妆品学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "艺术与设计学院",
    "name": "艺术与设计学院",
+   "sources": [
+    "艺术与设计学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "国际化妆品学院",
+   "name": "国际化妆品学院",
    "sources": [],
    "count": 0
   }
@@ -198,6 +205,39 @@
    "unit": "经济与管理学院"
   },
   {
+   "id": "7ef50c29f209f73a",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4131010259",
+   "title": "上海应用技术大学艺术与设计学院2027年硕士研究生招生推免复试工作办法",
+   "url": "https://artdes.sit.edu.cn/info/1261/8484.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "上海应用技术大学报考硕士研究生人员思想政治素质和品德考核表(2027版）",
+     "url": "https://gs.sit.edu.cn/_upload/article/files/5f/24/45f03e22479897af85956d11cbc9/0910105c-d6c9-41bb-8bf2-a3f420fbc58e.doc"
+    },
+    {
+     "name": "上海应用技术大学硕士研究生诚信复试承诺书(2027版)",
+     "url": "https://gs.sit.edu.cn/_upload/article/files/5f/24/45f03e22479897af85956d11cbc9/c2db0516-f04b-4371-9741-cd59ec5fa0e9.doc"
+    },
+    {
+     "name": "上海应用技术大学报考硕士研究生人员思想政治素质和品德考核表(推免生2027版）.doc",
+     "url": "https://artdes.sit.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2147199539&wbfileid=63D5E620C69FEFC4063ED01DFE707F5C"
+    },
+    {
+     "name": "上海应用技术大学硕士研究生诚信复试承诺书(推免生2027版).doc",
+     "url": "https://artdes.sit.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2147199539&wbfileid=334B49C6DF4436FF589AB63AA4D6416F"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:25:19.234Z",
+   "unit": "艺术与设计学院"
+  },
+  {
    "id": "265b46905c16b90b",
    "sourceId": "econ-tzgg",
    "sourceName": "经济与管理学院·通知公告",
@@ -241,6 +281,37 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-15T05:03:20.476Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "71c4b4f65673aea9",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4131010259",
+   "title": "上海应用技术大学艺术与设计学院推免审核答辩结果公示",
+   "url": "https://artdes.sit.edu.cn/info/1261/8434.htm",
+   "date": "2026-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-08",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:25:19.234Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "a93638b64ea82da1",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4131010259",
+   "title": "上海应用技术大学艺术与设计学院2027届拟推免学生名单公示",
+   "url": "https://artdes.sit.edu.cn/info/1261/8444.htm",
+   "date": "2026-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:25:19.234Z",
+   "unit": "艺术与设计学院"
   },
   {
    "id": "1212ae2acbadef1f",

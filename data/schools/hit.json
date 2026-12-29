@@ -3,17 +3,17 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-29T05:20:42.068Z",
- "total": 91,
+ "generatedAt": "2026-12-29T06:52:11.136Z",
+ "total": 92,
  "bySource": [
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "count": 17
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
+   "count": 18
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
    "count": 17
   },
   {
@@ -49,7 +49,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "数学学院",
@@ -203,6 +203,28 @@
   }
  },
  "items": [
+  {
+   "id": "df3aacfcc6226088",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hit",
+   "title": "本科生院关于2027年高水平专家共建本科课程通过开课申请名单的公示",
+   "url": "https://hituc.hit.edu.cn/2026/1229/c17860a410038/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "使用说明",
+     "url": "https://ids.hit.edu.cn/guide-V1.pdf"
+    }
+   ],
+   "actionUrl": "https://hituc.hit.edu.cn/authserver/login?type=userNameLogin",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:41:36.280Z",
+   "unit": "教务处"
+  },
   {
    "id": "188474f85da59678",
    "sourceId": "math-tzgg",
@@ -465,7 +487,7 @@
    "sourceId": "seie-xygg",
    "sourceName": "电子与信息工程学院·学院公告",
    "school": "hit",
-   "title": "电子与信息工程学院2025-2026年度特殊奖学金评选结果公示（二）",
+   "title": "电子与信息工程学院2025-2026年度特殊奖学金评选结果公示（三）",
    "url": "https://seie.hit.edu.cn/2026/1216/c9263a409437/page.htm",
    "date": "2026-12-16",
    "tag": null,

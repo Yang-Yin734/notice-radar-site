@@ -3,7 +3,7 @@
  "name": "西安交通大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-29T05:21:00.518Z",
+ "generatedAt": "2026-12-29T06:52:29.869Z",
  "total": 60,
  "bySource": [
   {
@@ -15,6 +15,11 @@
    "sourceId": "epe-tzgg",
    "sourceName": "能源与动力工程学院·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "count": 4
   },
   {
    "sourceId": "phy-tzgg",
@@ -30,11 +35,6 @@
    "sourceId": "ee-jzxx",
    "sourceName": "电气工程学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "mec-bks-tzgg",
-   "sourceName": "机械工程学院·本科生通知公告",
-   "count": 4
   }
  ],
  "units": [
@@ -593,6 +593,21 @@
    "unit": "教务处"
   },
   {
+   "id": "a4f47df56680400a",
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "school": "xjtu",
+   "title": "关于智能质量菁英班奖学金评定结果公示的通知",
+   "url": "https://mec.xjtu.edu.cn/info/1056/12560.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:17.426Z",
+   "unit": "机械工程学院"
+  },
+  {
    "id": "4b70ba412bfe8b42",
    "sourceId": "jwc-jxtz",
    "sourceName": "教务处·教学通知",
@@ -659,6 +674,22 @@
    "firstSeenAt": "2026-10-16T10:02:11.984Z",
    "deadline": "2026-11-30",
    "unit": "教务处"
+  },
+  {
+   "id": "fc976bac12830c71",
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "school": "xjtu",
+   "title": "关于组织第十二届国际大学生智能农业装备创新大赛报名的通知",
+   "url": "https://mec.xjtu.edu.cn/info/1056/12446.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-10-30",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:17.426Z",
+   "unit": "机械工程学院"
   },
   {
    "id": "95085a1f711fa741",
@@ -797,6 +828,21 @@
    "unit": "能源与动力工程学院"
   },
   {
+   "id": "0889b0116b5b702c",
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "school": "xjtu",
+   "title": "机械工程学院2026年接收本科生转专业考核安排",
+   "url": "https://mec.xjtu.edu.cn/info/1056/12256.htm",
+   "date": "2026-07-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:17.426Z",
+   "unit": "机械工程学院"
+  },
+  {
    "id": "0edb2b2ac72f971b",
    "sourceId": "phy-tzgg",
    "sourceName": "物理学院·通知公告",
@@ -856,6 +902,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T17:02:16.890Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "f95f88efe7ed1413",
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "school": "xjtu",
+   "title": "2026年机械工程学院本科生转专业实施方案",
+   "url": "https://mec.xjtu.edu.cn/info/1056/12193.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:17.426Z",
+   "unit": "机械工程学院"
   },
   {
    "id": "68d19f4daa40e33d",
@@ -1023,67 +1084,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:13:17.426Z",
    "unit": "物理学院"
-  },
-  {
-   "id": "0889b0116b5b702c",
-   "sourceId": "mec-bks-tzgg",
-   "sourceName": "机械工程学院·本科生通知公告",
-   "school": "xjtu",
-   "title": "机械工程学院2026年接收本科生转专业考核安排",
-   "url": "https://mec.xjtu.edu.cn/info/1056/12256.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:17.426Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "a4f47df56680400a",
-   "sourceId": "mec-bks-tzgg",
-   "sourceName": "机械工程学院·本科生通知公告",
-   "school": "xjtu",
-   "title": "关于智能质量菁英班奖学金评定结果公示的通知",
-   "url": "https://mec.xjtu.edu.cn/info/1056/12560.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:17.426Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "f95f88efe7ed1413",
-   "sourceId": "mec-bks-tzgg",
-   "sourceName": "机械工程学院·本科生通知公告",
-   "school": "xjtu",
-   "title": "2026年机械工程学院本科生转专业实施方案",
-   "url": "https://mec.xjtu.edu.cn/info/1056/12193.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:17.426Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "fc976bac12830c71",
-   "sourceId": "mec-bks-tzgg",
-   "sourceName": "机械工程学院·本科生通知公告",
-   "school": "xjtu",
-   "title": "关于组织第十二届国际大学生智能农业装备创新大赛报名的通知",
-   "url": "https://mec.xjtu.edu.cn/info/1056/12446.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-10-30",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:17.426Z",
-   "unit": "机械工程学院"
   }
  ]
 }

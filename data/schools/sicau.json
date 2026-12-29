@@ -3,9 +3,14 @@
  "name": "四川农业大学",
  "province": "四川省",
  "city": "雅安市",
- "generatedAt": "2026-12-29T05:20:53.726Z",
- "total": 60,
+ "generatedAt": "2026-12-29T06:52:23.092Z",
+ "total": 61,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "公共管理学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 26
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 4
   }
  ],
  "units": [
@@ -71,7 +71,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -150,6 +150,21 @@
  },
  "items": [
   {
+   "id": "ed0f8f80302fcfa8",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "sicau",
+   "title": "法学院2026年筑梦奖学金拟推荐名单公示",
+   "url": "https://fxy.sicau.edu.cn/info/1045/13562.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:43:58.046Z",
+   "unit": "法学院"
+  },
+  {
    "id": "fd8502b1f650bf59",
    "sourceId": "sem-tzgg",
    "sourceName": "公共管理学院·通知公告",
@@ -204,7 +219,9 @@
    "date": "2026-12-26",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "法学院·通知公告"
+   ],
    "tier": "urgent",
    "firstSeenAt": "2026-12-26T04:31:03.483Z",
    "unit": "土木工程学院"

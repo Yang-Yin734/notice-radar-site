@@ -3,8 +3,8 @@
  "name": "武昌工学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-29T05:19:41.188Z",
- "total": 30,
+ "generatedAt": "2026-12-29T06:50:37.616Z",
+ "total": 33,
  "bySource": [
   {
    "sourceId": "accounting-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "education-tzgg",
    "sourceName": "人文与教育学院·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "信息与人工智能学院·通知公告",
+   "count": 3
   },
   {
    "sourceId": "jwc-tzgg",
@@ -53,6 +58,14 @@
    "count": 8
   },
   {
+   "id": "信息与人工智能学院",
+   "name": "信息与人工智能学院",
+   "sources": [
+    "信息与人工智能学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "艺术设计学院",
    "name": "艺术设计学院",
    "sources": [
@@ -69,12 +82,6 @@
   {
    "id": "体育学院",
    "name": "体育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "信息与人工智能学院",
-   "name": "信息与人工智能学院",
    "sources": [],
    "count": 0
   }
@@ -180,6 +187,48 @@
    "unit": "会计学院"
   },
   {
+   "id": "2b5eb2bbea7a45d5",
+   "sourceId": "ai-tzgg",
+   "sourceName": "信息与人工智能学院·通知公告",
+   "school": "4142013241",
+   "title": "武昌工学院2027年中国高校计算机大赛-团体程序设计天梯赛校内选拔赛结果公示",
+   "url": "https://dq.wuit.cn/info/1033/22629.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "武昌工学院2027年中国高校计算机大赛-团体程序设计天梯赛校内选拔赛结果公示.xlsx",
+     "url": "https://dq.wuit.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=741204777&wbfileid=9C342112FD64E4D0E667787C2AB99625"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:34:04.387Z",
+   "unit": "信息与人工智能学院"
+  },
+  {
+   "id": "13fb071a4e72432d",
+   "sourceId": "ai-tzgg",
+   "sourceName": "信息与人工智能学院·通知公告",
+   "school": "4142013241",
+   "title": "关于武昌工学院第十四届大学生新一代信息通信科技大赛校内模拟赛结果的公示",
+   "url": "https://dq.wuit.cn/info/1033/22539.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：第十四届大学生新一代信息通信科技大赛校内模拟赛选拔结果公示表.xlsx",
+     "url": "https://dq.wuit.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=741204777&wbfileid=69D06F377AF04D9705B0EFF5628C5988"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:34:04.387Z",
+   "unit": "信息与人工智能学院"
+  },
+  {
    "id": "88c47521f76ac5d1",
    "sourceId": "education-tzgg",
    "sourceName": "人文与教育学院·通知公告",
@@ -223,6 +272,27 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:39.126Z",
    "unit": "人文与教育学院"
+  },
+  {
+   "id": "cbcb11a32bb968be",
+   "sourceId": "ai-tzgg",
+   "sourceName": "信息与人工智能学院·通知公告",
+   "school": "4142013241",
+   "title": "武昌工学院信息工程学院第十八届蓝桥杯大赛（电子类）校内选拔赛结果公示",
+   "url": "https://dq.wuit.cn/info/1033/22279.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：第18届电子类信息工程学院校赛结果公示表.xlsx",
+     "url": "https://dq.wuit.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=741204777&wbfileid=F94815A051F3698CB8778C1436F269CD"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:34:04.387Z",
+   "unit": "信息与人工智能学院"
   },
   {
    "id": "af4b24ebb3029e46",
