@@ -3,7 +3,7 @@
  "name": "首钢工学院",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-29T12:43:15.257Z",
+ "generatedAt": "2026-12-29T20:36:28.244Z",
  "total": 1,
  "bySource": [
   {
@@ -30,7 +30,16 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-29T20:28:25.871Z",
+   "lastSuccessAt": "2026-12-29T20:28:25.871Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  }
+ },
  "items": [
   {
    "id": "a675193f96bef536",
@@ -44,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.754Z",
+   "firstSeenAt": "2026-12-28T11:14:17.240Z",
    "unit": "教务"
   }
  ]

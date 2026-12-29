@@ -3,23 +3,23 @@
  "name": "浙江农林大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-29T12:47:29.657Z",
- "total": 21,
+ "generatedAt": "2026-12-29T20:36:28.244Z",
+ "total": 15,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "校级·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "horticulture-tzgg",
-   "sourceName": "园艺学院·通知公告",
-   "count": 10
+   "count": 3
   },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学与材料工程学院·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "horticulture-tzgg",
+   "sourceName": "园艺学院·通知公告",
+   "count": 6
   },
   {
    "sourceId": "zzyjy-tzgg",
@@ -34,15 +34,7 @@
    "sources": [
     "园艺学院·通知公告"
    ],
-   "count": 10
-  },
-  {
-   "id": "校级",
-   "name": "校级",
-   "sources": [
-    "校级·通知公告"
-   ],
-   "count": 5
+   "count": 6
   },
   {
    "id": "化学与材料工程学院",
@@ -51,6 +43,14 @@
     "化学与材料工程学院·通知公告"
    ],
    "count": 4
+  },
+  {
+   "id": "校级",
+   "name": "校级",
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "现代竹业科技学院",
@@ -90,11 +90,35 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "校级·通知公告",
-   "checkedAt": "2026-12-28T11:23:38.501Z",
-   "lastSuccessAt": "2026-12-28T11:23:38.501Z",
+   "checkedAt": "2026-12-29T20:25:20.159Z",
+   "lastSuccessAt": "2026-12-29T20:25:20.159Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
+  },
+  "horticulture-tzgg": {
+   "name": "园艺学院·通知公告",
+   "checkedAt": "2026-12-29T20:25:16.767Z",
+   "lastSuccessAt": "2026-12-29T20:25:16.767Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 62
+  },
+  "chem-tzgg": {
+   "name": "化学与材料工程学院·通知公告",
+   "checkedAt": "2026-12-29T20:25:16.767Z",
+   "lastSuccessAt": "2026-12-29T20:25:16.767Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "zzyjy-tzgg": {
+   "name": "现代竹业科技学院·通知公告",
+   "checkedAt": "2026-12-29T20:25:16.767Z",
+   "lastSuccessAt": "2026-12-29T20:25:16.767Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   }
  },
  "items": [
@@ -110,7 +134,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T02:31:48.546Z",
+   "firstSeenAt": "2026-12-28T11:23:38.504Z",
    "unit": "校级"
   },
   {
@@ -125,7 +149,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-16T08:31:19.771Z",
+   "firstSeenAt": "2026-12-28T11:23:38.504Z",
    "unit": "校级"
   },
   {
@@ -140,98 +164,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T08:33:05.284Z",
+   "firstSeenAt": "2026-12-28T11:23:38.504Z",
    "unit": "校级"
-  },
-  {
-   "id": "f55132885a611b41",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "校级·通知公告",
-   "school": "zafu",
-   "title": "关于第七届研究生优秀导学团队评选结果的公示",
-   "url": "https://www.zafu.edu.cn/info/1018/123786.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:10.151Z",
-   "unit": "校级"
-  },
-  {
-   "id": "ce2d440a1b005424",
-   "sourceId": "horticulture-tzgg",
-   "sourceName": "园艺学院·通知公告",
-   "school": "zafu",
-   "title": "关于公布2026年园艺学院青年教师教学竞赛获奖结果的通知",
-   "url": "https://yyxy.zafu.edu.cn/info/1067/5782.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:36.398Z",
-   "unit": "园艺学院"
-  },
-  {
-   "id": "7e4846fe6e09d5fd",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "校级·通知公告",
-   "school": "zafu",
-   "title": "关于2026年浙江农林大学优秀辅导员评选结果的公示",
-   "url": "https://www.zafu.edu.cn/info/1018/123740.htm",
-   "date": "2026-12-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:10.151Z",
-   "unit": "校级"
-  },
-  {
-   "id": "6ae01fb8e4b89720",
-   "sourceId": "horticulture-tzgg",
-   "sourceName": "园艺学院·通知公告",
-   "school": "zafu",
-   "title": "关于拟推荐校级智慧课程与人工智能交叉课程建设项目名单的公示",
-   "url": "https://yyxy.zafu.edu.cn/info/1067/5749.htm",
-   "date": "2026-11-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:36.398Z",
-   "unit": "园艺学院"
-  },
-  {
-   "id": "882ceadef8ac6817",
-   "sourceId": "horticulture-tzgg",
-   "sourceName": "园艺学院·通知公告",
-   "school": "zafu",
-   "title": "关于本科卓越教学教师拟推荐人选的公示",
-   "url": "https://yyxy.zafu.edu.cn/info/1067/5711.htm",
-   "date": "2026-11-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:36.398Z",
-   "unit": "园艺学院"
-  },
-  {
-   "id": "9d1f3ce3dcf0c877",
-   "sourceId": "horticulture-tzgg",
-   "sourceName": "园艺学院·通知公告",
-   "school": "zafu",
-   "title": "园艺学院2025-2026学年“生态节能寝室”及“生态节能卫士”拟推荐名单公示",
-   "url": "https://yyxy.zafu.edu.cn/info/1067/5694.htm",
-   "date": "2026-10-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:36.398Z",
-   "unit": "园艺学院"
   },
   {
    "id": "22a6dfe5e90266ea",
@@ -260,7 +194,7 @@
    ],
    "actionUrl": "https://gc.zafu.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1059",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:45:19.886Z",
+   "firstSeenAt": "2026-12-29T20:25:16.817Z",
    "unit": "化学与材料工程学院"
   },
   {
@@ -274,23 +208,22 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：浙江农林大学园艺学院本科生毕业论文（设计）工作实施细则.docx",
+     "url": "https://yyxy.zafu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1749688234&wbfileid=15C435DFBD555A81A5218600B6939C76"
+    },
+    {
+     "name": "附件2：浙江农林大学园艺学院本科生毕业论文（设计）系列材料（2022版）.docx",
+     "url": "https://yyxy.zafu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1749688234&wbfileid=9F3906328573114106415011DD9B8A9D"
+    },
+    {
+     "name": "附件3：任务书模板.docx",
+     "url": "https://yyxy.zafu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1749688234&wbfileid=BC87FF6BAA5C2512F02691AFD23A3EF4"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:36.398Z",
-   "unit": "园艺学院"
-  },
-  {
-   "id": "d842c0855979f51d",
-   "sourceId": "horticulture-tzgg",
-   "sourceName": "园艺学院·通知公告",
-   "school": "zafu",
-   "title": "园艺学院2025-2026学年研究生国家奖学金拟推荐结果公示",
-   "url": "https://yyxy.zafu.edu.cn/info/1067/5640.htm",
-   "date": "2026-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:36.398Z",
+   "firstSeenAt": "2026-12-29T20:25:16.817Z",
    "unit": "园艺学院"
   },
   {
@@ -304,8 +237,22 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1 第二十届“东湖杯”大学生课外学术科技作品竞赛汇总表.xlsx",
+     "url": "https://yyxy.zafu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1749688234&wbfileid=9C9A61DC643456E819378C187DEE3DB2"
+    },
+    {
+     "name": "附件3 第二十届“东湖杯”大学生课外学术科技作品竞赛承诺书.docx",
+     "url": "https://yyxy.zafu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1749688234&wbfileid=44181082D3AD6CB8896A029777DAC4AB"
+    },
+    {
+     "name": "附件2 浙江省第二十届“东湖杯”大学生课外学术科技作品竞赛申报书.doc",
+     "url": "https://yyxy.zafu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1749688234&wbfileid=C44BE676A3884F35CDA5E6BC4A8AE3AF"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:36.398Z",
+   "firstSeenAt": "2026-12-29T20:25:16.817Z",
    "unit": "园艺学院"
   },
   {
@@ -330,7 +277,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:45:19.886Z",
+   "firstSeenAt": "2026-12-29T20:25:16.817Z",
    "unit": "化学与材料工程学院"
   },
   {
@@ -344,8 +291,30 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1 园艺学院推荐2027届优秀本科毕业生免试攻读研究生工作实施细则.docx",
+     "url": "https://yyxy.zafu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1749688234&wbfileid=440AA30E5E1E855C0E45FC28E67C6230"
+    },
+    {
+     "name": "附件2-1 浙江农林大学推荐免试攻读硕士学位研究生申请表（普通推免生）.doc",
+     "url": "https://yyxy.zafu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1749688234&wbfileid=C09B8DFFA06A15272ED978C6CD511F14"
+    },
+    {
+     "name": "附件2-2 浙江农林大学推荐免试攻读硕士学位研究生申请表（本博一体化培养推免生）.doc",
+     "url": "https://yyxy.zafu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1749688234&wbfileid=84FF16C5338E7786B5B17BE3863C36B4"
+    },
+    {
+     "name": "附件3 浙江农林大学推免承诺书.doc",
+     "url": "https://yyxy.zafu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1749688234&wbfileid=31F5A7181A65A4E03A168D2FA9313599"
+    },
+    {
+     "name": "附件4 符合推免申请条件学生放弃推免申请资格声明.doc",
+     "url": "https://yyxy.zafu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1749688234&wbfileid=337350A4958C038AD5BA781F74CA5AE7"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:36.398Z",
+   "firstSeenAt": "2026-12-29T20:25:16.817Z",
    "unit": "园艺学院"
   },
   {
@@ -360,7 +329,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T08:31:21.905Z",
+   "firstSeenAt": "2026-12-29T20:25:16.817Z",
    "unit": "园艺学院"
   },
   {
@@ -381,7 +350,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:45:19.886Z",
+   "firstSeenAt": "2026-12-29T20:25:16.817Z",
    "unit": "现代竹业科技学院"
   },
   {
@@ -396,7 +365,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T08:31:21.905Z",
+   "firstSeenAt": "2026-12-29T20:25:16.817Z",
    "unit": "园艺学院"
   },
   {
@@ -411,7 +380,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:45:19.886Z",
+   "firstSeenAt": "2026-12-29T20:25:16.817Z",
    "unit": "现代竹业科技学院"
   },
   {
@@ -441,7 +410,7 @@
    ],
    "actionUrl": "https://gc.zafu.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1059",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:45:19.886Z",
+   "firstSeenAt": "2026-12-29T20:25:16.817Z",
    "unit": "化学与材料工程学院"
   },
   {
@@ -466,8 +435,23 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:45:19.886Z",
+   "firstSeenAt": "2026-12-29T20:25:16.817Z",
    "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "4cc8b8608efca245",
+   "sourceId": "horticulture-tzgg",
+   "sourceName": "园艺学院·通知公告",
+   "school": "zafu",
+   "title": "学科竞赛",
+   "url": "https://yyxy.zafu.edu.cn/rcpy/xkjs.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:16.817Z",
+   "unit": "园艺学院"
   }
  ]
 }

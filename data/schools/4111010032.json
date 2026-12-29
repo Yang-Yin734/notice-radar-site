@@ -3,7 +3,7 @@
  "name": "北京语言大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-29T12:43:11.542Z",
+ "generatedAt": "2026-12-29T20:36:28.244Z",
  "total": 10,
  "bySource": [
   {
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "tzgg": {
    "name": "官网·通知公告",
-   "checkedAt": "2026-12-29T04:54:11.107Z",
+   "checkedAt": "2026-12-29T20:27:12.901Z",
    "lastSuccessAt": "2026-12-29T04:54:11.107Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 12
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -72,21 +72,6 @@
    "unit": "官网"
   },
   {
-   "id": "27d821bfe8425ab8",
-   "sourceId": "tzgg",
-   "sourceName": "官网·通知公告",
-   "school": "4111010032",
-   "title": "关于东浴室暂停使用的通知",
-   "url": "https://www.blcu.edu.cn/info/1931/14052.htm",
-   "date": "2025-07-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T04:54:11.109Z",
-   "unit": "官网"
-  },
-  {
    "id": "c6cebcfdce4e9d3b",
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
@@ -108,6 +93,21 @@
    "school": "4111010032",
    "title": "后勤服务集团2025年暑假安排",
    "url": "https://www.blcu.edu.cn/info/1931/14062.htm",
+   "date": "2025-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T04:54:11.109Z",
+   "unit": "官网"
+  },
+  {
+   "id": "27d821bfe8425ab8",
+   "sourceId": "tzgg",
+   "sourceName": "官网·通知公告",
+   "school": "4111010032",
+   "title": "关于东浴室暂停使用的通知",
+   "url": "https://www.blcu.edu.cn/info/1931/14052.htm",
    "date": "2025-07-03",
    "tag": null,
    "category": null,
@@ -147,12 +147,12 @@
    "unit": "官网"
   },
   {
-   "id": "5dd079da4fc6b217",
+   "id": "cf4e8ff6261534c5",
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
    "school": "4111010032",
-   "title": "关于预约中法友谊展厅免费导览和体验活动的通知",
-   "url": "https://www.blcu.edu.cn/info/1931/14012.htm",
+   "title": "北京语言大学博士后科研流动站2025年度招收博士后科研人员公示",
+   "url": "https://www.blcu.edu.cn/info/1931/14022.htm",
    "date": "2025-06-26",
    "tag": null,
    "category": null,
@@ -162,12 +162,12 @@
    "unit": "官网"
   },
   {
-   "id": "cf4e8ff6261534c5",
+   "id": "5dd079da4fc6b217",
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
    "school": "4111010032",
-   "title": "北京语言大学博士后科研流动站2025年度招收博士后科研人员公示",
-   "url": "https://www.blcu.edu.cn/info/1931/14022.htm",
+   "title": "关于预约中法友谊展厅免费导览和体验活动的通知",
+   "url": "https://www.blcu.edu.cn/info/1931/14012.htm",
    "date": "2025-06-26",
    "tag": null,
    "category": null,

@@ -3,7 +3,7 @@
  "name": "天津医科大学临床医学院",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-29T12:43:21.224Z",
+ "generatedAt": "2026-12-29T20:36:28.244Z",
  "total": 2,
  "bySource": [
   {
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:01.819Z",
+   "checkedAt": "2026-12-29T20:31:16.838Z",
    "lastSuccessAt": "2026-12-28T11:23:01.819Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -53,7 +53,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:39.957Z",
+   "firstSeenAt": "2026-12-28T11:23:01.821Z",
    "unit": "教务"
   },
   {
@@ -68,7 +68,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:39.957Z",
+   "firstSeenAt": "2026-12-28T11:23:01.821Z",
    "unit": "教务"
   }
  ]

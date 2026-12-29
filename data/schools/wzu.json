@@ -3,24 +3,9 @@
  "name": "温州大学",
  "province": "浙江省",
  "city": "温州市",
- "generatedAt": "2026-12-29T12:47:27.332Z",
- "total": 16,
+ "generatedAt": "2026-12-29T20:36:28.244Z",
+ "total": 5,
  "bySource": [
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料工程学院·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "life-tzgg",
-   "sourceName": "生命与环境科学学院·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "ee-tzgg",
-   "sourceName": "电气与电子工程学院·通知公告",
-   "count": 1
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教师/学生公告",
@@ -28,14 +13,6 @@
   }
  ],
  "units": [
-  {
-   "id": "化学与材料工程学院",
-   "name": "化学与材料工程学院",
-   "sources": [
-    "化学与材料工程学院·通知公告"
-   ],
-   "count": 5
-  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -45,20 +22,22 @@
    "count": 5
   },
   {
-   "id": "生命与环境科学学院",
-   "name": "生命与环境科学学院",
-   "sources": [
-    "生命与环境科学学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "电气与电子工程学院",
    "name": "电气与电子工程学院",
-   "sources": [
-    "电气与电子工程学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "化学与材料工程学院",
+   "name": "化学与材料工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "生命与环境科学学院",
+   "name": "生命与环境科学学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -99,233 +78,12 @@
  },
  "items": [
   {
-   "id": "1b092a73daba03a9",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料工程学院·通知公告",
-   "school": "wzu",
-   "title": "关于2026-2027第一学期化材学院本科期末考试安排的通知",
-   "url": "https://chem.wzu.edu.cn/info/2537/78198.htm",
-   "date": "2026-12-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:14.129Z",
-   "unit": "化学与材料工程学院"
-  },
-  {
-   "id": "50704e35f3844cc2",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料工程学院·通知公告",
-   "school": "wzu",
-   "title": "关于2026温州大学“学生科技创新指导老师”拟推荐人选的公示",
-   "url": "https://chem.wzu.edu.cn/info/2537/76668.htm",
-   "date": "2026-10-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:14.129Z",
-   "unit": "化学与材料工程学院"
-  },
-  {
-   "id": "ca3651dd4face355",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料工程学院·通知公告",
-   "school": "wzu",
-   "title": "关于做好化材学院2027届毕业生毕业论文（设计）工作的通知",
-   "url": "https://chem.wzu.edu.cn/info/2537/76248.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:14.129Z",
-   "unit": "化学与材料工程学院"
-  },
-  {
-   "id": "3b66a4e339ed313a",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料工程学院·通知公告",
-   "school": "wzu",
-   "title": "关于2027届毕业设计（论文）选题申报工作的通知",
-   "url": "https://chem.wzu.edu.cn/info/2537/75818.htm",
-   "date": "2026-09-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-09-30",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:14.129Z",
-   "unit": "化学与材料工程学院"
-  },
-  {
-   "id": "2dfc043ba2bb265b",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命与环境科学学院·通知公告",
-   "school": "wzu",
-   "title": "2026年温州大学生命与环境科学学院专业学位研究生企（行）业导师选聘通知",
-   "url": "https://shxy.wzu.edu.cn/info/1040/159441.htm",
-   "date": "2026-07-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "2026年温州大学生命与环境科学学院专业学位企（行）业导师选聘附件.rar",
-     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=F994790F7443C23A4E31CC58409EECC0"
-    }
-   ],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:43:47.276Z",
-   "unit": "生命与环境科学学院"
-  },
-  {
-   "id": "9fc9b0fdd853e502",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命与环境科学学院·通知公告",
-   "school": "wzu",
-   "title": "关于举办温州大学生命与环境科学学院2026年全日制教育硕士专业学位研究生学科教学（生物）专业教学技能大赛的通知",
-   "url": "https://shxy.wzu.edu.cn/info/1040/159461.htm",
-   "date": "2026-07-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "关于举办2026年全国“田家炳杯”全日制教育硕士专业学位研究生学科教学（生物）专业教学技能大赛的通知.pdf",
-     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=6F57BB19C79FE6BB861A5D57E70832AF"
-    },
-    {
-     "name": "初赛评分标准.pdf",
-     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=4238002D443E2E79B3EC3C54A3D183F2"
-    }
-   ],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:43:47.276Z",
-   "unit": "生命与环境科学学院"
-  },
-  {
-   "id": "3eeaab49fbbcb37e",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命与环境科学学院·通知公告",
-   "school": "wzu",
-   "title": "关于开展2026年温州大学研究生优秀学位论文/实践成果推选工作的通知",
-   "url": "https://shxy.wzu.edu.cn/info/1040/158641.htm",
-   "date": "2026-06-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "2026年校优秀硕士学位论文附件.rar",
-     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=BF033794F283C05B9132C9CC7D07D8EB"
-    }
-   ],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:43:47.276Z",
-   "unit": "生命与环境科学学院"
-  },
-  {
-   "id": "189d7d24239254eb",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命与环境科学学院·通知公告",
-   "school": "wzu",
-   "title": "关于开展2025年浙江省专业学位研究生优秀创新成果评选的通知",
-   "url": "https://shxy.wzu.edu.cn/info/1040/157851.htm",
-   "date": "2026-05-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "2025年省专业学位研究生优秀创新成果相关附件.zip",
-     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=5D4D51930BDC2DF0E4669058CF221A9A"
-    }
-   ],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:43:47.276Z",
-   "unit": "生命与环境科学学院"
-  },
-  {
-   "id": "a0809a3290855157",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命与环境科学学院·通知公告",
-   "school": "wzu",
-   "title": "关于开展2026年浙江省专业学位研究生优秀教学案例认定工作的通知",
-   "url": "https://shxy.wzu.edu.cn/info/1040/157821.htm",
-   "date": "2026-05-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "相关附件.rar",
-     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=D7FF060D270D67AAAEDE5B2E8A896E46"
-    }
-   ],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:43:47.276Z",
-   "unit": "生命与环境科学学院"
-  },
-  {
-   "id": "cd8669cce2364f0d",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电气与电子工程学院·通知公告",
-   "school": "wzu",
-   "title": "（转）关于做好温州大学2026届毕业生党员毕业前集中教育及组织关系转接工作的通知",
-   "url": "https://eee.wzu.edu.cn/info/1041/32450.htm",
-   "date": "2026-05-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "附件1-8.zip",
-     "url": "https://eee.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1560564771&wbfileid=D5BF6B2A95D251B3ACB3DAE7B41D3737"
-    }
-   ],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:43:47.276Z",
-   "unit": "电气与电子工程学院"
-  },
-  {
-   "id": "86c2d67cb157965b",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料工程学院·通知公告",
-   "school": "wzu",
-   "title": "关于2025-2026第二学期化材学院本科期末考试安排的通知",
-   "url": "https://chem.wzu.edu.cn/info/2537/73618.htm",
-   "date": "2026-05-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:14.129Z",
-   "unit": "化学与材料工程学院"
-  },
-  {
-   "id": "060cf8a7d8385bc5",
+   "id": "fe9c4409585ebe42",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教师/学生公告",
    "school": "wzu",
-   "title": "关于2027年国际大学生数学建模竞赛（MCM/ICM）的预报名通知",
-   "url": "https://jwc.wzu.edu.cn/new2021/xdetails.jsp?urltype=news.NewsContentUrl&wbtreeid=1276&wbnewsid=44794",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:40.324Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "10f79b6f19ef3cee",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教师/学生公告",
-   "school": "wzu",
-   "title": "关于研招考试期间北校区1、2号楼临时性封闭的通知",
-   "url": "https://jwc.wzu.edu.cn/new2021/xdetails.jsp?urltype=news.NewsContentUrl&wbtreeid=1177&wbnewsid=44594",
+   "title": "2026-2027第一学期期末集中考试安排细表的通知",
+   "url": "https://jwc.wzu.edu.cn/new2021/xdetails.jsp?urltype=news.NewsContentUrl&wbtreeid=1177&wbnewsid=44854",
    "date": null,
    "tag": null,
    "category": null,
@@ -350,6 +108,36 @@
    "unit": "教务处"
   },
   {
+   "id": "10f79b6f19ef3cee",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教师/学生公告",
+   "school": "wzu",
+   "title": "关于研招考试期间北校区1、2号楼临时性封闭的通知",
+   "url": "https://jwc.wzu.edu.cn/new2021/xdetails.jsp?urltype=news.NewsContentUrl&wbtreeid=1177&wbnewsid=44594",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:40.324Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "060cf8a7d8385bc5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教师/学生公告",
+   "school": "wzu",
+   "title": "关于2027年国际大学生数学建模竞赛（MCM/ICM）的预报名通知",
+   "url": "https://jwc.wzu.edu.cn/new2021/xdetails.jsp?urltype=news.NewsContentUrl&wbtreeid=1276&wbnewsid=44794",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:40.324Z",
+   "unit": "教务处"
+  },
+  {
    "id": "48eb52d0de73756d",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教师/学生公告",
@@ -361,21 +149,6 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:40.324Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "fe9c4409585ebe42",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教师/学生公告",
-   "school": "wzu",
-   "title": "2026-2027第一学期期末集中考试安排细表的通知",
-   "url": "https://jwc.wzu.edu.cn/new2021/xdetails.jsp?urltype=news.NewsContentUrl&wbtreeid=1177&wbnewsid=44854",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:40.324Z",
    "unit": "教务处"
   }
