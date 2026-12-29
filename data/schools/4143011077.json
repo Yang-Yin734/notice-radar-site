@@ -3,13 +3,13 @@
  "name": "长沙学院",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-29T05:13:58.594Z",
- "total": 21,
+ "generatedAt": "2026-12-29T05:19:46.628Z",
+ "total": 22,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 21
+   "count": 22
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 21
+   "count": 22
   }
  ],
  "sourceCatalog": [
@@ -53,8 +53,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:13.862Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-28T08:26:04.615Z",
+   "unit": "教务",
+   "deadline": "2027-01-09"
   },
   {
    "id": "e26c61285d2d5837",
@@ -68,7 +69,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:13.862Z",
+   "firstSeenAt": "2026-12-25T06:26:07.206Z",
    "unit": "教务"
   },
   {
@@ -83,7 +84,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:13.862Z",
+   "firstSeenAt": "2026-12-17T08:26:41.104Z",
    "unit": "教务"
   },
   {
@@ -98,7 +99,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:13.862Z",
+   "firstSeenAt": "2026-12-16T06:28:07.316Z",
    "unit": "教务"
   },
   {
@@ -113,7 +114,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:13.862Z",
+   "firstSeenAt": "2026-12-15T05:07:37.616Z",
    "unit": "教务"
   },
   {
@@ -124,21 +125,6 @@
    "title": "2026年下半年全国大学英语四、六级考试准考证打印及听力试音公告",
    "url": "https://jwc.ccsu.cn/info/1313/7774.htm",
    "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:13.862Z",
-   "unit": "教务"
-  },
-  {
-   "id": "f007655f70e4bfcd",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4143011077",
-   "title": "2027年全国高等学校英语专业四、八级考试（TEM）报名通知",
-   "url": "https://jwc.ccsu.cn/info/1313/7734.htm",
-   "date": "2026-11-18",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -173,6 +159,21 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:13.862Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f007655f70e4bfcd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143011077",
+   "title": "2027年全国高等学校英语专业四、八级考试（TEM）报名通知",
+   "url": "https://jwc.ccsu.cn/info/1313/7734.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:13.862Z",
    "unit": "教务"
   },
@@ -327,6 +328,21 @@
    "unit": "教务"
   },
   {
+   "id": "ff2e264707121e46",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143011077",
+   "title": "关于《2026-2027-2教材使用计划审批表》的公示",
+   "url": "https://jwc.ccsu.cn/info/1317/7854.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T04:25:56.853Z",
+   "unit": "教务"
+  },
+  {
    "id": "4143011077:7386562255272852",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -338,7 +354,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:13.862Z",
+   "firstSeenAt": "2026-12-15T05:07:37.616Z",
    "unit": "教务"
   },
   {
@@ -353,7 +369,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:13.862Z",
+   "firstSeenAt": "2026-12-15T05:07:37.616Z",
    "unit": "教务"
   }
  ]

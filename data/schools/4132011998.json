@@ -3,13 +3,18 @@
  "name": "徐州工程学院",
  "province": "江苏省",
  "city": "徐州市",
- "generatedAt": "2026-12-29T05:13:58.594Z",
- "total": 15,
+ "generatedAt": "2026-12-29T05:18:49.502Z",
+ "total": 16,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 15
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -20,6 +25,14 @@
     "教务·通知公告"
    ],
    "count": 15
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "化学学院",
@@ -36,12 +49,6 @@
   {
    "id": "土木工程学院",
    "name": "土木工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
    "sources": [],
    "count": 0
   }
@@ -101,7 +108,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:34.722Z",
+   "firstSeenAt": "2026-12-25T08:22:53.605Z",
    "unit": "教务"
   },
   {
@@ -116,8 +123,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:34.722Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-21T04:23:06.604Z",
+   "unit": "教务",
+   "deadline": "2027-03-28"
   },
   {
    "id": "e0cd3ee5500c2e63",
@@ -131,7 +139,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:34.722Z",
+   "firstSeenAt": "2026-12-16T08:22:56.070Z",
    "unit": "教务"
   },
   {
@@ -146,7 +154,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:34.722Z",
+   "firstSeenAt": "2026-12-15T08:23:20.987Z",
    "unit": "教务"
   },
   {
@@ -161,8 +169,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:34.722Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T08:23:20.987Z",
+   "unit": "教务",
+   "deadline": "2026-12-31"
   },
   {
    "id": "a52b80f928cd30c4",
@@ -210,36 +219,6 @@
    "unit": "教务"
   },
   {
-   "id": "4132011998:b63e50fc140b5ea7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132011998",
-   "title": "学籍管理",
-   "url": "https://jwc.xzit.edu.cn/xjgl/list.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:34.722Z",
-   "unit": "教务"
-  },
-  {
-   "id": "27beb04140c8f1c5",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132011998",
-   "title": "毕业设计",
-   "url": "https://jwc.xzit.edu.cn/570/list.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:34.722Z",
-   "unit": "教务"
-  },
-  {
    "id": "129398e6f811958c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -261,21 +240,6 @@
    "school": "4132011998",
    "title": "毕业论文查重率检测",
    "url": "https://jwc.xzit.edu.cn/2680/list.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:34.722Z",
-   "unit": "教务"
-  },
-  {
-   "id": "a79484a3e4c5f3ad",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132011998",
-   "title": "毕业设计 (论文)管理系统",
-   "url": "https://vgms.fanyu.com",
    "date": null,
    "tag": null,
    "category": null,
@@ -312,6 +276,66 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:34.722Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a79484a3e4c5f3ad",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011998",
+   "title": "毕业设计 (论文)管理系统",
+   "url": "https://vgms.fanyu.com",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:34.722Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a79646e28dbecb0e",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132011998",
+   "title": "关于开展2027年全国大学生英语竞赛初赛报名工作的通知",
+   "url": "https://wyxy.xzit.edu.cn/32/2b/c855a209451/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:22:53.833Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "27beb04140c8f1c5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011998",
+   "title": "毕业设计",
+   "url": "https://jwc.xzit.edu.cn/570/list.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:36.678Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4132011998:b63e50fc140b5ea7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011998",
+   "title": "学籍管理",
+   "url": "https://jwc.xzit.edu.cn/xjgl/list.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:36.678Z",
    "unit": "教务"
   }
  ]

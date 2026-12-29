@@ -3,13 +3,23 @@
  "name": "深圳理工大学",
  "province": "广东省",
  "city": "深圳市",
- "generatedAt": "2026-12-29T05:13:58.594Z",
- "total": 13,
+ "generatedAt": "2026-12-29T05:19:59.199Z",
+ "total": 23,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 13
+   "count": 14
+  },
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "count": 5
   }
  ],
  "units": [
@@ -19,23 +29,27 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "计算机科学与人工智能学院",
    "name": "计算机科学与人工智能学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "算力微电子学院",
-   "name": "算力微电子学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "计算机科学与人工智能学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "药学院",
    "name": "药学院",
+   "sources": [
+    "药学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "算力微电子学院",
+   "name": "算力微电子学院",
    "sources": [],
    "count": 0
   }
@@ -89,7 +103,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-21T08:27:37.282Z",
    "unit": "教务"
   },
   {
@@ -104,8 +118,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
+   "unit": "教务",
+   "deadline": "2026-11-30"
   },
   {
    "id": "0862afcaf064a375",
@@ -119,7 +134,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
   },
   {
@@ -134,7 +149,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
   },
   {
@@ -149,7 +164,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
   },
   {
@@ -164,8 +179,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
+   "unit": "教务",
+   "deadline": "2026-01-27"
   },
   {
    "id": "dd6d754c4e83843f",
@@ -179,8 +195,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
+   "unit": "教务",
+   "deadline": "2026-01-09"
   },
   {
    "id": "123381ddcea9c106",
@@ -194,7 +211,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
   },
   {
@@ -209,7 +226,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
   },
   {
@@ -224,7 +241,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
   },
   {
@@ -239,8 +256,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
+   "unit": "教务",
+   "deadline": "2025-09-29"
   },
   {
    "id": "aa2e8e479e90d04b",
@@ -254,8 +272,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
+   "unit": "教务",
+   "deadline": "2025-08-07"
   },
   {
    "id": "edf25ea79256818b",
@@ -269,8 +288,159 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
+  },
+  {
+   "id": "c7a7733950327c8b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "深圳理工大学收费公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/4094.htm",
+   "date": "2025-05-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
+   "unit": "教务"
+  },
+  {
+   "id": "492c8c01920a85c0",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4144014880",
+   "title": "深圳理工大学药学院关于开展2026年度瑞沃德奖学金评审工作的通知",
+   "url": "https://pharm.suat-sz.edu.cn/info/1028/1569.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-21",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:44.517Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "49d67df06a4ef99d",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4144014880",
+   "title": "2025年深圳理工大学-深圳大学联合培养项目硕士研究生一志愿第一场次拟录取名单公示（生物技术与工程专业）",
+   "url": "https://pharm.suat-sz.edu.cn/info/1028/1310.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:44.517Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "5092c064746fa239",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "school": "4144014880",
+   "title": "2025年深圳理工大学-深圳大学联合培养项目硕士研究生一志愿第一场次拟录取名单公示",
+   "url": "https://csce.suat-sz.edu.cn/info/1035/1283.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:44.517Z",
+   "unit": "计算机科学与人工智能学院"
+  },
+  {
+   "id": "57f33c3aa8360d53",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "school": "4144014880",
+   "title": "关于“2026年度湖南省科学技术奖拟提名项目”的公示",
+   "url": "https://csce.suat-sz.edu.cn/info/1035/1512.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:44.517Z",
+   "unit": "计算机科学与人工智能学院"
+  },
+  {
+   "id": "5c0f457535bf1883",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4144014880",
+   "title": "2025年深圳理工大学-南方科技大学联合培养项目硕士研究生（生物与医药专业） 一志愿拟录取名单公示",
+   "url": "https://pharm.suat-sz.edu.cn/info/1028/1309.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:44.517Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "74d7f43bfc9a71d2",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4144014880",
+   "title": "深圳理工大学药学院关于2026年度瑞沃德奖学金评选结果的公示",
+   "url": "https://pharm.suat-sz.edu.cn/info/1028/1572.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:44.517Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "75ab333b0846198c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "school": "4144014880",
+   "title": "2025年深圳理工大学-深圳大学联合培养项目硕士研究生一志愿第二场次拟录取名单公示",
+   "url": "https://csce.suat-sz.edu.cn/info/1035/1291.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:44.517Z",
+   "unit": "计算机科学与人工智能学院"
+  },
+  {
+   "id": "79a3bdb550030dd6",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "school": "4144014880",
+   "title": "关于“2026年度四川省自然科学奖”的公示",
+   "url": "https://csce.suat-sz.edu.cn/info/1035/1521.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:44.517Z",
+   "unit": "计算机科学与人工智能学院"
+  },
+  {
+   "id": "973389fcabe61da9",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "school": "4144014880",
+   "title": "关于中华预防医学会科学技术奖项目的公示",
+   "url": "https://csce.suat-sz.edu.cn/info/1035/1301.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:44.517Z",
+   "unit": "计算机科学与人工智能学院"
   }
  ]
 }
