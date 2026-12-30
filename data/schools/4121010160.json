@@ -3,13 +3,13 @@
  "name": "锦州医科大学",
  "province": "辽宁省",
  "city": "锦州市",
- "generatedAt": "2026-12-29T20:38:46.754Z",
- "total": 14,
+ "generatedAt": "2026-12-30T01:43:46.462Z",
+ "total": 15,
  "bySource": [
   {
    "sourceId": "food-tzgg",
    "sourceName": "食品与健康学院·通知公告",
-   "count": 1
+   "count": 4
   },
   {
    "sourceId": "jwc-tzgg",
@@ -22,18 +22,13 @@
    "count": 6
   },
   {
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
    "count": 2
   },
   {
    "sourceId": "jzmu2h-tzgg",
    "sourceName": "口腔医学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "pharm-tzgg",
-   "sourceName": "药学院·通知公告",
    "count": 1
   }
  ],
@@ -47,12 +42,12 @@
    "count": 6
   },
   {
-   "id": "护理学院",
-   "name": "护理学院",
+   "id": "食品与健康学院",
+   "name": "食品与健康学院",
    "sources": [
-    "护理学院·通知公告"
+    "食品与健康学院·通知公告"
    ],
-   "count": 2
+   "count": 4
   },
   {
    "id": "教务",
@@ -63,28 +58,26 @@
    "count": 2
   },
   {
-   "id": "口腔医学院",
-   "name": "口腔医学院",
-   "sources": [
-    "口腔医学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
-   "id": "食品与健康学院",
-   "name": "食品与健康学院",
-   "sources": [
-    "食品与健康学院·通知公告"
-   ],
-   "count": 1
-  },
-  {
    "id": "药学院",
    "name": "药学院",
    "sources": [
     "药学院·通知公告"
    ],
+   "count": 2
+  },
+  {
+   "id": "口腔医学院",
+   "name": "口腔医学院",
+   "sources": [
+    "口腔医学院·通知公告"
+   ],
    "count": 1
+  },
+  {
+   "id": "护理学院",
+   "name": "护理学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "基础医学院",
@@ -140,11 +133,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T01:39:55.325Z",
+   "checkedAt": "2026-12-30T01:39:45.990Z",
    "lastSuccessAt": "2026-12-28T01:39:55.325Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "med-tzgg": {
+   "name": "智能医学学院·通知公告",
+   "checkedAt": "2026-12-30T01:39:44.902Z",
+   "lastSuccessAt": "2026-12-30T01:39:44.902Z",
    "outcome": "ok",
    "status": 200,
-   "items": 10
+   "items": 27
+  },
+  "pharm-tzgg": {
+   "name": "药学院·通知公告",
+   "checkedAt": "2026-12-30T01:39:44.902Z",
+   "lastSuccessAt": "2026-12-30T01:39:44.902Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 37
+  },
+  "jzmu2h-tzgg": {
+   "name": "口腔医学院·通知公告",
+   "checkedAt": "2026-12-30T01:39:44.902Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "nursing-tzgg": {
+   "name": "护理学院·通知公告",
+   "checkedAt": "2026-12-30T01:39:44.902Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "jcxy-tzgg": {
+   "name": "基础医学院·通知公告",
+   "checkedAt": "2026-12-30T01:39:44.902Z",
+   "lastSuccessAt": "2026-12-30T01:39:44.902Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "food-tzgg": {
+   "name": "食品与健康学院·通知公告",
+   "checkedAt": "2026-12-30T01:39:44.902Z",
+   "lastSuccessAt": "2026-12-30T01:39:44.902Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
@@ -166,7 +207,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:22:06.445Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "食品与健康学院"
   },
   {
@@ -200,7 +241,7 @@
    "unit": "教务"
   },
   {
-   "id": "4fa6092b82f09853",
+   "id": "7ac176153077543a",
    "sourceId": "med-tzgg",
    "sourceName": "智能医学学院·通知公告",
    "school": "4121010160",
@@ -211,41 +252,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "智能医学学院"
   },
   {
-   "id": "907907b7152d99a5",
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "school": "4121010160",
-   "title": "明晰开题规范，夯实科研根基—— 护理学院举办本科毕业论文开题报告撰写指导培训会",
-   "url": "https://hlxy.jzmu.edu.cn/info/1076/3481.htm",
-   "date": "2026-10-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
-   "unit": "护理学院"
-  },
-  {
-   "id": "e8c4bb8b89f09da5",
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "school": "4121010160",
-   "title": "护耀青春，拨穗启航——护理学院2026届毕业典礼暨学位授予仪式",
-   "url": "https://hlxy.jzmu.edu.cn/info/1076/3462.htm",
-   "date": "2026-06-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
-   "unit": "护理学院"
-  },
-  {
-   "id": "7735c752bad88f76",
+   "id": "161776d758a35a46",
    "sourceId": "med-tzgg",
    "sourceName": "智能医学学院·通知公告",
    "school": "4121010160",
@@ -255,9 +266,36 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "智能医学学院26-27-1学期选用教材公示(1).pdf",
+     "url": "https://znyxxy.jzmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2137562640&wbfileid=3759893"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "智能医学学院"
+  },
+  {
+   "id": "81bb08dca44bcd8b",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4121010160",
+   "title": "锦州医科大学食品与健康学院 2026年硕士研究生招生考试第一批调剂工作公告",
+   "url": "https://spgc.jzmu.edu.cn/info/1041/1117.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：心理筛查-学生端登录说明（研究生复试）.docx",
+     "url": "https://spgc.jzmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2114334144&wbfileid=3758360"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
+   "unit": "食品与健康学院"
   },
   {
    "id": "9fd3d2644953a888",
@@ -271,11 +309,32 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "智能医学学院"
   },
   {
-   "id": "711314cf7f3e0d06",
+   "id": "20f6b2eb09453ecc",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4121010160",
+   "title": "关于学院2026年辽宁省选调生推荐报名人选的公示",
+   "url": "https://spgc.jzmu.edu.cn/info/1041/1119.htm",
+   "date": "2025-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "选调生公示(1).pdf",
+     "url": "https://spgc.jzmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2114334144&wbfileid=3758362"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
+   "unit": "食品与健康学院"
+  },
+  {
+   "id": "39b7e8d35d839aae",
    "sourceId": "med-tzgg",
    "sourceName": "智能医学学院·通知公告",
    "school": "4121010160",
@@ -286,11 +345,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "智能医学学院"
   },
   {
-   "id": "14aad1e5d0175519",
+   "id": "1369e4261896c053",
    "sourceId": "med-tzgg",
    "sourceName": "智能医学学院·通知公告",
    "school": "4121010160",
@@ -300,24 +359,15 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "智能医学学院25-26-2学期选用教材公示.pdf",
+     "url": "https://znyxxy.jzmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2137562640&wbfileid=3755389"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "智能医学学院"
-  },
-  {
-   "id": "d96132b25881048f",
-   "sourceId": "jzmu2h-tzgg",
-   "sourceName": "口腔医学院·通知公告",
-   "school": "4121010160",
-   "title": "锦州医科大学附属口腔医院2025年辽宁省科技进步奖项目提名公示信息",
-   "url": "https://jzmu2h.jzmu.edu.cn/info/1014/1824.htm",
-   "date": "2025-12-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
-   "unit": "口腔医学院"
   },
   {
    "id": "c665037f5f0a7cf3",
@@ -331,11 +381,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "药学院"
   },
   {
-   "id": "80005a02e31f44f0",
+   "id": "12c02d3534517970",
    "sourceId": "med-tzgg",
    "sourceName": "智能医学学院·通知公告",
    "school": "4121010160",
@@ -345,9 +395,40 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "健康管理现代产业学院下学期选用教材公示.pdf",
+     "url": "https://znyxxy.jzmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2137562640&wbfileid=3745796"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "智能医学学院"
+  },
+  {
+   "id": "903fe23006f312e8",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4121010160",
+   "title": "药学院2024年度青年教师教学竞赛实施方案",
+   "url": "https://yxy.jzmu.edu.cn/info/1073/2460.htm",
+   "date": "2024-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件2：药学院2024年度青年教师教学竞赛课堂教学评分表.docx",
+     "url": "https://yxy.jzmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1837655705&wbfileid=3730988"
+    },
+    {
+     "name": "附件1：药学院2024年度青年教师教学竞赛拟参赛人员名单（更新中）.docx",
+     "url": "https://yxy.jzmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1837655705&wbfileid=3730987"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
+   "unit": "药学院"
   },
   {
    "id": "2bc9e3552ba29c02",
@@ -364,6 +445,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T02:27:12.645Z",
    "unit": "口腔医学院"
+  },
+  {
+   "id": "f62509d9bf0881b6",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4121010160",
+   "title": "食品与健康学院2023届研究生申请硕士学位学术成果审查结果公示",
+   "url": "https://spgc.jzmu.edu.cn/info/1041/1128.htm",
+   "date": "2023-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
+   "unit": "食品与健康学院"
   }
  ]
 }

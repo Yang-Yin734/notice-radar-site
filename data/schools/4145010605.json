@@ -3,47 +3,16 @@
  "name": "河池学院",
  "province": "广西壮族自治区",
  "city": "河池市",
- "generatedAt": "2026-12-29T20:41:06.361Z",
- "total": 14,
+ "generatedAt": "2026-12-30T01:43:46.462Z",
+ "total": 3,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "sports-tzgg",
-   "sourceName": "体育学院·通知公告",
-   "count": 3
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与传媒学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "count": 4
   }
  ],
  "units": [
-  {
-   "id": "商学院",
-   "name": "商学院",
-   "sources": [
-    "商学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "文学与传媒学院",
-   "name": "文学与传媒学院",
-   "sources": [
-    "文学与传媒学院·通知公告"
-   ],
-   "count": 4
-  },
   {
    "id": "教务",
    "name": "教务",
@@ -53,12 +22,22 @@
    "count": 3
   },
   {
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "体育学院",
    "name": "体育学院",
-   "sources": [
-    "体育学院·通知公告"
-   ],
-   "count": 3
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "文学与传媒学院",
+   "name": "文学与传媒学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -135,8 +114,7 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:23.792Z",
-   "unit": "教务",
-   "deadline": "2026-12-27"
+   "unit": "教务"
   },
   {
    "id": "71213c0c9a52567c",
@@ -167,171 +145,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:24:23.792Z",
    "unit": "教务"
-  },
-  {
-   "id": "090eef6c100bf963",
-   "sourceId": "sports-tzgg",
-   "sourceName": "体育学院·通知公告",
-   "school": "4145010605",
-   "title": "体育学院2026年秋季学期学生转专业工作方案",
-   "url": "https://ty.hcnu.edu.cn/info/1120/2486.htm",
-   "date": "2026-11-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:32.995Z",
-   "unit": "体育学院"
-  },
-  {
-   "id": "15b4b9cce9165881",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与传媒学院·通知公告",
-   "school": "4145010605",
-   "title": "文学与传媒学院2026年秋季学期学生转专业工作方案",
-   "url": "https://wen.hcnu.edu.cn/info/1059/6290.htm",
-   "date": "2026-11-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:32.995Z",
-   "unit": "文学与传媒学院"
-  },
-  {
-   "id": "856281008b6bb519",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4145010605",
-   "title": "关于河池学院商学院2026年秋季学期转专业工作方案的通知",
-   "url": "https://jg.hcnu.edu.cn/info/1109/5565.htm",
-   "date": "2026-11-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:32.995Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "30bfc76df87d88cc",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4145010605",
-   "title": "关于河池学院商学院2026年春季学期转专业工作方案的通知",
-   "url": "https://jg.hcnu.edu.cn/info/1109/5455.htm",
-   "date": "2026-05-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:32.995Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "60cb8491723116fe",
-   "sourceId": "sports-tzgg",
-   "sourceName": "体育学院·通知公告",
-   "school": "4145010605",
-   "title": "关于体育学院2026年春季学期转专业工作的公告",
-   "url": "https://ty.hcnu.edu.cn/info/1120/2433.htm",
-   "date": "2026-05-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:32.995Z",
-   "unit": "体育学院"
-  },
-  {
-   "id": "f0701d629e4047c3",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与传媒学院·通知公告",
-   "school": "4145010605",
-   "title": "文学与传媒学院2026年春季学期学生转专业工作方案",
-   "url": "https://wen.hcnu.edu.cn/info/1059/6170.htm",
-   "date": "2026-05-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:32.995Z",
-   "unit": "文学与传媒学院"
-  },
-  {
-   "id": "4487d6daa2255e40",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4145010605",
-   "title": "关于河池学院商学院2025年秋季学期转专业工作方案的通知",
-   "url": "https://jg.hcnu.edu.cn/info/1109/5190.htm",
-   "date": "2025-11-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:32.995Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "7c18070cb03d8fc1",
-   "sourceId": "sports-tzgg",
-   "sourceName": "体育学院·通知公告",
-   "school": "4145010605",
-   "title": "2025年秋季学期体育学院转专业工作方案",
-   "url": "https://ty.hcnu.edu.cn/info/1120/2381.htm",
-   "date": "2025-11-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:32.995Z",
-   "unit": "体育学院"
-  },
-  {
-   "id": "a6ed316f11768597",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与传媒学院·通知公告",
-   "school": "4145010605",
-   "title": "文学与传媒学院2025年秋季学期学生转专业工作方案",
-   "url": "https://wen.hcnu.edu.cn/info/1059/6061.htm",
-   "date": "2025-11-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:32.995Z",
-   "unit": "文学与传媒学院"
-  },
-  {
-   "id": "29803ea9efb0ab82",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4145010605",
-   "title": "关于河池学院商学院2025年春季学期转专业工作方案的通知",
-   "url": "https://jg.hcnu.edu.cn/info/1109/5018.htm",
-   "date": "2025-05-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:32.995Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "f4fb77d37c8d18b1",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与传媒学院·通知公告",
-   "school": "4145010605",
-   "title": "文学与传媒学院2025年春季学期学生转专业工作方案",
-   "url": "https://wen.hcnu.edu.cn/info/1059/5882.htm",
-   "date": "2025-05-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:32.995Z",
-   "unit": "文学与传媒学院"
   }
  ]
 }

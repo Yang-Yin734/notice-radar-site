@@ -3,28 +3,13 @@
  "name": "南昌交通学院",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-29T20:39:56.553Z",
- "total": 19,
+ "generatedAt": "2026-12-30T01:43:46.462Z",
+ "total": 5,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 6
-  },
-  {
-   "sourceId": "transport-tzgg",
-   "sourceName": "交通运输学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "znzzxy-tzgg",
-   "sourceName": "智能制造学院·通知公告",
-   "count": 6
-  },
-  {
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术与体育学院·通知公告",
-   "count": 3
+   "count": 5
   }
  ],
  "units": [
@@ -34,31 +19,13 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 6
-  },
-  {
-   "id": "智能制造学院",
-   "name": "智能制造学院",
-   "sources": [
-    "智能制造学院·通知公告"
-   ],
-   "count": 6
+   "count": 5
   },
   {
    "id": "交通运输学院",
    "name": "交通运输学院",
-   "sources": [
-    "交通运输学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "艺术与体育学院",
-   "name": "艺术与体育学院",
-   "sources": [
-    "艺术与体育学院·通知公告"
-   ],
-   "count": 3
+   "sources": [],
+   "count": 0
   },
   {
    "id": "马克思主义学院",
@@ -69,6 +36,18 @@
   {
    "id": "文法学院",
    "name": "文法学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "艺术与体育学院",
+   "name": "艺术与体育学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "智能制造学院",
+   "name": "智能制造学院",
    "sources": [],
    "count": 0
   }
@@ -134,7 +113,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T10:24:45.810Z",
+   "firstSeenAt": "2026-12-28T11:23:55.264Z",
    "unit": "教务"
   },
   {
@@ -149,7 +128,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T06:24:06.445Z",
+   "firstSeenAt": "2026-12-28T11:23:55.264Z",
    "unit": "教务"
   },
   {
@@ -164,23 +143,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-18T06:26:19.884Z",
+   "firstSeenAt": "2026-12-28T11:23:55.264Z",
    "unit": "教务"
-  },
-  {
-   "id": "d46a6163f0f6c910",
-   "sourceId": "transport-tzgg",
-   "sourceName": "交通运输学院·通知公告",
-   "school": "4136013431",
-   "title": "关于2026—2027学年第一学期电气工程及其自动化专业转专业笔试通过名单的公示",
-   "url": "https://jtysxy.ncjti.edu.cn/info/1053/2934.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:29:42.631Z",
-   "unit": "交通运输学院"
   },
   {
    "id": "7a0a595bca0e37b8",
@@ -194,206 +158,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-16T06:25:21.047Z",
+   "firstSeenAt": "2026-12-28T11:23:55.264Z",
    "unit": "教务"
-  },
-  {
-   "id": "fee7aba1cef30f2e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4136013431",
-   "title": "关于第五批课程思政示范课建设项目结项答辩结果的公示",
-   "url": "https://jwc.ncjti.edu.cn/info/1025/2960.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-16T06:25:21.047Z",
-   "unit": "教务"
-  },
-  {
-   "id": "ae7bbceffba8cc38",
-   "sourceId": "znzzxy-tzgg",
-   "sourceName": "智能制造学院·通知公告",
-   "school": "4136013431",
-   "title": "关于2026-2027学年智能制造学院困难新生助学金评审结果公示",
-   "url": "https://znzzxy.ncjti.edu.cn/info/1027/2344.htm",
-   "date": "2026-12-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T08:26:55.771Z",
-   "unit": "智能制造学院"
-  },
-  {
-   "id": "bd4fd0feacb15ec9",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术与体育学院·通知公告",
-   "school": "4136013431",
-   "title": "关于公布“2026‘文字的视觉力’创意大赛”校赛获奖名单的通知",
-   "url": "https://ysytyxy.ncjti.edu.cn/info/1054/3967.htm",
-   "date": "2026-11-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:25.355Z",
-   "unit": "艺术与体育学院"
-  },
-  {
-   "id": "c6a373e9a0f2a2fb",
-   "sourceId": "transport-tzgg",
-   "sourceName": "交通运输学院·通知公告",
-   "school": "4136013431",
-   "title": "“领航杯”趣味越野定向竞赛报名通知",
-   "url": "https://jtysxy.ncjti.edu.cn/info/1053/2881.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-05",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:29:42.631Z",
-   "unit": "交通运输学院"
-  },
-  {
-   "id": "82db9d7973681da6",
-   "sourceId": "transport-tzgg",
-   "sourceName": "交通运输学院·通知公告",
-   "school": "4136013431",
-   "title": "一叶拾秋，落叶拾画活动报名",
-   "url": "https://jtysxy.ncjti.edu.cn/info/1053/2888.htm",
-   "date": "2026-11-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-21",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:29:42.631Z",
-   "unit": "交通运输学院"
-  },
-  {
-   "id": "818ca071dd9e693e",
-   "sourceId": "znzzxy-tzgg",
-   "sourceName": "智能制造学院·通知公告",
-   "school": "4136013431",
-   "title": "关于2026-2027学年智能制造学院国家助学金评审结果公示",
-   "url": "https://znzzxy.ncjti.edu.cn/info/1027/2297.htm",
-   "date": "2026-10-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:29:42.631Z",
-   "unit": "智能制造学院"
-  },
-  {
-   "id": "612d131a3a47389c",
-   "sourceId": "transport-tzgg",
-   "sourceName": "交通运输学院·通知公告",
-   "school": "4136013431",
-   "title": "关于2026年自愿留级学生名单的公示",
-   "url": "https://jtysxy.ncjti.edu.cn/info/1053/2836.htm",
-   "date": "2026-10-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:29:42.631Z",
-   "unit": "交通运输学院"
-  },
-  {
-   "id": "910f787d861ce641",
-   "sourceId": "znzzxy-tzgg",
-   "sourceName": "智能制造学院·通知公告",
-   "school": "4136013431",
-   "title": "关于2025-2026学年智能制造学院国家励志奖学金评审结果公示",
-   "url": "https://znzzxy.ncjti.edu.cn/info/1027/2283.htm",
-   "date": "2026-10-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:29:42.631Z",
-   "unit": "智能制造学院"
-  },
-  {
-   "id": "23386c0d0d23e56c",
-   "sourceId": "znzzxy-tzgg",
-   "sourceName": "智能制造学院·通知公告",
-   "school": "4136013431",
-   "title": "智能制造学院2026年秋季在校生家庭经济困难认定及建档结果公示",
-   "url": "https://znzzxy.ncjti.edu.cn/info/1027/2279.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:29:42.631Z",
-   "unit": "智能制造学院"
-  },
-  {
-   "id": "68e5595e00246a29",
-   "sourceId": "znzzxy-tzgg",
-   "sourceName": "智能制造学院·通知公告",
-   "school": "4136013431",
-   "title": "关于2026年拟留级学生名单的公示",
-   "url": "https://znzzxy.ncjti.edu.cn/info/1027/2270.htm",
-   "date": "2026-10-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:29:42.631Z",
-   "unit": "智能制造学院"
-  },
-  {
-   "id": "bfe6602e906f4bc0",
-   "sourceId": "znzzxy-tzgg",
-   "sourceName": "智能制造学院·通知公告",
-   "school": "4136013431",
-   "title": "智能制造学院及学校信访问题反映渠道公示",
-   "url": "https://znzzxy.ncjti.edu.cn/info/1027/2269.htm",
-   "date": "2026-10-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:29:42.631Z",
-   "unit": "智能制造学院"
-  },
-  {
-   "id": "b62219b657da5d8a",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术与体育学院·通知公告",
-   "school": "4136013431",
-   "title": "关于举办2026年新锐设计竞赛·华灿奖校园选拔赛的通知",
-   "url": "https://ysytyxy.ncjti.edu.cn/info/1054/3783.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:25.355Z",
-   "unit": "艺术与体育学院"
-  },
-  {
-   "id": "d8dae766814ba7c2",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术与体育学院·通知公告",
-   "school": "4136013431",
-   "title": "关于2026年9月全国计算机等级考试报名的通知",
-   "url": "https://ysytyxy.ncjti.edu.cn/info/1054/3646.htm",
-   "date": "2026-06-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-09-21",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:25.355Z",
-   "unit": "艺术与体育学院"
   },
   {
    "id": "b507856f9be261b2",

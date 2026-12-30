@@ -3,13 +3,13 @@
  "name": "河南大学",
  "province": "河南省",
  "city": "开封市",
- "generatedAt": "2026-12-29T20:42:09.943Z",
- "total": 21,
+ "generatedAt": "2026-12-30T01:43:46.462Z",
+ "total": 18,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 8
+   "count": 5
   },
   {
    "sourceId": "sem-tzgg",
@@ -23,14 +23,6 @@
   }
  ],
  "units": [
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 8
-  },
   {
    "id": "经济学院",
    "name": "经济学院",
@@ -46,6 +38,14 @@
     "哲学与公共管理学院·通知公告"
    ],
    "count": 6
+  },
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "物理与电子学院",
@@ -115,53 +115,6 @@
   }
  },
  "items": [
-  {
-   "id": "801a65245696b2a9",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "henu",
-   "title": "全国计算机等级考试（2027年上半年）河南大学考点报名通知",
-   "url": "https://jwc.henu.edu.cn/info/2357/23583.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-01-04",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T04:30:37.143Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "f15debeaa363940a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "henu",
-   "title": "河南大学2025年立项本科研修课程（课程群）验收结果公示",
-   "url": "https://jwc.henu.edu.cn/info/2357/23533.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T08:32:00.539Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "deef145fef7f3f8f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "henu",
-   "title": "关于2026-2027学年第一学期本科生课程P/NP成绩记载申请的通知",
-   "url": "https://jwc.henu.edu.cn/info/2357/23483.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-24",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-21T04:30:24.373Z",
-   "unit": "教务处"
-  },
   {
    "id": "6d3a33e79b73be3a",
    "sourceId": "jwc-tzgg",

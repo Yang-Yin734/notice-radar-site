@@ -3,8 +3,8 @@
  "name": "山西电子科技学院",
  "province": "山西省",
  "city": "临汾市",
- "generatedAt": "2026-12-29T20:38:37.779Z",
- "total": 14,
+ "generatedAt": "2026-12-30T01:43:46.462Z",
+ "total": 22,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -14,15 +14,28 @@
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与技术学院·通知公告",
-   "count": 6
+   "count": 13
   },
   {
    "sourceId": "engineering-tzgg",
    "sourceName": "智能制造工程学院·通知公告",
    "count": 1
+  },
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "微电子学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
+  {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·通知公告"
+   ],
+   "count": 13
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -32,12 +45,12 @@
    "count": 7
   },
   {
-   "id": "计算机科学与技术学院",
-   "name": "计算机科学与技术学院",
+   "id": "微电子学院",
+   "name": "微电子学院",
    "sources": [
-    "计算机科学与技术学院·通知公告"
+    "微电子学院·通知公告"
    ],
-   "count": 6
+   "count": 1
   },
   {
    "id": "智能制造工程学院",
@@ -46,12 +59,6 @@
     "智能制造工程学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "微电子学院",
-   "name": "微电子学院",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "文化遗产与艺术学院",
@@ -95,11 +102,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T01:37:24.382Z",
-   "lastSuccessAt": "2026-12-28T01:37:24.382Z",
+   "checkedAt": "2026-12-30T01:36:10.693Z",
+   "lastSuccessAt": "2026-12-30T01:36:10.693Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
+  },
+  "engineering-tzgg": {
+   "name": "智能制造工程学院·通知公告",
+   "checkedAt": "2026-12-30T01:36:08.665Z",
+   "lastSuccessAt": "2026-12-30T01:36:08.665Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "art-tzgg": {
+   "name": "文化遗产与艺术学院·通知公告",
+   "checkedAt": "2026-12-30T01:36:08.665Z",
+   "lastSuccessAt": "2026-12-30T01:36:08.665Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 41
+  },
+  "ee-tzgg": {
+   "name": "微电子学院·通知公告",
+   "checkedAt": "2026-12-30T01:36:08.665Z",
+   "lastSuccessAt": "2026-12-30T01:36:08.665Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
+  },
+  "cs-tzgg": {
+   "name": "计算机科学与技术学院·通知公告",
+   "checkedAt": "2026-12-30T01:36:08.665Z",
+   "lastSuccessAt": "2026-12-30T01:36:08.665Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 52
   }
  },
  "items": [
@@ -221,8 +260,30 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "1.全国大学生数学建模竞赛章程(2023年修订稿).pdf",
+     "url": "https://xccy.sxdzkj.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2015842385&wbfileid=17723180"
+    },
+    {
+     "name": "2.全国大学生数学建模竞赛论文格式规范(2026 年修订稿)(1).pdf",
+     "url": "https://xccy.sxdzkj.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2015842385&wbfileid=17723181"
+    },
+    {
+     "name": "3.全国大学生数学建模竞赛人工智能工具使用规定(2026 年试行).pdf",
+     "url": "https://xccy.sxdzkj.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2015842385&wbfileid=17723182"
+    },
+    {
+     "name": "4.全国大学生数学建模竞赛参赛规则（2026 年修订稿）.pdf",
+     "url": "https://xccy.sxdzkj.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2015842385&wbfileid=17723184"
+    },
+    {
+     "name": "2026“高教社杯”全国大学生数学建模竞赛报名表(1).xlsx",
+     "url": "https://xccy.sxdzkj.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2015842385&wbfileid=17723183"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:17.060Z",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
    "unit": "计算机科学与技术学院"
   },
   {
@@ -238,7 +299,7 @@
    "alsoIn": [],
    "deadline": "2026-07-05",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:17.060Z",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
    "unit": "计算机科学与技术学院"
   },
   {
@@ -253,7 +314,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:17.060Z",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
    "unit": "计算机科学与技术学院"
   },
   {
@@ -267,8 +328,18 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1 山电2025年C语言程序设计大赛决赛成绩.pdf",
+     "url": "https://xccy.sxdzkj.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2015842385&wbfileid=16572942"
+    },
+    {
+     "name": "附件2 山电2025年C程序设计大赛获奖名单（发布）.pdf",
+     "url": "https://xccy.sxdzkj.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2015842385&wbfileid=16572943"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:17.060Z",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
    "unit": "计算机科学与技术学院"
   },
   {
@@ -283,7 +354,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:22:35.689Z",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
    "unit": "计算机科学与技术学院"
   },
   {
@@ -298,7 +369,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:17.060Z",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
    "unit": "计算机科学与技术学院"
   },
   {
@@ -312,9 +383,145 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2025 年全国大学生电子设计竞赛山西赛区进度安排(1).pdf",
+     "url": "https://znzzcy.sxdzkj.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2014060004&wbfileid=15906078"
+    },
+    {
+     "name": "2025 年全国大学生电子设计竞赛命题原则及征题要求(1).pdf",
+     "url": "https://znzzcy.sxdzkj.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2014060004&wbfileid=15906077"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:17.060Z",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
    "unit": "智能制造工程学院"
+  },
+  {
+   "id": "c8071e91affa634b",
+   "sourceId": "ee-tzgg",
+   "sourceName": "微电子学院·通知公告",
+   "school": "4114013537",
+   "title": "微电子学院期末考试安排",
+   "url": "https://wdz.sxdzkj.edu.cn/info/1221/1122.htm",
+   "date": "2024-06-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "微电子学院考试安排信息6.18.xlsx",
+     "url": "https://wdz.sxdzkj.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2013859911&wbfileid=14821073"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
+   "unit": "微电子学院"
+  },
+  {
+   "id": "3f9d4a75774a95a4",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4114013537",
+   "title": "关于公布山西电子科技学院2024年C语言程序设计竞赛获奖名单的通知",
+   "url": "https://xccy.sxdzkj.edu.cn/info/1004/1091.htm",
+   "date": "2024-06-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "46edc9f7b73127fa",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4114013537",
+   "title": "关于进行“山西电子科技学院2024年C语言程序设计竞赛”决赛的通知",
+   "url": "https://xccy.sxdzkj.edu.cn/info/1004/1066.htm",
+   "date": "2024-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "2ad6454e3d023dce",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4114013537",
+   "title": "公示栏",
+   "url": "https://xccy.sxdzkj.edu.cn/djgz/gsl.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "ee92f3cb6cc96ef0",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4114013537",
+   "title": "竞赛政策",
+   "url": "https://xccy.sxdzkj.edu.cn/xkjs/jszc.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "45b2ef202e26568f",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4114013537",
+   "title": "竞赛通知",
+   "url": "https://xccy.sxdzkj.edu.cn/xkjs/jstz.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "89cdcbafec4f0c30",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4114013537",
+   "title": "竞赛简讯",
+   "url": "https://xccy.sxdzkj.edu.cn/xkjs/jsjx.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "66a4c5a6150423f5",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4114013537",
+   "title": "竞赛风采",
+   "url": "https://xccy.sxdzkj.edu.cn/xkjs/jsfc.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:36:08.711Z",
+   "unit": "计算机科学与技术学院"
   }
  ]
 }
