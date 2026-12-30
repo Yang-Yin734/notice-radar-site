@@ -3,23 +3,28 @@
  "name": "上海交通大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 22,
+ "generatedAt": "2026-12-30T09:32:27.079Z",
+ "total": 29,
  "bySource": [
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 2
+  },
   {
    "sourceId": "life-tz",
    "sourceName": "生命科学技术学院·通知公告",
-   "count": 5
+   "count": 6
   },
   {
    "sourceId": "math-gonggao",
    "sourceName": "数学科学学院·公告信息",
-   "count": 11
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与动力工程学院·通知公告",
-   "count": 3
+   "count": 14
   },
   {
    "sourceId": "see-bks-tzgg",
@@ -34,7 +39,7 @@
    "sources": [
     "数学科学学院·公告信息"
    ],
-   "count": 11
+   "count": 14
   },
   {
    "id": "生命科学技术学院",
@@ -42,7 +47,15 @@
    "sources": [
     "生命科学技术学院·通知公告"
    ],
-   "count": 5
+   "count": 6
+  },
+  {
+   "id": "机械与动力工程学院",
+   "name": "机械与动力工程学院",
+   "sources": [
+    "机械与动力工程学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "电气工程学院",
@@ -53,22 +66,16 @@
    "count": 3
   },
   {
-   "id": "机械与动力工程学院",
-   "name": "机械与动力工程学院",
+   "id": "教务处",
+   "name": "教务处",
    "sources": [
-    "机械与动力工程学院·通知公告"
+    "教务处·通知公告"
    ],
-   "count": 3
+   "count": 2
   },
   {
    "id": "化学化工学院",
    "name": "化学化工学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
    "sources": [],
    "count": 0
   },
@@ -182,6 +189,86 @@
   }
  },
  "items": [
+  {
+   "id": "229370b6cb63e263",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "school": "sjtu",
+   "title": "“亚洲校园+”能源环境科学与技术2027年春季釜山国立大学双硕士学位项目招募",
+   "url": "https://me.sjtu.edu.cn/tzgg/78279.html",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T04:31:03.122Z",
+   "unit": "机械与动力工程学院"
+  },
+  {
+   "id": "05b877bfff2794ce",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "sjtu",
+   "title": "上海交通大学关于第51期PRP项目学生报名的通知",
+   "url": "https://jwc.sjtu.edu.cn/info/1258/130261.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-21",
+   "attachments": [
+    {
+     "name": "上海交通大学PRP项目管理系统【学生指南】.pdf",
+     "url": "https://jwc.sjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1707467176&wbfileid=4C44FBEEF376B674C583A783719948C8"
+    },
+    {
+     "name": "上海交通大学PRP项目管理系统【教师指南】.pdf",
+     "url": "https://jwc.sjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1707467176&wbfileid=93BDE5A6774D61A567E70E2C5566BF32"
+    }
+   ],
+   "actionUrl": "https://jwc.sjtu.edu.cn/bszn/xk_ks_lw.htm",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:45:25.307Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "c1e64cf0a3ba800d",
+   "sourceId": "life-tz",
+   "sourceName": "生命科学技术学院·通知公告",
+   "school": "sjtu",
+   "title": "生命科学技术学院2027届研究生优秀毕业生（春季）评选结果公示",
+   "url": "https://life.sjtu.edu.cn/Data/View/8978",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:27.577Z",
+   "unit": "生命科学技术学院"
+  },
+  {
+   "id": "495d0a300b4c9f41",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "sjtu",
+   "title": "《国际化拔尖创新⼈才科研训练》课程选课通知",
+   "url": "https://jwc.sjtu.edu.cn/info/1222/130251.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-21",
+   "attachments": [
+    {
+     "name": "2027春季-拔尖计划课程介绍(1).pdf",
+     "url": "https://jwc.sjtu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1707467176&wbfileid=1B5A13254944779FB6A22EBBFB86C5B7"
+    }
+   ],
+   "actionUrl": "https://jwc.sjtu.edu.cn/bszn/xk_ks_lw.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:45:25.307Z",
+   "unit": "教务处"
+  },
   {
    "id": "b80441966a5940d0",
    "sourceId": "life-tz",
@@ -443,21 +530,6 @@
    "unit": "生命科学技术学院"
   },
   {
-   "id": "e14694570035246c",
-   "sourceId": "math-gonggao",
-   "sourceName": "数学科学学院·公告信息",
-   "school": "sjtu",
-   "title": "上海交通大学数学科学学院2026年本科生转专业实施细则2026-04-10",
-   "url": "https://math.sjtu.edu.cn/Default/gonggaoshow/tag/MDAwMDAwMDAwMLGIfpaFyqF2",
-   "date": "2026-04-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T23:36:04.258Z",
-   "unit": "数学科学学院"
-  },
-  {
    "id": "b9ab330019b977f8",
    "sourceId": "life-tz",
    "sourceName": "生命科学技术学院·通知公告",
@@ -471,6 +543,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T23:36:04.258Z",
    "unit": "生命科学技术学院"
+  },
+  {
+   "id": "e14694570035246c",
+   "sourceId": "math-gonggao",
+   "sourceName": "数学科学学院·公告信息",
+   "school": "sjtu",
+   "title": "上海交通大学数学科学学院2026年本科生转专业实施细则2026-04-10",
+   "url": "https://math.sjtu.edu.cn/Default/gonggaoshow/tag/MDAwMDAwMDAwMLGIfpaFyqF2",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:36:04.258Z",
+   "unit": "数学科学学院"
   },
   {
    "id": "4e86d7dc28c7aabe",
@@ -517,6 +604,52 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T17:27:12.522Z",
    "unit": "电气工程学院"
+  },
+  {
+   "id": "c950a45df13b5750",
+   "sourceId": "math-gonggao",
+   "sourceName": "数学科学学院·公告信息",
+   "school": "sjtu",
+   "title": "上海交通大学数学科学学院2026年推荐优秀应届本科毕业生免试攻读研究生工作办法2025-09-01",
+   "url": "https://math.sjtu.edu.cn/Default/gonggaoshow/tag/MDAwMDAwMDAwMLGIfpWFyqF2",
+   "date": "2025-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:44.341Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "9273eab8ad439069",
+   "sourceId": "math-gonggao",
+   "sourceName": "数学科学学院·公告信息",
+   "school": "sjtu",
+   "title": "上海交通大学关于2025年全国大学生数学建模竞赛报名参赛通知2025-07-17",
+   "url": "https://math.sjtu.edu.cn/Default/gonggaoshow/tag/MDAwMDAwMDAwMLGIfpSHpKF2",
+   "date": "2025-07-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-08-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:31:44.341Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "070891354f855b23",
+   "sourceId": "math-gonggao",
+   "sourceName": "数学科学学院·公告信息",
+   "school": "sjtu",
+   "title": "数学科学学院2026级专业学位研究生学费标准调整情况的公示2025-07-14",
+   "url": "https://math.sjtu.edu.cn/Default/gonggaoshow/tag/MDAwMDAwMDAwMLGIfpSG2qF2",
+   "date": "2025-07-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:31:44.341Z",
+   "unit": "数学科学学院"
   }
  ]
 }

@@ -3,12 +3,22 @@
  "name": "渭南师范学院",
  "province": "陕西省",
  "city": "渭南市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 3,
+ "generatedAt": "2026-12-30T09:31:44.883Z",
+ "total": 8,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
    "count": 3
   }
  ],
@@ -22,20 +32,24 @@
    "count": 3
   },
   {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "人文学院",
    "name": "人文学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "人文学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "数学与统计学院",
    "name": "数学与统计学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
    "sources": [],
    "count": 0
   },
@@ -117,7 +131,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:42.533Z",
-   "unit": "教务"
+   "unit": "教务",
+   "deadline": "2026-10-30"
   },
   {
    "id": "d2c8d317c01c2226",
@@ -133,6 +148,81 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:42.533Z",
    "unit": "教务"
+  },
+  {
+   "id": "528d058078a6b511",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4161010723",
+   "title": "2026-07-062025-2026学年第二学期期末考试工作安排",
+   "url": "https://hum.wnu.edu.cn/info/1278/2922.htm",
+   "date": "2026-07-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:14.838Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "47be6a99f8b14545",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4161010723",
+   "title": "人文学院赴西安文理学院进行人才培养方案学习调研",
+   "url": "https://hum.wnu.edu.cn/info/1278/2889.htm",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:14.838Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "20dd31a663b2e6c2",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161010723",
+   "title": "关于举行2026年全国大学生英语竞赛初赛的通知",
+   "url": "https://wgyxy.wnu.edu.cn/info/1197/4209.htm",
+   "date": "2026-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:14.838Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "b69bcc0f2dce61fb",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161010723",
+   "title": "外国语学院2024级本科生转专业考核方案",
+   "url": "https://wgyxy.wnu.edu.cn/info/1197/3565.htm",
+   "date": "2025-03-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:14.838Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "9318e45511e9c71c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161010723",
+   "title": "外国语学院2025-2026年中俄政府奖学金项目评选结果公示",
+   "url": "https://wgyxy.wnu.edu.cn/info/1197/3367.htm",
+   "date": "2024-11-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:14.838Z",
+   "unit": "外国语学院"
   }
  ]
 }

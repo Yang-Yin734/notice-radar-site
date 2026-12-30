@@ -3,13 +3,13 @@
  "name": "福建农林大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 5,
+ "generatedAt": "2026-12-30T09:32:10.223Z",
+ "total": 6,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 6
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -53,8 +53,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:49.169Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-24T10:34:03.563Z",
+   "unit": "教务",
+   "deadline": "2026-12-31"
   },
   {
    "id": "19cb03422f842ae4",
@@ -68,7 +69,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:49.169Z",
+   "firstSeenAt": "2026-12-15T05:11:19.892Z",
    "unit": "教务"
   },
   {
@@ -83,7 +84,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:49.169Z",
+   "firstSeenAt": "2026-12-15T05:11:19.892Z",
    "unit": "教务"
   },
   {
@@ -98,8 +99,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:49.169Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:11:19.892Z",
+   "unit": "教务",
+   "deadline": "2026-11-18"
   },
   {
    "id": "b506e9cd93176fb0",
@@ -113,7 +115,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:49.169Z",
+   "firstSeenAt": "2026-12-25T08:29:23.651Z",
+   "unit": "教务"
+  },
+  {
+   "id": "209867f4a7b2b69b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "fafu",
+   "title": "关于推荐申报2026年福建省高校在线开放课程联盟联席会案例的公示",
+   "url": "https://jwc.fafu.edu.cn/bd/57/c2048a441687/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:19.892Z",
    "unit": "教务"
   }
  ]

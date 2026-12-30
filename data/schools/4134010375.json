@@ -3,33 +3,40 @@
  "name": "黄山学院",
  "province": "安徽省",
  "city": "黄山市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 5,
+ "generatedAt": "2026-12-30T09:29:37.214Z",
+ "total": 17,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 6
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "count": 11
   }
  ],
  "units": [
+  {
+   "id": "教育科学学院",
+   "name": "教育科学学院",
+   "sources": [
+    "教育科学学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
+   "count": 6
   },
   {
    "id": "机电工程学院",
    "name": "机电工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教育科学学院",
-   "name": "教育科学学院",
    "sources": [],
    "count": 0
   },
@@ -102,6 +109,32 @@
  },
  "items": [
   {
+   "id": "a341438091d6e2ba",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2026-2027学年第二学期公共课程正式选课的通知",
+   "url": "https://www.hsu.edu.cn/60/c4/c3718a221380/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-29",
+   "attachments": [
+    {
+     "name": "附件：黄山学院学生选课操作手册",
+     "url": "https://jw.hsu.edu.cn/_upload/article/files/9b/e3/f357eccb421e9e5553db2f0dde1e/a3dd58ae-e6a2-4467-bbb6-b2613a2bb074.doc"
+    },
+    {
+     "name": "附件：黄山学院学生选课操作手册.doc",
+     "url": "https://www.hsu.edu.cn/_upload/article/files/8c/5d/7840dfdc426c84e82a6073ba670c/c4b8ab1e-a4ad-4135-91d5-eace887dc796.doc"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T08:25:31.973Z",
+   "unit": "教务"
+  },
+  {
    "id": "2f159b67a1ac8992",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -114,22 +147,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:46.017Z",
-   "unit": "教务"
-  },
-  {
-   "id": "fcf7318c619106f9",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134010375",
-   "title": "关于2027年全国大学生英语竞赛黄山学院（初赛）报名通知",
-   "url": "https://www.hsu.edu.cn/5f/d0/c3718a221136/page.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:46.017Z",
-   "unit": "教务"
+   "unit": "教务",
+   "deadline": "2026-12-28"
   },
   {
    "id": "d06e83b0cc7bb324",
@@ -144,7 +163,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:46.017Z",
-   "unit": "教务"
+   "unit": "教务",
+   "deadline": "2027-01-03"
   },
   {
    "id": "4cad574ce4285742",
@@ -159,7 +179,26 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:46.017Z",
-   "unit": "教务"
+   "unit": "教务",
+   "deadline": "2026-12-23"
+  },
+  {
+   "id": "fcf7318c619106f9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2027年全国大学生英语竞赛黄山学院（初赛）报名通知",
+   "url": "https://www.hsu.edu.cn/5f/d0/c3718a221136/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "外国语学院·通知公告"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:46.017Z",
+   "unit": "教务",
+   "deadline": "2027-03-15"
   },
   {
    "id": "a70e609b2d976818",
@@ -175,6 +214,189 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:46.017Z",
    "unit": "教务"
+  },
+  {
+   "id": "33b27c3411f23110",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4134010375",
+   "title": "教育科学学院关于2026级第一次转专业面试考核结果的公示",
+   "url": "https://jyx.hsu.edu.cn/5f/45/c881a220997/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:59.375Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "cc38bc084822167d",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4134010375",
+   "title": "教育科学学院关于2026级学生第一次转专业面试工作的通知",
+   "url": "https://jyx.hsu.edu.cn/5d/90/c881a220560/page.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "教育科学学院2026级学生第一次转专业申请审核通过名单.xlsx",
+     "url": "https://jyx.hsu.edu.cn/_upload/article/files/e7/0b/814842f640f4bd61d9e8a8a541eb/d315d516-323e-4061-95e6-1846e25daacd.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:59.375Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "8cd75c5d63b31597",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4134010375",
+   "title": "2026-2027学年学生第一次转专业教育科学学院接收指标及实施细则",
+   "url": "https://jyx.hsu.edu.cn/59/a1/c881a219553/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:59.375Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "ae9ee7c9768704b3",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4134010375",
+   "title": "教育科学学院关于公布2026年中国国际大学生创新大赛院赛获奖名单的通知",
+   "url": "https://jyx.hsu.edu.cn/4b/1c/c881a215836/page.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：2026年中国国际大学生创新大赛教育科学学院院赛获奖名单.xlsx",
+     "url": "https://jyx.hsu.edu.cn/_upload/article/files/61/b6/0e48ad1d4866b1108f620eaad520/f28b2666-e446-4dbe-b430-010b61255dcf.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:59.375Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "d21a6dc538ca7994",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4134010375",
+   "title": "黄山学院2026年小学教育辅修（双学位）专业招生简章",
+   "url": "https://jyx.hsu.edu.cn/4a/98/c881a215704/page.htm",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:26:59.375Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "8bc566561c5bb774",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4134010375",
+   "title": "教育科学学院关于2025级第二次转专业面试考核结果的公示",
+   "url": "https://jyx.hsu.edu.cn/42/d2/c881a213714/page.htm",
+   "date": "2026-06-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:59.375Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "38f14be21f72a6d3",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4134010375",
+   "title": "教育科学学院关于2025级学生第二次转专业面试工作的通知",
+   "url": "https://jyx.hsu.edu.cn/40/28/c881a213032/page.htm",
+   "date": "2026-06-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "教育科学学院2025级第二次转专业资格审核通过学生名单.xlsx",
+     "url": "https://jyx.hsu.edu.cn/_upload/article/files/1a/cf/be5927cf4af49b51338d66ff4eeb/64abd537-eb4f-4bb1-86ef-c80b0187dec9.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:59.375Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "96c4f615b2c1f8f6",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4134010375",
+   "title": "2025级学生第二次转专业教育科学学院接收指标及实施细则",
+   "url": "https://jyx.hsu.edu.cn/3c/9e/c881a212126/page.htm",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:59.375Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "d4948ad752f69fbe",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4134010375",
+   "title": "教育科学学院关于进一步加强2026届毕业生就业工作的通知",
+   "url": "https://jyx.hsu.edu.cn/31/e7/c881a209383/page.htm",
+   "date": "2026-03-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:59.375Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "463be9c23da9768a",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4134010375",
+   "title": "教育科学学院关于2025-2026学年第一次转专业学生面试工作的通知",
+   "url": "https://jyx.hsu.edu.cn/29/17/c881a207127/page.htm",
+   "date": "2025-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:59.375Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "3558511ece555fb7",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4134010375",
+   "title": "2025-2026学年学生第一次转专业教育科学学院接收指标及实施细则",
+   "url": "https://jyx.hsu.edu.cn/25/71/c881a206193/page.htm",
+   "date": "2025-11-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:59.375Z",
+   "unit": "教育科学学院"
   }
  ]
 }
