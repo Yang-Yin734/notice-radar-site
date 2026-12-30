@@ -3,9 +3,34 @@
  "name": "西安航空学院",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-30T17:27:28.644Z",
- "total": 15,
+ "generatedAt": "2026-12-30T17:37:24.887Z",
+ "total": 27,
  "bySource": [
+  {
+   "sourceId": "xhwtc-tzgg",
+   "sourceName": "怀卡托学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "航空材料与新能源学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空服务与定向培养学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "mhxy-tzgg",
+   "sourceName": "民用航空学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教务通知",
@@ -22,34 +47,44 @@
    "count": 15
   },
   {
-   "id": "航空材料与新能源学院",
-   "name": "航空材料与新能源学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "航空服务与定向培养学院",
-   "name": "航空服务与定向培养学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "怀卡托学院",
    "name": "怀卡托学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "计算机与人工智能学院",
-   "name": "计算机与人工智能学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "怀卡托学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "民用航空学院",
    "name": "民用航空学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "民用航空学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "航空服务与定向培养学院",
+   "name": "航空服务与定向培养学院",
+   "sources": [
+    "航空服务与定向培养学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "航空材料与新能源学院",
+   "name": "航空材料与新能源学院",
+   "sources": [
+    "航空材料与新能源学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "计算机与人工智能学院",
+   "name": "计算机与人工智能学院",
+   "sources": [
+    "计算机与人工智能学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -102,6 +137,156 @@
  },
  "items": [
   {
+   "id": "c35ef6151a270b75",
+   "sourceId": "xhwtc-tzgg",
+   "sourceName": "怀卡托学院·通知公告",
+   "school": "xaau",
+   "title": "怀卡托学院 2026-2027 学年第一学期入团名单公示",
+   "url": "https://xhwtc.xaau.edu.cn/info/1080/1477.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:12.449Z",
+   "unit": "怀卡托学院"
+  },
+  {
+   "id": "8fbeddc8a6d1a7bd",
+   "sourceId": "xhwtc-tzgg",
+   "sourceName": "怀卡托学院·通知公告",
+   "school": "xaau",
+   "title": "关于2026年度中外合作办学教育教学改革研究项目拟立项结果的公示",
+   "url": "https://xhwtc.xaau.edu.cn/info/1080/1476.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:12.449Z",
+   "unit": "怀卡托学院"
+  },
+  {
+   "id": "0cf2bccfca88dac9",
+   "sourceId": "xhwtc-tzgg",
+   "sourceName": "怀卡托学院·通知公告",
+   "school": "xaau",
+   "title": "关于做好怀卡托学院2026-2027-2学期任课教师选配及名单报送工作的通知",
+   "url": "https://xhwtc.xaau.edu.cn/info/1080/1473.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:12.449Z",
+   "unit": "怀卡托学院"
+  },
+  {
+   "id": "f4c899510c010a87",
+   "sourceId": "materials-tzgg",
+   "sourceName": "航空材料与新能源学院·通知公告",
+   "school": "xaau",
+   "title": "陕西省教育科学“十五五”规划 2026年度课题申报资格审核结果公示",
+   "url": "https://clgc.xaau.edu.cn/info/1112/4313.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:12.449Z",
+   "unit": "航空材料与新能源学院"
+  },
+  {
+   "id": "7a41f5af34d9cca9",
+   "sourceId": "xhwtc-tzgg",
+   "sourceName": "怀卡托学院·通知公告",
+   "school": "xaau",
+   "title": "关于组织2026级新生开展学籍信息自查工作的通知",
+   "url": "https://xhwtc.xaau.edu.cn/info/1080/1375.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:12.449Z",
+   "unit": "怀卡托学院"
+  },
+  {
+   "id": "6d62a994e05904e0",
+   "sourceId": "xhwtc-tzgg",
+   "sourceName": "怀卡托学院·通知公告",
+   "school": "xaau",
+   "title": "关于开展2026-2027-1学期通识教育选修课选课工作的通知",
+   "url": "https://xhwtc.xaau.edu.cn/info/1080/1374.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:13:12.449Z",
+   "unit": "怀卡托学院"
+  },
+  {
+   "id": "d596f310832c422b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "xaau",
+   "title": "关于拟将李阳静等23名同志确定为发展对象的公示",
+   "url": "https://jsj.xaau.edu.cn/info/1034/3825.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:44:42.520Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "2f4c484381d516d4",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空服务与定向培养学院·通知公告",
+   "school": "xaau",
+   "title": "航空服务与定向培养学院2026年9月推优入党公示名单",
+   "url": "https://sgxy.xaau.edu.cn/info/1022/3319.htm",
+   "date": "2026-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:12.449Z",
+   "unit": "航空服务与定向培养学院"
+  },
+  {
+   "id": "f0293971886bf7e5",
+   "sourceId": "mhxy-tzgg",
+   "sourceName": "民用航空学院·通知公告",
+   "school": "xaau",
+   "title": "关于公布我校2026年大学生创新创业竞赛项目立项结果的通知",
+   "url": "https://mhxy.xaau.edu.cn/info/1112/4046.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:32:49.405Z",
+   "unit": "民用航空学院"
+  },
+  {
+   "id": "ed57702a7a9201ae",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空服务与定向培养学院·通知公告",
+   "school": "xaau",
+   "title": "航空服务与定向培养学院2026年3月推优入党公示名单",
+   "url": "https://sgxy.xaau.edu.cn/info/1022/3220.htm",
+   "date": "2026-03-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:13:12.449Z",
+   "unit": "航空服务与定向培养学院"
+  },
+  {
    "id": "71ac4ad2d4bdd3e9",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教务通知",
@@ -114,7 +299,38 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:42.981Z",
-   "unit": "教务处"
+   "unit": "教务处",
+   "deadline": "2025-12-01"
+  },
+  {
+   "id": "a39a2decacb68182",
+   "sourceId": "mhxy-tzgg",
+   "sourceName": "民用航空学院·通知公告",
+   "school": "xaau",
+   "title": "西航教通字〔2025〕108号关于发布2025-2026-1学期考试工作安排的通知",
+   "url": "https://mhxy.xaau.edu.cn/info/1112/3701.htm",
+   "date": "2025-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T06:32:49.405Z",
+   "unit": "民用航空学院"
+  },
+  {
+   "id": "a9f1096f4d64c00a",
+   "sourceId": "mhxy-tzgg",
+   "sourceName": "民用航空学院·通知公告",
+   "school": "xaau",
+   "title": "OA—关于做好2026届本科毕业设计（论文）工作的通知",
+   "url": "https://mhxy.xaau.edu.cn/info/1112/3700.htm",
+   "date": "2025-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:32:49.405Z",
+   "unit": "民用航空学院"
   },
   {
    "id": "fd7235a6be6b6d29",
@@ -129,7 +345,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:42.981Z",
-   "unit": "教务处"
+   "unit": "教务处",
+   "deadline": "2025-10-17"
   },
   {
    "id": "1e76827701f81a60",

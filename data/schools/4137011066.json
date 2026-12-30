@@ -3,9 +3,29 @@
  "name": "烟台大学",
  "province": "山东省",
  "city": "烟台市",
- "generatedAt": "2026-12-30T17:27:28.644Z",
- "total": 7,
+ "generatedAt": "2026-12-30T17:35:01.000Z",
+ "total": 19,
  "bySource": [
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -22,6 +42,38 @@
    "count": 7
   },
   {
+   "id": "数学与信息科学学院",
+   "name": "数学与信息科学学院",
+   "sources": [
+    "数学与信息科学学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "文学与新闻传播学院",
+   "name": "文学与新闻传播学院",
+   "sources": [
+    "文学与新闻传播学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
    "id": "法学院",
    "name": "法学院",
    "sources": [],
@@ -30,30 +82,6 @@
   {
    "id": "计算机与控制工程学院",
    "name": "计算机与控制工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学与信息科学学院",
-   "name": "数学与信息科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "文学与新闻传播学院",
-   "name": "文学与新闻传播学院",
    "sources": [],
    "count": 0
   }
@@ -161,6 +189,188 @@
   }
  },
  "items": [
+  {
+   "id": "1e4efe4b83c89b8d",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "school": "4137011066",
+   "title": "关于开展2026-2027学年第一学期本科生转专业工作的通知",
+   "url": "https://renwen.ytu.edu.cn/info/1032/4754.htm",
+   "date": "2026-08-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:50.485Z",
+   "unit": "文学与新闻传播学院"
+  },
+  {
+   "id": "bf84c77572605235",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "school": "4137011066",
+   "title": "关于开展2026-2027学年第一学期本科生选课的通知",
+   "url": "https://renwen.ytu.edu.cn/info/1032/4753.htm",
+   "date": "2026-08-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-08-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:50.485Z",
+   "unit": "文学与新闻传播学院"
+  },
+  {
+   "id": "1edc8f9937702844",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "4137011066",
+   "title": "2026年数学院博士研究生招生成绩公示-硕博连读",
+   "url": "https://math.ytu.edu.cn/info/1047/4456.htm",
+   "date": "2026-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:50.485Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "a20bbfb3a321154a",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "4137011066",
+   "title": "2026年数学院博士研究生招生成绩公示-定向",
+   "url": "https://math.ytu.edu.cn/info/1047/4455.htm",
+   "date": "2026-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:50.485Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "cab0447a2ed90f9d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "4137011066",
+   "title": "2026年数学院博士研究生招生成绩公示-非定向",
+   "url": "https://math.ytu.edu.cn/info/1047/4454.htm",
+   "date": "2026-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:50.485Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "5555f536226c2d9e",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "4137011066",
+   "title": "数学与信息科学学院2026年全日制学术学位博士研究生招生考试综合考核工作安排",
+   "url": "https://math.ytu.edu.cn/info/1047/4437.htm",
+   "date": "2026-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:50.485Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "c720f63daa4de9e6",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "4137011066",
+   "title": "烟台大学数学与信息科学学院2026年硕士研究生招生考试复试录取工作方案",
+   "url": "https://math.ytu.edu.cn/info/1047/4392.htm",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:50.485Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "fa154c4eacfbe223",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011066",
+   "title": "烟台大学外国语学院2026年硕士研究生招生考试一志愿考生复试工作通知",
+   "url": "https://sofl.ytu.edu.cn/info/1032/4373.htm",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:50.485Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "cb460ac046836ef9",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4137011066",
+   "title": "烟台大学生命科学学院2026年硕士研究生招生考试复试录取工作方案",
+   "url": "https://lsc.ytu.edu.cn/info/1087/3693.htm",
+   "date": "2026-03-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:50.485Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "113b29f976f83ba3",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "school": "4137011066",
+   "title": "国际中文传播教师证书考试报名通知",
+   "url": "https://renwen.ytu.edu.cn/info/1032/4481.htm",
+   "date": "2025-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-01-11",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:50.485Z",
+   "unit": "文学与新闻传播学院"
+  },
+  {
+   "id": "2e54efde6295bda5",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011066",
+   "title": "英语笔译专业硕士研究生学位论文答辩公告",
+   "url": "https://sofl.ytu.edu.cn/info/1032/4327.htm",
+   "date": "2025-12-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:50.485Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "f806923495a510e0",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011066",
+   "title": "烟台大学外国语学院硕士学位论文答辩公告",
+   "url": "https://sofl.ytu.edu.cn/info/1032/4248.htm",
+   "date": "2025-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:50.485Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "5dea23d76fc7088b",
    "sourceId": "jwc-tzgg",

@@ -3,13 +3,13 @@
  "name": "河南大学",
  "province": "河南省",
  "city": "开封市",
- "generatedAt": "2026-12-30T17:27:28.644Z",
- "total": 27,
+ "generatedAt": "2026-12-30T17:37:06.513Z",
+ "total": 28,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 7
+   "count": 8
   },
   {
    "sourceId": "sem-tzgg",
@@ -34,7 +34,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "经济学院",
@@ -136,7 +136,22 @@
    "deadline": "2027-01-04",
    "actionUrl": "https://www.henu.edu.cn/xyfw/xl.htm",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:22:07.291Z",
+   "firstSeenAt": "2026-12-29T04:30:37.143Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "f15debeaa363940a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "henu",
+   "title": "河南大学2025年立项本科研修课程（课程群）验收结果公示",
+   "url": "https://jwc.henu.edu.cn/info/2357/23533.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T08:32:00.539Z",
    "unit": "教务处"
   },
   {
@@ -152,8 +167,8 @@
    "alsoIn": [],
    "deadline": "2026-12-24",
    "actionUrl": "https://jwc.henu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=2357&wbnewsid=23543",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:22:07.291Z",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T04:30:24.373Z",
    "unit": "教务处"
   },
   {
@@ -444,12 +459,57 @@
    "unit": "物理与电子学院"
   },
   {
+   "id": "0f154fef6617ea59",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子学院·通知公告",
+   "school": "henu",
+   "title": "校发〔2021〕249号关于印发学位信息管理规定的通知",
+   "url": "https://phye.henu.edu.cn/info/1035/5707.htm",
+   "date": "2022-06-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:22:04.552Z",
+   "unit": "物理与电子学院"
+  },
+  {
+   "id": "42469bc517036657",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子学院·通知公告",
+   "school": "henu",
+   "title": "校发〔2021〕246号关于修订印发研究生学位论文校外专家评阅和答辩等相关费用管理办法的通知",
+   "url": "https://phye.henu.edu.cn/info/1035/5706.htm",
+   "date": "2022-06-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:22:04.552Z",
+   "unit": "物理与电子学院"
+  },
+  {
    "id": "9922e3c16798a67f",
    "sourceId": "physics-tzgg",
    "sourceName": "物理与电子学院·通知公告",
    "school": "henu",
    "title": "校发〔2021〕241号关于修订印发学术学位研究生培养基本要求的通知",
    "url": "https://phye.henu.edu.cn/info/1035/5715.htm",
+   "date": "2022-06-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:22:04.552Z",
+   "unit": "物理与电子学院"
+  },
+  {
+   "id": "aab6ad42f57c7430",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子学院·通知公告",
+   "school": "henu",
+   "title": "校发〔2021〕245号关于修订印发提高博士研究生助学金补充规定的通知",
+   "url": "https://phye.henu.edu.cn/info/1035/5709.htm",
    "date": "2022-06-06",
    "tag": null,
    "category": null,
@@ -480,51 +540,6 @@
    "school": "henu",
    "title": "校发〔2021〕250号关于印发博士硕士学位工作条例的通知",
    "url": "https://phye.henu.edu.cn/info/1035/5711.htm",
-   "date": "2022-06-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:22:04.552Z",
-   "unit": "物理与电子学院"
-  },
-  {
-   "id": "aab6ad42f57c7430",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子学院·通知公告",
-   "school": "henu",
-   "title": "校发〔2021〕245号关于修订印发提高博士研究生助学金补充规定的通知",
-   "url": "https://phye.henu.edu.cn/info/1035/5709.htm",
-   "date": "2022-06-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:22:04.552Z",
-   "unit": "物理与电子学院"
-  },
-  {
-   "id": "0f154fef6617ea59",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子学院·通知公告",
-   "school": "henu",
-   "title": "校发〔2021〕249号关于印发学位信息管理规定的通知",
-   "url": "https://phye.henu.edu.cn/info/1035/5707.htm",
-   "date": "2022-06-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:22:04.552Z",
-   "unit": "物理与电子学院"
-  },
-  {
-   "id": "42469bc517036657",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与电子学院·通知公告",
-   "school": "henu",
-   "title": "校发〔2021〕246号关于修订印发研究生学位论文校外专家评阅和答辩等相关费用管理办法的通知",
-   "url": "https://phye.henu.edu.cn/info/1035/5706.htm",
    "date": "2022-06-06",
    "tag": null,
    "category": null,

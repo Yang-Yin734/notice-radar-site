@@ -3,13 +3,28 @@
  "name": "华北科技学院",
  "province": "河北省",
  "city": "廊坊市",
- "generatedAt": "2026-12-30T17:27:28.644Z",
- "total": 10,
+ "generatedAt": "2026-12-30T17:33:24.300Z",
+ "total": 32,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
+   "count": 15
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "应急经济与物资保障学院·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "safety-tzgg",
+   "sourceName": "应急国际交流学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与灾害治理学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
@@ -19,29 +34,35 @@
    "sources": [
     "教务·通知公告"
    ],
+   "count": 15
+  },
+  {
+   "id": "应急经济与物资保障学院",
+   "name": "应急经济与物资保障学院",
+   "sources": [
+    "应急经济与物资保障学院·通知公告"
+   ],
    "count": 10
   },
   {
    "id": "环境与灾害治理学院",
    "name": "环境与灾害治理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "环境与灾害治理学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "应急国际交流学院",
    "name": "应急国际交流学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "应急国际交流学院·通知公告"
+   ],
+   "count": 3
   },
   {
-   "id": "应急经济与物资保障学院",
-   "name": "应急经济与物资保障学院",
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
    "sources": [],
    "count": 0
   }
@@ -122,6 +143,21 @@
  },
  "items": [
   {
+   "id": "83ddb7ef5d840bae",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011104",
+   "title": "关于 2026-2027 学年第一学期期末考试安排的通知",
+   "url": "https://jwc.ncist.edu.cn/jwtz/2afbcb09fcb04b2d9381ba2b327d3e12.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T04:21:05.360Z",
+   "unit": "教务"
+  },
+  {
    "id": "7da756083c75c19f",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -133,7 +169,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:06.234Z",
+   "firstSeenAt": "2026-12-28T10:20:54.370Z",
    "unit": "教务"
   },
   {
@@ -148,7 +184,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:06.234Z",
+   "firstSeenAt": "2026-12-22T08:21:18.270Z",
+   "unit": "教务"
+  },
+  {
+   "id": "eb675327268ece4a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011104",
+   "title": "关于2026年度校级课程思政示范课程拟立项结果的公示",
+   "url": "https://jwc.ncist.edu.cn/jwtz/eb77b043b41a4d5fbd819da893c086b5.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T10:21:20.230Z",
    "unit": "教务"
   },
   {
@@ -163,7 +214,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:06.234Z",
+   "firstSeenAt": "2026-12-17T08:20:55.926Z",
    "unit": "教务"
   },
   {
@@ -178,7 +229,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:06.234Z",
+   "firstSeenAt": "2026-12-15T05:02:36.377Z",
    "unit": "教务"
   },
   {
@@ -193,7 +244,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:06.234Z",
+   "firstSeenAt": "2026-12-15T05:02:36.377Z",
    "unit": "教务"
   },
   {
@@ -208,7 +259,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:06.234Z",
+   "firstSeenAt": "2026-12-15T05:02:36.377Z",
    "unit": "教务"
   },
   {
@@ -223,22 +274,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:06.234Z",
-   "unit": "教务"
-  },
-  {
-   "id": "f1c3cde6b4c74f80",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4113011104",
-   "title": "关于选派 2026 年下半年全国大学英语四六级考试监考人员的通知",
-   "url": "https://jwc.ncist.edu.cn/jwtz/857c6ea90479481fbe7a81503f19048f.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:06.234Z",
+   "firstSeenAt": "2026-12-15T05:02:36.377Z",
    "unit": "教务"
   },
   {
@@ -253,7 +289,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:06.234Z",
+   "firstSeenAt": "2026-12-15T05:02:36.377Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f1c3cde6b4c74f80",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011104",
+   "title": "关于选派 2026 年下半年全国大学英语四六级考试监考人员的通知",
+   "url": "https://jwc.ncist.edu.cn/jwtz/857c6ea90479481fbe7a81503f19048f.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:36.377Z",
    "unit": "教务"
   },
   {
@@ -268,8 +319,308 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:06.234Z",
+   "firstSeenAt": "2026-12-15T05:02:36.377Z",
    "unit": "教务"
+  },
+  {
+   "id": "a89df6965b785a1f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011104",
+   "title": "关于对杨佳怡同学拟作退学处理的公示",
+   "url": "https://jwc.ncist.edu.cn/jwtz/d93184422c044fefb1039e3b42202f70.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:36.377Z",
+   "unit": "教务"
+  },
+  {
+   "id": "87911eb4f87af014",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011104",
+   "title": "关于公布第一届校教学督导委员会成员名单的通知",
+   "url": "https://jwc.ncist.edu.cn/jwtz/1a349b2543894b9f9efecf5f87088244.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:36.377Z",
+   "unit": "教务"
+  },
+  {
+   "id": "aee59dd1cc4ab844",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011104",
+   "title": "关于返校补考学生毕业及学位资格审核的通知",
+   "url": "https://jwc.ncist.edu.cn/jwtz/eab4603ca9854ad0b5dc61ef0bb9c002.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:36.377Z",
+   "unit": "教务"
+  },
+  {
+   "id": "832e586e5e2cb1d5",
+   "sourceId": "econ-tzgg",
+   "sourceName": "应急经济与物资保障学院·通知公告",
+   "school": "4113011104",
+   "title": "应急经济与物资保障学院关于开展2027届毕业生“求职简历诊断”活动的通知",
+   "url": "http://jjgl.uem.ncist.edu.cn/tzgg/d9cee03b48034ad5a2575e158b32636a.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "应急经济与物资保障学院"
+  },
+  {
+   "id": "9e8802d7eeeddbdd",
+   "sourceId": "econ-tzgg",
+   "sourceName": "应急经济与物资保障学院·通知公告",
+   "school": "4113011104",
+   "title": "应急经济与物资保障学院2025-2026学年教学质量优秀奖评选结果公示",
+   "url": "http://jjgl.uem.ncist.edu.cn/tzgg/f699706499d146e8ad8018855a47e714.htm",
+   "date": "2026-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "应急经济与物资保障学院"
+  },
+  {
+   "id": "47a6061e35eb0e97",
+   "sourceId": "econ-tzgg",
+   "sourceName": "应急经济与物资保障学院·通知公告",
+   "school": "4113011104",
+   "title": "应急经济与物资保障学院2026年转入学生拟接收名单公示",
+   "url": "http://jjgl.uem.ncist.edu.cn/tzgg/2d9052526e6b4b5784de949d3931fa1f.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "应急经济与物资保障学院"
+  },
+  {
+   "id": "7d5c6c9a8896972e",
+   "sourceId": "safety-tzgg",
+   "sourceName": "应急国际交流学院·通知公告",
+   "school": "4113011104",
+   "title": "2026年转专业学生名单公示（第二批）",
+   "url": "http://sfl.uem.ncist.edu.cn/tzgg/5884cefff5f542f899e04dd060c0d9e4.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "应急国际交流学院"
+  },
+  {
+   "id": "b4fea0ee1e271a2d",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与灾害治理学院·通知公告",
+   "school": "4113011104",
+   "title": "环境与灾害治理学院本科生转专业公示",
+   "url": "http://sedm.uem.ncist.edu.cn/tzgg/e0bd6dfbdb7a4638a9fc7682028e72d1.htm",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "环境与灾害治理学院"
+  },
+  {
+   "id": "1ef6880a999a5d9b",
+   "sourceId": "econ-tzgg",
+   "sourceName": "应急经济与物资保障学院·通知公告",
+   "school": "4113011104",
+   "title": "经济管理学院2026年第二批转专业实施方案",
+   "url": "http://jjgl.uem.ncist.edu.cn/tzgg/42b8e74ad219485bbb6a6d3d8c24171d.htm",
+   "date": "2026-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "应急经济与物资保障学院"
+  },
+  {
+   "id": "2519a6ea55bce85f",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与灾害治理学院·通知公告",
+   "school": "4113011104",
+   "title": "环境与灾害治理学院本科学生转专业工作实施方案-2025级",
+   "url": "http://sedm.uem.ncist.edu.cn/tzgg/fde289f19f214c1aa2e0cee8fb21fda5.htm",
+   "date": "2026-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "环境与灾害治理学院"
+  },
+  {
+   "id": "92dcc20d30f597c7",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与灾害治理学院·通知公告",
+   "school": "4113011104",
+   "title": "应急管理大学（防灾科技学院）2026年接收硕士专业学位研究生调剂公告.docx",
+   "url": "http://sedm.uem.ncist.edu.cn/tzgg/b492b155ce9940dd83315fac65dbc601.htm",
+   "date": "2026-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "环境与灾害治理学院"
+  },
+  {
+   "id": "1480afad4eb7b34f",
+   "sourceId": "econ-tzgg",
+   "sourceName": "应急经济与物资保障学院·通知公告",
+   "school": "4113011104",
+   "title": "经济管理学院关于开展2026届毕业生“求职简历诊断”活动的通知",
+   "url": "http://jjgl.uem.ncist.edu.cn/tzgg/af1d0a99325148d8ae206f28b6b51a65.htm",
+   "date": "2026-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "应急经济与物资保障学院"
+  },
+  {
+   "id": "3877ca4d03b32357",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与灾害治理学院·通知公告",
+   "school": "4113011104",
+   "title": "环境与灾害治理学院2026年度转专业学生拟接收名单公布",
+   "url": "http://sedm.uem.ncist.edu.cn/tzgg/7153ecd9d0d24344add1241657ce5b6b.htm",
+   "date": "2026-03-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "环境与灾害治理学院"
+  },
+  {
+   "id": "44a480f3e132fce7",
+   "sourceId": "econ-tzgg",
+   "sourceName": "应急经济与物资保障学院·通知公告",
+   "school": "4113011104",
+   "title": "经济管理学院2026年度转入学生拟接收名单公示",
+   "url": "http://jjgl.uem.ncist.edu.cn/tzgg/4df5f5f4d16c47d8b618a97c9e53bd05.htm",
+   "date": "2026-03-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "应急经济与物资保障学院"
+  },
+  {
+   "id": "44ffbb8dba05508b",
+   "sourceId": "safety-tzgg",
+   "sourceName": "应急国际交流学院·通知公告",
+   "school": "4113011104",
+   "title": "2026年转专业学生名单公示",
+   "url": "http://sfl.uem.ncist.edu.cn/tzgg/23f0531f6adc4e3fb17eab1ea1e592b5.htm",
+   "date": "2026-03-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "应急国际交流学院"
+  },
+  {
+   "id": "4fb3a7e027315e7c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "应急经济与物资保障学院·通知公告",
+   "school": "4113011104",
+   "title": "第十六届三创赛报名通知",
+   "url": "http://jjgl.uem.ncist.edu.cn/tzgg/8d1bb9c2b93c45289fb7cc4655937837.htm",
+   "date": "2026-01-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "应急经济与物资保障学院"
+  },
+  {
+   "id": "84ebc66aae491ffa",
+   "sourceId": "econ-tzgg",
+   "sourceName": "应急经济与物资保障学院·通知公告",
+   "school": "4113011104",
+   "title": "经济管理学院2026年转专业实施方案",
+   "url": "http://jjgl.uem.ncist.edu.cn/tzgg/ed5e0009541f4f51a939397211455cbc.htm",
+   "date": "2026-01-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "应急经济与物资保障学院"
+  },
+  {
+   "id": "af91856f7123e65f",
+   "sourceId": "econ-tzgg",
+   "sourceName": "应急经济与物资保障学院·通知公告",
+   "school": "4113011104",
+   "title": "关于做好2026年学生转专业的通知",
+   "url": "http://jjgl.uem.ncist.edu.cn/tzgg/032241c9048c43b4aedf4b1fef828d6f.htm",
+   "date": "2026-01-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "应急经济与物资保障学院"
+  },
+  {
+   "id": "81c11834abdc94de",
+   "sourceId": "econ-tzgg",
+   "sourceName": "应急经济与物资保障学院·通知公告",
+   "school": "4113011104",
+   "title": "关于 2026 年上半年全国计算机等级考试报名工作的通知",
+   "url": "http://jjgl.uem.ncist.edu.cn/tzgg/63b6af40235c4fcb85f487cdba067e0d.htm",
+   "date": "2026-01-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "应急经济与物资保障学院"
+  },
+  {
+   "id": "cd5d270c68e75130",
+   "sourceId": "safety-tzgg",
+   "sourceName": "应急国际交流学院·通知公告",
+   "school": "4113011104",
+   "title": "外国语学院2024-2025学年国家奖学金评审结果公示",
+   "url": "http://sfl.uem.ncist.edu.cn/tzgg/c369779a46484cd2ac24e326b9270975.htm",
+   "date": "2025-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:55.140Z",
+   "unit": "应急国际交流学院"
   }
  ]
 }

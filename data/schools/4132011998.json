@@ -3,13 +3,28 @@
  "name": "徐州工程学院",
  "province": "江苏省",
  "city": "徐州市",
- "generatedAt": "2026-12-30T17:27:28.644Z",
- "total": 15,
+ "generatedAt": "2026-12-30T17:34:10.180Z",
+ "total": 23,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 15
+   "count": 17
+  },
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -19,25 +34,31 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 15
-  },
-  {
-   "id": "化学学院",
-   "name": "化学学院",
-   "sources": [],
-   "count": 0
+   "count": 17
   },
   {
    "id": "机电工程学院",
    "name": "机电工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "机电工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "化学学院",
+   "name": "化学学院",
+   "sources": [
+    "化学学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "土木工程学院",
    "name": "土木工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "土木工程学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "外国语学院",
@@ -90,6 +111,84 @@
  },
  "items": [
   {
+   "id": "c7ad5097f1c7c79e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011998",
+   "title": "关于做好2026-2027学年第二学期选课工作的通知",
+   "url": "https://jwc.xzit.edu.cn/33/5a/c6057a209754/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-06-09",
+   "attachments": [
+    {
+     "name": "1.2026-2027学年第二学期通识选修课清单.xlsx",
+     "url": "https://jwc.xzit.edu.cn/_upload/article/files/f0/56/57120d454bdf9ac9e2f1daf339f5/64c67830-099a-4af1-b47b-9bfaa9669cad.xlsx"
+    },
+    {
+     "name": "2.学生教务系统选课操作方法.docx",
+     "url": "https://jwc.xzit.edu.cn/_upload/article/files/f0/56/57120d454bdf9ac9e2f1daf339f5/751ff20d-8e4a-43f2-aeb3-e42893ae5d65.docx"
+    },
+    {
+     "name": "3.超星尔雅选修课学习说明（APP版）.pdf",
+     "url": "https://jwc.xzit.edu.cn/_upload/article/files/f0/56/57120d454bdf9ac9e2f1daf339f5/2aaf46d3-5347-414f-9c8f-7aad6b11e00d.pdf"
+    },
+    {
+     "name": "4.江苏高校AI+课程学习手册.pdf",
+     "url": "https://jwc.xzit.edu.cn/_upload/article/files/f0/56/57120d454bdf9ac9e2f1daf339f5/a2b1c6de-5f54-400b-b3e1-f203e4c2cef3.pdf"
+    }
+   ],
+   "actionUrl": "https://jwc.xzit.edu.cn/2679/list.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T04:23:50.644Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cd642b9c47422e54",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011998",
+   "title": "关于做好2027年上半年中小学教师资格笔试报名工作的通知",
+   "url": "https://jwc.xzit.edu.cn/33/5d/c6057a209757/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2027年上半年中小学教师资格考试笔试报名须知.doc",
+     "url": "https://jwc.xzit.edu.cn/_upload/article/files/07/31/02e428b64a24b900da83345b827c/b0497bf5-cecf-4d29-a576-ebf608a64b73.doc"
+    }
+   ],
+   "actionUrl": "https://jwc.xzit.edu.cn/2679/list.htm",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T04:23:50.644Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b8317cc82f732bcf",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4132011998",
+   "title": "土木工程学院关于开展2026-2027学年第2学期教材选用结果公示",
+   "url": "https://tmxy.xzit.edu.cn/33/47/c2156a209735/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：土木工程学院26-27-2教材征订汇总表.pdf",
+     "url": "https://tmxy.xzit.edu.cn/_upload/article/files/c4/5d/a265822e4d70a9eede7cda40404e/24c2271e-c1e4-450b-844d-ae1180439eea.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T08:24:32.503Z",
+   "unit": "土木工程学院"
+  },
+  {
    "id": "461655cb9fd37eff",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -117,7 +216,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:34.722Z",
-   "unit": "教务"
+   "unit": "教务",
+   "deadline": "2027-03-28"
   },
   {
    "id": "e0cd3ee5500c2e63",
@@ -162,7 +262,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:34.722Z",
-   "unit": "教务"
+   "unit": "教务",
+   "deadline": "2026-12-31"
   },
   {
    "id": "a52b80f928cd30c4",
@@ -210,34 +311,79 @@
    "unit": "教务"
   },
   {
-   "id": "4132011998:b63e50fc140b5ea7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "ab51a0d303b25725",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
    "school": "4132011998",
-   "title": "学籍管理",
-   "url": "https://jwc.xzit.edu.cn/xjgl/list.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:34.722Z",
-   "unit": "教务"
-  },
-  {
-   "id": "27beb04140c8f1c5",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132011998",
-   "title": "毕业设计",
-   "url": "https://jwc.xzit.edu.cn/570/list.htm",
-   "date": null,
+   "title": "机电工程学院26-27-1学期转专业报名资格名单公示",
+   "url": "https://jdxy.xzit.edu.cn/2f/be/c1125a208830/page.htm",
+   "date": "2026-11-27",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:34.722Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-29T06:26:34.421Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "634b6bc1835f9131",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "4132011998",
+   "title": "2026级机械专业硕士研究生2026-2027-1学期教材选用结果公示",
+   "url": "https://jdxy.xzit.edu.cn/28/ef/c1125a207087/page.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:34.421Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "fff54ce66511ff8b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "4132011998",
+   "title": "2026-2027-1学期机电学院教材征订公示",
+   "url": "https://jdxy.xzit.edu.cn/27/b8/c1125a206776/page.htm",
+   "date": "2026-07-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:34.421Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "94cfa8270c3124dc",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "4132011998",
+   "title": "暑期中小学 5 天科创营收费标准公示",
+   "url": "https://jdxy.xzit.edu.cn/27/51/c1125a206673/page.htm",
+   "date": "2026-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:34.421Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "4761ac98a8b2144d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4132011998",
+   "title": "关于举办第二十届青年教师教学竞赛动员及经验交流会的通知",
+   "url": "https://hxxy.xzit.edu.cn/1c/ac/c719a203948/page.htm",
+   "date": "2026-03-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:34.421Z",
+   "unit": "化学学院"
   },
   {
    "id": "129398e6f811958c",
@@ -270,17 +416,32 @@
    "unit": "教务"
   },
   {
-   "id": "a79484a3e4c5f3ad",
+   "id": "27beb04140c8f1c5",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4132011998",
-   "title": "毕业设计 (论文)管理系统",
-   "url": "https://vgms.fanyu.com",
+   "title": "毕业设计",
+   "url": "https://jwc.xzit.edu.cn/570/list.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:34.722Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4132011998:b63e50fc140b5ea7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011998",
+   "title": "学籍管理",
+   "url": "https://jwc.xzit.edu.cn/xjgl/list.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:34.722Z",
    "unit": "教务"
   },
@@ -311,6 +472,21 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:34.722Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a79484a3e4c5f3ad",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011998",
+   "title": "毕业设计 (论文)管理系统",
+   "url": "https://vgms.fanyu.com",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:34.722Z",
    "unit": "教务"
   }
