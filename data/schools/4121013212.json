@@ -3,7 +3,7 @@
  "name": "大连医科大学中山学院",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-30T17:33:47.797Z",
+ "generatedAt": "2026-12-30T23:07:01.983Z",
  "total": 10,
  "bySource": [
   {
@@ -33,7 +33,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-30T01:41:03.613Z",
+   "checkedAt": "2026-12-30T23:01:29.476Z",
    "lastSuccessAt": "2026-12-28T11:23:19.240Z",
    "outcome": "network",
    "status": null,
@@ -42,42 +42,27 @@
  },
  "items": [
   {
-   "id": "1a1019d8fa21df08",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4121013212",
-   "title": "2025-2026年第二学期优秀学生奖学金公示名单",
-   "url": "https://www.dmuzs.edu.cn/info/1037/13321.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:19.246Z",
-   "unit": "教务"
-  },
-  {
-   "id": "9a050520ef5c580e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4121013212",
-   "title": "2025-2026学年退役士兵国家助学金公示名单",
-   "url": "https://www.dmuzs.edu.cn/info/1037/13301.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:19.246Z",
-   "unit": "教务"
-  },
-  {
    "id": "b9d4134f16612352",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4121013212",
    "title": "2025-2026学年国家励志奖学金公示名单",
    "url": "https://www.dmuzs.edu.cn/info/1037/13331.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:19.246Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1a1019d8fa21df08",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013212",
+   "title": "2025-2026年第二学期优秀学生奖学金公示名单",
+   "url": "https://www.dmuzs.edu.cn/info/1037/13321.htm",
    "date": "2026-10-19",
    "tag": null,
    "category": null,
@@ -102,6 +87,21 @@
    "unit": "教务"
   },
   {
+   "id": "9a050520ef5c580e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013212",
+   "title": "2025-2026学年退役士兵国家助学金公示名单",
+   "url": "https://www.dmuzs.edu.cn/info/1037/13301.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:19.246Z",
+   "unit": "教务"
+  },
+  {
    "id": "ce24129f49435216",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -109,22 +109,6 @@
    "title": "2026年下半年医学英语水平考试纸笔考试报名通知",
    "url": "https://www.dmuzs.edu.cn/info/1037/13221.htm",
    "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:19.246Z",
-   "unit": "教务",
-   "deadline": "2026-10-23"
-  },
-  {
-   "id": "49004598782108d6",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4121013212",
-   "title": "2026年下半年全国计算机等级考试考生注意事项",
-   "url": "https://www.dmuzs.edu.cn/info/1037/13121.htm",
-   "date": "2026-09-14",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -144,6 +128,21 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:19.246Z",
+   "unit": "教务"
+  },
+  {
+   "id": "49004598782108d6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013212",
+   "title": "2026年下半年全国计算机等级考试考生注意事项",
+   "url": "https://www.dmuzs.edu.cn/info/1037/13121.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:19.246Z",
    "unit": "教务"
   },
@@ -175,8 +174,7 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:19.246Z",
-   "unit": "教务",
-   "deadline": "2026-09-28"
+   "unit": "教务"
   },
   {
    "id": "4121013212:e4a082baea42a2d3",
@@ -191,8 +189,7 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:19.246Z",
-   "unit": "教务",
-   "deadline": "2026-09-21"
+   "unit": "教务"
   }
  ]
 }

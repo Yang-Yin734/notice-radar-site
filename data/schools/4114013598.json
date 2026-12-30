@@ -3,7 +3,7 @@
  "name": "晋中健康学院",
  "province": "山西省",
  "city": "晋中市",
- "generatedAt": "2026-12-30T17:33:34.371Z",
+ "generatedAt": "2026-12-30T23:07:01.983Z",
  "total": 10,
  "bySource": [
   {
@@ -83,35 +83,35 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-30T01:36:46.459Z",
-   "lastSuccessAt": "2026-12-28T11:23:12.897Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T22:57:00.282Z",
+   "lastSuccessAt": "2026-12-30T22:57:00.282Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   },
   "med-tzgg": {
    "name": "医学技术学院·通知公告",
-   "checkedAt": "2026-12-30T01:36:35.672Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T22:56:58.233Z",
+   "lastSuccessAt": "2026-12-30T22:56:58.233Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   },
   "kyxy-tzgg": {
    "name": "康养学院·通知公告",
-   "checkedAt": "2026-12-30T01:36:35.672Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T22:56:58.233Z",
+   "lastSuccessAt": "2026-12-30T22:56:58.233Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 26
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-30T01:36:35.672Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T22:56:58.233Z",
+   "lastSuccessAt": "2026-12-30T22:56:58.233Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   }
  },
  "items": [
@@ -122,16 +122,18 @@
    "school": "4114013598",
    "title": "关于做好2026-2027学年第一学期期末考试工作的通知",
    "url": "https://yjxy.jzjkxy.com/detail/tzgg/767535.html",
-   "date": "2026-12-22",
+   "date": "2026-12-24",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "马克思主义学院·通知公告"
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-22T06:21:44.526Z",
+   "firstSeenAt": "2026-12-30T22:56:58.284Z",
    "unit": "医学技术学院"
   },
   {
-   "id": "e588af123b9d1dc9",
+   "id": "dd1d9b245ad965ca",
    "sourceId": "kyxy-tzgg",
    "sourceName": "康养学院·通知公告",
    "school": "4114013598",
@@ -142,11 +144,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.947Z",
+   "firstSeenAt": "2026-12-30T22:56:58.284Z",
    "unit": "康养学院"
   },
   {
-   "id": "bfb95e2516709048",
+   "id": "6169945e0b4f1633",
    "sourceId": "kyxy-tzgg",
    "sourceName": "康养学院·通知公告",
    "school": "4114013598",
@@ -157,11 +159,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.947Z",
+   "firstSeenAt": "2026-12-30T22:56:58.284Z",
    "unit": "康养学院"
   },
   {
-   "id": "6d1cb8204b55848e",
+   "id": "c5faa1880a77891f",
    "sourceId": "kyxy-tzgg",
    "sourceName": "康养学院·通知公告",
    "school": "4114013598",
@@ -171,12 +173,18 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件.docx (44.92 K)",
+     "url": "https://wjbobs.hope55.com/db/UploadFile/2026/11/16/3f082655-1a19-458d-9dc3-629e8b96adef.docx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.947Z",
+   "firstSeenAt": "2026-12-30T22:56:58.284Z",
    "unit": "康养学院"
   },
   {
-   "id": "fdd872331f2e429e",
+   "id": "7f245ff8b95e0d85",
    "sourceId": "med-tzgg",
    "sourceName": "医学技术学院·通知公告",
    "school": "4114013598",
@@ -187,7 +195,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:13.947Z",
+   "firstSeenAt": "2026-12-30T22:56:58.284Z",
    "unit": "医学技术学院"
   },
   {
@@ -202,7 +210,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-19T08:21:12.173Z",
+   "firstSeenAt": "2026-12-30T22:56:58.284Z",
    "unit": "康养学院"
   },
   {
