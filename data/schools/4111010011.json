@@ -3,17 +3,17 @@
  "name": "北京工商大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-30T01:48:09.369Z",
- "total": 62,
+ "generatedAt": "2026-12-30T06:38:08.638Z",
+ "total": 63,
  "bySource": [
-  {
-   "sourceId": "sports-tzgg",
-   "sourceName": "体育教学部·通知公告",
-   "count": 7
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
    "count": 7
   },
   {
@@ -76,7 +76,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "体育教学部",
@@ -176,6 +176,35 @@
   }
  },
  "items": [
+  {
+   "id": "9f6642c9ee4c16ac",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010011",
+   "title": "关于做好2027届本科生毕业论文（设计）前期工作的通知",
+   "url": "https://jwc.btbu.edu.cn/jwkw/bylw/ba598db6f8d84016908a662288896160.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：北京工商大学全日制本科生毕业论文（设计）管理办法 .pdf",
+     "url": "https://jwc.btbu.edu.cn/docs//2026-12/8fec4289ac5d4cf6a0c489e976bed460.pdf"
+    },
+    {
+     "name": "附件2：关于学校2027届本科毕业生毕业论文（设计）工作开展前需核查调整的事项.pdf",
+     "url": "https://jwc.btbu.edu.cn/docs//2026-12/1cb4d54b32604d4d816dc84623469ced.pdf"
+    },
+    {
+     "name": "附件3：毕设操作说明-前期互选操作.docx",
+     "url": "https://jwc.btbu.edu.cn/docs//2026-12/924a0ae30cd34f68bf4091085baaebfc.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T06:20:12.696Z",
+   "unit": "教务"
+  },
   {
    "id": "84c9b99518341a03",
    "sourceId": "sports-tzgg",
