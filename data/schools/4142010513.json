@@ -3,7 +3,7 @@
  "name": "湖北师范大学",
  "province": "湖北省",
  "city": "黄石市",
- "generatedAt": "2026-12-30T01:50:29.874Z",
+ "generatedAt": "2026-12-30T09:25:14.031Z",
  "total": 56,
  "bySource": [
   {
@@ -19,7 +19,7 @@
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学化工学院·通知公告",
-   "count": 14
+   "count": 12
   },
   {
    "sourceId": "literature-tzgg",
@@ -29,12 +29,12 @@
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理与电子科学学院·通知公告",
-   "count": 7
+   "count": 8
   },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
-   "count": 4
+   "count": 5
   },
   {
    "sourceId": "chem-tzgg",
@@ -44,14 +44,6 @@
  ],
  "units": [
   {
-   "id": "化学化工学院",
-   "name": "化学化工学院",
-   "sources": [
-    "化学化工学院·通知公告"
-   ],
-   "count": 14
-  },
-  {
    "id": "经济管理与法学院",
    "name": "经济管理与法学院",
    "sources": [
@@ -60,12 +52,20 @@
    "count": 14
   },
   {
+   "id": "化学化工学院",
+   "name": "化学化工学院",
+   "sources": [
+    "化学化工学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "物理与电子科学学院",
    "name": "物理与电子科学学院",
    "sources": [
     "物理与电子科学学院·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "教务",
@@ -97,7 +97,7 @@
    "sources": [
     "数学与统计学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -147,59 +147,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:50:27.775Z",
-   "lastSuccessAt": "2026-12-14T04:06:46.169Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:21:40.673Z",
+   "lastSuccessAt": "2026-12-30T09:21:40.673Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "literature-tzgg": {
    "name": "文学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:26.570Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:21:36.064Z",
+   "lastSuccessAt": "2026-12-30T09:21:36.064Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   },
   "chemeng-tzgg": {
    "name": "化学化工学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:26.570Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:21:36.064Z",
+   "lastSuccessAt": "2026-12-30T09:21:36.064Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "law-tzgg": {
    "name": "经济管理与法学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:26.570Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:21:36.064Z",
+   "lastSuccessAt": "2026-12-30T09:21:36.064Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "chem-tzgg": {
    "name": "电气工程与自动化学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:26.570Z",
-   "lastSuccessAt": "2026-12-26T22:50:26.570Z",
+   "checkedAt": "2026-12-30T09:21:36.064Z",
+   "lastSuccessAt": "2026-12-30T09:21:36.064Z",
    "outcome": "ok",
    "status": 200,
    "items": 13
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:26.570Z",
-   "lastSuccessAt": "2026-12-26T22:50:26.570Z",
+   "checkedAt": "2026-12-30T09:21:36.064Z",
+   "lastSuccessAt": "2026-12-30T09:21:36.064Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "physics-tzgg": {
    "name": "物理与电子科学学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:26.570Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:21:36.064Z",
+   "lastSuccessAt": "2026-12-30T09:21:36.064Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
@@ -215,8 +215,26 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2027-01-20",
+   "attachments": [
+    {
+     "name": "附件1.在校学籍证明.docx",
+     "url": "https://news.hbnu.edu.cn/_upload/article/files/3b/a6/dc3d7f9249c2835c41e191bd3e66/c9068756-7baa-4f34-92bf-2ad78cc75e65.docx"
+    },
+    {
+     "name": "附件2.中小学教师资格考试网上报名及缴费流程图.docx",
+     "url": "https://news.hbnu.edu.cn/_upload/article/files/3b/a6/dc3d7f9249c2835c41e191bd3e66/e0b03ee7-2311-414e-a932-bd83ba361d21.docx"
+    },
+    {
+     "name": "附件3.中小学教师资格考试报名在线支付方式.docx",
+     "url": "https://news.hbnu.edu.cn/_upload/article/files/3b/a6/dc3d7f9249c2835c41e191bd3e66/5b97b9e0-bd49-4b3b-b5a0-decc11d273ad.docx"
+    },
+    {
+     "name": "附件4.湖北省中小学教师资格考试笔试与面试科目对应一览表.docx",
+     "url": "https://news.hbnu.edu.cn/_upload/article/files/3b/a6/dc3d7f9249c2835c41e191bd3e66/f11785f4-6c71-4481-8aa8-27cdea11e12d.docx"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T08:25:26.617Z",
+   "firstSeenAt": "2026-12-30T09:21:40.711Z",
    "unit": "教务"
   },
   {
@@ -231,23 +249,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-18T02:26:06.345Z",
+   "firstSeenAt": "2026-12-30T09:21:40.711Z",
    "unit": "教务"
-  },
-  {
-   "id": "0ce5df249098ebfe",
-   "sourceId": "law-tzgg",
-   "sourceName": "经济管理与法学院·通知公告",
-   "school": "4142010513",
-   "title": "关于拟将杨智涵同志转为中共正式党员的公示",
-   "url": "https://emc.hbnu.edu.cn/2026/1209/c2661a204086/page.htm",
-   "date": "2026-12-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
-   "unit": "经济管理与法学院"
   },
   {
    "id": "2c2551d12dffec60",
@@ -261,22 +264,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
-   "unit": "经济管理与法学院"
-  },
-  {
-   "id": "7d9b9d6d69ee697c",
-   "sourceId": "law-tzgg",
-   "sourceName": "经济管理与法学院·通知公告",
-   "school": "4142010513",
-   "title": "关于拟将黄佳亿同志转为中共正式党员的公示",
-   "url": "https://emc.hbnu.edu.cn/2026/1209/c2661a204084/page.htm",
-   "date": "2026-12-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "经济管理与法学院"
   },
   {
@@ -291,7 +279,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
+   "unit": "经济管理与法学院"
+  },
+  {
+   "id": "7d9b9d6d69ee697c",
+   "sourceId": "law-tzgg",
+   "sourceName": "经济管理与法学院·通知公告",
+   "school": "4142010513",
+   "title": "关于拟将黄佳亿同志转为中共正式党员的公示",
+   "url": "https://emc.hbnu.edu.cn/2026/1209/c2661a204084/page.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
+   "unit": "经济管理与法学院"
+  },
+  {
+   "id": "0ce5df249098ebfe",
+   "sourceId": "law-tzgg",
+   "sourceName": "经济管理与法学院·通知公告",
+   "school": "4142010513",
+   "title": "关于拟将杨智涵同志转为中共正式党员的公示",
+   "url": "https://emc.hbnu.edu.cn/2026/1209/c2661a204086/page.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "经济管理与法学院"
   },
   {
@@ -306,7 +324,32 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "f042f753a2de2c05",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4142010513",
+   "title": "关于开展2026—2027学年“美峰助学金”评选工作的通知",
+   "url": "https://chem.hbnu.edu.cn/2026/1201/c6355a203667/page.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "化学化工学院“美峰助学金”申请表",
+     "url": "https://chem.hbnu.edu.cn/_upload/article/files/37/d5/3635ab9f431f9a91053ce66b9fd4/e5e3391a-ee25-4afd-82b9-e75674e3838f.docx"
+    },
+    {
+     "name": "化学化工学院2026-2027学年美峰助学金申请情况一览表",
+     "url": "https://chem.hbnu.edu.cn/_upload/article/files/37/d5/3635ab9f431f9a91053ce66b9fd4/928376f1-b669-48a2-b48c-b42b1c1f7561.xls"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "化学化工学院"
   },
   {
@@ -321,23 +364,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "经济管理与法学院"
-  },
-  {
-   "id": "f042f753a2de2c05",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4142010513",
-   "title": "关于开展2026—2027学年“美峰助学金”评选工作的通知",
-   "url": "https://chem.hbnu.edu.cn/2026/1201/c6355a203667/page.htm",
-   "date": "2026-12-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
-   "unit": "化学化工学院"
   },
   {
    "id": "3f847073b13fc254",
@@ -350,8 +378,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "文学院团校第十八期入团积极分子培训班结业学员及“优秀学员”名单.xlsx",
+     "url": "https://chl.hbnu.edu.cn/_upload/article/files/52/46/e59937b24c199ffddeb9231c91fc/553689a0-aeb9-4426-a6b5-0d7b1e1853b8.xlsx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "文学院"
   },
   {
@@ -366,7 +400,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "化学化工学院"
   },
   {
@@ -381,7 +415,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "经济管理与法学院"
   },
   {
@@ -395,8 +429,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "陈剑梅等8名同志预备党员拟转正情况一览表（学生）",
+     "url": "https://chem.hbnu.edu.cn/_upload/article/files/c5/f8/9dfee47b4061900e7d7da1b7cf21/f72e234b-25dc-4052-b224-b625b4e2c6ec.pdf"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "化学化工学院"
   },
   {
@@ -411,7 +451,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "文学院"
   },
   {
@@ -426,7 +466,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "化学化工学院"
   },
   {
@@ -441,7 +481,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "化学化工学院"
   },
   {
@@ -456,37 +496,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
-   "unit": "经济管理与法学院"
-  },
-  {
-   "id": "3e81519a148d9753",
-   "sourceId": "law-tzgg",
-   "sourceName": "经济管理与法学院·通知公告",
-   "school": "4142010513",
-   "title": "经济管理与法学院关于2026年本科国家助学金评定结果的公示",
-   "url": "https://emc.hbnu.edu.cn/2026/1102/c2661a201854/page.htm",
-   "date": "2026-11-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
-   "unit": "经济管理与法学院"
-  },
-  {
-   "id": "82b71846a82cc8a9",
-   "sourceId": "law-tzgg",
-   "sourceName": "经济管理与法学院·通知公告",
-   "school": "4142010513",
-   "title": "经济管理与法学院关于2026年本科国家励志奖学金评定结果的公示",
-   "url": "https://emc.hbnu.edu.cn/2026/1102/c2661a201857/page.htm",
-   "date": "2026-11-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "经济管理与法学院"
   },
   {
@@ -501,8 +511,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "化学化工学院"
+  },
+  {
+   "id": "82b71846a82cc8a9",
+   "sourceId": "law-tzgg",
+   "sourceName": "经济管理与法学院·通知公告",
+   "school": "4142010513",
+   "title": "经济管理与法学院关于2026年本科国家励志奖学金评定结果的公示",
+   "url": "https://emc.hbnu.edu.cn/2026/1102/c2661a201857/page.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
+   "unit": "经济管理与法学院"
+  },
+  {
+   "id": "3e81519a148d9753",
+   "sourceId": "law-tzgg",
+   "sourceName": "经济管理与法学院·通知公告",
+   "school": "4142010513",
+   "title": "经济管理与法学院关于2026年本科国家助学金评定结果的公示",
+   "url": "https://emc.hbnu.edu.cn/2026/1102/c2661a201854/page.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
+   "unit": "经济管理与法学院"
   },
   {
    "id": "5220ffd1d532c968",
@@ -516,7 +556,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "化学化工学院"
   },
   {
@@ -531,23 +571,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "经济管理与法学院"
-  },
-  {
-   "id": "ad59235bb5bfdcce",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4142010513",
-   "title": "关于拟确定姚超超同志为党员发展对象的公示",
-   "url": "https://chem.hbnu.edu.cn/2026/1026/c6355a201317/page.htm",
-   "date": "2026-10-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
-   "unit": "化学化工学院"
   },
   {
    "id": "b0874aa575315c5b",
@@ -561,7 +586,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "ad59235bb5bfdcce",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4142010513",
+   "title": "关于拟确定姚超超同志为党员发展对象的公示",
+   "url": "https://chem.hbnu.edu.cn/2026/1026/c6355a201317/page.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "化学化工学院"
   },
   {
@@ -592,7 +632,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "化学化工学院"
   },
   {
@@ -607,23 +647,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "物理与电子科学学院"
-  },
-  {
-   "id": "3a1a5024e6717bd7",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4142010513",
-   "title": "化学化工学院2025-2026学年研究生国家奖学金增补拟推荐人选的公示",
-   "url": "https://chem.hbnu.edu.cn/2026/1019/c6355a200991/page.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
-   "unit": "化学化工学院"
   },
   {
    "id": "626936d98d17632a",
@@ -636,24 +661,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-10-23",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
-   "unit": "化学化工学院"
-  },
-  {
-   "id": "acd3c8fdc4bbb0d7",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4142010513",
-   "title": "化学化工学院2025-2026学年研究生单项奖学金推荐结果的公示",
-   "url": "https://chem.hbnu.edu.cn/2026/1019/c6355a200992/page.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "化学化工学院"
   },
   {
@@ -668,7 +677,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "物理与电子科学学院"
   },
   {
@@ -683,7 +692,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "经济管理与法学院"
   },
   {
@@ -698,7 +707,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "物理与电子科学学院"
   },
   {
@@ -713,7 +722,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "物理与电子科学学院"
   },
   {
@@ -727,8 +736,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "文学院团校第十七期入团积极分子培训班结业学员及“优秀学员”名单.xlsx",
+     "url": "https://chl.hbnu.edu.cn/_upload/article/files/1d/f3/f00e08cf4d35b840ebca3bae8535/2d565d66-77b7-4e5a-a7ec-1f42a7c49c5a.xlsx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "文学院"
   },
   {
@@ -747,6 +762,21 @@
    "unit": "教务"
   },
   {
+   "id": "93ad2699a0ea0fdc",
+   "sourceId": "law-tzgg",
+   "sourceName": "经济管理与法学院·通知公告",
+   "school": "4142010513",
+   "title": "经济管理与法学院2026届毕业生毕业资格、学位资格审核结果的公示",
+   "url": "https://emc.hbnu.edu.cn/2026/0610/c2661a195692/page.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
+   "unit": "经济管理与法学院"
+  },
+  {
    "id": "48255b9621c11ace",
    "sourceId": "law-tzgg",
    "sourceName": "经济管理与法学院·通知公告",
@@ -758,23 +788,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
-   "unit": "经济管理与法学院"
-  },
-  {
-   "id": "93ad2699a0ea0fdc",
-   "sourceId": "law-tzgg",
-   "sourceName": "经济管理与法学院·通知公告",
-   "school": "4142010513",
-   "title": "经济管理与法学院2026届毕业生毕业资格、学位资格审核结果的公示",
-   "url": "https://emc.hbnu.edu.cn/2026/0610/c2661a195692/page.htm",
-   "date": "2026-06-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-06-12",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "经济管理与法学院"
   },
   {
@@ -789,7 +803,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "物理与电子科学学院"
   },
   {
@@ -804,7 +818,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "数学与统计学院"
   },
   {
@@ -819,7 +833,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "文学院"
   },
   {
@@ -834,7 +848,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "电气工程与自动化学院"
   },
   {
@@ -848,24 +862,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-04-30",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
-   "unit": "电气工程与自动化学院"
-  },
-  {
-   "id": "3896682339d546c1",
-   "sourceId": "chem-tzgg",
-   "sourceName": "电气工程与自动化学院·通知公告",
-   "school": "4142010513",
-   "title": "2026年湖北师范大学电气工程与自动化学院硕士研究生招生考试进入复试调剂考生名单公示",
-   "url": "https://dqxy.hbnu.edu.cn/2026/0410/c1759a192447/page.htm",
-   "date": "2026-04-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "电气工程与自动化学院"
   },
   {
@@ -880,7 +878,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
+   "unit": "电气工程与自动化学院"
+  },
+  {
+   "id": "3896682339d546c1",
+   "sourceId": "chem-tzgg",
+   "sourceName": "电气工程与自动化学院·通知公告",
+   "school": "4142010513",
+   "title": "2026年湖北师范大学电气工程与自动化学院硕士研究生招生考试进入复试调剂考生名单公示",
+   "url": "https://dqxy.hbnu.edu.cn/2026/0410/c1759a192447/page.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "电气工程与自动化学院"
   },
   {
@@ -895,7 +908,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "数学与统计学院"
   },
   {
@@ -909,8 +922,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "文学院“洪湖一泰奖学金”评选办法（修订）.pdf",
+     "url": "https://chl.hbnu.edu.cn/_upload/article/files/d8/98/a048d72f404b96c1c300913efc77/cf8b8506-dd61-4967-86b2-d25205457cf1.pdf"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "文学院"
   },
   {
@@ -925,7 +944,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "数学与统计学院"
   },
   {
@@ -940,7 +959,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "电气工程与自动化学院"
   },
   {
@@ -955,7 +974,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "物理与电子科学学院"
   },
   {
@@ -984,8 +1003,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "文学院团校第十六期入团积极分子培训班结业学员及“优秀学员”名单.xlsx",
+     "url": "https://chl.hbnu.edu.cn/_upload/article/files/9c/df/fe6ea4614d12a866e27a5bee347c/92df651a-e9d1-496a-9dc8-b2c13701221b.xlsx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "文学院"
   },
   {
@@ -1015,7 +1040,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "数学与统计学院"
   },
   {
@@ -1030,7 +1055,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "经济管理与法学院"
   },
   {
@@ -1045,7 +1070,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:09.478Z",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
+   "unit": "物理与电子科学学院"
+  },
+  {
+   "id": "87b8e2a34f9fde4a",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010513",
+   "title": "第十一届全国大学生能源经济学术创意大赛湖北师范大学获奖名单公示",
+   "url": "https://math.hbnu.edu.cn/2025/0329/c233a175568/page.htm",
+   "date": "2025-03-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "50d975220e7a0e67",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子科学学院·通知公告",
+   "school": "4142010513",
+   "title": "2025年物电学院研究生招生考试总评成绩登记表（一志愿）",
+   "url": "https://phy.hbnu.edu.cn/2025/0321/c4456a175189/page.htm",
+   "date": "2025-03-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:36.096Z",
    "unit": "物理与电子科学学院"
   }
  ]

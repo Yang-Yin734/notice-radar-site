@@ -3,28 +3,23 @@
  "name": "浙江师范大学行知学院",
  "province": "浙江省",
  "city": "金华市",
- "generatedAt": "2026-12-30T04:39:26.400Z",
- "total": 34,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 27,
  "bySource": [
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院、马克思主义学院·通知公告",
-   "count": 10
-  },
-  {
-   "sourceId": "science-tzgg",
-   "sourceName": "理学院·通知公告",
-   "count": 5
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 12
+   "count": 11
   },
   {
    "sourceId": "engineering-tzgg",
    "sourceName": "工学院·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院、马克思主义学院·通知公告",
+   "count": 9
   },
   {
    "sourceId": "jcb-tzgg",
@@ -39,7 +34,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 12
+   "count": 11
   },
   {
    "id": "法学院、马克思主义学院",
@@ -47,7 +42,7 @@
    "sources": [
     "法学院、马克思主义学院·通知公告"
    ],
-   "count": 10
+   "count": 9
   },
   {
    "id": "公共基础学院",
@@ -58,20 +53,18 @@
    "count": 5
   },
   {
-   "id": "理学院",
-   "name": "理学院",
-   "sources": [
-    "理学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "工学院",
    "name": "工学院",
    "sources": [
     "工学院·通知公告"
    ],
    "count": 2
+  },
+  {
+   "id": "理学院",
+   "name": "理学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "商学院",
@@ -170,36 +163,6 @@
  },
  "items": [
   {
-   "id": "3eb0b0a26b3a8913",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院、马克思主义学院·通知公告",
-   "school": "4133013276",
-   "title": "2026年度教师教学工作业绩考核结果公示",
-   "url": "https://fxy.zjxz.edu.cn/2026/1230/c860a30057/page.htm",
-   "date": "2026-12-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T04:24:16.521Z",
-   "unit": "法学院、马克思主义学院"
-  },
-  {
-   "id": "02fd93649c0ed38d",
-   "sourceId": "science-tzgg",
-   "sourceName": "理学院·通知公告",
-   "school": "4133013276",
-   "title": "理学院2027届浙江省优秀毕业生及行知学院优秀毕业生拟推荐名单公示",
-   "url": "https://lxy.zjxz.edu.cn/2026/1223/c911a29986/page.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T08:25:15.774Z",
-   "unit": "理学院"
-  },
-  {
    "id": "16522fee8d77026f",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -211,7 +174,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T06:23:39.820Z",
+   "firstSeenAt": "2026-12-28T11:23:42.124Z",
    "unit": "教务"
   },
   {
@@ -226,7 +189,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T04:23:17.264Z",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
    "unit": "工学院"
   },
   {
@@ -241,7 +204,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-28T11:23:42.124Z",
    "unit": "教务"
   },
   {
@@ -256,7 +219,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-28T11:23:42.124Z",
    "unit": "教务"
   },
   {
@@ -271,7 +234,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-28T11:23:42.124Z",
    "unit": "教务"
   },
   {
@@ -286,7 +249,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-28T11:23:42.124Z",
    "unit": "教务"
   },
   {
@@ -301,7 +264,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-28T11:23:42.124Z",
    "unit": "教务"
   },
   {
@@ -316,24 +279,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
-   "unit": "教务",
-   "deadline": "2027-01-27"
-  },
-  {
-   "id": "167d4bf448b7cf45",
-   "sourceId": "science-tzgg",
-   "sourceName": "理学院·通知公告",
-   "school": "4133013276",
-   "title": "关于拟吸收韩杰杰等17名同志为中共正式党员的公示",
-   "url": "https://lxy.zjxz.edu.cn/2026/1124/c911a29235/page.htm",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
-   "unit": "理学院"
+   "firstSeenAt": "2026-12-28T11:23:42.124Z",
+   "unit": "教务"
   },
   {
    "id": "e0e5549204f32a3f",
@@ -347,38 +294,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
-   "unit": "教务",
-   "deadline": "2026-11-26"
-  },
-  {
-   "id": "4c0b5693d8d38954",
-   "sourceId": "science-tzgg",
-   "sourceName": "理学院·通知公告",
-   "school": "4133013276",
-   "title": "浙江师范大学行知学院理学院2025—2026学年学院励志奖学金拟推荐名单的公示",
-   "url": "https://lxy.zjxz.edu.cn/2026/1118/c911a29194/page.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
-   "unit": "理学院"
-  },
-  {
-   "id": "8080b2e6fa2f0013",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4133013276",
-   "title": "2026年下半年浙江省高校计算机等级考试考前温馨提示",
-   "url": "https://www.zjxz.edu.cn/2026/1112/c36a29147/page.htm",
-   "date": "2026-11-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-28T11:23:42.124Z",
    "unit": "教务"
   },
   {
@@ -393,7 +309,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-28T11:23:42.124Z",
    "unit": "教务"
   },
   {
@@ -408,37 +324,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-28T11:23:42.124Z",
    "unit": "教务"
   },
   {
-   "id": "27bb13e540f5a616",
-   "sourceId": "science-tzgg",
-   "sourceName": "理学院·通知公告",
+   "id": "8080b2e6fa2f0013",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4133013276",
-   "title": "浙江师范大学行知学院理学院关于2026-2027学年国家助学金名单的公示",
-   "url": "https://lxy.zjxz.edu.cn/2026/1112/c911a29155/page.htm",
+   "title": "2026年下半年浙江省高校计算机等级考试考前温馨提示",
+   "url": "https://www.zjxz.edu.cn/2026/1112/c36a29147/page.htm",
    "date": "2026-11-12",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
-   "unit": "理学院"
-  },
-  {
-   "id": "de9039092aaed138",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4133013276",
-   "title": "关于做好2027届毕业生电子图像和学籍信息核对的通知",
-   "url": "https://www.zjxz.edu.cn/2026/1106/c36a29049/page.htm",
-   "date": "2026-11-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:02.309Z",
+   "firstSeenAt": "2026-12-28T11:23:42.124Z",
    "unit": "教务"
   },
   {
@@ -453,7 +354,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
    "unit": "工学院"
   },
   {
@@ -468,7 +369,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -483,7 +384,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -498,7 +399,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -513,7 +414,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -528,7 +429,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -543,7 +444,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -564,7 +465,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
    "unit": "公共基础学院"
   },
   {
@@ -579,7 +480,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
    "unit": "公共基础学院"
   },
   {
@@ -594,7 +495,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -609,7 +510,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
    "unit": "法学院、马克思主义学院"
   },
   {
@@ -624,23 +525,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
    "unit": "公共基础学院"
-  },
-  {
-   "id": "6d2bf9a6d60edf8f",
-   "sourceId": "science-tzgg",
-   "sourceName": "理学院·通知公告",
-   "school": "4133013276",
-   "title": "理学院关于做好2026届提前批本科毕业设计（论文）工作的通知",
-   "url": "https://lxy.zjxz.edu.cn/2025/0929/c911a24906/page.htm",
-   "date": "2025-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:28.778Z",
-   "unit": "理学院"
   },
   {
    "id": "ae653bbe5fbd2427",

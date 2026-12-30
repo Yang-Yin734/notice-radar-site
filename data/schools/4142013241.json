@@ -3,29 +3,9 @@
  "name": "武昌工学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-30T04:40:35.839Z",
- "total": 32,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 7,
  "bySource": [
-  {
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "count": 12
-  },
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 1
-  },
-  {
-   "sourceId": "ai-tzgg",
-   "sourceName": "信息与人工智能学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "education-tzgg",
-   "sourceName": "人文与教育学院·通知公告",
-   "count": 8
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -33,22 +13,6 @@
   }
  ],
  "units": [
-  {
-   "id": "会计学院",
-   "name": "会计学院",
-   "sources": [
-    "会计学院·通知公告"
-   ],
-   "count": 12
-  },
-  {
-   "id": "人文与教育学院",
-   "name": "人文与教育学院",
-   "sources": [
-    "人文与教育学院·通知公告"
-   ],
-   "count": 8
-  },
   {
    "id": "教务",
    "name": "教务",
@@ -58,24 +22,32 @@
    "count": 7
   },
   {
-   "id": "信息与人工智能学院",
-   "name": "信息与人工智能学院",
-   "sources": [
-    "信息与人工智能学院·通知公告"
-   ],
-   "count": 4
+   "id": "会计学院",
+   "name": "会计学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "人文与教育学院",
+   "name": "人文与教育学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "体育学院",
    "name": "体育学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "信息与人工智能学院",
+   "name": "信息与人工智能学院",
    "sources": [],
    "count": 0
   },
@@ -142,405 +114,27 @@
  },
  "items": [
   {
-   "id": "73aad7e1986749e9",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4142013241",
-   "title": "关于公布我院专利代理服务机构备案名单的公示",
-   "url": "https://kj.wuit.cn/info/1015/19325.htm",
-   "date": "2026-12-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T04:28:43.358Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "5cb62743c4385343",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142013241",
-   "title": "关于2026-2027学年第一学期期末考试巡查工作的安排",
-   "url": "https://pgb.wuit.cn/info/1066/9041.htm",
-   "date": "2026-12-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T02:28:09.782Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "08977ef03e47935b",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4142013241",
-   "title": "关于会计学院2026年度年终考核优秀教职工名单的公示",
-   "url": "https://kj.wuit.cn/info/1015/19285.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T04:28:43.358Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "1b697eda589205ac",
-   "sourceId": "ai-tzgg",
-   "sourceName": "信息与人工智能学院·通知公告",
-   "school": "4142013241",
-   "title": "信息与人工智能学院2026年年度优秀和先进集体评选结果公示",
-   "url": "https://dq.wuit.cn/info/1033/23299.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T10:28:03.804Z",
-   "unit": "信息与人工智能学院"
-  },
-  {
-   "id": "c91afaedc5cd7179",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4142013241",
-   "title": "会计学院优秀毕业生胡薇：勤学善创，品牌兴农",
-   "url": "https://kj.wuit.cn/info/1009/19205.htm",
-   "date": "2026-12-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T02:26:23.867Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "e106ff9432fc4d37",
-   "sourceId": "education-tzgg",
-   "sourceName": "人文与教育学院·通知公告",
-   "school": "4142013241",
-   "title": "2027年全国大学生英语竞赛网上报名及武昌工学院初赛通知",
-   "url": "https://wyx.wuit.cn/info/1028/14230.htm",
-   "date": "2026-12-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-18T02:26:54.034Z",
-   "unit": "人文与教育学院"
-  },
-  {
-   "id": "48b83ce081b9a640",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4142013241",
-   "title": "关于2027年度湖北省自然科学基金项目拟推荐名单的公示",
-   "url": "https://kyc.wuit.cn/info/1048/8796.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T10:26:50.601Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "2b5eb2bbea7a45d5",
-   "sourceId": "ai-tzgg",
-   "sourceName": "信息与人工智能学院·通知公告",
-   "school": "4142013241",
-   "title": "武昌工学院2027年中国高校计算机大赛-团体程序设计天梯赛校内选拔赛结果公示",
-   "url": "https://dq.wuit.cn/info/1033/22629.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "武昌工学院2027年中国高校计算机大赛-团体程序设计天梯赛校内选拔赛结果公示.xlsx",
-     "url": "https://dq.wuit.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=741204777&wbfileid=9C342112FD64E4D0E667787C2AB99625"
-    }
-   ],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:34:04.387Z",
-   "unit": "信息与人工智能学院"
-  },
-  {
-   "id": "13fb071a4e72432d",
-   "sourceId": "ai-tzgg",
-   "sourceName": "信息与人工智能学院·通知公告",
-   "school": "4142013241",
-   "title": "关于武昌工学院第十四届大学生新一代信息通信科技大赛校内模拟赛结果的公示",
-   "url": "https://dq.wuit.cn/info/1033/22539.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "附件1：第十四届大学生新一代信息通信科技大赛校内模拟赛选拔结果公示表.xlsx",
-     "url": "https://dq.wuit.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=741204777&wbfileid=69D06F377AF04D9705B0EFF5628C5988"
-    }
-   ],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:34:04.387Z",
-   "unit": "信息与人工智能学院"
-  },
-  {
-   "id": "88c47521f76ac5d1",
-   "sourceId": "education-tzgg",
-   "sourceName": "人文与教育学院·通知公告",
-   "school": "4142013241",
-   "title": "人文与教育学院党总支第三次党代会代表候选人公示",
-   "url": "https://wyx.wuit.cn/info/1028/14130.htm",
-   "date": "2026-12-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:39.126Z",
-   "unit": "人文与教育学院"
-  },
-  {
-   "id": "824bc384c41000ce",
-   "sourceId": "education-tzgg",
-   "sourceName": "人文与教育学院·通知公告",
-   "school": "4142013241",
-   "title": "人文与教育学院关于拟评定2025-2026学年优秀学生奖学金的公示",
-   "url": "https://wyx.wuit.cn/info/1028/14070.htm",
-   "date": "2026-12-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:39.126Z",
-   "unit": "人文与教育学院"
-  },
-  {
-   "id": "d8ac24605a0db71e",
-   "sourceId": "education-tzgg",
-   "sourceName": "人文与教育学院·通知公告",
-   "school": "4142013241",
-   "title": "人文与教育学院关于拟评定2025-2026学年优秀学生、优秀学生干部、优秀学生标兵的公示",
-   "url": "https://wyx.wuit.cn/info/1028/14060.htm",
-   "date": "2026-12-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:39.126Z",
-   "unit": "人文与教育学院"
-  },
-  {
-   "id": "cbcb11a32bb968be",
-   "sourceId": "ai-tzgg",
-   "sourceName": "信息与人工智能学院·通知公告",
-   "school": "4142013241",
-   "title": "武昌工学院信息工程学院第十八届蓝桥杯大赛（电子类）校内选拔赛结果公示",
-   "url": "https://dq.wuit.cn/info/1033/22279.htm",
-   "date": "2026-12-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "附件1：第18届电子类信息工程学院校赛结果公示表.xlsx",
-     "url": "https://dq.wuit.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=741204777&wbfileid=F94815A051F3698CB8778C1436F269CD"
-    }
-   ],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:34:04.387Z",
-   "unit": "信息与人工智能学院"
-  },
-  {
-   "id": "af4b24ebb3029e46",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4142013241",
-   "title": "关于公布2026年校级科学研究项目结项通过名单的通知-武昌工学院科技处",
-   "url": "https://kyc.wuit.cn/info/1048/8746.htm",
-   "date": "2026-12-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:26:53.101Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "f857d5b6041d4354",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4142013241",
-   "title": "会计学院关于评审2026年广文奖学金的公示",
-   "url": "https://kj.wuit.cn/info/1009/18685.htm",
-   "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:39.126Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "dacff30606f3f8c7",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4142013241",
-   "title": "武昌工学院会计学院2025-2026学年“优秀学生”、“优秀学生干部”、“优秀学生标兵”的公示",
-   "url": "https://kj.wuit.cn/info/1009/18655.htm",
-   "date": "2026-11-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:39.126Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "8ba06c3aada80dce",
-   "sourceId": "education-tzgg",
-   "sourceName": "人文与教育学院·通知公告",
-   "school": "4142013241",
-   "title": "2026年武昌工学院英语专业（辅修学士学位）招生简章",
-   "url": "https://wyx.wuit.cn/info/1028/13960.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:39.126Z",
-   "unit": "人文与教育学院"
-  },
-  {
-   "id": "12766e9e9cbbe35e",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4142013241",
-   "title": "会计学院预备党员转正公示",
-   "url": "https://kj.wuit.cn/info/1014/18105.htm",
-   "date": "2026-11-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:39.126Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "9a1e1d94b33f56d6",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4142013241",
-   "title": "会计学院发展预备党员公示",
-   "url": "https://kj.wuit.cn/info/1014/18095.htm",
-   "date": "2026-11-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:39.126Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "69bc94f2101dd2b0",
-   "sourceId": "education-tzgg",
-   "sourceName": "人文与教育学院·通知公告",
-   "school": "4142013241",
-   "title": "武昌工学院学生证明（四、六级考试专用）",
-   "url": "https://wyx.wuit.cn/info/1025/4678.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:39.126Z",
-   "unit": "人文与教育学院"
-  },
-  {
-   "id": "aaf236dcdae1b4e1",
-   "sourceId": "education-tzgg",
-   "sourceName": "人文与教育学院·通知公告",
-   "school": "4142013241",
-   "title": "武昌工学院-在读学生学籍证明（毕业版）",
-   "url": "https://wyx.wuit.cn/info/1025/2842.htm",
-   "date": "2026-09-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:39.126Z",
-   "unit": "人文与教育学院"
-  },
-  {
-   "id": "7342e22c2df370ee",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4142013241",
-   "title": "关于公布2026年度校级科学研究项目立项名单的通知",
-   "url": "https://kj.wuit.cn/kyc.wuit.cn/info/1048/8036.htm",
-   "date": "2026-09-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:39.126Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "4d1532b0e43c4e39",
-   "sourceId": "education-tzgg",
-   "sourceName": "人文与教育学院·通知公告",
-   "school": "4142013241",
-   "title": "人文与教育学院2026-2027学年第一学期重修安排通知",
-   "url": "https://wyx.wuit.cn/info/1028/13310.htm",
-   "date": "2026-09-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-18T02:26:54.034Z",
-   "unit": "人文与教育学院"
-  },
-  {
-   "id": "764c7395d6d63d84",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4142013241",
-   "title": "2026-2027学年第一学期会计学院重修工作安排",
-   "url": "https://kj.wuit.cn/info/1015/17245.htm",
-   "date": "2026-09-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:39.126Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "30cedd0ec97bca7a",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4142013241",
-   "title": "关于公布2026年大学生校级科研项目结项通过名单的通知",
-   "url": "http://kyc.wuit.cn/info/1048/8236.htm",
-   "date": "2026-08-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:39.126Z",
-   "unit": "会计学院"
-  },
-  {
    "id": "4142013241:1a70401c69211651",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013241",
    "title": "关于开展2026-2027学年第二学期公共选修课网上选课的通知",
    "url": "https://jwc.wuit.cn/info/1100/18670.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:10.220Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5e375f89377b4fbe",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013241",
+   "title": "关于开展2027年上半年全国计算机等级考试（NCRE）报名工作的通知",
+   "url": "https://jwc.wuit.cn/info/1100/18650.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -565,17 +159,32 @@
    "unit": "教务"
   },
   {
-   "id": "5e375f89377b4fbe",
+   "id": "f2a57f90b5c1f3c7",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4142013241",
-   "title": "关于开展2027年上半年全国计算机等级考试（NCRE）报名工作的通知",
-   "url": "https://jwc.wuit.cn/info/1100/18650.htm",
+   "title": "关于2026年下半年全国大学英语四、六级考试启用智能安检门的通知",
+   "url": "https://jwc.wuit.cn/info/1100/18610.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:10.220Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ea2f3e4e64b66a50",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013241",
+   "title": "关于公布2026年省级、校级教学改革研究项目结项通过名单的通知",
+   "url": "https://jwc.wuit.cn/info/1100/18600.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
    "firstSeenAt": "2026-12-28T11:24:10.220Z",
    "unit": "教务"
   },
@@ -606,36 +215,6 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:10.220Z",
-   "unit": "教务"
-  },
-  {
-   "id": "ea2f3e4e64b66a50",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013241",
-   "title": "关于公布2026年省级、校级教学改革研究项目结项通过名单的通知",
-   "url": "https://jwc.wuit.cn/info/1100/18600.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:10.220Z",
-   "unit": "教务"
-  },
-  {
-   "id": "f2a57f90b5c1f3c7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142013241",
-   "title": "关于2026年下半年全国大学英语四、六级考试启用智能安检门的通知",
-   "url": "https://jwc.wuit.cn/info/1100/18610.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:10.220Z",
    "unit": "教务"
   }

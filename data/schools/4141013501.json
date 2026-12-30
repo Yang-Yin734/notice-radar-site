@@ -3,31 +3,39 @@
  "name": "河南开封科技传媒学院",
  "province": "河南省",
  "city": "开封市",
- "generatedAt": "2026-12-30T01:50:23.883Z",
- "total": 71,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 119,
  "bySource": [
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 45
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 5
   },
   {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 45
+  },
+  {
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
-   "count": 15
+   "count": 46
   },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
-   "count": 6
+   "count": 23
   }
  ],
  "units": [
+  {
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [
+    "商学院·通知公告"
+   ],
+   "count": 46
+  },
   {
    "id": "外国语学院",
    "name": "外国语学院",
@@ -37,20 +45,12 @@
    "count": 45
   },
   {
-   "id": "商学院",
-   "name": "商学院",
-   "sources": [
-    "商学院·通知公告"
-   ],
-   "count": 15
-  },
-  {
    "id": "经济学院",
    "name": "经济学院",
    "sources": [
     "经济学院·通知公告"
    ],
-   "count": 6
+   "count": 23
   },
   {
    "id": "教务",
@@ -90,38 +90,54 @@
  "sourceChecks": {
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-27T21:32:44.033Z",
-   "lastSuccessAt": "2026-12-27T21:32:44.033Z",
+   "checkedAt": "2026-12-30T09:17:26.288Z",
+   "lastSuccessAt": "2026-12-30T09:17:26.288Z",
    "outcome": "ok",
    "status": 200,
-   "items": 118
+   "items": 119
   },
   "sem-tzgg": {
    "name": "商学院·通知公告",
-   "checkedAt": "2026-12-27T21:32:44.033Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:17:26.288Z",
+   "lastSuccessAt": "2026-12-30T09:17:26.288Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 116
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-27T21:32:44.033Z",
-   "lastSuccessAt": "2026-12-27T21:32:44.033Z",
+   "checkedAt": "2026-12-30T09:17:26.288Z",
+   "lastSuccessAt": "2026-12-30T09:17:26.288Z",
    "outcome": "ok",
    "status": 200,
    "items": 76
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:32:46.564Z",
-   "lastSuccessAt": "2026-12-27T21:32:46.564Z",
+   "checkedAt": "2026-12-30T09:17:28.584Z",
+   "lastSuccessAt": "2026-12-30T09:17:28.584Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   }
  },
  "items": [
+  {
+   "id": "0ef1c2df380157f7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141013501",
+   "title": "全国计算机等级考试（2027年上半年）河南开封科技传媒学院考点报名通知",
+   "url": "https://jwc.humc.edu.cn/2026/12-30/483209.html",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-04",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:17:28.645Z",
+   "unit": "教务"
+  },
   {
    "id": "7d6ab7c99598b1ac",
    "sourceId": "foreign-tzgg",
@@ -135,23 +151,8 @@
    "alsoIn": [],
    "deadline": "2026-12-15",
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:32:48.053Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "305ff0957b0419e2",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141013501",
-   "title": "2026下半年全国大学英语四、六级考试须知",
-   "url": "https://jwc.humc.edu.cn/2026/12-09/479198.html",
-   "date": "2026-12-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:42.276Z",
-   "unit": "教务"
   },
   {
    "id": "96466bf77ff45bf7",
@@ -165,7 +166,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:42.276Z",
+   "firstSeenAt": "2026-12-26T06:28:27.855Z",
+   "unit": "教务"
+  },
+  {
+   "id": "305ff0957b0419e2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141013501",
+   "title": "2026下半年全国大学英语四、六级考试须知",
+   "url": "https://jwc.humc.edu.cn/2026/12-09/479198.html",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:28:27.855Z",
    "unit": "教务"
   },
   {
@@ -179,8 +195,15 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "deadline": "2026-12-07",
+   "attachments": [
+    {
+     "name": "商学院2026年12月资助知识竞赛活动报名表-样表.xlsx",
+     "url": "https://oss.dahe.cn/webservice/7/file/xlsx/2026/12/07/1796647814160657.xlsx?yan=file&attname=商学院2026年12月资助知识竞赛活动报名表-样表.xlsx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -195,7 +218,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:42.276Z",
+   "firstSeenAt": "2026-12-26T06:28:27.855Z",
    "unit": "教务"
   },
   {
@@ -210,7 +233,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:42.276Z",
+   "firstSeenAt": "2026-12-26T06:28:27.855Z",
    "unit": "教务"
   },
   {
@@ -225,23 +248,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "经济学院"
-  },
-  {
-   "id": "d75c2b1ebab843c4",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141013501",
-   "title": "关于开展2026年河南省优秀学位论文评选工作的通知",
-   "url": "https://jwc.humc.edu.cn/2026/10-22/472530.html",
-   "date": "2026-10-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:42.276Z",
-   "unit": "教务"
   },
   {
    "id": "8645989c61dd1a47",
@@ -255,7 +263,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -270,7 +278,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -286,7 +294,7 @@
    "alsoIn": [],
    "deadline": "2026-09-16",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
   },
   {
@@ -301,7 +309,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -316,7 +324,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -331,7 +339,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
   },
   {
@@ -346,7 +354,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "经济学院"
   },
   {
@@ -361,7 +369,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -376,7 +384,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
   },
   {
@@ -392,7 +400,7 @@
    "alsoIn": [],
    "deadline": "2026-05-27",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
   },
   {
@@ -407,7 +415,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
   },
   {
@@ -422,7 +430,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "经济学院"
   },
   {
@@ -437,7 +445,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
   },
   {
@@ -452,7 +460,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -467,7 +475,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
   },
   {
@@ -482,7 +490,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "经济学院"
   },
   {
@@ -496,8 +504,9 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "deadline": "2026-03-28",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -512,7 +521,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -528,7 +537,7 @@
    "alsoIn": [],
    "deadline": "2025-12-17",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
   },
   {
@@ -543,7 +552,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -557,8 +566,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "报名汇总表.docx",
+     "url": "https://wsfile.dahe.cn/a7/1764838922369015.docx?yan=file&attname=报名汇总表.docx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -573,7 +588,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -588,7 +603,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -603,7 +618,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -618,7 +633,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "商学院"
   },
   {
@@ -634,7 +649,7 @@
    "alsoIn": [],
    "deadline": "2025-05-14",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:42.559Z",
+   "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
   },
   {
@@ -685,6 +700,51 @@
    "unit": "外国语学院"
   },
   {
+   "id": "96a8bb330fd41dbd",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "商学院2024年家庭经济困难学生公示名单",
+   "url": "https://sxy.humc.edu.cn/2024/09-14/369551.html",
+   "date": "2024-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "b15591213413aa69",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "粉笔公务员考试公开讲座",
+   "url": "https://sxy.humc.edu.cn/2024/04-01/306042.html",
+   "date": "2024-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "3aa4767c9f567c3c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "这个学科竞赛，你报名了吗？",
+   "url": "https://sxy.humc.edu.cn/2024/03-23/304522.html",
+   "date": "2024-03-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
    "id": "91a9e52de6e09b7b",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -733,6 +793,21 @@
    "unit": "外国语学院"
   },
   {
+   "id": "f214dac5e2cc6fbe",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "“学习资助政策，凝聚感恩情怀”资助知识竞赛活动方案",
+   "url": "https://sxy.humc.edu.cn/2023/12-01/289575.html",
+   "date": "2023-11-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
    "id": "07f93b1816e95ff1",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -747,6 +822,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "bccc645044aa4151",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "2022-2023学年评先奖优公示表（ 商学院）",
+   "url": "https://sxy.humc.edu.cn/2023/10-07/219647.html",
+   "date": "2023-10-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "aaf2d06043d68ca7",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "河南开封科技传媒学院经济学院 2022-2023学年三好学生、优秀学生干部和先进班集体推荐结果公示",
+   "url": "https://jjxy.humc.edu.cn/2023/10-08/219716.html",
+   "date": "2023-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "924e52e4f5e66f31",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "商学院2023年国家奖助学金拟获奖助学生公示名单",
+   "url": "https://sxy.humc.edu.cn/2023/10-07/219631.html",
+   "date": "2023-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
   },
   {
    "id": "d6598511059a1c95",
@@ -764,6 +884,21 @@
    "unit": "外国语学院"
   },
   {
+   "id": "76a8caa4a398b53c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "河南开封科技传媒学院商学院2024届毕业生求职创业补贴审核通过名单",
+   "url": "https://sxy.humc.edu.cn/2023/09-18/218605.html",
+   "date": "2023-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
    "id": "f1f3c39371a69d14",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -777,6 +912,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "0eb8b4f0018f0c66",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "经济学院2023年家庭经济困难学生公示名单",
+   "url": "https://jjxy.humc.edu.cn/2023/09-18/218576.html",
+   "date": "2023-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "f7dc5dcda07ce814",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "商学院2023年家庭经济困难学生公示名单",
+   "url": "https://sxy.humc.edu.cn/2023/09-15/217878.html",
+   "date": "2023-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
   },
   {
    "id": "c84821335936edc6",
@@ -840,6 +1005,81 @@
    "unit": "外国语学院"
   },
   {
+   "id": "48a74dea4a605265",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "“丝绸之路，对话全球”经济学院第一届国际贸易技能竞赛",
+   "url": "https://jjxy.humc.edu.cn/2023/04-19/207797.html",
+   "date": "2023-04-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "8c9444fde4013421",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "经济学院2023届毕业生评先奖优与校级优秀毕业生评选公示名单",
+   "url": "https://jjxy.humc.edu.cn/2023/04-11/207215.html",
+   "date": "2023-04-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "f5954dee27a7342b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "第八届全国大学生人力资源管理综合能力竞赛校内赛",
+   "url": "https://sxy.humc.edu.cn/2023/04-17/207590.html",
+   "date": "2023-04-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "dc1d2341e745ba0a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "2023届毕业生评先奖优与校级优秀毕业生评选公示表",
+   "url": "https://sxy.humc.edu.cn/2023/04-11/207228.html",
+   "date": "2023-04-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "41f56932132332a0",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "第二届河南省“知翰杯”数字经济企业运营模拟仿真竞赛校内赛",
+   "url": "https://sxy.humc.edu.cn/2023/04-17/207589.html",
+   "date": "2023-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
    "id": "f98eeaa8b549eb21",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -870,12 +1110,12 @@
    "unit": "外国语学院"
   },
   {
-   "id": "0a7e37680b0664af",
+   "id": "e77eb0ecf12369e1",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "4141013501",
-   "title": "敲重点|上海外语口译考试报考指南",
-   "url": "https://wyxy.humc.edu.cn/2023/02-21/185879.html",
+   "title": "2023年春季上海外语口译证书第一阶段考试（笔试） 报名通知",
+   "url": "https://wyxy.humc.edu.cn/2023/02-21/185880.html",
    "date": "2023-02-21",
    "tag": null,
    "category": null,
@@ -885,12 +1125,12 @@
    "unit": "外国语学院"
   },
   {
-   "id": "e77eb0ecf12369e1",
+   "id": "0a7e37680b0664af",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "4141013501",
-   "title": "2023年春季上海外语口译证书第一阶段考试（笔试） 报名通知",
-   "url": "https://wyxy.humc.edu.cn/2023/02-21/185880.html",
+   "title": "敲重点|上海外语口译考试报考指南",
+   "url": "https://wyxy.humc.edu.cn/2023/02-21/185879.html",
    "date": "2023-02-21",
    "tag": null,
    "category": null,
@@ -913,6 +1153,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "57c833ca30a8d585",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "商学院2022年国家奖助学金拟获奖助学生公示名单",
+   "url": "https://sxy.humc.edu.cn/2022/10-06/175844.html",
+   "date": "2022-10-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "a37c6f12a904e66c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "商学院（2021——2022）学年评先奖优公示表",
+   "url": "https://sxy.humc.edu.cn/2022/10-06/175843.html",
+   "date": "2022-10-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "442bc08af45227de",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "经济学院2022年国家奖助学金拟获奖助学生公示名单",
+   "url": "https://jjxy.humc.edu.cn/2022/10-09/175969.html",
+   "date": "2022-10-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
   },
   {
    "id": "f5da046b9bb7ebd1",
@@ -945,6 +1230,36 @@
    "unit": "外国语学院"
   },
   {
+   "id": "516f8b3143206ba5",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "商学院2022年家庭经济困难学生公示名单",
+   "url": "https://sxy.humc.edu.cn/2022/09-18/175097.html",
+   "date": "2022-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "85131e05e6b7b6a9",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "经济学院2022年家庭经济困难学生公示名单",
+   "url": "https://jjxy.humc.edu.cn/2022/09-15/174983.html",
+   "date": "2022-09-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
    "id": "452e0520ff086b82",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -975,6 +1290,21 @@
    "unit": "外国语学院"
   },
   {
+   "id": "9cf6b3c78a6dca45",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "经济学院2022届毕业生三评公示",
+   "url": "https://jjxy.humc.edu.cn/2022/04-22/149483.html",
+   "date": "2022-04-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
    "id": "e6532d592bba8097",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -982,6 +1312,21 @@
    "title": "关于2022年全国大学生英语竞赛延期举行的通知",
    "url": "https://wyxy.humc.edu.cn/2022/03-15/147462.html",
    "date": "2022-03-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:24.696Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "b44a01b5b360afda",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141013501",
+   "title": "2022年全国大学生英语竞赛报名通知",
+   "url": "https://wyxy.humc.edu.cn/2022/02-18/146380.html",
+   "date": "2022-02-18",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -1005,21 +1350,6 @@
    "unit": "外国语学院"
   },
   {
-   "id": "b44a01b5b360afda",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4141013501",
-   "title": "2022年全国大学生英语竞赛报名通知",
-   "url": "https://wyxy.humc.edu.cn/2022/02-18/146380.html",
-   "date": "2022-02-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:28:24.696Z",
-   "unit": "外国语学院"
-  },
-  {
    "id": "404e73f96d1dece0",
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -1032,6 +1362,141 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-27T21:32:44.061Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "4da46eeb98b332b0",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "河南开封科技传媒学院入党积极分子公示单",
+   "url": "https://sxy.humc.edu.cn/2021/10-14/138978.html",
+   "date": "2021-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "0304187a7ccd1eab",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "经济学院2021年国家奖助学金拟获奖助学生公示名单",
+   "url": "https://jjxy.humc.edu.cn/2021/10-05/138473.html",
+   "date": "2021-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "3c6ae99c48bce3b9",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "商学院2021年国家奖助学金拟获奖助学生公示名单",
+   "url": "https://sxy.humc.edu.cn/2021/09-28/138177.html",
+   "date": "2021-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "155b1fce3a48e195",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "经济学院2021年家庭经济困难学生公示名单",
+   "url": "https://jjxy.humc.edu.cn/2021/09-17/137691.html",
+   "date": "2021-09-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "a040fd8387954750",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "商学院2021年家庭经济困难学生公示名单",
+   "url": "https://sxy.humc.edu.cn/2021/09-15/137534.html",
+   "date": "2021-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "60422d4604507a4c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "河南大学民生学院商学院2021年4月拟发展对象公示单",
+   "url": "https://sxy.humc.edu.cn/2021/04-14/127389.html",
+   "date": "2021-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "af5f79ebda4e8f99",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "经济学院2021届毕业生评优奖先公示名单",
+   "url": "https://jjxy.humc.edu.cn/2021/04-15/127392.html",
+   "date": "2021-04-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "aace1b6b19523a03",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "河南大学民生学院商学院2021年3月入党积极分子名单公示",
+   "url": "https://sxy.humc.edu.cn/2021/03-30/126351.html",
+   "date": "2021-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "606b7957d28a8938",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "经济学院2021年优秀应届毕业生评选公示",
+   "url": "https://jjxy.humc.edu.cn/2021/03-25/126001.html",
+   "date": "2021-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
    "unit": "经济学院"
   },
   {
@@ -1063,6 +1528,81 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "567f8f1ee021e8c5",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "经济学院“人保财险”奖学金拟推荐名单公示",
+   "url": "https://jjxy.humc.edu.cn/2020/11-24/118562.html",
+   "date": "2020-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "67b8cd932ed8fc7b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "河南大学民生学院商学院2020年11月拟发展对象名单公示",
+   "url": "https://sxy.humc.edu.cn/2020/11-18/118172.html",
+   "date": "2020-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "8c9093428dd92bb9",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "河南大学民生学院经济学院第二届 “经彩学子”评选活动结果公示名单的通知",
+   "url": "https://jjxy.humc.edu.cn/2020/12-27/120719.html",
+   "date": "2020-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "ba00a1717d08c2b0",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "经济学院2020年11月拟发展对象公示单",
+   "url": "https://jjxy.humc.edu.cn/2020/11-24/118592.html",
+   "date": "2020-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "3d4e9d2831d0a575",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "河南大学民生学院商学院2020年11月入党积极分子名单公示",
+   "url": "https://sxy.humc.edu.cn/2021/10-25/139844.html",
+   "date": "2020-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
   },
   {
    "id": "e070df53f3555c8a",
@@ -1125,6 +1665,126 @@
    "unit": "经济学院"
   },
   {
+   "id": "af7625a3089d8fe7",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "经济学院2020年河南省优秀毕业生推荐结果公示",
+   "url": "https://jjxy.humc.edu.cn/2020/05-13/71766.html",
+   "date": "2020-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "d800d6a6f44cecaa",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "河南大学民生学院2020年优秀应届毕业生名单公示 （商学院）",
+   "url": "https://sxy.humc.edu.cn/2020/05-12/71684.html",
+   "date": "2020-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "a6e5e588aaa45006",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "河南大学民生学院2020年省三好学生、优秀学生干部和先进班集体名单公示 （商学院）",
+   "url": "https://sxy.humc.edu.cn/2020/05-12/71683.html",
+   "date": "2020-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "ed2db902c96317b7",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "经济学院2020年河南省普通高等学校三好学生、优秀学生干部和先进班集体推荐名单公示",
+   "url": "https://jjxy.humc.edu.cn/2020/05-13/71713.html",
+   "date": "2020-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "c30309511d89d38d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "河南大学民生学院2020届毕业生评先奖优名单公示",
+   "url": "https://sxy.humc.edu.cn/2020/04-14/70153.html",
+   "date": "2020-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "43db26235403bf82",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "河南大学民生学院商学院2020年4月入党积极分子名单公示",
+   "url": "https://sxy.humc.edu.cn/2020/04-07/69718.html",
+   "date": "2020-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "b273724f4683340c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "关于商学院首届人力资源管理知识技能竞赛暨第五届全国大学生人力资源管理知识技能竞赛选拔赛的通知",
+   "url": "https://sxy.humc.edu.cn/2020/04-02/69542.html",
+   "date": "2020-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "e40b5d5601ce9b5b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "商学院2020年优秀应届毕业生名单公示",
+   "url": "https://sxy.humc.edu.cn/2020/03-22/68961.html",
+   "date": "2020-03-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
    "id": "485fec3f13cfe67c",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -1138,6 +1798,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "3a9cb8ebee379d4c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4141013501",
+   "title": "河南大学民生学院经济学院首届 “经彩学子”评选结果公示名单的通知",
+   "url": "https://jjxy.humc.edu.cn/2019/11-04/61517.html",
+   "date": "2019-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "1dcfbbd16ac10fd3",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "关于开展“跟着习近平总书记学用典”知识竞赛的通知",
+   "url": "https://sxy.humc.edu.cn/2019/10-31/60970.html",
+   "date": "2019-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
   },
   {
    "id": "53e07c26ee386355",
@@ -1183,6 +1873,53 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:28:24.696Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "e86640c479406cd1",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "河南大学民生学院商学院拟发展对象公示单",
+   "url": "https://sxy.humc.edu.cn/2018/11-30/37823.html",
+   "date": "2018-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "397f88f237ef2c58",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "关于开展第十届 “挑战杯”河南大学民生学院学生课外学术科技作品竞赛的通知",
+   "url": "https://sxy.humc.edu.cn/2018/11-21/37502.html",
+   "date": "2018-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "经济学院·通知公告"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "496289f9999cf6a7",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141013501",
+   "title": "商学院金融知识竞赛初赛成绩",
+   "url": "https://sxy.humc.edu.cn/2018/11-21/37538.html",
+   "date": "2018-10-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:26.323Z",
+   "unit": "商学院"
   },
   {
    "id": "2c1ddd157391d90e",

@@ -3,39 +3,31 @@
  "name": "河南理工大学",
  "province": "河南省",
  "city": "焦作市",
- "generatedAt": "2026-12-30T06:42:11.291Z",
- "total": 64,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 49,
  "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教务通知",
-   "count": 14
-  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "工商管理学院·通知公告",
    "count": 15
   },
   {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "count": 11
+  },
+  {
    "sourceId": "math-tzgg",
    "sourceName": "数学与信息科学学院·通知公告",
-   "count": 24
+   "count": 14
   },
   {
    "sourceId": "sem2-tzgg",
    "sourceName": "国家安全与应急管理学院·通知公告",
-   "count": 11
+   "count": 9
   }
  ],
  "units": [
-  {
-   "id": "数学与信息科学学院",
-   "name": "数学与信息科学学院",
-   "sources": [
-    "数学与信息科学学院·通知公告"
-   ],
-   "count": 24
-  },
   {
    "id": "工商管理学院",
    "name": "工商管理学院",
@@ -45,12 +37,20 @@
    "count": 15
   },
   {
+   "id": "数学与信息科学学院",
+   "name": "数学与信息科学学院",
+   "sources": [
+    "数学与信息科学学院·通知公告"
+   ],
+   "count": 14
+  },
+  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·教务通知"
    ],
-   "count": 14
+   "count": 11
   },
   {
    "id": "国家安全与应急管理学院",
@@ -58,7 +58,7 @@
    "sources": [
     "国家安全与应急管理学院·通知公告"
    ],
-   "count": 11
+   "count": 9
   },
   {
    "id": "电气工程与自动化学院",
@@ -183,52 +183,6 @@
  },
  "items": [
   {
-   "id": "53eb0244c25caae4",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教务通知",
-   "school": "hpu",
-   "title": "2027年上半年全国计算机等级考试网上报名通知",
-   "url": "https://jwc.hpu.edu.cn/info/1034/3857.htm",
-   "date": "2026-12-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "actionUrl": "https://jwc.hpu.edu.cn/info/1034/3758.htm",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T06:32:54.881Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "503a3bd31dfbf761",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教务通知",
-   "school": "hpu",
-   "title": "关于2026年“学生最喜爱的教师”评选结果的公示",
-   "url": "https://jwc.hpu.edu.cn/info/1034/3853.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-25T10:29:44.444Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "4f53efc201604199",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教务通知",
-   "school": "hpu",
-   "title": "2027年全国硕士研究生招生考试温馨提醒",
-   "url": "https://jwc.hpu.edu.cn/info/1034/3823.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-16T04:31:07.491Z",
-   "unit": "教务处"
-  },
-  {
    "id": "39ff84be3b87699d",
    "sourceId": "sem-tzgg",
    "sourceName": "工商管理学院·通知公告",
@@ -317,21 +271,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:16:57.827Z",
    "unit": "工商管理学院"
-  },
-  {
-   "id": "bbe45b6c625dddc4",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与信息科学学院·通知公告",
-   "school": "hpu",
-   "title": "数学与信息科学学院关于拟推荐2026年校级教材建设项目的公示",
-   "url": "http://math.hpu.edu.cn/info/1071/4942.htm",
-   "date": "2026-10-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-25T08:30:30.218Z",
-   "unit": "数学与信息科学学院"
   },
   {
    "id": "6e287426525a89dd",
@@ -679,21 +618,6 @@
    "unit": "教务处"
   },
   {
-   "id": "12089ae51e3dcd2c",
-   "sourceId": "sem2-tzgg",
-   "sourceName": "国家安全与应急管理学院·通知公告",
-   "school": "hpu",
-   "title": "关于2026届荣誉学士学位推荐结果的公示",
-   "url": "http://yjglxy.hpu.edu.cn/info/1022/5901.htm",
-   "date": "2026-06-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T04:16:57.827Z",
-   "unit": "国家安全与应急管理学院"
-  },
-  {
    "id": "6659cb497d97d332",
    "sourceId": "math-tzgg",
    "sourceName": "数学与信息科学学院·通知公告",
@@ -722,6 +646,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:16:57.827Z",
    "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "12089ae51e3dcd2c",
+   "sourceId": "sem2-tzgg",
+   "sourceName": "国家安全与应急管理学院·通知公告",
+   "school": "hpu",
+   "title": "关于2026届荣誉学士学位推荐结果的公示",
+   "url": "http://yjglxy.hpu.edu.cn/info/1022/5901.htm",
+   "date": "2026-06-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:16:57.827Z",
+   "unit": "国家安全与应急管理学院"
   },
   {
    "id": "48e8c64d88f41758",
@@ -784,21 +723,6 @@
    "unit": "数学与信息科学学院"
   },
   {
-   "id": "508acb0409d0d310",
-   "sourceId": "sem-tzgg",
-   "sourceName": "工商管理学院·通知公告",
-   "school": "hpu",
-   "title": "关于工商管理学院拟推荐河南省三好学生、优秀学生干部、先进班集体名单的公示",
-   "url": "http://gsxy.hpu.edu.cn/info/1115/6839.htm",
-   "date": "2026-05-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T04:16:57.827Z",
-   "unit": "工商管理学院"
-  },
-  {
    "id": "754b24829a7d69a4",
    "sourceId": "math-tzgg",
    "sourceName": "数学与信息科学学院·通知公告",
@@ -812,6 +736,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:16:57.827Z",
    "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "508acb0409d0d310",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "hpu",
+   "title": "关于工商管理学院拟推荐河南省三好学生、优秀学生干部、先进班集体名单的公示",
+   "url": "http://gsxy.hpu.edu.cn/info/1115/6839.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:16:57.827Z",
+   "unit": "工商管理学院"
   },
   {
    "id": "cdf7bf58d280a397",
@@ -977,171 +916,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:16:57.827Z",
    "unit": "国家安全与应急管理学院"
-  },
-  {
-   "id": "0601599a08fdd5e3",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与信息科学学院·通知公告",
-   "school": "hpu",
-   "title": "数学与信息科学学院关于拟推荐2026届免试攻读硕士学位研究生名单的公示",
-   "url": "https://jwc.hpu.edu.cn/memo.jsp?urltype=news.NewsContentUrl&wbtreeid=1034&wbnewsid=3315",
-   "date": "2025-09-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:57.808Z",
-   "unit": "数学与信息科学学院"
-  },
-  {
-   "id": "bae9b0bb31b6008c",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与信息科学学院·通知公告",
-   "school": "hpu",
-   "title": "数学与信息科学学院关于第28届研究生支教团志愿者拟推荐人选公示",
-   "url": "http://math.hpu.edu.cn/info/1071/4370.htm",
-   "date": "2025-09-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:57.808Z",
-   "unit": "数学与信息科学学院"
-  },
-  {
-   "id": "1df0b92437a02d91",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与信息科学学院·通知公告",
-   "school": "hpu",
-   "title": "数信学院关于推荐2025年度校级青年骨干教师、河南省本科高校青年骨干教师人选公示",
-   "url": "http://math.hpu.edu.cn/info/1071/4317.htm",
-   "date": "2025-06-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:57.808Z",
-   "unit": "数学与信息科学学院"
-  },
-  {
-   "id": "c2d84de232871c97",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与信息科学学院·通知公告",
-   "school": "hpu",
-   "title": "数信学院关于推荐河南理工大学2024-2025学年优秀教师、优秀教育工作者、师德标兵人选公示",
-   "url": "http://math.hpu.edu.cn/info/1071/4318.htm",
-   "date": "2025-06-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:57.808Z",
-   "unit": "数学与信息科学学院"
-  },
-  {
-   "id": "4fb779c54da4be67",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与信息科学学院·通知公告",
-   "school": "hpu",
-   "title": "数学与信息科学学院2025年硕士研究生指导教师增选结果公示",
-   "url": "http://math.hpu.edu.cn/info/1071/4307.htm",
-   "date": "2025-06-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:57.808Z",
-   "unit": "数学与信息科学学院"
-  },
-  {
-   "id": "08643e2c373305a5",
-   "sourceId": "sem2-tzgg",
-   "sourceName": "国家安全与应急管理学院·通知公告",
-   "school": "hpu",
-   "title": "2025届研究生推荐校级优秀论文结果公示",
-   "url": "http://yjglxy.hpu.edu.cn/info/1022/5455.htm",
-   "date": "2025-06-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:57.808Z",
-   "unit": "国家安全与应急管理学院"
-  },
-  {
-   "id": "e4487756b7d7e046",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与信息科学学院·通知公告",
-   "school": "hpu",
-   "title": "数学与信息科学学院2024-2025学年第2学期拟推荐校级优秀硕士学位论文公示",
-   "url": "http://math.hpu.edu.cn/info/1071/4300.htm",
-   "date": "2025-06-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:57.808Z",
-   "unit": "数学与信息科学学院"
-  },
-  {
-   "id": "550c40739dafd7ec",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与信息科学学院·通知公告",
-   "school": "hpu",
-   "title": "数信学院2025年教学技能竞赛拟推荐、获奖结果公示",
-   "url": "http://math.hpu.edu.cn/info/1071/4281.htm",
-   "date": "2025-05-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:57.808Z",
-   "unit": "数学与信息科学学院"
-  },
-  {
-   "id": "41a55715f5e44db0",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与信息科学学院·通知公告",
-   "school": "hpu",
-   "title": "关于2025年(第十一届)全国大学生统计建模大赛河南理工大学校赛获奖名单的公示",
-   "url": "http://math.hpu.edu.cn/info/1071/4276.htm",
-   "date": "2025-05-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:57.808Z",
-   "unit": "数学与信息科学学院"
-  },
-  {
-   "id": "996d8405a4626b9b",
-   "sourceId": "sem2-tzgg",
-   "sourceName": "国家安全与应急管理学院·通知公告",
-   "school": "hpu",
-   "title": "应急管理学院拟推荐2025年优秀应届毕业生候选人的公示",
-   "url": "http://yjglxy.hpu.edu.cn/info/1022/5410.htm",
-   "date": "2025-05-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:57.808Z",
-   "unit": "国家安全与应急管理学院"
-  },
-  {
-   "id": "cf3656ab88e63089",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与信息科学学院·通知公告",
-   "school": "hpu",
-   "title": "河南理工大学2025年大学生数学建模竞赛暨全国竞赛参赛队伍选拔的通知",
-   "url": "https://notice.hpu.edu.cn/gonggao.jsp?urltype=news.NewsContentUrl&wbtreeid=1012&wbnewsid=15727",
-   "date": "2025-05-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:57.808Z",
-   "unit": "数学与信息科学学院"
   }
  ]
 }

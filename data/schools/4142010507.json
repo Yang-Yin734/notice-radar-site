@@ -3,23 +3,23 @@
  "name": "湖北中医药大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-30T01:50:29.397Z",
- "total": 27,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 24,
  "bySource": [
   {
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
-   "count": 8
+   "count": 7
   },
   {
    "sourceId": "nursing-tzgg",
    "sourceName": "护理学院·通知公告",
-   "count": 14
+   "count": 13
   },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 4
+   "count": 3
   },
   {
    "sourceId": "info-tzgg",
@@ -34,7 +34,7 @@
    "sources": [
     "护理学院·通知公告"
    ],
-   "count": 14
+   "count": 13
   },
   {
    "id": "管理学院",
@@ -42,7 +42,7 @@
    "sources": [
     "管理学院·通知公告"
    ],
-   "count": 8
+   "count": 7
   },
   {
    "id": "教务",
@@ -50,7 +50,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 3
   },
   {
    "id": "信息工程学院",
@@ -102,40 +102,40 @@
  "sourceChecks": {
   "nursing-tzgg": {
    "name": "护理学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:19.924Z",
+   "checkedAt": "2026-12-30T09:21:23.445Z",
    "lastSuccessAt": "2026-12-26T22:50:19.924Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 37
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:19.924Z",
-   "lastSuccessAt": "2026-12-26T22:50:19.924Z",
+   "checkedAt": "2026-12-30T09:21:23.445Z",
+   "lastSuccessAt": "2026-12-30T09:21:23.445Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "sem-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:19.924Z",
-   "lastSuccessAt": "2026-12-26T22:50:19.924Z",
+   "checkedAt": "2026-12-30T09:21:23.445Z",
+   "lastSuccessAt": "2026-12-30T09:21:23.445Z",
    "outcome": "ok",
    "status": 200,
    "items": 21
   },
   "info-tzgg": {
    "name": "信息工程学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:19.924Z",
-   "lastSuccessAt": "2026-12-26T22:50:19.924Z",
+   "checkedAt": "2026-12-30T09:21:23.445Z",
+   "lastSuccessAt": "2026-12-30T09:21:23.445Z",
    "outcome": "ok",
    "status": 200,
    "items": 7
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:50:22.415Z",
-   "lastSuccessAt": "2026-12-26T22:50:22.415Z",
+   "checkedAt": "2026-12-30T09:21:25.151Z",
+   "lastSuccessAt": "2026-12-30T09:21:25.151Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
@@ -154,38 +154,18 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2027-01-05",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T02:25:57.616Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "f9ce6e638a96bcaf",
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "school": "4142010507",
-   "title": "湖北中医药大学护理学院2025级硕士研究生开题结果公示",
-   "url": "https://hly.hbucm.edu.cn/info/1440/16435.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "【竞赛通知】关于举办2027年全国高校商业精英挑战赛品牌策划竞赛暨全球青年商业挑战赛品牌策划竞赛中国地区选拔赛的通知.p",
+     "url": "https://gly.hbucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1983713474&wbfileid=6CCE18E6DA0A2A084BD1BC43212DB6BC"
+    },
+    {
+     "name": "【竞赛细则】2027年全国高校商业精英挑战赛品牌策划竞赛品牌策划赛道及品牌策划竞赛教师组竞赛细则.pdf",
+     "url": "https://gly.hbucm.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1983713474&wbfileid=6A15E76FC339C02BFCF6BBF9D58D2FBD"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T02:25:57.616Z",
-   "unit": "护理学院"
-  },
-  {
-   "id": "1224570d281680e3",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4142010507",
-   "title": "2027年春季学期教材选用审查公示",
-   "url": "https://gly.hbucm.edu.cn/info/1601/44681.htm",
-   "date": "2026-12-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-30T09:21:23.484Z",
    "unit": "管理学院"
   },
   {
@@ -200,23 +180,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "管理学院"
-  },
-  {
-   "id": "9291f8ad954658e0",
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "school": "4142010507",
-   "title": "湖北中医药大学护理学院2025-2026学年评先评优评审结果公示",
-   "url": "https://hly.hbucm.edu.cn/info/1440/15915.htm",
-   "date": "2026-11-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
-   "unit": "护理学院"
   },
   {
    "id": "e24e6be36adf8c2e",
@@ -230,37 +195,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "护理学院"
   },
   {
-   "id": "57c00f4e960510ac",
+   "id": "9291f8ad954658e0",
    "sourceId": "nursing-tzgg",
    "sourceName": "护理学院·通知公告",
    "school": "4142010507",
-   "title": "护理学院2027年春季学期新教材选用公示",
-   "url": "https://hly.hbucm.edu.cn/info/1440/15895.htm",
-   "date": "2026-11-02",
+   "title": "湖北中医药大学护理学院2025-2026学年评先评优评审结果公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/15915.htm",
+   "date": "2026-11-09",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
-   "unit": "护理学院"
-  },
-  {
-   "id": "62e813fa7788f177",
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "school": "4142010507",
-   "title": "护理学院2026年秋季学期新教材选用公示",
-   "url": "https://hly.hbucm.edu.cn/info/1440/15885.htm",
-   "date": "2026-11-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "护理学院"
   },
   {
@@ -275,7 +225,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "57c00f4e960510ac",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "护理学院2027年春季学期新教材选用公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/15895.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "62e813fa7788f177",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "护理学院2026年秋季学期新教材选用公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/15885.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "护理学院"
   },
   {
@@ -290,7 +270,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "护理学院"
   },
   {
@@ -305,7 +285,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "护理学院"
   },
   {
@@ -320,7 +300,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "护理学院"
   },
   {
@@ -335,7 +315,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:17.513Z",
+   "firstSeenAt": "2026-12-26T06:31:25.103Z",
    "unit": "教务"
   },
   {
@@ -350,7 +330,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:17.513Z",
+   "firstSeenAt": "2026-12-26T06:31:25.103Z",
    "unit": "教务"
   },
   {
@@ -365,7 +345,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "管理学院"
   },
   {
@@ -381,7 +361,7 @@
    "alsoIn": [],
    "deadline": "2026-09-02",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "护理学院"
   },
   {
@@ -396,7 +376,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:17.513Z",
+   "firstSeenAt": "2026-12-26T06:31:25.103Z",
    "unit": "教务"
   },
   {
@@ -411,7 +391,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "管理学院"
   },
   {
@@ -426,7 +406,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "管理学院"
   },
   {
@@ -442,7 +422,7 @@
    "alsoIn": [],
    "deadline": "2026-06-28",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "管理学院"
   },
   {
@@ -457,7 +437,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:27:34.760Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "管理学院"
   },
   {
@@ -472,7 +452,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "护理学院"
   },
   {
@@ -487,7 +467,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "护理学院"
   },
   {
@@ -502,7 +482,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "护理学院"
   },
   {
@@ -517,7 +497,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "护理学院"
   },
   {
@@ -532,24 +512,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:55.540Z",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
    "unit": "信息工程学院"
-  },
-  {
-   "id": "8a5292daf1bb95e8",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142010507",
-   "title": "关于2025-2026学年第2学期重修选课报名的通知",
-   "url": "https://jwc.hbucm.edu.cn/info/1103/15287.htm",
-   "date": "2026-02-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-03-01",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:17.513Z",
-   "unit": "教务"
   }
  ]
 }

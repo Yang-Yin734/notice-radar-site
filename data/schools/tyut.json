@@ -3,47 +3,26 @@
  "name": "太原理工大学",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2026-12-30T01:52:27.649Z",
- "total": 8,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 4,
  "bySource": [
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学工程与技术学院·通知公告",
-   "count": 2
-  },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理与光电工程学院·通知公告",
    "count": 1
   },
   {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程与技术学院·通知公告",
+   "count": 1
+  },
+  {
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 3
   }
  ],
  "units": [
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 3
-  },
-  {
-   "id": "化学工程与技术学院",
-   "name": "化学工程与技术学院",
-   "sources": [
-    "化学工程与技术学院·通知公告"
-   ],
-   "count": 2
-  },
   {
    "id": "数学学院",
    "name": "数学学院",
@@ -53,12 +32,26 @@
    "count": 2
   },
   {
+   "id": "化学工程与技术学院",
+   "name": "化学工程与技术学院",
+   "sources": [
+    "化学工程与技术学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
    "id": "物理与光电工程学院",
    "name": "物理与光电工程学院",
    "sources": [
     "物理与光电工程学院·通知公告"
    ],
    "count": 1
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "经济管理学院",
@@ -143,21 +136,6 @@
  },
  "items": [
   {
-   "id": "82a62cfedb94cc03",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学工程与技术学院·通知公告",
-   "school": "tyut",
-   "title": "环境与生态学院与山西蓝盛益通环保科技有限公司共建教学实践基地",
-   "url": "https://hgxy.tyut.edu.cn/info/1067/13996.htm",
-   "date": "2026-12-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T04:30:53.044Z",
-   "unit": "化学工程与技术学院"
-  },
-  {
    "id": "eca29c211c14ef93",
    "sourceId": "physics-tzgg",
    "sourceName": "物理与光电工程学院·通知公告",
@@ -216,51 +194,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T03:22:05.525Z",
    "unit": "数学学院"
-  },
-  {
-   "id": "fe87f65510fd17b8",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "tyut",
-   "title": "关于组织申报2027年山西省本科教学改革试点计划项目的通知",
-   "url": "https://jwc.tyut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1057&wbnewsid=16945",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-24T14:35:03.965Z",
-   "unit": "教务"
-  },
-  {
-   "id": "520b357b99a28b04",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "tyut",
-   "title": "关于2027届毕业生图像信息采集的通知",
-   "url": "https://jwc.tyut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1057&wbnewsid=16915",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:29.097Z",
-   "unit": "教务"
-  },
-  {
-   "id": "5ce3733f613a1569",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "tyut",
-   "title": "关于开展2026年微专业报名与选修工作的通知",
-   "url": "https://jwc.tyut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1057&wbnewsid=16875",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:29.097Z",
-   "unit": "教务"
   }
  ]
 }

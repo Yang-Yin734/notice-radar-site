@@ -3,57 +3,16 @@
  "name": "上海工程技术大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-30T01:52:25.215Z",
- "total": 18,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 4,
  "bySource": [
-  {
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "count": 6
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与汽车工程学院·通知公告",
-   "count": 4
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告（学生）",
    "count": 4
-  },
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "statistics-tzgg",
-   "sourceName": "数理与统计学院·通知公告",
-   "count": 1
-  },
-  {
-   "sourceId": "art-tzgg",
-   "sourceName": "国际创意设计学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
-  {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [
-    "材料科学与工程学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
-   "id": "机械与汽车工程学院",
-   "name": "机械与汽车工程学院",
-   "sources": [
-    "机械与汽车工程学院·通知公告"
-   ],
-   "count": 4
-  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -63,32 +22,38 @@
    "count": 4
   },
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 2
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "国际创意设计学院",
    "name": "国际创意设计学院",
-   "sources": [
-    "国际创意设计学院·通知公告"
-   ],
-   "count": 1
-  },
-  {
-   "id": "数理与统计学院",
-   "name": "数理与统计学院",
-   "sources": [
-    "数理与统计学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
   },
   {
    "id": "化学化工学院",
    "name": "化学化工学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "机械与汽车工程学院",
+   "name": "机械与汽车工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "数理与统计学院",
+   "name": "数理与统计学院",
    "sources": [],
    "count": 0
   }
@@ -149,51 +114,6 @@
  },
  "items": [
   {
-   "id": "8e96f43be3b7683e",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "sues",
-   "title": "上海工程技术大学材料科学与工程学院关于继续保留纳米材料及器件二级学科的公示",
-   "url": "https://cmateng.sues.edu.cn/a3/d5/c23264a304085/page.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:44:19.509Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "4680d4ac6b78b9c0",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与汽车工程学院·通知公告",
-   "school": "sues",
-   "title": "关于机械与汽车工程学院自设二级学科调整的公示",
-   "url": "https://smae.sues.edu.cn/a3/cf/c18091a304079/page.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:44:19.509Z",
-   "unit": "机械与汽车工程学院"
-  },
-  {
-   "id": "057013ffa6c18e7b",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与汽车工程学院·通知公告",
-   "school": "sues",
-   "title": "关于机械与汽车工程学院2026年度师德师风考核结果的公示",
-   "url": "https://smae.sues.edu.cn/9f/85/c18091a302981/page.htm",
-   "date": "2026-12-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:44:19.509Z",
-   "unit": "机械与汽车工程学院"
-  },
-  {
    "id": "eb9b6fc52e4c1296",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告（学生）",
@@ -209,59 +129,6 @@
    "unit": "教务处"
   },
   {
-   "id": "16f2d7ab9b0cf15d",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与汽车工程学院·通知公告",
-   "school": "sues",
-   "title": "关于2026年度机械与汽车工程学院推荐上海高校本科教育教学改革项目立项建设申报公示",
-   "url": "https://smae.sues.edu.cn/9d/01/c18091a302337/page.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "actionUrl": "https://smae.sues.edu.cn/bysjglxt/list.htm",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:44:19.509Z",
-   "unit": "机械与汽车工程学院"
-  },
-  {
-   "id": "67a95d6d593a8650",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与汽车工程学院·通知公告",
-   "school": "sues",
-   "title": "关于2027年机械工程学科博士生导师招生资格确认的公示",
-   "url": "https://smae.sues.edu.cn/9d/05/c18091a302341/page.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "关于2027年机械工程学科博士生导师招生资格确认的公示.pdf",
-     "url": "https://smae.sues.edu.cn/_upload/article/files/bf/ec/43cbdcc04a7ba328af9750e7420a/b762e771-8ed6-4fb8-a112-9a170e196c46.pdf"
-    }
-   ],
-   "actionUrl": "https://smae.sues.edu.cn/bysjglxt/list.htm",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:44:19.509Z",
-   "unit": "机械与汽车工程学院"
-  },
-  {
-   "id": "6d5f89ceec9b9fcc",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "sues",
-   "title": "材料科学与工程学院拟推荐申报2026年度上海高校市级重点课程公示",
-   "url": "https://cmateng.sues.edu.cn/98/8e/c23264a301198/page.htm",
-   "date": "2026-10-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:44:19.509Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
    "id": "ce90c64fe27ad2c0",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告（学生）",
@@ -273,118 +140,6 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-13T23:36:12.419Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "d31cbc5aea83f68a",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "sues",
-   "title": "材料科学与工程学院拟推荐2027年优秀应届本科毕业生免试攻读硕士研究生名单公示",
-   "url": "https://cmateng.sues.edu.cn/92/81/c23264a299649/page.htm",
-   "date": "2026-09-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-09-09",
-   "attachments": [
-    {
-     "name": "《上海工程技术大学推荐优秀应届本科毕业生免试攻读硕士研究生汇总表》.pdf",
-     "url": "https://cmateng.sues.edu.cn/_upload/article/files/87/14/a5be8dbe4e9c9e344fb7075b2b69/9a1a161f-6d6a-43d2-9a2c-431433dc3989.pdf"
-    }
-   ],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:44:19.509Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "af25615e60f968d8",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "sues",
-   "title": "材料科学与工程学院关于开展2027年推荐优秀应届本科毕业生免试攻读硕士研究生工作的通知",
-   "url": "https://cmateng.sues.edu.cn/92/17/c23264a299543/page.htm",
-   "date": "2026-08-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "附件1-上海工程技术大学 2027 年免试攻读硕士研究生推荐申请表(申请表+填写样表).docx",
-     "url": "https://cmateng.sues.edu.cn/_upload/article/files/2e/13/87c84a4c4e52b807031678bd7fc0/f730d8d4-a6a5-402c-9cbf-d51a49739e9a.docx"
-    },
-    {
-     "name": "附件2-上海工程技术大学推荐优秀应届本科毕业生免试攻读硕士研究生汇总表.xls",
-     "url": "https://cmateng.sues.edu.cn/_upload/article/files/2e/13/87c84a4c4e52b807031678bd7fc0/6cc70d63-025c-4907-aa27-7d14d1d16369.xls"
-    },
-    {
-     "name": "附件3-上海工程技术大学申请推免资格学生回避关系报备声明.docx",
-     "url": "https://cmateng.sues.edu.cn/_upload/article/files/2e/13/87c84a4c4e52b807031678bd7fc0/1f5a9f13-8628-4682-bdfc-68f0f4f3b617.docx"
-    },
-    {
-     "name": "附件4-申请上海工程技术大学2027年免试攻读硕士研究生承诺书.doc",
-     "url": "https://cmateng.sues.edu.cn/_upload/article/files/2e/13/87c84a4c4e52b807031678bd7fc0/bc69f65d-0cc5-44e7-83fa-35c5827cd4e0.doc"
-    }
-   ],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:44:19.509Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "72f4b08d15004e8d",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "sues",
-   "title": "材料科学与工程学院2025级材料大类招生专业分流录取结果公示",
-   "url": "https://cmateng.sues.edu.cn/90/25/c23264a299045/page.htm",
-   "date": "2026-07-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "2025级材料大类招生专业分流拟录取名单(1).pdf",
-     "url": "https://cmateng.sues.edu.cn/_upload/article/files/7a/37/ac64b2ac482b9b8cdc4b181aa456/25af901c-f6dc-468b-aa77-f5d903d44fe5.pdf"
-    }
-   ],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:44:19.509Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "0ef02978112cbbb0",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "sues",
-   "title": "关于材料科学与工程学院2025级材料大类学生绩点及排序结果的公示",
-   "url": "https://cmateng.sues.edu.cn/8f/ef/c23264a298991/page.htm",
-   "date": "2026-07-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "关于材料科学与工程学院2025级材料大类学生绩点及排序结果的公示.pdf",
-     "url": "https://cmateng.sues.edu.cn/_upload/article/files/f2/37/4a2c7bd44aa4a5a711009a6c0f8a/c886bdbe-02aa-4ebf-a7dc-42dca6cce875.pdf"
-    }
-   ],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:44:19.509Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "1f3e0b1754ff1e79",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告（学生）",
-   "school": "sues",
-   "title": "全日制普通本、专科生办理在读、学历、学位证明",
-   "url": "https://jwc.sues.edu.cn/08/72/c24063a264306/page.htm",
-   "date": "2026-07-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:36:12.419Z",
    "unit": "教务处"
   },
@@ -404,64 +159,19 @@
    "unit": "教务处"
   },
   {
-   "id": "bf5775a7683d8461",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
+   "id": "1f3e0b1754ff1e79",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告（学生）",
    "school": "sues",
-   "title": "上海工程技术大学马克思主义学院研究生硕士学位论文答辩公告（第二组）",
-   "url": "https://mkszy.sues.edu.cn/89/50/c21650a297296/page.htm",
-   "date": "2026-06-01",
+   "title": "全日制普通本、专科生办理在读、学历、学位证明",
+   "url": "https://jwc.sues.edu.cn/08/72/c24063a264306/page.htm",
+   "date": "2026-07-13",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T08:35:34.562Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "9dd4e0c4d11db2c2",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "sues",
-   "title": "上海工程技术大学马克思主义学院研究生硕士学位论文答辩公告（第四组）",
-   "url": "https://mkszy.sues.edu.cn/88/b3/c21650a297139/page.htm",
-   "date": "2026-05-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T08:35:34.562Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "3762c826e529ccad",
-   "sourceId": "statistics-tzgg",
-   "sourceName": "数理与统计学院·通知公告",
-   "school": "sues",
-   "title": "关于公布2024-2025学年第一学期上海工程技术大学优秀学生奖学金获奖名单的通知",
-   "url": "https://jcxy.sues.edu.cn/54/0e/c26713a283662/page.htm",
-   "date": "2025-05-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:44:19.509Z",
-   "unit": "数理与统计学院"
-  },
-  {
-   "id": "9ecc55495e468a57",
-   "sourceId": "art-tzgg",
-   "sourceName": "国际创意设计学院·通知公告",
-   "school": "sues",
-   "title": "上海工程技术大学国际创意设计学院研究生硕士学位论文答辩公告",
-   "url": "https://iicd.sues.edu.cn/50/b2/c26572a282802/page.htm",
-   "date": "2025-05-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:44:19.509Z",
-   "unit": "国际创意设计学院"
+   "firstSeenAt": "2026-12-13T23:36:12.419Z",
+   "unit": "教务处"
   }
  ]
 }

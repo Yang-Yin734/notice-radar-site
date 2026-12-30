@@ -3,8 +3,8 @@
  "name": "湖北汽车工业学院",
  "province": "湖北省",
  "city": "十堰市",
- "generatedAt": "2026-12-30T01:50:31.558Z",
- "total": 22,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 33,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -14,27 +14,35 @@
   {
    "sourceId": "transport-tzgg",
    "sourceName": "汽车工程学院·通知公告",
-   "count": 11
+   "count": 8
   },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "汽车商学院·通知公告",
-   "count": 2
+   "count": 15
   },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外语外贸学院·通知公告",
-   "count": 2
+   "count": 3
   }
  ],
  "units": [
+  {
+   "id": "汽车商学院",
+   "name": "汽车商学院",
+   "sources": [
+    "汽车商学院·通知公告"
+   ],
+   "count": 15
+  },
   {
    "id": "汽车工程学院",
    "name": "汽车工程学院",
    "sources": [
     "汽车工程学院·通知公告"
    ],
-   "count": 11
+   "count": 8
   },
   {
    "id": "教务",
@@ -45,20 +53,12 @@
    "count": 7
   },
   {
-   "id": "汽车商学院",
-   "name": "汽车商学院",
-   "sources": [
-    "汽车商学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
    "id": "外语外贸学院",
    "name": "外语外贸学院",
    "sources": [
     "外语外贸学院·通知公告"
    ],
-   "count": 2
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -90,35 +90,35 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:50:58.113Z",
-   "lastSuccessAt": "2026-12-14T04:06:51.084Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:40.767Z",
+   "lastSuccessAt": "2026-12-30T09:22:40.767Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   },
   "transport-tzgg": {
    "name": "汽车工程学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:56.418Z",
-   "lastSuccessAt": "2026-12-26T06:32:13.509Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:36.287Z",
+   "lastSuccessAt": "2026-12-30T09:22:36.287Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "foreign-tzgg": {
    "name": "外语外贸学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:56.418Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:36.287Z",
+   "lastSuccessAt": "2026-12-30T09:22:36.287Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   },
   "sem-tzgg": {
    "name": "汽车商学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:56.418Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:36.287Z",
+   "lastSuccessAt": "2026-12-30T09:22:36.287Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
@@ -133,8 +133,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年第三批拟授本科学士学位名单公示.xlsx",
+     "url": "https://jwc.huat.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1791221109&wbfileid=18641884"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T04:26:22.752Z",
+   "firstSeenAt": "2026-12-30T09:22:40.802Z",
    "unit": "教务"
   },
   {
@@ -149,7 +155,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T02:25:45.709Z",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
    "unit": "汽车工程学院"
   },
   {
@@ -164,7 +170,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:32:54.558Z",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
    "unit": "汽车商学院"
   },
   {
@@ -179,7 +185,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-25T08:26:08.960Z",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
    "unit": "汽车工程学院"
   },
   {
@@ -194,9 +200,25 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2027-03-28",
+   "actionUrl": "http://cas.huat.edu.cn/authserver/login?service=https%3A%2F%2Fvsb.huat.edu.cn%3A8443%2Fsystem%2Fcaslogin.jsp",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-24T02:26:00.815Z",
+   "firstSeenAt": "2026-12-30T09:22:40.802Z",
    "unit": "教务"
+  },
+  {
+   "id": "9b55e4beda7c984a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外语外贸学院·通知公告",
+   "school": "4142010525",
+   "title": "关于2026年外语外贸学院转专业拟录取结果的公示",
+   "url": "https://sfl.huat.edu.cn/info/1238/5839.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "外语外贸学院"
   },
   {
    "id": "1895badf27ea46a6",
@@ -220,7 +242,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:32:54.558Z",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
    "unit": "外语外贸学院"
   },
   {
@@ -241,7 +263,28 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:32:54.558Z",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "汽车商学院"
+  },
+  {
+   "id": "34f761d1474e17e3",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "汽车商学院2026年下半年工程管理硕士学位论文答辩公告（第二批）",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6503.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "PDF 文件",
+     "url": "https://jgxy.huat.edu.cn/__local/9/0D/E0/1D9B18939653CE815D7B06462CB_5C1892DB_2359F.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
    "unit": "汽车商学院"
   },
   {
@@ -256,8 +299,50 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:26:34.048Z",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
    "unit": "汽车工程学院"
+  },
+  {
+   "id": "c0f8fc622ad4ca05",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "湖北汽车工业学院汽车商学院2026-2027学年第一学期“文明宿舍”拟推荐名单公示",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6508.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "湖北汽车工业学院2026-2027学年第一学期＂文明宿舍＂汇总表.docx",
+     "url": "https://jgxy.huat.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1724012209&wbfileid=18641117"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "汽车商学院"
+  },
+  {
+   "id": "b8a225f9ed17b6b9",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "汽车商学院2026年下半年工程管理硕士学位论文答辩公告（第一批）",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6497.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "PDF 文件",
+     "url": "https://jgxy.huat.edu.cn/__local/B/FB/0A/7E9920747F20EE7FC2366768205_E2B1477D_32449.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "汽车商学院"
   },
   {
    "id": "25e63d43ac0f6250",
@@ -271,7 +356,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:09.865Z",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
    "unit": "汽车工程学院"
   },
   {
@@ -286,8 +371,29 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:32:54.558Z",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
    "unit": "外语外贸学院"
+  },
+  {
+   "id": "d98691ffd70a41ae",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "汽车商学院2026年普通本科生转专业方案",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6466.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1-汽车商学院本科生转专业预申请表.docx",
+     "url": "https://jgxy.huat.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1724012209&wbfileid=18639385"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "汽车商学院"
   },
   {
    "id": "0413b72c706df63d",
@@ -301,7 +407,64 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:09.865Z",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
+   "unit": "汽车工程学院"
+  },
+  {
+   "id": "89d2374a8754c351",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "汽车商学院2025级工程管理硕士研究生学位论文开题答辩公告",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6446.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "PDF 文件",
+     "url": "https://jgxy.huat.edu.cn/__local/8/B1/9E/F773F00F08B1C5B0B13509B1212_5A722C45_34346.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "汽车商学院"
+  },
+  {
+   "id": "e63a0a5e15935520",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "汽车商学院2025级物流工程与管理硕士研究生学位论文开题答辩公告",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6445.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "PDF 文件",
+     "url": "https://jgxy.huat.edu.cn/__local/6/B9/07/55EA26325E090B4697AADA03105_0D0AD6BF_52DA9.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "汽车商学院"
+  },
+  {
+   "id": "fa12e0f1db32d21c",
+   "sourceId": "transport-tzgg",
+   "sourceName": "汽车工程学院·通知公告",
+   "school": "4142010525",
+   "title": "关于拟将周震等2名同志转为中共正式党员公示",
+   "url": "https://auto.huat.edu.cn/info/1033/8160.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
    "unit": "汽车工程学院"
   },
   {
@@ -316,22 +479,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:26:34.048Z",
-   "unit": "汽车工程学院"
-  },
-  {
-   "id": "fa12e0f1db32d21c",
-   "sourceId": "transport-tzgg",
-   "sourceName": "汽车工程学院·通知公告",
-   "school": "4142010525",
-   "title": "关于拟将周震等2名同志转为中共正式党员公示",
-   "url": "https://auto.huat.edu.cn/info/1033/8160.htm",
-   "date": "2026-11-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:09.865Z",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
    "unit": "汽车工程学院"
   },
   {
@@ -346,7 +494,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:09.865Z",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
    "unit": "汽车工程学院"
   },
   {
@@ -363,51 +511,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:06:51.095Z",
    "unit": "教务"
-  },
-  {
-   "id": "59fa83ee7fe8ecea",
-   "sourceId": "transport-tzgg",
-   "sourceName": "汽车工程学院·通知公告",
-   "school": "4142010525",
-   "title": "汽车工程学院2026年国家励志奖学金、国家助学金名单公示",
-   "url": "https://auto.huat.edu.cn/info/1033/8117.htm",
-   "date": "2026-11-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:09.865Z",
-   "unit": "汽车工程学院"
-  },
-  {
-   "id": "4fff74a51aaf8eee",
-   "sourceId": "transport-tzgg",
-   "sourceName": "汽车工程学院·通知公告",
-   "school": "4142010525",
-   "title": "2024-2025学年蓝恩·恩卡普奖（助）学金评选公示",
-   "url": "https://auto.huat.edu.cn/info/1033/8113.htm",
-   "date": "2026-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:09.865Z",
-   "unit": "汽车工程学院"
-  },
-  {
-   "id": "c443ad72500fc56d",
-   "sourceId": "transport-tzgg",
-   "sourceName": "汽车工程学院·通知公告",
-   "school": "4142010525",
-   "title": "关于确定李家琪等85名同志为入党积极分子的公示",
-   "url": "https://auto.huat.edu.cn/info/1033/8112.htm",
-   "date": "2026-10-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:09.865Z",
-   "unit": "汽车工程学院"
   },
   {
    "id": "236bd8b19e6de8d1",
@@ -468,6 +571,111 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:06:51.095Z",
    "unit": "教务"
+  },
+  {
+   "id": "ca5751169b0aa14c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "汽车商学院2025级管理科学与工程硕士研究生学位论文开题答辩公告",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6444.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "汽车商学院"
+  },
+  {
+   "id": "c32d15ffc574b624",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "汽车商学院2026年11月拟发展学生预备党员预审公示表",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6421.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "汽车商学院"
+  },
+  {
+   "id": "4afcc7dc284d92ec",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "汽车商学院关于开展2025-2026学年湖北汽车工业学院优秀朋辈心理骨干推荐名单公示",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6392.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "汽车商学院"
+  },
+  {
+   "id": "6183c00a490184fb",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "汽车商学院2025-2026学年拟表彰名单公示",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6376.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "汽车商学院"
+  },
+  {
+   "id": "e11b452f58d88cd4",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "汽车商学院2026年拟发展团员名单公示",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6368.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "汽车商学院"
+  },
+  {
+   "id": "e0b59c8143588ece",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "汽车商学院2026年下半年管理科学与工程硕士学位论文预答辩公告",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6367.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "汽车商学院"
+  },
+  {
+   "id": "8dc4c00212bc4c85",
+   "sourceId": "sem-tzgg",
+   "sourceName": "汽车商学院·通知公告",
+   "school": "4142010525",
+   "title": "关于确定旅游242谭璐璐等32名入党积极分子为2026年下半年发展对象的公示",
+   "url": "https://jgxy.huat.edu.cn/info/1019/6371.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:36.318Z",
+   "unit": "汽车商学院"
   }
  ]
 }
