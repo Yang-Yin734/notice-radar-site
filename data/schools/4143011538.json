@@ -3,16 +3,47 @@
  "name": "湖南女子学院",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-30T23:07:01.983Z",
- "total": 3,
+ "generatedAt": "2026-12-30T23:10:45.226Z",
+ "total": 14,
  "bySource": [
+  {
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐与舞蹈学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与传播学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "音乐与舞蹈学院",
+   "name": "音乐与舞蹈学院",
+   "sources": [
+    "音乐与舞蹈学院·通知公告"
+   ],
+   "count": 4
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,22 +53,12 @@
    "count": 3
   },
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "文学与传播学院",
    "name": "文学与传播学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "音乐与舞蹈学院",
-   "name": "音乐与舞蹈学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "文学与传播学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -78,6 +99,36 @@
  },
  "items": [
   {
+   "id": "3f347544b810f5b5",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐与舞蹈学院·通知公告",
+   "school": "4143011538",
+   "title": "音乐与舞蹈学院2026-2027学年转专业工作方案",
+   "url": "https://ysby.hnwu.edu.cn/2026_12/17_11/content-82482.html",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T04:26:21.476Z",
+   "unit": "音乐与舞蹈学院"
+  },
+  {
+   "id": "67a6090366756af0",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4143011538",
+   "title": "关于2026-2027学年第二学期教材选用的公示",
+   "url": "https://sxzz.hnwu.edu.cn/2026_11/24_08/content-82213.html",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:07.794Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "f7b6f12d917044fa",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -92,6 +143,53 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T00:24:08.638Z",
    "unit": "教务"
+  },
+  {
+   "id": "b567ba37f6500af8",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4143011538",
+   "title": "2026年职称申报材料公示通知",
+   "url": "https://sxzz.hnwu.edu.cn/2026_09/09_22/content-80957.html",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:07.794Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "0b9de8802c62c119",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐与舞蹈学院·通知公告",
+   "school": "4143011538",
+   "title": "2026年职称申报材料公示",
+   "url": "https://ysby.hnwu.edu.cn/2026_09/07_08/content-80940.html",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-14",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:07.794Z",
+   "unit": "音乐与舞蹈学院"
+  },
+  {
+   "id": "4a12a09cb267a82a",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4143011538",
+   "title": "关于2026-2027学年第一学期教材选用的公示",
+   "url": "https://sxzz.hnwu.edu.cn/2026_06/01_09/content-79837.html",
+   "date": "2026-06-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:07.794Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "d58c6eb8538d9d27",
@@ -110,6 +208,51 @@
    "unit": "教务"
   },
   {
+   "id": "4a654a8861354b2b",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与传播学院·通知公告",
+   "school": "4143011538",
+   "title": "文学与传播学院专业调整拟转入学生名单",
+   "url": "https://wxy.hnwu.edu.cn/2026_03/06_16/content-80060.html",
+   "date": "2026-03-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:07.794Z",
+   "unit": "文学与传播学院"
+  },
+  {
+   "id": "68f27584e6694008",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与传播学院·通知公告",
+   "school": "4143011538",
+   "title": "文学与传播学院2025-2026学年汉语言文学、汉语言文学（师范）专业转专业方案",
+   "url": "https://wxy.hnwu.edu.cn/2026_01/27_16/content-80055.html",
+   "date": "2026-01-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:07.794Z",
+   "unit": "文学与传播学院"
+  },
+  {
+   "id": "2de7ade613e02337",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐与舞蹈学院·通知公告",
+   "school": "4143011538",
+   "title": "音乐与舞蹈学院2025-2026学年转专业工作方案",
+   "url": "https://ysby.hnwu.edu.cn/2025_12/24_15/content-78408.html",
+   "date": "2025-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:07.794Z",
+   "unit": "音乐与舞蹈学院"
+  },
+  {
    "id": "bc50ee8ba4781c24",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -124,6 +267,53 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T00:24:08.638Z",
    "unit": "教务"
+  },
+  {
+   "id": "1190d0963d1de89c",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4143011538",
+   "title": "2025年职称申报材料公示通知",
+   "url": "https://sxzz.hnwu.edu.cn/2025_09/08_09/content-75964.html",
+   "date": "2025-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-09-12",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:07.794Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "d030d30aaae447d5",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4143011538",
+   "title": "2025年湖南省高校思政工作年度影响力人物拟推荐人选公示",
+   "url": "https://sxzz.hnwu.edu.cn/2025_08/08_08/content-75859.html",
+   "date": "2025-08-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:07.794Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "7c8a04b0d5b097d4",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐与舞蹈学院·通知公告",
+   "school": "4143011538",
+   "title": "2025年职称申报材料公示通知",
+   "url": "https://ysby.hnwu.edu.cn/2025_05/26_08/content-75248.html",
+   "date": "2025-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-05-30",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:07.794Z",
+   "unit": "音乐与舞蹈学院"
   }
  ]
 }

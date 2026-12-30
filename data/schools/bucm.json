@@ -3,9 +3,14 @@
  "name": "北京中医药大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-30T23:07:01.983Z",
- "total": 11,
+ "generatedAt": "2026-12-30T23:12:01.682Z",
+ "total": 14,
  "bySource": [
+  {
+   "sourceId": "futuremedicine-tzgg",
+   "sourceName": "未来医学学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "jichu-tzgg",
    "sourceName": "中医学院·通知公告",
@@ -19,7 +24,7 @@
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 1
+   "count": 3
   }
  ],
  "units": [
@@ -45,17 +50,19 @@
    "sources": [
     "教务·通知公告"
    ],
+   "count": 3
+  },
+  {
+   "id": "未来医学学院",
+   "name": "未来医学学院",
+   "sources": [
+    "未来医学学院·通知公告"
+   ],
    "count": 1
   },
   {
    "id": "管理学院",
    "name": "管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "未来医学学院",
-   "name": "未来医学学院",
    "sources": [],
    "count": 0
   }
@@ -136,6 +143,21 @@
  },
  "items": [
   {
+   "id": "b45c113908cb13d7",
+   "sourceId": "futuremedicine-tzgg",
+   "sourceName": "未来医学学院·通知公告",
+   "school": "bucm",
+   "title": "北京中医药大学未来医学学院关于2026年项目聘非事业编制拟聘人员的公示",
+   "url": "https://futuremedicine.bucm.edu.cn/tzgg/b50edc7c1f794439b8098a8f78c9f2e9.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:40.043Z",
+   "unit": "未来医学学院"
+  },
+  {
    "id": "fda89c4b77434a75",
    "sourceId": "jichu-tzgg",
    "sourceName": "中医学院·通知公告",
@@ -147,7 +169,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:17:06.502Z",
+   "firstSeenAt": "2026-12-15T05:11:40.043Z",
    "unit": "中医学院"
   },
   {
@@ -162,7 +184,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:17:06.502Z",
+   "firstSeenAt": "2026-12-15T05:11:40.043Z",
    "unit": "中医学院"
   },
   {
@@ -177,7 +199,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:17:06.502Z",
+   "firstSeenAt": "2026-12-15T05:11:40.043Z",
    "unit": "中医学院"
   },
   {
@@ -192,7 +214,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:17:06.502Z",
+   "firstSeenAt": "2026-12-15T05:11:40.043Z",
    "unit": "中医学院"
   },
   {
@@ -207,7 +229,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:17:06.502Z",
+   "firstSeenAt": "2026-12-15T05:11:40.043Z",
    "unit": "岐黄学院"
   },
   {
@@ -222,7 +244,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:17:06.502Z",
+   "firstSeenAt": "2026-12-15T05:11:40.043Z",
    "unit": "岐黄学院"
   },
   {
@@ -237,7 +259,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:17:06.502Z",
+   "firstSeenAt": "2026-12-15T05:11:40.043Z",
    "unit": "岐黄学院"
   },
   {
@@ -254,6 +276,38 @@
    "deadline": "2025-09-30",
    "tier": "digest",
    "firstSeenAt": "2026-12-08T04:38:28.124Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d1034870158a3122",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "bucm",
+   "title": "2025年北京中医药大学本科生辅修管理学学士学位报名通知",
+   "url": "https://jxw.bucm.edu.cn/tz/db370b913b39403a9eef8a21f2fd6592.htm",
+   "date": "2025-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-08-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:00.957Z",
+   "unit": "教务"
+  },
+  {
+   "id": "59c70e4b5d96613c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "bucm",
+   "title": "2025年北京中医药大学本科生辅修法学学士学位报名通知",
+   "url": "https://jxw.bucm.edu.cn/tz/782343fc34b94e92ba2f7757cc0f5b2a.htm",
+   "date": "2025-07-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-08-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:00.957Z",
    "unit": "教务"
   },
   {

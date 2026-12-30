@@ -3,13 +3,13 @@
  "name": "北京物资学院",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-30T23:07:01.983Z",
- "total": 4,
+ "generatedAt": "2026-12-30T23:08:12.892Z",
+ "total": 10,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 4
+   "count": 10
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 10
   }
  ],
  "sourceCatalog": [
@@ -41,6 +41,121 @@
   }
  },
  "items": [
+  {
+   "id": "8713ef141cb9dd13",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010037",
+   "title": "关于2026-2027学年第二学期选课的通知",
+   "url": "https://news.bwu.edu.cn/info/1021/90805.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-06",
+   "attachments": [
+    {
+     "name": "附件1：2027春季学期法学院选课指导.zip",
+     "url": "https://news.bwu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1122654622&wbfileid=15101805"
+    },
+    {
+     "name": "附件2：2027春季学期物流学院选课指导.zip",
+     "url": "https://news.bwu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1122654622&wbfileid=15101804"
+    },
+    {
+     "name": "附件3：2027春季学期外国语言与国际流通学院选课指导.doc",
+     "url": "https://news.bwu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1122654622&wbfileid=15101803"
+    },
+    {
+     "name": "附件4：2027春季学期科技商学院选课指导.rar",
+     "url": "https://news.bwu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1122654622&wbfileid=15101808"
+    },
+    {
+     "name": "附件5：2027春季学期会计学院选课指导.zip",
+     "url": "https://news.bwu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1122654622&wbfileid=15101806"
+    }
+   ],
+   "actionUrl": "https://news.bwu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1122654622&wbfileid=15101805",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T12:20:19.155Z",
+   "unit": "教务"
+  },
+  {
+   "id": "aad9dd233c419b5c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010037",
+   "title": "关于召开2026-2027学年第一学期本科期末考试工作会的通知",
+   "url": "https://news.bwu.edu.cn/info/1021/90821.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T12:20:19.155Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b44c8424a2efc8d1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010037",
+   "title": "北京物资学院2026年12月普通高等教育本科毕业生学士学位授予名单公布",
+   "url": "https://news.bwu.edu.cn/info/1021/90799.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T10:20:49.579Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c73377847b8c3a9f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010037",
+   "title": "诚信考试倡议书",
+   "url": "https://news.bwu.edu.cn/info/1021/90800.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T10:20:49.579Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e5fa5ecbd038e3f3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010037",
+   "title": "关于做好北京物资学院2027年3月全国计算机等级考试（NCRE）报名工作的通知",
+   "url": "https://news.bwu.edu.cn/info/1021/90682.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T04:20:10.043Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5896358fe40b9a0e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010037",
+   "title": "2027年全国硕士研究生招生考试（初试）期间学校部分区域及交通管制的通知",
+   "url": "https://news.bwu.edu.cn/info/1021/90614.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:20:13.006Z",
+   "unit": "教务"
+  },
   {
    "id": "ec930d03f399405f",
    "sourceId": "jwc-tzgg",

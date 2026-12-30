@@ -3,45 +3,66 @@
  "name": "济南大学",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-30T23:07:01.983Z",
- "total": 2,
+ "generatedAt": "2026-12-30T23:09:58.612Z",
+ "total": 18,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "auto-electrical-tzgg",
+   "sourceName": "自动化与电气工程学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
    "count": 2
   }
  ],
  "units": [
+  {
+   "id": "自动化与电气工程学院",
+   "name": "自动化与电气工程学院",
+   "sources": [
+    "自动化与电气工程学院·通知公告"
+   ],
+   "count": 10
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
+   "count": 4
+  },
+  {
+   "id": "数学科学学院",
+   "name": "数学科学学院",
+   "sources": [
+    "数学科学学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
    "count": 2
   },
   {
    "id": "机械工程学院",
    "name": "机械工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学科学学院",
-   "name": "数学科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "自动化与电气工程学院",
-   "name": "自动化与电气工程学院",
    "sources": [],
    "count": 0
   }
@@ -122,6 +143,57 @@
  },
  "items": [
   {
+   "id": "7b14a5b010a6f926",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010427",
+   "title": "关于开展2026—2027学年第二学期通选课新开课程申请工作的通知",
+   "url": "https://jwc.ujn.edu.cn/info/1058/29106.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件.zip",
+     "url": "https://jwc.ujn.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1489986643&wbfileid=378D3F0DDA5858FB86EC211FE82DAD2B"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:29:51.741Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7de3fdf110f75be2",
+   "sourceId": "auto-electrical-tzgg",
+   "sourceName": "自动化与电气工程学院·通知公告",
+   "school": "4137010427",
+   "title": "自动化与电气工程学院2026-2027学年第二学期新选用本科教材公示",
+   "url": "https://cse.ujn.edu.cn/info/1042/24661.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:29:17.057Z",
+   "unit": "自动化与电气工程学院"
+  },
+  {
+   "id": "817f8381fc99c03d",
+   "sourceId": "auto-electrical-tzgg",
+   "sourceName": "自动化与电气工程学院·通知公告",
+   "school": "4137010427",
+   "title": "自动化与电气工程学院2026-2027学年第二学期本科教材选用公示",
+   "url": "https://cse.ujn.edu.cn/info/1042/24671.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:29:17.057Z",
+   "unit": "自动化与电气工程学院"
+  },
+  {
    "id": "41270a11f0a27feb",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -133,8 +205,29 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:55.369Z",
+   "firstSeenAt": "2026-12-24T08:25:26.267Z",
    "unit": "教务"
+  },
+  {
+   "id": "1f289e41eeef1a84",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4137010427",
+   "title": "数学科学学院2026-2027学年第二学期本科教材选用和征订公示",
+   "url": "https://math.ujn.edu.cn/info/1064/20327.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件2 济南大学2026-2027学年第二学期本科教材选用意向统计表.xlsx",
+     "url": "https://math.ujn.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1454624612&wbfileid=B49BE75EF657749A1FE6982445A739F7"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:29:17.057Z",
+   "unit": "数学科学学院"
   },
   {
    "id": "a1ac857a29d57a88",
@@ -148,8 +241,202 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:55.369Z",
+   "firstSeenAt": "2026-12-23T02:26:06.969Z",
    "unit": "教务"
+  },
+  {
+   "id": "4137010427:35a6880c1977d500",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010427",
+   "title": "致2026年下半年全国大学英语四六级考试（笔试）考生的一封信",
+   "url": "https://jwc.ujn.edu.cn/info/1058/28686.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:19.858Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6b07711d180be5e9",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4137010427",
+   "title": "数学科学学院2026-2027学年本科生国家助学金拟推荐人选名单公示",
+   "url": "https://math.ujn.edu.cn/info/1064/19637.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数学科学学院2026-2027学年本科生国家助学金拟推荐人选名单公示.xlsx",
+     "url": "https://math.ujn.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1454624612&wbfileid=4C62E6408F2EE5AF1CB50605A9EF3647"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:29:17.057Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "9e339b48437c1ed9",
+   "sourceId": "auto-electrical-tzgg",
+   "sourceName": "自动化与电气工程学院·通知公告",
+   "school": "4137010427",
+   "title": "自动化与电气工程学院2026-2027学年本科生国家助学金候选人名单公示",
+   "url": "https://cse.ujn.edu.cn/info/1041/24111.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "助学金公示.xlsx",
+     "url": "https://cse.ujn.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1471589429&wbfileid=765CE7796AF3786D2EABA7AE3DBD94F1"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:29:17.057Z",
+   "unit": "自动化与电气工程学院"
+  },
+  {
+   "id": "2a8477f8edbb1d90",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137010427",
+   "title": "外国语学院2026年秋季学期家庭经济困难学生认定公示名单",
+   "url": "https://wyxy.ujn.edu.cn/info/1022/13432.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:47.537Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "dcebf1a3d33ec116",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137010427",
+   "title": "外国语学院2025-2026学年国家励志奖学金、省政府励志奖学金、新疆西藏和青海海北籍少数民族大学生省政府励志奖学金名单公示",
+   "url": "https://wyxy.ujn.edu.cn/info/1022/13422.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:47.537Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "a6e224738d97a87b",
+   "sourceId": "auto-electrical-tzgg",
+   "sourceName": "自动化与电气工程学院·通知公告",
+   "school": "4137010427",
+   "title": "自动化与电气工程学院2026-2027学年第一学期新选用本科教材公示",
+   "url": "https://cse.ujn.edu.cn/info/1042/23661.htm",
+   "date": "2026-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:29:17.057Z",
+   "unit": "自动化与电气工程学院"
+  },
+  {
+   "id": "be40b731eb9ab1db",
+   "sourceId": "auto-electrical-tzgg",
+   "sourceName": "自动化与电气工程学院·通知公告",
+   "school": "4137010427",
+   "title": "自动化与电气工程学院2026-2027学年第一学期本科教材选用公示",
+   "url": "https://cse.ujn.edu.cn/info/1042/23671.htm",
+   "date": "2026-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:29:17.057Z",
+   "unit": "自动化与电气工程学院"
+  },
+  {
+   "id": "1676a7e43023f450",
+   "sourceId": "auto-electrical-tzgg",
+   "sourceName": "自动化与电气工程学院·通知公告",
+   "school": "4137010427",
+   "title": "自动化与电气工程学院2025-2026学年第二学期研究生教材选用公示",
+   "url": "https://cse.ujn.edu.cn/info/1042/22581.htm",
+   "date": "2025-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:29:17.057Z",
+   "unit": "自动化与电气工程学院"
+  },
+  {
+   "id": "b2bb02c7db340235",
+   "sourceId": "auto-electrical-tzgg",
+   "sourceName": "自动化与电气工程学院·通知公告",
+   "school": "4137010427",
+   "title": "自动化与电气工程学院2025-2026学年第二学期新选用研究生教材公示",
+   "url": "https://cse.ujn.edu.cn/info/1042/22591.htm",
+   "date": "2025-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:29:17.057Z",
+   "unit": "自动化与电气工程学院"
+  },
+  {
+   "id": "0854b44cd0a9f889",
+   "sourceId": "auto-electrical-tzgg",
+   "sourceName": "自动化与电气工程学院·通知公告",
+   "school": "4137010427",
+   "title": "关于申报山东省自动化学会科技进步奖的公示",
+   "url": "https://cse.ujn.edu.cn/info/1042/22521.htm",
+   "date": "2025-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-01-07",
+   "actionUrl": "https://cse.ujn.edu.cn/kxyj/yjjg/fzxtllyjzx.htm",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:29:17.057Z",
+   "unit": "自动化与电气工程学院"
+  },
+  {
+   "id": "0f8fd7b575db5cf2",
+   "sourceId": "auto-electrical-tzgg",
+   "sourceName": "自动化与电气工程学院·通知公告",
+   "school": "4137010427",
+   "title": "自动化与电气工程学院2025-2026学年第二学期新选用本科教材公示",
+   "url": "https://cse.ujn.edu.cn/info/1042/22541.htm",
+   "date": "2025-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:29:17.057Z",
+   "unit": "自动化与电气工程学院"
+  },
+  {
+   "id": "e54c0b23e1208414",
+   "sourceId": "auto-electrical-tzgg",
+   "sourceName": "自动化与电气工程学院·通知公告",
+   "school": "4137010427",
+   "title": "自动化与电气工程学院2025-2026学年第二学期本科教材选用公示",
+   "url": "https://cse.ujn.edu.cn/info/1042/22531.htm",
+   "date": "2025-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:29:17.057Z",
+   "unit": "自动化与电气工程学院"
   }
  ]
 }
