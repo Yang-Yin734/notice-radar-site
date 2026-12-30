@@ -3,9 +3,14 @@
  "name": "电子科技大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-30T07:12:23.236Z",
- "total": 291,
+ "generatedAt": "2026-12-30T07:27:25.471Z",
+ "total": 292,
  "bySource": [
+  {
+   "sourceId": "jwc-student",
+   "sourceName": "教务处·学生事务公告",
+   "count": 26
+  },
   {
    "sourceId": "mgmt-tzgg",
    "sourceName": "经济与管理学院·通知公告",
@@ -55,11 +60,6 @@
    "sourceId": "smee-tzgg",
    "sourceName": "机械与电气工程学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "jwc-student",
-   "sourceName": "教务处·学生事务公告",
-   "count": 25
   },
   {
    "sourceId": "iaa-tzgg",
@@ -142,10 +142,10 @@
    "id": "教务处",
    "name": "教务处",
    "sources": [
-    "教务处·重要公告",
-    "教务处·学生事务公告"
+    "教务处·学生事务公告",
+    "教务处·重要公告"
    ],
-   "count": 53
+   "count": 54
   },
   {
    "id": "数学科学学院",
@@ -499,39 +499,39 @@
  "sourceChecks": {
   "jwc-important": {
    "name": "教务处·重要公告",
-   "checkedAt": "2026-12-30T07:05:53.015Z",
-   "lastSuccessAt": "2026-12-30T07:05:53.015Z",
+   "checkedAt": "2026-12-30T07:20:56.793Z",
+   "lastSuccessAt": "2026-12-30T07:20:56.793Z",
    "outcome": "ok",
    "status": 200,
    "items": 30
   },
   "jwc-student": {
    "name": "教务处·学生事务公告",
-   "checkedAt": "2026-12-30T07:05:53.015Z",
-   "lastSuccessAt": "2026-12-30T07:05:53.015Z",
+   "checkedAt": "2026-12-30T07:20:56.793Z",
+   "lastSuccessAt": "2026-12-30T07:20:56.793Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "news-notice": {
    "name": "新闻网·公告",
-   "checkedAt": "2026-12-30T07:05:53.015Z",
-   "lastSuccessAt": "2026-12-30T07:05:53.015Z",
+   "checkedAt": "2026-12-30T07:20:56.793Z",
+   "lastSuccessAt": "2026-12-30T07:20:56.793Z",
    "outcome": "ok",
    "status": 200,
    "items": 4
   },
   "news-academic": {
    "name": "新闻网·学术",
-   "checkedAt": "2026-12-30T07:05:53.015Z",
-   "lastSuccessAt": "2026-12-30T07:05:53.015Z",
+   "checkedAt": "2026-12-30T07:20:56.793Z",
+   "lastSuccessAt": "2026-12-30T07:20:56.793Z",
    "outcome": "ok",
    "status": 200,
    "items": 4
   },
   "gr-notice": {
    "name": "研究生院·通知",
-   "checkedAt": "2026-12-30T07:05:53.015Z",
+   "checkedAt": "2026-12-30T07:20:56.793Z",
    "lastSuccessAt": "2026-12-21T09:03:59.520Z",
    "outcome": "error",
    "status": null,
@@ -715,6 +715,21 @@
   }
  },
  "items": [
+  {
+   "id": "6cb2b14df0fd08f3",
+   "sourceId": "jwc-student",
+   "sourceName": "教务处·学生事务公告",
+   "school": "uestc",
+   "title": "2026年电子科技大学大学生创新训练计划——韫慧奖励专项评选公示",
+   "url": "https://www.jwc.uestc.edu.cn/info/1127/24669.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T07:20:56.975Z",
+   "unit": "教务处"
+  },
   {
    "id": "f2c975e9c9ae8ab8",
    "sourceId": "mgmt-tzgg",
