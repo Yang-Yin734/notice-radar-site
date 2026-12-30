@@ -3,9 +3,14 @@
  "name": "山东理工大学",
  "province": "山东省",
  "city": "淄博市",
- "generatedAt": "2026-12-30T01:52:23.180Z",
- "total": 18,
+ "generatedAt": "2026-12-30T02:42:22.623Z",
+ "total": 19,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "count": 2
   },
   {
    "sourceId": "econ-tzgg",
@@ -58,18 +58,18 @@
    "count": 4
   },
   {
-   "id": "计算机科学与技术学院",
-   "name": "计算机科学与技术学院",
-   "sources": [
-    "计算机科学与技术学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
    "id": "数学与统计学院",
    "name": "数学与统计学院",
    "sources": [
     "数学与统计学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·通知公告"
    ],
    "count": 2
   }
@@ -117,6 +117,35 @@
   }
  },
  "items": [
+  {
+   "id": "cdd11dc3a014ad91",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "sdut",
+   "title": "关于做好2027年上半年全国计算机等级考试报名工作的通知",
+   "url": "https://sci.sdut.edu.cn/2026/1230/c4416a581623/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1.2027年上半年全国计算机等级考试开考科目.doc",
+     "url": "https://sci.sdut.edu.cn/_upload/article/files/f2/bb/4fe577fb408daa766d09812fcc90/c761637d-fa33-437b-bfe6-565623dc9953.doc"
+    },
+    {
+     "name": "附件 2.山东省2027年上半年全国计算机等级考试考点名单.doc",
+     "url": "https://sci.sdut.edu.cn/_upload/article/files/f2/bb/4fe577fb408daa766d09812fcc90/ec2778cc-c118-47d8-abaf-1036b05b17c6.doc"
+    },
+    {
+     "name": "附件3.全国计算机等级考试合理便利申请表.doc",
+     "url": "https://sci.sdut.edu.cn/_upload/article/files/f2/bb/4fe577fb408daa766d09812fcc90/f68e89f8-b260-4ff0-a102-c7d7f6675e46.doc"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T02:34:30.600Z",
+   "unit": "数学与统计学院"
+  },
   {
    "id": "9e0df9f398fbde51",
    "sourceId": "me-tzgg",

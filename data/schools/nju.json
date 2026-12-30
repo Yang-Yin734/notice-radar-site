@@ -3,13 +3,13 @@
  "name": "南京大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-30T01:52:18.453Z",
- "total": 51,
+ "generatedAt": "2026-12-30T02:42:17.862Z",
+ "total": 52,
  "bySource": [
   {
    "sourceId": "jw-ggtz",
    "sourceName": "本科生院·公告通知",
-   "count": 27
+   "count": 28
   },
   {
    "sourceId": "med-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "本科生院·公告通知"
    ],
-   "count": 27
+   "count": 28
   },
   {
    "id": "医学院",
@@ -196,6 +196,32 @@
   }
  },
  "items": [
+  {
+   "id": "9707fd000148fd4c",
+   "sourceId": "jw-ggtz",
+   "sourceName": "本科生院·公告通知",
+   "school": "nju",
+   "title": "2027年春季学期本科课程选课通知",
+   "url": "https://jw.nju.edu.cn/05/08/c26263a853256/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-22",
+   "attachments": [
+    {
+     "name": "思政选择性必修课程包（2026版）.pdf",
+     "url": "https://jw.nju.edu.cn/_upload/article/files/e7/2b/d2c8f8384a69a9a329c1716586d7/ed4d8090-f363-485e-9312-479e76f61b38.pdf"
+    },
+    {
+     "name": "结业生重修补修系统操作说明（学生）.pdf",
+     "url": "https://jw.nju.edu.cn/_upload/article/files/e7/2b/d2c8f8384a69a9a329c1716586d7/7ab5c942-43d1-439d-a7a1-ad1a30b50cd2.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T02:33:05.267Z",
+   "unit": "本科生院"
+  },
   {
    "id": "eeb9464a25195e3f",
    "sourceId": "jw-ggtz",

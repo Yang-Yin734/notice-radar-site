@@ -3,9 +3,14 @@
  "name": "安徽工业大学",
  "province": "安徽省",
  "city": "马鞍山市",
- "generatedAt": "2026-12-30T01:49:30.740Z",
- "total": 40,
+ "generatedAt": "2026-12-30T02:39:30.373Z",
+ "total": 41,
  "bySource": [
+  {
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 16
-  },
-  {
-   "sourceId": "arch-tzgg",
-   "sourceName": "建筑工程学院·通知公告",
-   "count": 12
   }
  ],
  "units": [
@@ -32,18 +32,18 @@
    "count": 16
   },
   {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [
-    "机械工程学院·通知公告"
-   ],
-   "count": 12
-  },
-  {
    "id": "建筑工程学院",
    "name": "建筑工程学院",
    "sources": [
     "建筑工程学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·通知公告"
    ],
    "count": 12
   },
@@ -175,6 +175,21 @@
   }
  },
  "items": [
+  {
+   "id": "150d24f389d57048",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4134010360",
+   "title": "建筑工程学院2027年省校两级教育教学改革研究项目拟推荐名单公示",
+   "url": "https://jgxy.ahut.edu.cn/info/2771/4612.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T02:24:27.643Z",
+   "unit": "建筑工程学院"
+  },
   {
    "id": "5df5792bc2771dd8",
    "sourceId": "me-tzgg",

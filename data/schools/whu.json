@@ -3,17 +3,17 @@
  "name": "武汉大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-30T01:52:29.497Z",
- "total": 26,
+ "generatedAt": "2026-12-30T02:42:28.925Z",
+ "total": 27,
  "bySource": [
-  {
-   "sourceId": "notice-list",
-   "sourceName": "官网·通知公告",
-   "count": 11
-  },
   {
    "sourceId": "ems-tzgg",
    "sourceName": "经济与管理学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "notice-list",
+   "sourceName": "官网·通知公告",
    "count": 11
   },
   {
@@ -24,18 +24,18 @@
  ],
  "units": [
   {
-   "id": "官网",
-   "name": "官网",
-   "sources": [
-    "官网·通知公告"
-   ],
-   "count": 11
-  },
-  {
    "id": "经济与管理学院",
    "name": "经济与管理学院",
    "sources": [
     "经济与管理学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "官网",
+   "name": "官网",
+   "sources": [
+    "官网·通知公告"
    ],
    "count": 11
   },
@@ -175,6 +175,21 @@
   }
  },
  "items": [
+  {
+   "id": "738fb56b1925ef0b",
+   "sourceId": "ems-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "whu",
+   "title": "关于按时提交2026-2027学年第一学期考试成绩的通知",
+   "url": "https://uc.whu.edu.cn/2022/show.jsp?urltype=news.NewsContentUrl&wbtreeid=1517&wbnewsid=129581",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T02:34:28.985Z",
+   "unit": "经济与管理学院"
+  },
   {
    "id": "ca7681390c29bba9",
    "sourceId": "notice-list",

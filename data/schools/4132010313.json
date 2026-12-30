@@ -3,9 +3,14 @@
  "name": "徐州医科大学",
  "province": "江苏省",
  "city": "徐州市",
- "generatedAt": "2026-12-30T01:49:09.384Z",
- "total": 24,
+ "generatedAt": "2026-12-30T02:39:08.606Z",
+ "total": 25,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "nursing-tzgg",
    "sourceName": "护理学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "med-tzgg",
    "sourceName": "儿科医学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 5
   },
   {
    "sourceId": "marxism-tzgg",
@@ -47,7 +47,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
+   "count": 6
   },
   {
    "id": "儿科医学院",
@@ -141,6 +141,32 @@
   }
  },
  "items": [
+  {
+   "id": "eda6b09a757e922b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010313",
+   "title": "关于2026-2027学年第二学期校内公选课新开课程说课及试讲安排的通知",
+   "url": "https://jwc.xzhmu.edu.cn/info/1093/5874.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：2027年春季学期新开通识选修课汇总表.xlsx",
+     "url": "https://jwc.xzhmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1684258781&wbfileid=6D3D6E99872AD056DD8A4338F5BE5DEA"
+    },
+    {
+     "name": "附件2：徐州医科大学公选课说课及试讲参考指标.docx",
+     "url": "https://jwc.xzhmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1684258781&wbfileid=C97D4F22AF11342EC4395225079AC3B9"
+    }
+   ],
+   "actionUrl": "https://jwc.xzhmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1684258781&wbfileid=C97D4F22AF11342EC4395225079AC3B9",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T02:23:23.582Z",
+   "unit": "教务"
+  },
   {
    "id": "35e012bebf67438d",
    "sourceId": "nursing-tzgg",

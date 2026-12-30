@@ -3,9 +3,14 @@
  "name": "武昌工学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-30T01:50:37.851Z",
- "total": 29,
+ "generatedAt": "2026-12-30T02:40:37.245Z",
+ "total": 30,
  "bySource": [
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "ai-tzgg",
    "sourceName": "信息与人工智能学院·通知公告",
@@ -63,8 +68,10 @@
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "体育学院",
@@ -134,6 +141,21 @@
   }
  },
  "items": [
+  {
+   "id": "5cb62743c4385343",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4142013241",
+   "title": "关于2026-2027学年第一学期期末考试巡查工作的安排",
+   "url": "https://pgb.wuit.cn/info/1066/9041.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T02:28:09.782Z",
+   "unit": "马克思主义学院"
+  },
   {
    "id": "1b697eda589205ac",
    "sourceId": "ai-tzgg",

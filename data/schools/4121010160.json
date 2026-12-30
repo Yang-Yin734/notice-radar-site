@@ -3,9 +3,19 @@
  "name": "锦州医科大学",
  "province": "辽宁省",
  "city": "锦州市",
- "generatedAt": "2026-12-30T01:48:45.045Z",
- "total": 18,
+ "generatedAt": "2026-12-30T02:38:44.028Z",
+ "total": 20,
  "bySource": [
+  {
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "food-tzgg",
    "sourceName": "食品与健康学院·通知公告",
@@ -22,18 +32,8 @@
    "count": 6
   },
   {
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "count": 2
-  },
-  {
    "sourceId": "jzmu2h-tzgg",
    "sourceName": "口腔医学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "pharm-tzgg",
-   "sourceName": "药学院·通知公告",
    "count": 2
   }
  ],
@@ -60,7 +60,15 @@
    "sources": [
     "护理学院·通知公告"
    ],
-   "count": 2
+   "count": 3
+  },
+  {
+   "id": "药学院",
+   "name": "药学院",
+   "sources": [
+    "药学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "教务",
@@ -75,14 +83,6 @@
    "name": "口腔医学院",
    "sources": [
     "口腔医学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
-   "id": "药学院",
-   "name": "药学院",
-   "sources": [
-    "药学院·通知公告"
    ],
    "count": 2
   },
@@ -196,6 +196,43 @@
   }
  },
  "items": [
+  {
+   "id": "ad93a23936020c76",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4121010160",
+   "title": "护理学院关于2027年辽宁省选调生推荐报名人选的公示",
+   "url": "https://hlxy.jzmu.edu.cn/info/1150/3492.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T02:22:11.383Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "ba137dec8c4daeaa",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4121010160",
+   "title": "关于学校2027年辽宁省选调生推荐报名人选的公示",
+   "url": "https://yxy.jzmu.edu.cn/info/1073/2877.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "锦州医科大学2027年辽宁省选调生推荐报名人选情况汇总表.pdf",
+     "url": "https://yxy.jzmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1837655705&wbfileid=3765491"
+    }
+   ],
+   "actionUrl": "https://yxy.jzmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1837655705&wbfileid=3765491",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T02:22:11.383Z",
+   "unit": "药学院"
+  },
   {
    "id": "d936e5e3858c08e9",
    "sourceId": "food-tzgg",
