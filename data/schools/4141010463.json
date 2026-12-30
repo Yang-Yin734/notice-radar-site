@@ -3,9 +3,14 @@
  "name": "河南工业大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-30T09:30:17.633Z",
- "total": 61,
+ "generatedAt": "2026-12-30T10:40:11.520Z",
+ "total": 62,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 18
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -32,11 +37,6 @@
    "count": 13
   },
   {
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 17
-  },
-  {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
    "count": 5
@@ -49,7 +49,7 @@
    "sources": [
     "管理学院·通知公告"
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "电气工程学院",
@@ -203,6 +203,27 @@
   }
  },
  "items": [
+  {
+   "id": "bd99ebbb6738728d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "巡察整改情况公示",
+   "url": "https://glxy.haut.edu.cn/info/1089/24278.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "管理学院党委巡察整改报告.pdf",
+     "url": "https://glxy.haut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1657604275&wbfileid=F04677CE5E0ED96645717492F60BE8E7"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T10:26:31.006Z",
+   "unit": "管理学院"
+  },
   {
    "id": "b18c3032633ad070",
    "sourceId": "law-tzgg",

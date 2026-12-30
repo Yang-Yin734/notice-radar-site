@@ -3,9 +3,14 @@
  "name": "广东技术师范大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-30T09:30:57.389Z",
- "total": 132,
+ "generatedAt": "2026-12-30T10:40:50.843Z",
+ "total": 133,
  "bySource": [
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 14
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -19,11 +24,6 @@
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学与知识产权学院·通知公告",
-   "count": 13
-  },
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
    "count": 13
   },
   {
@@ -84,18 +84,18 @@
    "count": 16
   },
   {
-   "id": "法学与知识产权学院",
-   "name": "法学与知识产权学院",
-   "sources": [
-    "法学与知识产权学院·通知公告"
-   ],
-   "count": 13
-  },
-  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
    "sources": [
     "马克思主义学院·通知公告"
+   ],
+   "count": 14
+  },
+  {
+   "id": "法学与知识产权学院",
+   "name": "法学与知识产权学院",
+   "sources": [
+    "法学与知识产权学院·通知公告"
    ],
    "count": 13
   }
@@ -203,6 +203,27 @@
   }
  },
  "items": [
+  {
+   "id": "202c7bb16c235c0c",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4144010588",
+   "title": "马克思主义学院关于2022-2025年第三聘期期满考核结果的公示",
+   "url": "https://mksxy.gpnu.edu.cn/info/1044/3722.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "马克思主义学院2022-2025年第三聘期期满考核结果汇总表.pdf",
+     "url": "https://mksxy.gpnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1375766447&wbfileid=16846397"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T10:28:30.856Z",
+   "unit": "马克思主义学院"
+  },
   {
    "id": "5ed2c274df529d86",
    "sourceId": "jwc-tzgg",

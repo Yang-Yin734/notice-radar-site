@@ -3,9 +3,14 @@
  "name": "新疆大学",
  "province": "新疆维吾尔自治区",
  "city": "乌鲁木齐市",
- "generatedAt": "2026-12-30T09:32:33.619Z",
- "total": 70,
+ "generatedAt": "2026-12-30T10:42:28.932Z",
+ "total": 72,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "count": 19
+  },
   {
    "sourceId": "civil-tzgg",
    "sourceName": "建筑工程学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·通知公告",
-   "count": 17
   },
   {
    "sourceId": "geo-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "物理科学与技术学院·通知公告"
    ],
-   "count": 17
+   "count": 19
   },
   {
    "id": "建筑工程学院",
@@ -196,6 +196,36 @@
   }
  },
  "items": [
+  {
+   "id": "bfc51105cb26c52c",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "xjau",
+   "title": "新疆大学2027年度物理科学与技术学院硕博连读博士材料评审公示表",
+   "url": "https://phy.xju.edu.cn/info/1023/1815.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T10:34:42.783Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "ee972f986bc7f168",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "xjau",
+   "title": "新疆大学2027年度物理科学与技术学院申请考核博士材料评审公示表",
+   "url": "https://phy.xju.edu.cn/info/1023/1817.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T10:34:42.783Z",
+   "unit": "物理科学与技术学院"
+  },
   {
    "id": "70fa077fc1076b56",
    "sourceId": "civil-tzgg",

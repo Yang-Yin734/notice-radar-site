@@ -3,9 +3,14 @@
  "name": "武汉生物工程学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-30T09:30:38.761Z",
- "total": 51,
+ "generatedAt": "2026-12-30T10:40:32.416Z",
+ "total": 52,
  "bySource": [
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "医药学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与技术学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "sports-tzgg",
    "sourceName": "体育学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "pharm-tzgg",
-   "sourceName": "医药学院·通知公告",
-   "count": 5
   }
  ],
  "units": [
@@ -71,7 +71,7 @@
    "sources": [
     "医药学院·通知公告"
    ],
-   "count": 5
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -149,6 +149,21 @@
   }
  },
  "items": [
+  {
+   "id": "0eae7e62c81b7b50",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "医药学院·通知公告",
+   "school": "4142012362",
+   "title": "2026-2027学年第一学期优秀学习笔记评比展示活动结果公示",
+   "url": "https://www.whsw.cn/yyxy/info/1008/2108.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T10:27:41.379Z",
+   "unit": "医药学院"
+  },
   {
    "id": "dbf0dc9a5a5d30fb",
    "sourceId": "life-tzgg",

@@ -3,9 +3,14 @@
  "name": "厦门理工学院",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-30T09:29:48.391Z",
- "total": 58,
+ "generatedAt": "2026-12-30T10:39:42.529Z",
+ "total": 59,
  "bySource": [
+  {
+   "sourceId": "tourism-tzgg",
+   "sourceName": "文化产业与旅游学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "tourism-tzgg",
-   "sourceName": "文化产业与旅游学院·通知公告",
-   "count": 2
   },
   {
    "sourceId": "foreign-tzgg",
@@ -97,7 +97,7 @@
    "sources": [
     "文化产业与旅游学院·通知公告"
    ],
-   "count": 2
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,27 @@
   }
  },
  "items": [
+  {
+   "id": "9cc8cb62b2f1a169",
+   "sourceId": "tourism-tzgg",
+   "sourceName": "文化产业与旅游学院·通知公告",
+   "school": "4135011062",
+   "title": "文化产业与旅游学院2026-2027学年第二学期教材征订结果公示",
+   "url": "https://wcxy.xmut.edu.cn/info/1142/6631.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026-2027学年第二学期教材征订.xls",
+     "url": "https://wcxy.xmut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1622513205&wbfileid=8CBB33FB49BDD928F8CE6BBCFF2F581E"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T10:25:01.066Z",
+   "unit": "文化产业与旅游学院"
+  },
   {
    "id": "d32c32a0e427ee82",
    "sourceId": "jwc-tzgg",

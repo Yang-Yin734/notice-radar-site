@@ -3,9 +3,14 @@
  "name": "湖南师范大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-30T09:32:16.653Z",
- "total": 58,
+ "generatedAt": "2026-12-30T10:42:11.672Z",
+ "total": 59,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "med-tzgg",
    "sourceName": "医学部·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "msxy-tzgg",
    "sourceName": "美术学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 12
   },
   {
    "sourceId": "sdwxy-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "外国语学院",
@@ -148,6 +148,22 @@
   }
  },
  "items": [
+  {
+   "id": "d3081e4c25a09004",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hunnu",
+   "title": "关于做好2027年上半年（第79次）全国计算机等级考试报名工作的通知",
+   "url": "https://jwc.hunnu.edu.cn/info/1093/11094.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-09",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T10:33:06.860Z",
+   "unit": "教务处"
+  },
   {
    "id": "fd349cf39dc621c1",
    "sourceId": "med-tzgg",

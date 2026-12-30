@@ -3,9 +3,14 @@
  "name": "中国地质大学（武汉）",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-30T09:32:08.688Z",
- "total": 43,
+ "generatedAt": "2026-12-30T10:42:03.409Z",
+ "total": 44,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与物理学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "ee-tzgg",
    "sourceName": "机械与电子信息学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与物理学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "econ-tzgg",
@@ -76,7 +76,7 @@
    "sources": [
     "数学与物理学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "材料与化学学院",
@@ -176,6 +176,27 @@
   }
  },
  "items": [
+  {
+   "id": "d2f69272d0537c10",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与物理学院·通知公告",
+   "school": "cug",
+   "title": "数学与物理学院2027年博士研究生复试成绩和拟录取名单公示",
+   "url": "https://slxy.cug.edu.cn/info/1017/15559.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数学与物理学院2027年博士研究生复试总成绩及拟录取名单公示.pdf",
+     "url": "https://slxy.cug.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1360781195&wbfileid=410A49C98DBB5FD641CAD7AA66B3EB8D"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T10:32:36.868Z",
+   "unit": "数学与物理学院"
+  },
   {
    "id": "1abbafc37e6bb6ce",
    "sourceId": "ee-tzgg",

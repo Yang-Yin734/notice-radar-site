@@ -3,18 +3,18 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-30T09:32:15.098Z",
- "total": 94,
+ "generatedAt": "2026-12-30T10:42:10.025Z",
+ "total": 95,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 20
+  },
   {
    "sourceId": "seie-xygg",
    "sourceName": "电子与信息工程学院·学院公告",
    "count": 15
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 19
   },
   {
    "sourceId": "math-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "数学学院",
@@ -203,6 +203,27 @@
   }
  },
  "items": [
+  {
+   "id": "d15e7b76ebd90ad9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hit",
+   "title": "2027年加拿大Mitacs本科生实习合作奖学金项目推荐结果公示",
+   "url": "https://hituc.hit.edu.cn/2026/1230/c17860a410100/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "使用说明",
+     "url": "https://ids.hit.edu.cn/guide-V1.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T10:32:58.343Z",
+   "unit": "教务处"
+  },
   {
    "id": "6a1a8cd2b66381c0",
    "sourceId": "seie-xygg",
