@@ -3,8 +3,8 @@
  "name": "贵州师范大学",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-30T09:32:12.652Z",
- "total": 18,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 29,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -19,15 +19,31 @@
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学与材料科学学院·通知公告",
-   "count": 4
+   "count": 7
   },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "大数据与计算机科学学院·通知公告",
-   "count": 1
+   "count": 9
   }
  ],
  "units": [
+  {
+   "id": "大数据与计算机科学学院",
+   "name": "大数据与计算机科学学院",
+   "sources": [
+    "大数据与计算机科学学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "化学与材料科学学院",
+   "name": "化学与材料科学学院",
+   "sources": [
+    "化学与材料科学学院·通知公告"
+   ],
+   "count": 7
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -43,22 +59,6 @@
     "生命科学学院·通知公告"
    ],
    "count": 6
-  },
-  {
-   "id": "化学与材料科学学院",
-   "name": "化学与材料科学学院",
-   "sources": [
-    "化学与材料科学学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "大数据与计算机科学学院",
-   "name": "大数据与计算机科学学院",
-   "sources": [
-    "大数据与计算机科学学院·通知公告"
-   ],
-   "count": 1
   },
   {
    "id": "国际旅游文化学院",
@@ -102,11 +102,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告-学生栏",
-   "checkedAt": "2026-12-28T11:24:33.363Z",
-   "lastSuccessAt": "2026-12-28T11:24:33.363Z",
+   "checkedAt": "2026-12-30T17:21:10.113Z",
+   "lastSuccessAt": "2026-12-30T17:21:10.113Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
+  },
+  "chem-tzgg": {
+   "name": "化学与材料科学学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:08.296Z",
+   "lastSuccessAt": "2026-12-30T17:21:08.296Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
+  },
+  "cs-tzgg": {
+   "name": "大数据与计算机科学学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:08.296Z",
+   "lastSuccessAt": "2026-12-30T17:21:08.296Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "life-tzgg": {
+   "name": "生命科学学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:08.296Z",
+   "lastSuccessAt": "2026-12-30T17:21:08.296Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "lyxy-tzgg": {
+   "name": "国际旅游文化学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:08.296Z",
+   "lastSuccessAt": "2026-12-30T17:21:08.296Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   }
  },
  "items": [
@@ -122,7 +154,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T16:29:57.607Z",
+   "firstSeenAt": "2026-12-28T11:24:33.365Z",
    "unit": "教务处"
   },
   {
@@ -137,7 +169,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.936Z",
+   "firstSeenAt": "2026-12-28T11:24:33.365Z",
    "unit": "教务处"
   },
   {
@@ -152,7 +184,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:30:45.336Z",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
    "unit": "生命科学学院"
   },
   {
@@ -167,7 +199,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:05.207Z",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
    "unit": "化学与材料科学学院"
   },
   {
@@ -182,7 +214,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:05.207Z",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
    "unit": "化学与材料科学学院"
   },
   {
@@ -197,7 +229,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T06:30:45.336Z",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
    "unit": "生命科学学院"
   },
   {
@@ -212,7 +244,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:05.207Z",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
    "unit": "化学与材料科学学院"
   },
   {
@@ -227,7 +259,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.936Z",
+   "firstSeenAt": "2026-12-28T11:24:33.365Z",
    "unit": "教务处"
   },
   {
@@ -242,9 +274,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.936Z",
-   "unit": "教务处",
-   "deadline": "2026-09-21"
+   "firstSeenAt": "2026-12-28T11:24:33.365Z",
+   "unit": "教务处"
   },
   {
    "id": "ccee4abf2089d874",
@@ -258,7 +289,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:30:45.336Z",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
    "unit": "生命科学学院"
   },
   {
@@ -273,7 +304,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:30:45.336Z",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
    "unit": "生命科学学院"
   },
   {
@@ -288,7 +319,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:30:45.336Z",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
    "unit": "生命科学学院"
   },
   {
@@ -303,7 +334,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:30:45.336Z",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
    "unit": "生命科学学院"
   },
   {
@@ -318,7 +349,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:05.207Z",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
    "unit": "化学与材料科学学院"
   },
   {
@@ -333,7 +364,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.936Z",
+   "firstSeenAt": "2026-12-28T11:24:33.365Z",
    "unit": "教务处"
   },
   {
@@ -348,9 +379,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.936Z",
-   "unit": "教务处",
-   "deadline": "2025-06-30"
+   "firstSeenAt": "2026-12-28T11:24:33.365Z",
+   "unit": "教务处"
   },
   {
    "id": "0c03afef60d54ca0",
@@ -364,7 +394,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.936Z",
+   "firstSeenAt": "2026-12-28T11:24:33.365Z",
    "unit": "教务处"
   },
   {
@@ -379,7 +409,197 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:41:57.558Z",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
+   "unit": "大数据与计算机科学学院"
+  },
+  {
+   "id": "53f33be7bf74094b",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料科学学院·通知公告",
+   "school": "gznc",
+   "title": "\"化学与材料科学学院2022年度科研助理面试成绩公示",
+   "url": "https://chem.gznu.edu.cn/info/1003/2747.htm",
+   "date": "2022-07-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
+   "unit": "化学与材料科学学院"
+  },
+  {
+   "id": "dbd38e16d95ab6a0",
+   "sourceId": "cs-tzgg",
+   "sourceName": "大数据与计算机科学学院·通知公告",
+   "school": "gznc",
+   "title": "2020学年党员爱心助学及基金评选结果公示",
+   "url": "https://bc.gznu.edu.cn/info/1034/1895.htm",
+   "date": "2020-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
+   "unit": "大数据与计算机科学学院"
+  },
+  {
+   "id": "99d59da795ff890d",
+   "sourceId": "cs-tzgg",
+   "sourceName": "大数据与计算机科学学院·通知公告",
+   "school": "gznc",
+   "title": "2020届优秀毕业生党员公示",
+   "url": "https://bc.gznu.edu.cn/info/1034/1896.htm",
+   "date": "2020-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
+   "unit": "大数据与计算机科学学院"
+  },
+  {
+   "id": "2594301252bd9aff",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料科学学院·通知公告",
+   "school": "gznc",
+   "title": "贵州师范大学关于开展2020年毕业生下基层学费补偿国家助学贷款代偿申报工作的通知",
+   "url": "https://zzzx.gznu.edu.cn/info/1112/1433.htm",
+   "date": "2020-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2020-06-30",
+   "attachments": [
+    {
+     "name": "附件1：2020年下基层学费补偿贷款代偿统计表格.xls",
+     "url": "https://zzzx.gznu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1441715180&wbfileid=CA0F4985588BBAE16FD28E7AC5D35374"
+    },
+    {
+     "name": "附件2：贵州省学费补偿国家助学贷款代偿申请表.xls",
+     "url": "https://zzzx.gznu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1441715180&wbfileid=AA568BAA2CB83F99521358AF2E39B4AD"
+    },
+    {
+     "name": "附件3：贵州省学费补偿国家助贷款代偿考核表.xls",
+     "url": "https://zzzx.gznu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1441715180&wbfileid=0B16F35E26E663E4458E71AFA3C88B54"
+    },
+    {
+     "name": "附件4：2020年省属高校毕业生下基层学费补偿国家助学贷款代偿申请材料真实承诺书.doc",
+     "url": "https://zzzx.gznu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1441715180&wbfileid=F561B40D64E53159E19E9CDEBC2F2EAF"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
+   "unit": "化学与材料科学学院"
+  },
+  {
+   "id": "379c3c40e30fce96",
+   "sourceId": "cs-tzgg",
+   "sourceName": "大数据与计算机科学学院·通知公告",
+   "school": "gznc",
+   "title": "大数据与计算机科学学院106期入党积极分子发展对象培训班优秀学员公示",
+   "url": "https://bc.gznu.edu.cn/info/1034/1898.htm",
+   "date": "2019-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
+   "unit": "大数据与计算机科学学院"
+  },
+  {
+   "id": "997f6bb61f129384",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料科学学院·通知公告",
+   "school": "gznc",
+   "title": "关于拟对李华文等8名学生进行学籍注销的公示",
+   "url": "https://chem.gznu.edu.cn/info/1003/2134.htm",
+   "date": "2019-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "化学与材料科学学院拟注消学籍学生名单.xlsx",
+     "url": "https://chem.gznu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=846460720&wbfileid=89DB25F62A3CDD757932A5581844A6AE"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
+   "unit": "化学与材料科学学院"
+  },
+  {
+   "id": "02d9e96e5f654487",
+   "sourceId": "cs-tzgg",
+   "sourceName": "大数据与计算机科学学院·通知公告",
+   "school": "gznc",
+   "title": "关于彭雨同志延期转正的公示",
+   "url": "https://bc.gznu.edu.cn/info/1034/1899.htm",
+   "date": "2019-06-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
+   "unit": "大数据与计算机科学学院"
+  },
+  {
+   "id": "8b75753152d32460",
+   "sourceId": "cs-tzgg",
+   "sourceName": "大数据与计算机科学学院·通知公告",
+   "school": "gznc",
+   "title": "关于韦好等3位同志延期转正的公示",
+   "url": "https://bc.gznu.edu.cn/info/1034/1900.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
+   "unit": "大数据与计算机科学学院"
+  },
+  {
+   "id": "1d4fdd3833095f4b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "大数据与计算机科学学院·通知公告",
+   "school": "gznc",
+   "title": "大数据与计算机科学学院关于表彰优秀共产党员、优秀党务工作者、先进基层党组织名单公示",
+   "url": "https://bc.gznu.edu.cn/info/1034/1901.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
+   "unit": "大数据与计算机科学学院"
+  },
+  {
+   "id": "9f83d56b346b9976",
+   "sourceId": "cs-tzgg",
+   "sourceName": "大数据与计算机科学学院·通知公告",
+   "school": "gznc",
+   "title": "关于确定杨梅等26位同志为发展对象的公示",
+   "url": "https://bc.gznu.edu.cn/info/1034/1903.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
+   "unit": "大数据与计算机科学学院"
+  },
+  {
+   "id": "d44b746ced931512",
+   "sourceId": "cs-tzgg",
+   "sourceName": "大数据与计算机科学学院·通知公告",
+   "school": "gznc",
+   "title": "104期入党积极分子发展对象培训班优秀学员公示",
+   "url": "https://bc.gznu.edu.cn/info/1034/1908.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:08.339Z",
    "unit": "大数据与计算机科学学院"
   }
  ]

@@ -3,8 +3,8 @@
  "name": "湖南科技大学",
  "province": "湖南省",
  "city": "湘潭市",
- "generatedAt": "2026-12-30T09:32:15.761Z",
- "total": 48,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 71,
  "bySource": [
   {
    "sourceId": "wyxy-tzgg",
@@ -19,7 +19,7 @@
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教学运行",
-   "count": 11
+   "count": 10
   },
   {
    "sourceId": "cxcyxy-tzgg",
@@ -29,7 +29,12 @@
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学化工学院·通知公告",
-   "count": 1
+   "count": 12
+  },
+  {
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 13
   }
  ],
  "units": [
@@ -42,20 +47,28 @@
    "count": 14
   },
   {
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [
+    "商学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "化学化工学院",
+   "name": "化学化工学院",
+   "sources": [
+    "化学化工学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
    ],
    "count": 12
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·教学运行"
-   ],
-   "count": 11
   },
   {
    "id": "创新创业学院",
@@ -66,22 +79,16 @@
    "count": 10
   },
   {
-   "id": "化学化工学院",
-   "name": "化学化工学院",
+   "id": "教务处",
+   "name": "教务处",
    "sources": [
-    "化学化工学院·通知公告"
+    "教务处·教学运行"
    ],
-   "count": 1
+   "count": 10
   },
   {
    "id": "人文学院",
    "name": "人文学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "商学院",
-   "name": "商学院",
    "sources": [],
    "count": 0
   }
@@ -133,16 +140,64 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·教学运行",
-   "checkedAt": "2026-12-26T13:42:01.411Z",
-   "lastSuccessAt": "2026-12-26T13:42:01.411Z",
+   "checkedAt": "2026-12-30T17:23:39.058Z",
+   "lastSuccessAt": "2026-12-30T17:23:39.058Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
+  },
+  "wyxy-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-30T17:23:36.743Z",
+   "lastSuccessAt": "2026-12-30T17:23:36.743Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "chem-tzgg": {
+   "name": "化学化工学院·通知公告",
+   "checkedAt": "2026-12-30T17:23:36.743Z",
+   "lastSuccessAt": "2026-12-30T17:23:36.743Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
+  },
+  "jd-tzgg": {
+   "name": "机电工程学院·通知公告",
+   "checkedAt": "2026-12-30T17:23:36.743Z",
+   "lastSuccessAt": "2026-12-30T17:23:36.743Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "cxcyxy-tzgg": {
+   "name": "创新创业学院·通知公告",
+   "checkedAt": "2026-12-30T17:23:36.743Z",
+   "lastSuccessAt": "2026-12-30T17:23:36.743Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "sxy-tzgg": {
+   "name": "商学院·通知公告",
+   "checkedAt": "2026-12-30T17:23:36.743Z",
+   "lastSuccessAt": "2026-12-30T17:23:36.743Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "rwxy-tzgg": {
+   "name": "人文学院·通知公告",
+   "checkedAt": "2026-12-30T17:23:36.743Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
   {
-   "id": "67a41de2a875234d",
+   "id": "7348f17ce48c7a92",
    "sourceId": "wyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "hnust",
@@ -152,8 +207,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "湖南科技大学外国语学院推荐优秀应届本科毕业生 免试攻读硕士学位研究生工作细则（修订）",
+     "url": "https://wyxy.hnust.edu.cn/docs/2026-12/8880af70b7984707befeca380bc4a3cc.docx"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "外国语学院"
   },
   {
@@ -168,24 +229,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "机电工程学院"
-  },
-  {
-   "id": "dd4e7a70dcc70bff",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学运行",
-   "school": "hnust",
-   "title": "关于做好2026-2027学年度第二学期课程重修报名工作的通知",
-   "url": "https://jwc.hnust.edu.cn/jwk/jwyx/395b96c9f494472787727ac7de8c4c58.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-01-22",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:17.135Z",
-   "unit": "教务处"
   },
   {
    "id": "68a0cb5dc0e1cd8f",
@@ -229,11 +274,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "创新创业学院"
   },
   {
-   "id": "b9c2e285679fa289",
+   "id": "be96b126ce651389",
    "sourceId": "wyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "hnust",
@@ -243,8 +288,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "邀请函",
+     "url": "https://wyxy.hnust.edu.cn/docs/2026-11/6618b1c86f2f4f62852edda443a0dc9b.pdf"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "外国语学院"
   },
   {
@@ -259,7 +310,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "机电工程学院"
   },
   {
@@ -274,7 +325,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "机电工程学院"
   },
   {
@@ -289,16 +340,16 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "机电工程学院"
   },
   {
-   "id": "95c9975a006948be",
+   "id": "ba2e59121c5c33f6",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教学运行",
    "school": "hnust",
-   "title": "湖南科技大学潇湘学院关于2026年入学新生上网查询学籍及2027届毕业生核对学历电子注册信息的通知",
-   "url": "https://jwc.hnust.edu.cn/jwk/jwyx/9ab4662ec9ca49e88a7a43a692fa6202.htm",
+   "title": "湖南科技大学关于2026年入学新生上网查询学籍及2027届毕业生核对学历电子注册信息的通知",
+   "url": "https://jwc.hnust.edu.cn/jwk/jwyx/b5a19a6f69394d3ab190271160d99da7.htm",
    "date": "2026-10-27",
    "tag": null,
    "category": null,
@@ -308,12 +359,12 @@
    "unit": "教务处"
   },
   {
-   "id": "ba2e59121c5c33f6",
+   "id": "95c9975a006948be",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教学运行",
    "school": "hnust",
-   "title": "湖南科技大学关于2026年入学新生上网查询学籍及2027届毕业生核对学历电子注册信息的通知",
-   "url": "https://jwc.hnust.edu.cn/jwk/jwyx/b5a19a6f69394d3ab190271160d99da7.htm",
+   "title": "湖南科技大学潇湘学院关于2026年入学新生上网查询学籍及2027届毕业生核对学历电子注册信息的通知",
+   "url": "https://jwc.hnust.edu.cn/jwk/jwyx/9ab4662ec9ca49e88a7a43a692fa6202.htm",
    "date": "2026-10-27",
    "tag": null,
    "category": null,
@@ -349,11 +400,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "机电工程学院"
   },
   {
-   "id": "72183f39b5c5781b",
+   "id": "f25c9ad4205ce29b",
    "sourceId": "wyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "hnust",
@@ -364,11 +415,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "外国语学院"
   },
   {
-   "id": "15b082dc72a2e85c",
+   "id": "55f5f72b7f82f90a",
    "sourceId": "wyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "hnust",
@@ -378,8 +429,18 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "澳门大学会议邀请函",
+     "url": "https://wyxy.hnust.edu.cn/docs/2026-10/5a58f9629ff348c695f90f4253f1747f.docx"
+    },
+    {
+     "name": "澳门大学会议日程",
+     "url": "https://wyxy.hnust.edu.cn/docs/2026-10/341607a93b894ae097ebf68f8bc88ac6.docx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "外国语学院"
   },
   {
@@ -394,7 +455,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "机电工程学院"
   },
   {
@@ -409,7 +470,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "创新创业学院"
   },
   {
@@ -424,11 +485,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "创新创业学院"
   },
   {
-   "id": "743ae1697b593e41",
+   "id": "7464d22e8fc3d2ff",
    "sourceId": "wyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "hnust",
@@ -439,23 +500,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "83a9761d1d6efbcf",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学运行",
-   "school": "hnust",
-   "title": "湖南科技大学关于做好2026-2027学年第一学期通识教育课程选课工作的通知",
-   "url": "https://jwc.hnust.edu.cn/jwk/jwyx/1115c7c977a9470d91fcf0e89ed4b5ab.htm",
-   "date": "2026-09-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:50:09.602Z",
-   "unit": "教务处"
   },
   {
    "id": "f20c005abd2a3c41",
@@ -473,7 +519,22 @@
    "unit": "教务处"
   },
   {
-   "id": "bf08bee17d63b1e9",
+   "id": "83a9761d1d6efbcf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学运行",
+   "school": "hnust",
+   "title": "湖南科技大学关于做好2026-2027学年第一学期通识教育课程选课工作的通知",
+   "url": "https://jwc.hnust.edu.cn/jwk/jwyx/1115c7c977a9470d91fcf0e89ed4b5ab.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T07:50:09.602Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "5de09122d1364e6b",
    "sourceId": "wyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "hnust",
@@ -483,8 +544,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "外国语学院2027年推免生报名测评表（公示）",
+     "url": "https://wyxy.hnust.edu.cn/docs/2026-09/bb72233e80c6451f9783fd6b18156b86.xls"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "外国语学院"
   },
   {
@@ -499,11 +566,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "机电工程学院"
   },
   {
-   "id": "aad0cae8d0a23d01",
+   "id": "5164d4e35d8b2b9f",
    "sourceId": "wyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "hnust",
@@ -514,11 +581,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "外国语学院"
   },
   {
-   "id": "55ad9a048d86f4f7",
+   "id": "3f2ded08db15263b",
    "sourceId": "wyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "hnust",
@@ -528,8 +595,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年湖南省“数智时代的外语学科：语言教育转型与国际传播能力建设”研究生暑期学校拟录取名单",
+     "url": "https://wyxy.hnust.edu.cn/docs/2026-07/28ef395b8ea14e52b452d81eb968f64e.pdf"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "外国语学院"
   },
   {
@@ -544,7 +617,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "机电工程学院"
   },
   {
@@ -588,9 +661,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-06-19",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "机电工程学院"
   },
   {
@@ -621,11 +693,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "机电工程学院"
   },
   {
-   "id": "e180f97812958a2b",
+   "id": "5d3de66066667075",
    "sourceId": "wyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "hnust",
@@ -636,7 +708,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "外国语学院"
   },
   {
@@ -651,37 +723,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
-   "unit": "机电工程学院"
-  },
-  {
-   "id": "173bc170f2f62944",
-   "sourceId": "cxcyxy-tzgg",
-   "sourceName": "创新创业学院·通知公告",
-   "school": "hnust",
-   "title": "关于公布2026年湖南科技大学学科专业竞赛分类目录的通知 05-15",
-   "url": "https://cxcyxy.hnust.edu.cn/xwgg/tzgg/0cfee4df8a8f4e6e874dc697401bd228.blk.htm",
-   "date": "2026-05-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
-   "unit": "创新创业学院"
-  },
-  {
-   "id": "789bfa46902b4e7c",
-   "sourceId": "jd-tzgg",
-   "sourceName": "机电工程学院·通知公告",
-   "school": "hnust",
-   "title": "关于湖南科技大学机电工程学院2026届本科毕业生学历、学位证书颁发资格预审查结果的公示",
-   "url": "https://jd.hnust.edu.cn/tzgg/2a360a42bb0b4fd9890da233a7b03af6.htm",
-   "date": "2026-05-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "机电工程学院"
   },
   {
@@ -696,8 +738,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "机电工程学院"
+  },
+  {
+   "id": "789bfa46902b4e7c",
+   "sourceId": "jd-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "hnust",
+   "title": "关于湖南科技大学机电工程学院2026届本科毕业生学历、学位证书颁发资格预审查结果的公示",
+   "url": "https://jd.hnust.edu.cn/tzgg/2a360a42bb0b4fd9890da233a7b03af6.htm",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "173bc170f2f62944",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "hnust",
+   "title": "关于公布2026年湖南科技大学学科专业竞赛分类目录的通知 05-15",
+   "url": "https://cxcyxy.hnust.edu.cn/xwgg/tzgg/0cfee4df8a8f4e6e874dc697401bd228.blk.htm",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "创新创业学院"
   },
   {
    "id": "2160a5141faee2ac",
@@ -711,7 +783,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "机电工程学院"
   },
   {
@@ -726,11 +798,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "创新创业学院"
   },
   {
-   "id": "fd1d34e2a1c762e3",
+   "id": "3be081350071d36d",
    "sourceId": "wyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "hnust",
@@ -741,7 +813,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "外国语学院"
   },
   {
@@ -756,7 +828,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "创新创业学院"
   },
   {
@@ -771,7 +843,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "创新创业学院"
   },
   {
@@ -786,7 +858,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "创新创业学院"
   },
   {
@@ -801,11 +873,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "创新创业学院"
   },
   {
-   "id": "4a402f3248fc967f",
+   "id": "167f806529630976",
    "sourceId": "wyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "hnust",
@@ -816,7 +888,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "外国语学院"
   },
   {
@@ -831,11 +903,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "创新创业学院"
   },
   {
-   "id": "5ca27dbc23029074",
+   "id": "2c738158ce82bc7c",
    "sourceId": "wyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "hnust",
@@ -846,11 +918,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "外国语学院"
   },
   {
-   "id": "41404f05bcbb3026",
+   "id": "9e11f77dd4cfa573",
    "sourceId": "chem-tzgg",
    "sourceName": "化学化工学院·通知公告",
    "school": "hnust",
@@ -861,8 +933,368 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:24.858Z",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
    "unit": "化学化工学院"
+  },
+  {
+   "id": "a67a144d63a23572",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "hnust",
+   "title": "化学化工学院2024-2025学年五四评优拟推荐人员名单公示",
+   "url": "https://chem.hnust.edu.cn/xsgz/tzgg/b53f15bc870c4236b0eeb6b610eecbdd.htm",
+   "date": "2025-03-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "cb27da43847da986",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "hnust",
+   "title": "化学化工学院2023-2024学年拟推荐国家奖学金名单公示",
+   "url": "https://chem.hnust.edu.cn/xsgz/tzgg/6ac4bc16ab664a7fb00bccad921563f8.htm",
+   "date": "2024-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "51f2076396f1e924",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "hnust",
+   "title": "2022-2023学年国家奖学金获得者风采展示 (1) (1).doc",
+   "url": "https://chem.hnust.edu.cn/xsgz/tzgg/4c5b1bbc71974a49b460d46c2c8b5729.htm",
+   "date": "2023-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "05d96198facde16c",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "hnust",
+   "title": "化学化工学院2022-2023学年拟推荐参评国家奖学金名单公示",
+   "url": "https://chem.hnust.edu.cn/xsgz/tzgg/f2be7ac7266c44b293c9f70355c978fd.htm",
+   "date": "2023-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "0eaeeeb5481f7006",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hnust",
+   "title": "2023年上半年发展对象名单公示",
+   "url": "https://sxy.hnust.edu.cn/dqgz/dqtzgg/ade93ea270a24330a3690f97f6223b14.htm",
+   "date": "2023-03-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "84baddf675b17e13",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hnust",
+   "title": "商学院2022下半年预备党员转正公示",
+   "url": "https://sxy.hnust.edu.cn/dqgz/dqtzgg/2e508c9940b545cda5cec333d0471923.htm",
+   "date": "2022-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "35a4556803e7f336",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hnust",
+   "title": "2022年下半年发展党员公示",
+   "url": "https://sxy.hnust.edu.cn/dqgz/dqtzgg/2510c2f93903400da384c884df95d090.htm",
+   "date": "2022-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "bc4f32435f7f5a54",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "hnust",
+   "title": "2021-2022学年校级评奖评优公示",
+   "url": "https://chem.hnust.edu.cn/xsgz/tzgg/09b36e0a076f4f74a5e4cf60a0252faa.htm",
+   "date": "2022-10-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "f847b80752d9a6fb",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "hnust",
+   "title": "化学化工学院2021-2022学年拟推荐国家励志奖学金名单公示",
+   "url": "https://chem.hnust.edu.cn/xsgz/tzgg/fdfbd51950054646afefb23cc3bb7d36.htm",
+   "date": "2022-10-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "27e4365b7cc69bb2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "hnust",
+   "title": "化学化工学院2021-2022学年国家励志奖学金评审工作细则",
+   "url": "https://chem.hnust.edu.cn/xsgz/tzgg/6b6dd1976f2d4a2bb8e308b170993832.htm",
+   "date": "2022-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "834cbd5e429526fa",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "hnust",
+   "title": "化学化工学院2021-2022学年拟推荐国家奖学金名单公示",
+   "url": "https://chem.hnust.edu.cn/xsgz/tzgg/b51af0675c2e45dfad63e89d43409f91.htm",
+   "date": "2022-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "c2d93693399909e4",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "hnust",
+   "title": "化学化工学院2022-2023学年国家助学金公示",
+   "url": "https://chem.hnust.edu.cn/xsgz/tzgg/fb781bb73fd94e7f82d71f7a34afec44.htm",
+   "date": "2022-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "be15f5a5853fed10",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hnust",
+   "title": "2022年下半年发展对象名单公示",
+   "url": "https://sxy.hnust.edu.cn/dqgz/c9f4969d5d994a52a63fee114816cae4.htm",
+   "date": "2022-10-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "9238f980fe68ea8f",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "hnust",
+   "title": "化学化工学院2021-2022学年2021级优师计划生活补助公示",
+   "url": "https://chem.hnust.edu.cn/xsgz/tzgg/d0004bbb64114d419a384913cd92d1fc.htm",
+   "date": "2022-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "855ac5808413a597",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "hnust",
+   "title": "化学化工学院2022届院长奖公示",
+   "url": "https://chem.hnust.edu.cn/xsgz/tzgg/e26fa4bb6d1b4fbba00aab66b6f7cf68.htm",
+   "date": "2022-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "a79fd1b610d0c09a",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hnust",
+   "title": "2021年下半年新发展党员公示",
+   "url": "https://sxy.hnust.edu.cn/docs/2021-12/744c06b92cde40159b1e99904c9923b2.docx",
+   "date": "2021-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "0ffc93ac37e63b1a",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hnust",
+   "title": "商学院2021年下学期预备党员转正公示",
+   "url": "https://sxy.hnust.edu.cn/docs/2021-12/9e607211f9fc4d0e8c6b40a8a0fe216c.docx",
+   "date": "2021-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "13f3337004998861",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hnust",
+   "title": "商学院关于2020-2021年度先进基层党组织、优秀教职工党员、优秀党务工作者拟推荐对象的公示",
+   "url": "https://sxy.hnust.edu.cn/dqgz/dqtzgg/63d47f77f60c4e1d96c2fde339f7e638.htm",
+   "date": "2021-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "232be28c0fe079d9",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hnust",
+   "title": "2021年上半年发展党员公示（二）",
+   "url": "https://sxy.hnust.edu.cn/dqgz/dqtzgg/97a72af5c1a149a0a6f7ee71086a1cfe.htm",
+   "date": "2021-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "33870766d8d32c8a",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hnust",
+   "title": "2021年上半年发展对象培训班学员名单公示（二）",
+   "url": "https://sxy.hnust.edu.cn/dqgz/dqtzgg/69eb872b169b4c3a9984c1e1615f37d8.htm",
+   "date": "2021-03-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "670068fdecd9d69b",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hnust",
+   "title": "2021 年上半年发展党员公示（一）",
+   "url": "https://sxy.hnust.edu.cn/dqgz/dqtzgg/948828e3213f42e5b9cc66fb46bb8ec9.htm",
+   "date": "2021-03-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "35ac04b4bf608b14",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hnust",
+   "title": "商学院2020年下半年预备党员转正公示",
+   "url": "https://sxy.hnust.edu.cn/dqgz/dqtzgg/e429c80883934af6a59da34c4e108c05.htm",
+   "date": "2020-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "9e183ca002e0f33d",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hnust",
+   "title": "商学院2020年下半年发展党员公示",
+   "url": "https://sxy.hnust.edu.cn/dqgz/dqtzgg/420c7af0705b45a8800bbaf277a6da7f.htm",
+   "date": "2020-11-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "bd94714e69d0025d",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "hnust",
+   "title": "预备党员转正公示",
+   "url": "https://sxy.hnust.edu.cn/dqgz/dqtzgg/a68e14a905944e1e82c83e305c2391be.htm",
+   "date": "2020-06-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:36.788Z",
+   "unit": "商学院"
   }
  ]
 }

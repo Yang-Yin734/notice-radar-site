@@ -3,8 +3,8 @@
  "name": "河北工业大学",
  "province": "河北省",
  "city": "天津市",
- "generatedAt": "2026-12-30T09:32:13.989Z",
- "total": 33,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 42,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -14,12 +14,17 @@
   {
    "sourceId": "env-tzgg",
    "sourceName": "能源与环境工程学院·通知公告",
-   "count": 8
+   "count": 9
   },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
-   "count": 15
+   "count": 17
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与健康工程学院·通知公告",
+   "count": 6
   }
  ],
  "units": [
@@ -29,7 +34,7 @@
    "sources": [
     "经济管理学院·通知公告"
    ],
-   "count": 15
+   "count": 17
   },
   {
    "id": "教务处",
@@ -45,13 +50,15 @@
    "sources": [
     "能源与环境工程学院·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "生命科学与健康工程学院",
    "name": "生命科学与健康工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "生命科学与健康工程学院·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -83,35 +90,35 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-28T11:23:03.672Z",
-   "lastSuccessAt": "2026-12-28T11:23:03.672Z",
+   "checkedAt": "2026-12-30T17:22:00.036Z",
+   "lastSuccessAt": "2026-12-30T17:22:00.036Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:58.318Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:58.622Z",
+   "lastSuccessAt": "2026-12-30T17:21:58.622Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 36
   },
   "env-tzgg": {
    "name": "能源与环境工程学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:58.318Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:58.622Z",
+   "lastSuccessAt": "2026-12-30T17:21:58.622Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 39
   },
   "life-tzgg": {
    "name": "生命科学与健康工程学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:58.318Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:58.622Z",
+   "lastSuccessAt": "2026-12-30T17:21:58.622Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 61
   }
  },
  "items": [
@@ -187,7 +194,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "能源与环境工程学院"
   },
   {
@@ -263,8 +270,7 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:03.675Z",
-   "unit": "教务处",
-   "deadline": "2026-10-30"
+   "unit": "教务处"
   },
   {
    "id": "d26aba381666b921",
@@ -293,7 +299,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "能源与环境工程学院"
   },
   {
@@ -308,8 +314,18 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-09-24",
+   "attachments": [
+    {
+     "name": "附件1-河北工业大学本科生教务管理系统选课操作指南.pdf",
+     "url": "http://sem.hebut.edu.cn/docs//2026-10/22e7ca5a39e943c4bc24b759c95b8b21.pdf"
+    },
+    {
+     "name": "附件2-2026年秋季学期线上自学重修课程汇总表.xlsx",
+     "url": "http://sem.hebut.edu.cn/docs//2026-10/315608ade3d9465eab8a55f17ecc7a1a.xlsx"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
   },
   {
@@ -324,8 +340,14 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-09-23",
+   "attachments": [
+    {
+     "name": "附件1-5.zip",
+     "url": "http://sem.hebut.edu.cn/docs//2026-10/999f1b50c2eb49b3a919970ffe9e847c.zip"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
   },
   {
@@ -340,7 +362,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "能源与环境工程学院"
   },
   {
@@ -354,8 +376,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1-4.zip",
+     "url": "http://sem.hebut.edu.cn/docs//2026-06/62532200b3ca4e008911296c16df8945.zip"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
   },
   {
@@ -370,7 +398,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
   },
   {
@@ -385,7 +413,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "能源与环境工程学院"
   },
   {
@@ -399,8 +427,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1-5 (1).zip",
+     "url": "http://sem.hebut.edu.cn/docs//2026-05/afc6d64163ae46519231fc5e4dc430f1.zip"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
   },
   {
@@ -415,8 +449,14 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-03-30",
+   "attachments": [
+    {
+     "name": "附件1-5.zip",
+     "url": "http://sem.hebut.edu.cn/docs//2026-03/b818af8875ac44aab5b5c176cb6f00b3.zip"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
   },
   {
@@ -430,8 +470,18 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：河北工业大学成绩修改申请汇总表（成绩登统期间） (1).xlsx",
+     "url": "http://sem.hebut.edu.cn/docs//2026-03/56e4614ee91a49198436b5b586a7fe91.xlsx"
+    },
+    {
+     "name": "附件2：河北工业大学成绩修改申请表（成绩登统截止后） (1).docx",
+     "url": "http://sem.hebut.edu.cn/docs//2026-03/c041f477d6b14abd860ba934b69aa302.docx"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
   },
   {
@@ -446,7 +496,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "能源与环境工程学院"
   },
   {
@@ -460,8 +510,22 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：2026届本科毕业设计（论文）工作时间安排.docx",
+     "url": "http://sem.hebut.edu.cn/docs//2026-03/376123bf9f8641a4852a0a31ae4cf4a5.docx"
+    },
+    {
+     "name": "附件2：本科毕业设计（论文）工作规范.docx",
+     "url": "http://sem.hebut.edu.cn/docs//2026-03/434eaf47105543df9b67b88b6271cba3.docx"
+    },
+    {
+     "name": "附件3：联合毕业设计课题管理平台操作手册.zip",
+     "url": "http://sem.hebut.edu.cn/docs//2026-03/52c54247dc004d9cb36f9f6a3cd0f71b.zip"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
   },
   {
@@ -475,8 +539,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1-5 (5).zip",
+     "url": "http://sem.hebut.edu.cn/docs//2026-03/44d248c61dba44caa3f25664905f833f.zip"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
   },
   {
@@ -491,7 +561,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "能源与环境工程学院"
   },
   {
@@ -506,7 +576,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "能源与环境工程学院"
   },
   {
@@ -520,8 +590,43 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：全国大学英语四、六级考试流程.doc",
+     "url": "http://sem.hebut.edu.cn/docs//2026-03/09f93accfca04a65a4dc683b91165b3a.doc"
+    },
+    {
+     "name": "附件2：天津市红星职业中等专业学校考区考生须知.docx",
+     "url": "http://sem.hebut.edu.cn/docs//2026-03/cefc722dfd8a43f3ae0ae84311fa3abe.docx"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "a5cebd4d81e1363c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "hebut",
+   "title": "关于2024-2025学年春季学期期末考试成绩登统工作的通知",
+   "url": "http://sem.hebut.edu.cn/bkspy/tzggx/c896875d68ae40448ff1ce679a42b1f4.htm",
+   "date": "2025-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：河北工业大学成绩修改申请汇总表（成绩登统期间） (1).xlsx",
+     "url": "http://sem.hebut.edu.cn/docs//2026-03/16285dc9adca46ac90e83a38d21b3234.xlsx"
+    },
+    {
+     "name": "附件2：河北工业大学成绩修改申请表（成绩登统截止后） (1).docx",
+     "url": "http://sem.hebut.edu.cn/docs//2026-03/d44912fdb90c4c22af1fe359f8cdabf5.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
   },
   {
@@ -536,23 +641,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T10:30:58.160Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "能源与环境工程学院"
-  },
-  {
-   "id": "a5cebd4d81e1363c",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "school": "hebut",
-   "title": "关于2024-2025学年春季学期期末考试成绩登统工作的通知",
-   "url": "http://sem.hebut.edu.cn/bkspy/tzggx/c896875d68ae40448ff1ce679a42b1f4.htm",
-   "date": "2025-06-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
-   "unit": "经济管理学院"
   },
   {
    "id": "87eabfebbae4eb84",
@@ -566,7 +656,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
   },
   {
@@ -581,7 +671,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
   },
   {
@@ -596,7 +686,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
   },
   {
@@ -611,8 +701,143 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:15.823Z",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
    "unit": "经济管理学院"
+  },
+  {
+   "id": "df3b4faa3b83a391",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "hebut",
+   "title": "关于开展2025届本科毕业设计（论文）中期检查相关工作的通知",
+   "url": "http://sem.hebut.edu.cn/bkspy/tzggx/8e75c011ddb54f90a0bbbdfef0d48ef2.htm",
+   "date": "2025-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "6b09b4f6e7206265",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "hebut",
+   "title": "培养方案",
+   "url": "http://sem.hebut.edu.cn/bkspy/pyfaa/index.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "538d5121d41e2670",
+   "sourceId": "env-tzgg",
+   "sourceName": "能源与环境工程学院·通知公告",
+   "school": "hebut",
+   "title": "院内公示平台",
+   "url": "http://oa.hebut.edu.cn/seeyon/main.do?method=main",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
+   "unit": "能源与环境工程学院"
+  },
+  {
+   "id": "e5a41438f6a98cf1",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与健康工程学院·通知公告",
+   "school": "hebut",
+   "title": "研究生学位工作",
+   "url": "https://hsbme.hebut.edu.cn/rcpy/yjs/yjsxwgz/index.blk.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
+   "unit": "生命科学与健康工程学院"
+  },
+  {
+   "id": "4ee5d916f7110ea3",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与健康工程学院·通知公告",
+   "school": "hebut",
+   "title": "生物医学工程博士学位点",
+   "url": "https://hsbme.hebut.edu.cn/kxyj/kyfxypt/swyxgcbsxwd/index.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
+   "unit": "生命科学与健康工程学院"
+  },
+  {
+   "id": "4e06264c731f1ecd",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与健康工程学院·通知公告",
+   "school": "hebut",
+   "title": "河北工业大学生命科学与健康工程学院2027年硕博连读研究生推荐选拔复试名单",
+   "url": "https://hsbme.hebut.edu.cn/tzgg/d8a3d5853ea34f508e22d2e840824f23.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
+   "unit": "生命科学与健康工程学院"
+  },
+  {
+   "id": "fac847b7ad8df19d",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与健康工程学院·通知公告",
+   "school": "hebut",
+   "title": "河北工业大学生命科学与健康工程学院2027年接收优秀应届本科毕业生免试攻读研究生的通知",
+   "url": "https://hsbme.hebut.edu.cn/tzgg/4a806fb6cfd540a8bb998da1c5e4e40e.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
+   "unit": "生命科学与健康工程学院"
+  },
+  {
+   "id": "a2bc6acd9be3ba94",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与健康工程学院·通知公告",
+   "school": "hebut",
+   "title": "河北工业大学生命科学与健康工程学院2026年硕博连读研究生推荐选拔复试名单",
+   "url": "https://hsbme.hebut.edu.cn/tzgg/4e9e1142370f4b50ae151584935a56cb.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
+   "unit": "生命科学与健康工程学院"
+  },
+  {
+   "id": "f6cfd2f922dc2eed",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与健康工程学院·通知公告",
+   "school": "hebut",
+   "title": "河北工业大学生命科学与健康工程学院2026年接收优秀应届本科毕业生免试攻读研究生的通知",
+   "url": "https://hsbme.hebut.edu.cn/tzgg/c461e97c691f4017b6a29cbf365fdaa9.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:58.671Z",
+   "unit": "生命科学与健康工程学院"
   }
  ]
 }

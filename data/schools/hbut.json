@@ -3,18 +3,18 @@
  "name": "湖北工业大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-30T09:32:13.535Z",
- "total": 42,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 65,
  "bySource": [
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 5
+   "count": 4
   },
   {
    "sourceId": "art-tzgg",
    "sourceName": "艺术设计学院·通知公告",
-   "count": 6
+   "count": 5
   },
   {
    "sourceId": "jwc-tzgg",
@@ -24,7 +24,7 @@
   {
    "sourceId": "civil-tzgg",
    "sourceName": "土木建筑与环境学院·通知公告",
-   "count": 8
+   "count": 6
   },
   {
    "sourceId": "life-tzgg",
@@ -34,10 +34,23 @@
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电气与电子工程学院·通知公告",
-   "count": 2
+   "count": 18
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 11
   }
  ],
  "units": [
+  {
+   "id": "电气与电子工程学院",
+   "name": "电气与电子工程学院",
+   "sources": [
+    "电气与电子工程学院·通知公告"
+   ],
+   "count": 18
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -45,6 +58,14 @@
     "教务处·通知公告"
    ],
    "count": 13
+  },
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 11
   },
   {
    "id": "生命科学与健康工程学院",
@@ -60,7 +81,7 @@
    "sources": [
     "土木建筑与环境学院·通知公告"
    ],
-   "count": 8
+   "count": 6
   },
   {
    "id": "艺术设计学院",
@@ -68,7 +89,7 @@
    "sources": [
     "艺术设计学院·通知公告"
    ],
-   "count": 6
+   "count": 5
   },
   {
    "id": "马克思主义学院",
@@ -76,21 +97,7 @@
    "sources": [
     "马克思主义学院·通知公告"
    ],
-   "count": 5
-  },
-  {
-   "id": "电气与电子工程学院",
-   "name": "电气与电子工程学院",
-   "sources": [
-    "电气与电子工程学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
-   "id": "经济与管理学院",
-   "name": "经济与管理学院",
-   "sources": [],
-   "count": 0
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -140,59 +147,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:40:49.114Z",
-   "lastSuccessAt": "2026-12-14T04:15:56.057Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:44.244Z",
+   "lastSuccessAt": "2026-12-30T17:21:44.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "civil-tzgg": {
    "name": "土木建筑与环境学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:48.341Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:42.260Z",
+   "lastSuccessAt": "2026-12-30T17:21:42.260Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
   },
   "ee-tzgg": {
    "name": "电气与电子工程学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:48.341Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:42.260Z",
+   "lastSuccessAt": "2026-12-30T17:21:42.260Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "life-tzgg": {
    "name": "生命科学与健康工程学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:48.341Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:42.260Z",
+   "lastSuccessAt": "2026-12-30T17:21:42.260Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:48.341Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:42.260Z",
+   "lastSuccessAt": "2026-12-30T17:21:42.260Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "art-tzgg": {
    "name": "艺术设计学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:48.341Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:42.260Z",
+   "lastSuccessAt": "2026-12-30T17:21:42.260Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "econ-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:48.341Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:42.260Z",
+   "lastSuccessAt": "2026-12-30T17:21:42.260Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 52
   }
  },
  "items": [
@@ -208,7 +215,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T02:30:23.436Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "马克思主义学院"
   },
   {
@@ -223,7 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-25T10:29:21.022Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "艺术设计学院"
   },
   {
@@ -238,24 +245,15 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-12-25",
+   "attachments": [
+    {
+     "name": "学生申请辅修专业的操作指南.docx",
+     "url": "https://jwc.hbut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1506355536&wbfileid=E11D51A63407FF7E23091EFB13B138D0"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-18T02:30:24.382Z",
+   "firstSeenAt": "2026-12-30T17:21:44.291Z",
    "unit": "教务处"
-  },
-  {
-   "id": "b6906df77f87d9aa",
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木建筑与环境学院·通知公告",
-   "school": "hbut",
-   "title": "湖北工业大学加班（值班）误餐补助台账（12月公示表）",
-   "url": "https://cae.hbut.edu.cn/info/1048/17327.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
-   "unit": "土木建筑与环境学院"
   },
   {
    "id": "d8ca192d11fa1773",
@@ -269,7 +267,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "艺术设计学院"
   },
   {
@@ -284,7 +282,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "土木建筑与环境学院"
   },
   {
@@ -318,22 +316,7 @@
    "unit": "教务处"
   },
   {
-   "id": "3aabd828fd7a4b58",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "hbut",
-   "title": "湖北工业大学加班（值班）误餐补助台账（公示表） 查看详情",
-   "url": "https://marxism.hbut.edu.cn/info/1401/8211.htm",
-   "date": "2026-12-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T08:31:24.132Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "1adb97ca9496db50",
+   "id": "19143fae526e1637",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "school": "hbut",
@@ -344,23 +327,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "马克思主义学院"
-  },
-  {
-   "id": "e7c0c4527619b47f",
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木建筑与环境学院·通知公告",
-   "school": "hbut",
-   "title": "湖北工业大学加班（值班）误餐补助台账（11月公示表）",
-   "url": "https://cae.hbut.edu.cn/info/1048/17057.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
-   "unit": "土木建筑与环境学院"
   },
   {
    "id": "d16a1fe4fb9c3cbf",
@@ -389,7 +357,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "土木建筑与环境学院"
   },
   {
@@ -404,7 +372,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "土木建筑与环境学院"
   },
   {
@@ -419,11 +387,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "土木建筑与环境学院"
   },
   {
-   "id": "7d8f799cbf71f735",
+   "id": "5620e257540b9bfd",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与健康工程学院·通知公告",
    "school": "hbut",
@@ -434,7 +402,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "生命科学与健康工程学院"
   },
   {
@@ -465,7 +433,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T02:34:26.080Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "土木建筑与环境学院"
   },
   {
@@ -485,7 +453,7 @@
    "unit": "教务处"
   },
   {
-   "id": "639124ae195124dd",
+   "id": "bb2d8f23085d19a5",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与健康工程学院·通知公告",
    "school": "hbut",
@@ -496,7 +464,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "生命科学与健康工程学院"
   },
   {
@@ -526,12 +494,22 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件3：关于开展2026级“荆楚优师计划”硕士研究生招生选拨的通知.docx",
+     "url": "https://cae.hbut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1497971868&wbfileid=2517CF05F32E361ACDB7A27A86114283"
+    },
+    {
+     "name": "附件1：湖工大教〔2023〕104号 湖北工业大学推荐优秀应届毕业生免试攻读硕士研究生工作办法.docx",
+     "url": "https://cae.hbut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1497971868&wbfileid=39070BF0D71BBA628435AE81292849FA"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "土木建筑与环境学院"
   },
   {
-   "id": "5f05c77435b88304",
+   "id": "8d15d7b54b6f64b5",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与健康工程学院·通知公告",
    "school": "hbut",
@@ -542,7 +520,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "生命科学与健康工程学院"
   },
   {
@@ -561,7 +539,7 @@
    "unit": "教务处"
   },
   {
-   "id": "a70e399e672925b8",
+   "id": "199a1195570fd324",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与健康工程学院·通知公告",
    "school": "hbut",
@@ -572,11 +550,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "生命科学与健康工程学院"
   },
   {
-   "id": "2485666ffdba02db",
+   "id": "d4118a0b5063a3bb",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与健康工程学院·通知公告",
    "school": "hbut",
@@ -587,7 +565,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "生命科学与健康工程学院"
   },
   {
@@ -602,7 +580,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "艺术设计学院"
   },
   {
@@ -617,7 +595,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "艺术设计学院"
   },
   {
@@ -647,11 +625,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "艺术设计学院"
   },
   {
-   "id": "59cf50f2b7eb089c",
+   "id": "5738701c20ae0c41",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "school": "hbut",
@@ -662,7 +640,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "马克思主义学院"
   },
   {
@@ -682,7 +660,7 @@
    "unit": "教务处"
   },
   {
-   "id": "fe4e93739e974c70",
+   "id": "5ed77a5baec61144",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "school": "hbut",
@@ -693,7 +671,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "马克思主义学院"
   },
   {
@@ -710,21 +688,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T16:26:33.899Z",
    "unit": "教务处"
-  },
-  {
-   "id": "e8c1ac80e91dabea",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术设计学院·通知公告",
-   "school": "hbut",
-   "title": "湖北工业大学艺术设计学院2026年硕士研究生招生考试申请调剂复试人员名单公告",
-   "url": "https://ads.hbut.edu.cn/info/1057/5485.htm",
-   "date": "2026-04-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
-   "unit": "艺术设计学院"
   },
   {
    "id": "7a7b081801c136a3",
@@ -759,7 +722,7 @@
    "unit": "教务处"
   },
   {
-   "id": "a3ab1322572bb86d",
+   "id": "418d9fdddc2f474e",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与健康工程学院·通知公告",
    "school": "hbut",
@@ -770,7 +733,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "生命科学与健康工程学院"
   },
   {
@@ -785,11 +748,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "电气与电子工程学院"
   },
   {
-   "id": "905d92107ed83366",
+   "id": "c6a280f4b5c44555",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与健康工程学院·通知公告",
    "school": "hbut",
@@ -800,11 +763,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "生命科学与健康工程学院"
   },
   {
-   "id": "d750975b333efaab",
+   "id": "a3a713c784fedfcd",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与健康工程学院·通知公告",
    "school": "hbut",
@@ -815,7 +778,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "生命科学与健康工程学院"
   },
   {
@@ -830,8 +793,413 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:10.461Z",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
    "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "cc9e37f390cf7e3a",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "电气与电子工程学院关于2024年度“五四”系列评选表彰拟推荐名单的公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/4699.htm",
+   "date": "2025-04-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "a2026f018844dafb",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "电气与电子工程学院关于2024年“三感”系列评选表彰拟推荐名单的公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/4380.htm",
+   "date": "2024-11-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "8f5b24dddbac6008",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "电气与电子工程学院关于湖北工业大学第五次学代会提名代表候选人预备人选名单的公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/4167.htm",
+   "date": "2024-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "03089156f68a149e",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "电气与电子工程学院关于2023年度“五四”系列评选表彰拟推荐名单的公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/4060.htm",
+   "date": "2024-04-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "6824f262c3da9c9a",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "电气与电子工程学院心理健康工作站公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/4364.htm",
+   "date": "2024-03-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "3a9ce815407d59fe",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "电气与电子工程学院关于拟推荐项目申报湖北工业大学第三十一届“创新杯”大学生课外学术科技作品竞赛的名单公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/3969.htm",
+   "date": "2023-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "a0a3be6abc866b09",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "湖北工业大学2023年考研先进集体和先进个人名单公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/3699.htm",
+   "date": "2023-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "9428775bfb3c051b",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "电气与电子工程学院2022年度“五四”系列评优推荐校级表彰名单公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/3680.htm",
+   "date": "2023-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "4b057296a377340f",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "电气与电子工程学院2022年度“文明寝室”表彰名单公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/3619.htm",
+   "date": "2022-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "7bd6663a72b8b437",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "2022年电气学院学科竞赛、文化赛事、专利论文奖励公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/3617.htm",
+   "date": "2022-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "348e02d4b4d33875",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "电气与电子工程学院2022年度五星级团支部及优秀团支部荣誉表彰名单公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/3614.htm",
+   "date": "2022-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "cf04ab10de70734b",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "电气与电子工程学院 2022年度校级志愿服务先进个人拟推荐名单公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/3602.htm",
+   "date": "2022-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "81712234db8be808",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "电气与电子工程学院学生组织优秀学生干部及优秀部门公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/3035.htm",
+   "date": "2022-02-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "5021ec1521be54f3",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "2021年电气学院学科竞赛、文化竞赛、专利奖励公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/2975.htm",
+   "date": "2021-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "462939f9c7854d12",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "2021年电气与电子工程学院优秀学生干部及个人奖励公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/2977.htm",
+   "date": "2021-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "2cc4a3af3744d542",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "hbut",
+   "title": "电气与电子工程学院2021年度“三感晚会”荣誉表彰名单公示",
+   "url": "https://eee.hbut.edu.cn/info/1043/2924.htm",
+   "date": "2021-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "71d342e87bbbf7f9",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "hbut",
+   "title": "硕士研究生学位论文答辩安排（工商管理）",
+   "url": "https://ems.hbut.edu.cn/info/1049/2145.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "d9aaa88471847aac",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "hbut",
+   "title": "硕士研究生学位论文答辩安排（管理科学与工程）",
+   "url": "https://ems.hbut.edu.cn/info/1049/2146.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "eb27a46806c55a73",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "hbut",
+   "title": "硕士研究生学位论文答辩安排（公共管理MPA）",
+   "url": "https://ems.hbut.edu.cn/info/1049/2147.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "9425a903e56d0ee3",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "hbut",
+   "title": "湖北工业大学经济与管理学院2025年硕士研究生拟录取名单公示（第二批）",
+   "url": "https://ems.hbut.edu.cn/info/1049/2148.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "544c1ead10e3548e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "hbut",
+   "title": "湖北工业大学经济与管理学院2025年硕士研究生招生调剂复试名单公告（全日制金融、全日制国际商务）",
+   "url": "https://ems.hbut.edu.cn/info/1049/2149.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "34f24e1470172bd9",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "hbut",
+   "title": "湖北工业大学经济与管理学院2025年硕士研究生招生调剂复试名单公告（全日制学术型硕士、非全日制会计）",
+   "url": "https://ems.hbut.edu.cn/info/1049/2150.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "2fc2cdabec6f0a92",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "hbut",
+   "title": "湖北工业大学经济与管理学院2025年硕士研究生招生调剂复试名单公告（MBA）",
+   "url": "https://ems.hbut.edu.cn/info/1049/2151.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "328c2a0fc5bba71b",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "hbut",
+   "title": "湖北工业大学经济与管理学院2025年硕士研究生拟录取名单公示（第一批）",
+   "url": "https://ems.hbut.edu.cn/info/1049/2153.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "4b221c2bbf43d5e9",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "hbut",
+   "title": "湖北工业大学经济与管理学院2025年硕士研究生招生复试成绩公示（第一批）",
+   "url": "https://ems.hbut.edu.cn/info/1049/2154.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "1062a2deb1064ff3",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "hbut",
+   "title": "硕士研究生学位论文开题公告",
+   "url": "https://ems.hbut.edu.cn/info/1049/2158.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "117188bc9fcae448",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "hbut",
+   "title": "经济与管理学院2024-2025学年转专业学生名单公示",
+   "url": "https://ems.hbut.edu.cn/info/1049/2159.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:42.302Z",
+   "unit": "经济与管理学院"
   }
  ]
 }

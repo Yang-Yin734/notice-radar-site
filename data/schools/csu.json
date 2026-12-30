@@ -3,13 +3,13 @@
  "name": "中南大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-30T09:32:08.038Z",
- "total": 45,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 60,
  "bySource": [
   {
    "sourceId": "public-admin-tzgg",
    "sourceName": "公共管理学院·通知公告",
-   "count": 10
+   "count": 9
   },
   {
    "sourceId": "auto-tzgg",
@@ -24,7 +24,7 @@
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 8
+   "count": 16
   },
   {
    "sourceId": "jwc-tzgg",
@@ -35,9 +35,22 @@
    "sourceId": "physics-tzgg",
    "sourceName": "物理学院·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 8
   }
  ],
  "units": [
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 16
+  },
   {
    "id": "数学与统计学院",
    "name": "数学与统计学院",
@@ -45,14 +58,6 @@
     "数学与统计学院·通知公告"
    ],
    "count": 11
-  },
-  {
-   "id": "公共管理学院",
-   "name": "公共管理学院",
-   "sources": [
-    "公共管理学院·通知公告"
-   ],
-   "count": 10
   },
   {
    "id": "自动化学院",
@@ -63,10 +68,18 @@
    "count": 10
   },
   {
-   "id": "法学院",
-   "name": "法学院",
+   "id": "公共管理学院",
+   "name": "公共管理学院",
    "sources": [
-    "法学院·通知公告"
+    "公共管理学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
    ],
    "count": 8
   },
@@ -85,12 +98,6 @@
     "教务·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -140,59 +147,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:13:55.290Z",
-   "lastSuccessAt": "2026-12-13T07:35:25.755Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:49.680Z",
+   "lastSuccessAt": "2026-12-30T17:17:49.680Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 4
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:54.468Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:48.171Z",
+   "lastSuccessAt": "2026-12-30T17:17:48.171Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:54.468Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:48.171Z",
+   "lastSuccessAt": "2026-12-30T17:17:48.171Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "public-admin-tzgg": {
    "name": "公共管理学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:54.468Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:48.171Z",
+   "lastSuccessAt": "2026-12-30T17:17:48.171Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "auto-tzgg": {
    "name": "自动化学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:54.468Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:48.171Z",
+   "lastSuccessAt": "2026-12-30T17:17:48.171Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
   },
   "physics-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:54.468Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:48.171Z",
+   "lastSuccessAt": "2026-12-30T17:17:48.171Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:54.468Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:48.171Z",
+   "lastSuccessAt": "2026-12-30T17:17:48.171Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
@@ -208,7 +215,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T08:31:11.582Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "公共管理学院"
   },
   {
@@ -223,22 +230,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-17T08:30:08.826Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "自动化学院"
   },
   {
-   "id": "9643386004936614",
+   "id": "85dd91134888cd90",
    "sourceId": "public-admin-tzgg",
    "sourceName": "公共管理学院·通知公告",
    "school": "csu",
-   "title": "公共管理学院2026年下半年入团发展对象名单公示",
+   "title": "公共管理学院2026年下半年入团发展对象名单公示（一）",
    "url": "https://csuspa.csu.edu.cn/info/1003/8060.htm",
    "date": "2026-12-14",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "公共管理学院"
   },
   {
@@ -253,7 +260,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "自动化学院"
   },
   {
@@ -268,7 +275,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "公共管理学院"
   },
   {
@@ -283,7 +290,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "公共管理学院"
   },
   {
@@ -298,7 +305,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "自动化学院"
   },
   {
@@ -313,7 +320,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "自动化学院"
   },
   {
@@ -328,7 +335,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "自动化学院"
   },
   {
@@ -343,7 +350,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "自动化学院"
   },
   {
@@ -358,7 +365,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "公共管理学院"
   },
   {
@@ -374,7 +381,7 @@
    "alsoIn": [],
    "deadline": "2026-10-20",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "数学与统计学院"
   },
   {
@@ -389,7 +396,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "公共管理学院"
   },
   {
@@ -404,7 +411,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "公共管理学院"
   },
   {
@@ -418,8 +425,18 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年度博士研究生国家学业奖学金（公示）.pdf",
+     "url": "https://law.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1686142277&wbfileid=18210859"
+    },
+    {
+     "name": "2026年度硕士研究生国家学业奖学金（公示）.pdf",
+     "url": "https://law.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1686142277&wbfileid=18210860"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "法学院"
   },
   {
@@ -434,7 +451,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "自动化学院"
   },
   {
@@ -449,7 +466,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "公共管理学院"
   },
   {
@@ -464,22 +481,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
-   "unit": "自动化学院"
-  },
-  {
-   "id": "3e86dd202c51799f",
-   "sourceId": "auto-tzgg",
-   "sourceName": "自动化学院·通知公告",
-   "school": "csu",
-   "title": "自动化学院第八届研究生会名单公示",
-   "url": "https://soa.csu.edu.cn/info/1025/9836.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "自动化学院"
   },
   {
@@ -494,7 +496,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "自动化学院"
   },
   {
@@ -509,7 +511,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "公共管理学院"
   },
   {
@@ -523,8 +525,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2027年预推免考核通过名单（按申请编号排序）.pdf",
+     "url": "https://math.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1112673795&wbfileid=18206132"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "数学与统计学院"
   },
   {
@@ -543,19 +551,25 @@
    "unit": "教务"
   },
   {
-   "id": "faeb129fce556035",
-   "sourceId": "public-admin-tzgg",
-   "sourceName": "公共管理学院·通知公告",
+   "id": "7543902865886190",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
    "school": "csu",
-   "title": "公共管理学院“本-博”拔尖创新人才培养计划选拔人选公示",
-   "url": "https://csuspa.csu.edu.cn/info/1003/7823.htm",
-   "date": "2026-09-14",
+   "title": "2027年中南大学数学与统计学院预推免考核工作提醒",
+   "url": "https://math.csu.edu.cn/info/1730/13980.htm",
+   "date": "2026-09-09",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
-   "unit": "公共管理学院"
+   "attachments": [
+    {
+     "name": "2027中南大学数学与统计学院预推免资格审查通过名单.pdf",
+     "url": "https://math.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1112673795&wbfileid=18203997"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "数学与统计学院"
   },
   {
    "id": "0556bb06f96ea809",
@@ -569,23 +583,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "法学院"
-  },
-  {
-   "id": "7543902865886190",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "school": "csu",
-   "title": "2027年中南大学数学与统计学院预推免考核工作提醒",
-   "url": "https://math.csu.edu.cn/info/1730/13980.htm",
-   "date": "2026-09-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
-   "unit": "数学与统计学院"
   },
   {
    "id": "5c67b7a998de729b",
@@ -599,7 +598,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "法学院"
   },
   {
@@ -614,7 +613,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "物理学院"
   },
   {
@@ -628,8 +627,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "考试诚信复试承诺书.docx",
+     "url": "https://math.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1112673795&wbfileid=18201739"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "数学与统计学院"
   },
   {
@@ -643,8 +648,26 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "中南大学2027年全国硕士研究生入学考试《数学分析》考试大纲.pdf",
+     "url": "https://math.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1112673795&wbfileid=18196927"
+    },
+    {
+     "name": "中南大学2027年全国硕士研究生入学考试《高等代数》考试大纲.pdf",
+     "url": "https://math.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1112673795&wbfileid=18196926"
+    },
+    {
+     "name": "中南大学2027年全国硕士研究生入学考试《统计学基础》考试大纲.pdf",
+     "url": "https://math.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1112673795&wbfileid=18196925"
+    },
+    {
+     "name": "中南大学2027年全国硕士研究生入学考试《统计学》考试大纲.pdf",
+     "url": "https://math.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1112673795&wbfileid=18196928"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "数学与统计学院"
   },
   {
@@ -659,7 +682,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "数学与统计学院"
   },
   {
@@ -673,8 +696,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数学与统计学院2026年第二批次博士招生考核成绩与拟录取结果.pdf",
+     "url": "https://math.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1112673795&wbfileid=17837680"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "数学与统计学院"
   },
   {
@@ -689,7 +718,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "法学院"
   },
   {
@@ -703,8 +732,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数学与统计学院2026年同等学力硕士拟录取名单.pdf",
+     "url": "https://math.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1112673795&wbfileid=17831952"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "数学与统计学院"
   },
   {
@@ -719,7 +754,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "物理学院"
   },
   {
@@ -734,7 +769,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "数学与统计学院"
   },
   {
@@ -748,8 +783,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数学与统计学院2026年硕士研究生复试递补拟录取情况.pdf",
+     "url": "https://math.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1112673795&wbfileid=17814911"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "数学与统计学院"
   },
   {
@@ -763,8 +804,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数学与统计学院2026年硕士研究生复试总成绩和拟录取情况.pdf",
+     "url": "https://math.csu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1112673795&wbfileid=17813544"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "数学与统计学院"
   },
   {
@@ -779,7 +826,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "物理学院"
   },
   {
@@ -794,7 +841,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "物理学院"
   },
   {
@@ -809,7 +856,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "法学院"
   },
   {
@@ -824,7 +871,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "法学院"
   },
   {
@@ -839,7 +886,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "法学院"
   },
   {
@@ -854,7 +901,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "法学院"
   },
   {
@@ -869,8 +916,263 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:40.591Z",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
    "unit": "物理学院"
+  },
+  {
+   "id": "3edf35a8a74deaf5",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "csu",
+   "title": "法学院2025年春季研究生学位工作安排方案",
+   "url": "https://law.csu.edu.cn/info/1038/7901.htm",
+   "date": "2025-02-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "b570dbfb20170035",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "csu",
+   "title": "2024年度学位授权点建设年度报告",
+   "url": "https://law.csu.edu.cn/info/1038/7843.htm",
+   "date": "2025-01-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "fd2fa77190668add",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "csu",
+   "title": "法学院2024年研究生奖助学金拟推荐增补名单公示",
+   "url": "https://law.csu.edu.cn/info/1038/7720.htm",
+   "date": "2024-11-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "53646e5d8f182ce9",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "csu",
+   "title": "关于2024-2025学年第一学期超最长学习年限未毕业研究生拟退学处理公告（三）",
+   "url": "https://law.csu.edu.cn/info/1038/7688.htm",
+   "date": "2024-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "5fa605697d9c7afc",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "csu",
+   "title": "中南大学法学院2024年研究生奖助学金拟推荐名单公示",
+   "url": "https://law.csu.edu.cn/info/1038/7684.htm",
+   "date": "2024-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "1481fdef473564cf",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "csu",
+   "title": "中南大学法学院2025年接收推荐免试攻读硕士学位研究生招生方案",
+   "url": "https://law.csu.edu.cn/info/1038/7651.htm",
+   "date": "2024-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "27d49e0c034d6b03",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "csu",
+   "title": "中南大学法学院2025年全国硕士研究生入学考试大纲",
+   "url": "https://law.csu.edu.cn/info/1038/7649.htm",
+   "date": "2024-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "189dcf5f35a8f0fe",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "csu",
+   "title": "法学院2024年秋季研究生学位工作安排",
+   "url": "https://law.csu.edu.cn/info/1038/7625.htm",
+   "date": "2024-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "d9bcb6851af36034",
+   "sourceId": "auto-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "csu",
+   "title": "毕业工作",
+   "url": "https://soa.csu.edu.cn/xsgz/bszn/bygz.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "3bebae954bee366a",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "csu",
+   "title": "2027年中南大学生命科学学院研究生入学考试大纲",
+   "url": "https://life.csu.edu.cn/info/1034/3545.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "1146335cdb4c56c6",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "csu",
+   "title": "中南大学生命科学学院2026年“本-博”拔尖创新计划拟推荐名单公示",
+   "url": "https://life.csu.edu.cn/info/1034/3505.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "80bc267e509a41e9",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "csu",
+   "title": "中南大学生物类 2027届“国家优秀中小学教师培养计划”推免工作实施细则",
+   "url": "https://life.csu.edu.cn/info/1034/3499.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "e31f3b37692d7fa0",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "csu",
+   "title": "生命科学学院2027届优秀应届本科毕业生免试攻读硕士学位研究生推荐工作实施办法",
+   "url": "https://life.csu.edu.cn/info/1034/3498.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "4eab23a1a8d71be6",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "csu",
+   "title": "生命科学学院拟接收2025级本科生转专业学生名单公示",
+   "url": "https://life.csu.edu.cn/info/1034/3490.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "3df2a3050580ca8b",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "csu",
+   "title": "生命科学学院2027年推荐优秀应届本科毕业生免试攻读研究生考核录取工作通知",
+   "url": "https://life.csu.edu.cn/info/1034/3488.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "58ddebd4d30fce3b",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "csu",
+   "title": "关于调整2027年硕士研究生招生考试初试自命题科目的通知",
+   "url": "https://life.csu.edu.cn/info/1034/3485.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "97413c019ada6707",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "csu",
+   "title": "关于生命科学学院2023级生物科学强基生本研转段拟确认名单公示",
+   "url": "https://life.csu.edu.cn/info/1034/3474.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:48.211Z",
+   "unit": "生命科学学院"
   }
  ]
 }

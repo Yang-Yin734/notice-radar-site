@@ -3,33 +3,33 @@
  "name": "杭州师范大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-30T09:32:17.093Z",
- "total": 49,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 54,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·公示公告",
-   "count": 7
+   "count": 6
   },
   {
    "sourceId": "wgyxy-tzgg",
    "sourceName": "外国语学院·通知公告",
-   "count": 7
+   "count": 14
   },
   {
    "sourceId": "sxxy-tzgg",
    "sourceName": "数学学院·通知公告",
-   "count": 17
-  },
-  {
-   "sourceId": "rwxy-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "count": 7
+   "count": 18
   },
   {
    "sourceId": "jjxy-tzgg",
    "sourceName": "经济学院·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "rwxy-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 5
   },
   {
    "sourceId": "msxy-tzgg",
@@ -44,7 +44,15 @@
    "sources": [
     "数学学院·通知公告"
    ],
-   "count": 17
+   "count": 18
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 14
   },
   {
    "id": "经济学院",
@@ -60,7 +68,7 @@
    "sources": [
     "教务处·公示公告"
    ],
-   "count": 7
+   "count": 6
   },
   {
    "id": "人文学院",
@@ -68,15 +76,7 @@
    "sources": [
     "人文学院·通知公告"
    ],
-   "count": 7
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 7
+   "count": 5
   },
   {
    "id": "美术学院",
@@ -140,11 +140,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·公示公告",
-   "checkedAt": "2026-12-28T11:23:39.180Z",
-   "lastSuccessAt": "2026-12-28T11:23:39.180Z",
+   "checkedAt": "2026-12-30T17:24:29.345Z",
+   "lastSuccessAt": "2026-12-30T17:24:29.345Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
+  },
+  "wgyxy-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-30T17:24:25.356Z",
+   "lastSuccessAt": "2026-12-30T17:24:25.356Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "jjxy-tzgg": {
+   "name": "经济学院·通知公告",
+   "checkedAt": "2026-12-30T17:24:25.356Z",
+   "lastSuccessAt": "2026-12-30T17:24:25.356Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "msxy-tzgg": {
+   "name": "美术学院·通知公告",
+   "checkedAt": "2026-12-30T17:24:25.356Z",
+   "lastSuccessAt": "2026-12-30T17:24:25.356Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "rwxy-tzgg": {
+   "name": "人文学院·通知公告",
+   "checkedAt": "2026-12-30T17:24:25.356Z",
+   "lastSuccessAt": "2026-12-30T17:24:25.356Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 39
+  },
+  "sxxy-tzgg": {
+   "name": "数学学院·通知公告",
+   "checkedAt": "2026-12-30T17:24:25.356Z",
+   "lastSuccessAt": "2026-12-30T17:24:25.356Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 57
+  },
+  "wlxy-tzgg": {
+   "name": "物理学院·通知公告",
+   "checkedAt": "2026-12-30T17:24:25.356Z",
+   "lastSuccessAt": "2026-12-30T17:24:25.356Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
  "items": [
@@ -160,7 +208,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T08:30:52.271Z",
+   "firstSeenAt": "2026-12-28T11:23:39.184Z",
    "unit": "教务处"
   },
   {
@@ -174,24 +222,19 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "用户协议",
+     "url": "https://authserver.hznu.edu.cn/pdf/杭州师范大学智慧校园服务平台用户协议.pdf"
+    },
+    {
+     "name": "隐私政策",
+     "url": "https://authserver.hznu.edu.cn/pdf/杭州师范大学智慧校园服务平台隐私政策.pdf"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T04:29:47.091Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "7057fec0bda7e1c0",
-   "sourceId": "sxxy-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "hznu",
-   "title": "2026年数学学院转专业申请考核（拟）接收学生公示",
-   "url": "http://sxxy.hznu.edu.cn/c/2026-12-17/3224073.shtml",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T08:30:27.253Z",
-   "unit": "数学学院"
   },
   {
    "id": "bdc476b9705fea42",
@@ -205,52 +248,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-17T08:30:27.253Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "99614ea35eba02a9",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·公示公告",
-   "school": "hznu",
-   "title": "关于杭州师范大学2026年教师教学竞赛获奖名单的公示",
-   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3223952&platformID=pc",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-16T02:31:48.110Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "845fc4fe8c040986",
-   "sourceId": "rwxy-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "hznu",
-   "title": "关于公布校园AI短剧剧本征文大赛获奖名单的...",
-   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3223859&platformID=pc",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T08:31:33.298Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "3d0ecce248887002",
-   "sourceId": "sxxy-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "hznu",
-   "title": "关于姚乐等同志回国的公示",
-   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3223448&platformID=pc",
-   "date": "2026-12-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "数学学院"
   },
   {
@@ -265,23 +263,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "经济学院"
-  },
-  {
-   "id": "413e12286d9dbfc0",
-   "sourceId": "sxxy-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "hznu",
-   "title": "有关出版《数学分析》教材情况的公示",
-   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3222399&platformID=pc",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
-   "unit": "数学学院"
   },
   {
    "id": "7d0b6c1d83f6ff96",
@@ -295,9 +278,31 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-12-04",
+   "attachments": [
+    {
+     "name": "外国语学院2026年各专业申请考核拟接收学生计划表",
+     "url": "http://wgyxy.hznu.edu.cn/upload/resources/file/2026/11/24/K64XQQBZKQ6DKPNUEQ5XWRVWK25XA.xlsx"
+    }
+   ],
+   "actionUrl": "http://wgyxy.hznu.edu.cn/c/2020-07-07/2436412.shtml",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "dc698fa5c0e8a03a",
+   "sourceId": "rwxy-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "hznu",
+   "title": "【教学】关于做好2025-2026学年第一学期期末考试组...",
+   "url": "http://rwxy.hznu.edu.cn/c/2025-11-24/3135791.shtml",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "人文学院"
   },
   {
    "id": "cd72d2e2cb4b0f0e",
@@ -311,7 +316,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "人文学院"
   },
   {
@@ -326,23 +331,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "数学学院"
-  },
-  {
-   "id": "dc698fa5c0e8a03a",
-   "sourceId": "rwxy-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "hznu",
-   "title": "【教学】关于做好2025-2026学年第一学期期末考试组...",
-   "url": "http://rwxy.hznu.edu.cn/c/2025-11-24/3135791.shtml",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
-   "unit": "人文学院"
   },
   {
    "id": "2f4d38177afcf628",
@@ -357,9 +347,8 @@
    "alsoIn": [
     "数学学院·通知公告"
    ],
-   "deadline": "2026-11-23",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "经济学院"
   },
   {
@@ -374,7 +363,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "人文学院"
   },
   {
@@ -389,7 +378,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "数学学院"
   },
   {
@@ -404,7 +393,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "经济学院"
   },
   {
@@ -419,7 +408,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "经济学院"
   },
   {
@@ -434,22 +423,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "96818aef57b3d496",
-   "sourceId": "jjxy-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "hznu",
-   "title": "关于经济学院2026-2027学年国家助学金拟资助名单的公示",
-   "url": "http://jjxy.hznu.edu.cn/c/2026-11-06/3221331.shtml",
-   "date": "2026-11-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "经济学院"
   },
   {
@@ -464,7 +438,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "96818aef57b3d496",
+   "sourceId": "jjxy-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "hznu",
+   "title": "关于经济学院2026-2027学年国家助学金拟资助名单的公示",
+   "url": "http://jjxy.hznu.edu.cn/c/2026-11-06/3221331.shtml",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "经济学院"
   },
   {
@@ -479,22 +468,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "经济学院"
   },
   {
-   "id": "44c10c330157a218",
+   "id": "cc9952b0828b3a23",
    "sourceId": "sxxy-tzgg",
    "sourceName": "数学学院·通知公告",
    "school": "hznu",
-   "title": "关于推荐校教学优秀奖教师的公示",
-   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3219952&platformID=pc",
-   "date": "2026-10-20",
+   "title": "关于做好2025年度（2025—2026学年）浙江省“康恩贝自强奖学金”评选工作的通知",
+   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3219894&platformID=pc",
+   "date": "2026-10-19",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "数学学院"
   },
   {
@@ -509,22 +498,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "cc9952b0828b3a23",
-   "sourceId": "sxxy-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "hznu",
-   "title": "关于做好2025年度（2025—2026学年）浙江省“康恩贝自强奖学金”评选工作的通知",
-   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3219894&platformID=pc",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "数学学院"
   },
   {
@@ -539,7 +513,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "美术学院"
   },
   {
@@ -553,24 +527,19 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "用户协议",
+     "url": "https://authserver.hznu.edu.cn/pdf/杭州师范大学智慧校园服务平台用户协议.pdf"
+    },
+    {
+     "name": "隐私政策",
+     "url": "https://authserver.hznu.edu.cn/pdf/杭州师范大学智慧校园服务平台隐私政策.pdf"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "240e8bb48a712cf2",
-   "sourceId": "rwxy-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "hznu",
-   "title": "人文学院关于2023级本科生毕业论文工作安排...",
-   "url": "http://rwxy.hznu.edu.cn/c/2026-10-08/3219013.shtml",
-   "date": "2026-10-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
-   "unit": "人文学院"
   },
   {
    "id": "8095482e1ee9a194",
@@ -583,24 +552,19 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "用户协议",
+     "url": "https://authserver.hznu.edu.cn/pdf/杭州师范大学智慧校园服务平台用户协议.pdf"
+    },
+    {
+     "name": "隐私政策",
+     "url": "https://authserver.hznu.edu.cn/pdf/杭州师范大学智慧校园服务平台隐私政策.pdf"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "51e687592a42ab2a",
-   "sourceId": "sxxy-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "hznu",
-   "title": "关于拟选派余星辰博士参加 2026 年创新型人才国际合作培养项目的公示",
-   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3217044&platformID=pc",
-   "date": "2026-09-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
-   "unit": "数学学院"
   },
   {
    "id": "82c48c3473145e5f",
@@ -614,22 +578,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "数学学院"
   },
   {
-   "id": "24b0b08e9ba1bee5",
+   "id": "51e687592a42ab2a",
    "sourceId": "sxxy-tzgg",
    "sourceName": "数学学院·通知公告",
    "school": "hznu",
-   "title": "关于拟选派薛淑阳副教授参加 2026 年创新型人才国际合作培养项目的公示",
-   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3217046&platformID=pc",
-   "date": "2026-09-11",
+   "title": "关于拟选派余星辰博士参加 2026 年创新型人才国际合作培养项目的公示",
+   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3217044&platformID=pc",
+   "date": "2026-09-14",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "数学学院"
   },
   {
@@ -644,7 +608,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "24b0b08e9ba1bee5",
+   "sourceId": "sxxy-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hznu",
+   "title": "关于拟选派薛淑阳副教授参加 2026 年创新型人才国际合作培养项目的公示",
+   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3217046&platformID=pc",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "数学学院"
   },
   {
@@ -659,7 +638,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "美术学院"
   },
   {
@@ -673,8 +652,22 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附录 1 大学外语课程设置与实施说明",
+     "url": "http://wgyxy.hznu.edu.cn/upload/resources/file/2026/06/23/LFWDSQVZK3XKMPN0EQ5XWRBULA5XQ.pdf"
+    },
+    {
+     "name": "附录 2 大学英语课程免修或变更课程系列申请表",
+     "url": "http://wgyxy.hznu.edu.cn/upload/resources/file/2026/06/23/QM4XC3NYKQ30MPPKEQ5XWRBULA5XS.docx"
+    },
+    {
+     "name": "附录 3 iTest 考试指南",
+     "url": "http://wgyxy.hznu.edu.cn/upload/resources/file/2026/06/23/LA2KCQXFLE5DSPNUEQ5XWRBULA5XU.pdf"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "外国语学院"
   },
   {
@@ -689,7 +682,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "美术学院"
   },
   {
@@ -704,7 +697,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "人文学院"
   },
   {
@@ -719,7 +712,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "数学学院"
   },
   {
@@ -734,7 +727,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "人文学院"
   },
   {
@@ -749,7 +742,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "数学学院"
   },
   {
@@ -763,8 +756,18 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "用户协议",
+     "url": "https://authserver.hznu.edu.cn/pdf/杭州师范大学智慧校园服务平台用户协议.pdf"
+    },
+    {
+     "name": "隐私政策",
+     "url": "https://authserver.hznu.edu.cn/pdf/杭州师范大学智慧校园服务平台隐私政策.pdf"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "外国语学院"
   },
   {
@@ -779,8 +782,15 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2025-09-24",
+   "attachments": [
+    {
+     "name": "杭州师范大学2025年申请认定各专业拟接收学生计划表",
+     "url": "http://wgyxy.hznu.edu.cn/upload/resources/file/2025/09/25/K7VDS3PDKNWKQPN3EQ5XWQBUKQ5XO.xls"
+    }
+   ],
+   "actionUrl": "http://wgyxy.hznu.edu.cn/c/2020-07-07/2436412.shtml",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "外国语学院"
   },
   {
@@ -795,23 +805,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "数学学院"
-  },
-  {
-   "id": "0613b7c5c108178d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·公示公告",
-   "school": "hznu",
-   "title": "关于公布杭州师范大学2025年“人工智能+”课程立项名单的通知",
-   "url": "https://jwc.hznu.edu.cn/c/2025-07-04/3097070.shtml",
-   "date": "2025-07-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.210Z",
-   "unit": "教务处"
   },
   {
    "id": "5a73a4e7b9935a03",
@@ -825,7 +820,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:21.210Z",
+   "firstSeenAt": "2026-12-28T11:23:39.184Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "0613b7c5c108178d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·公示公告",
+   "school": "hznu",
+   "title": "关于公布杭州师范大学2025年“人工智能+”课程立项名单的通知",
+   "url": "https://jwc.hznu.edu.cn/c/2025-07-04/3097070.shtml",
+   "date": "2025-07-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:39.184Z",
    "unit": "教务处"
   },
   {
@@ -840,7 +850,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:47.746Z",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "6d1d34eb7db7c667",
+   "sourceId": "sxxy-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hznu",
+   "title": "以赛促教展风采，青春讲台绽芳华——数学学院第四届青年教师教学竞赛",
+   "url": "http://sxxy.hznu.edu.cn/c/2025-04-24/3077958.shtml",
+   "date": "2025-04-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
    "unit": "数学学院"
   },
   {
@@ -874,6 +899,54 @@
    "unit": "教务处"
   },
   {
+   "id": "3f8d047d20189242",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hznu",
+   "title": "杭州师范大学2024年外国语学院转专业申请考核工作方案",
+   "url": "http://wgyxy.hznu.edu.cn/c/2024-11-21/3029704.shtml",
+   "date": "2024-11-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2024-11-28",
+   "attachments": [
+    {
+     "name": "杭州师范大学2024年各专业申请考核拟接收学生计划表（11.21）",
+     "url": "http://wgyxy.hznu.edu.cn/upload/resources/file/2024/11/21/QQ4DEQPFQU6XOPPCEQ5XURVWKA2XA.xlsx"
+    }
+   ],
+   "actionUrl": "http://wgyxy.hznu.edu.cn/c/2020-07-07/2436412.shtml",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "d7b32138496d0c8c",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hznu",
+   "title": "杭州师范大学2024年外国语学院转专业申请认定工作考核方案",
+   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=3018297&platformID=pc",
+   "date": "2024-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "用户协议",
+     "url": "https://authserver.hznu.edu.cn/pdf/杭州师范大学智慧校园服务平台用户协议.pdf"
+    },
+    {
+     "name": "隐私政策",
+     "url": "https://authserver.hznu.edu.cn/pdf/杭州师范大学智慧校园服务平台隐私政策.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "191054d1af8e9186",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·公示公告",
@@ -887,6 +960,158 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:39.184Z",
    "unit": "教务处"
+  },
+  {
+   "id": "b5c10a5651cf8f23",
+   "sourceId": "sxxy-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hznu",
+   "title": "关于师范专业规范试卷和平时成绩要求的通知",
+   "url": "http://sxxy.hznu.edu.cn/c/2024-01-04/2914395.shtml",
+   "date": "2024-01-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "db86653f54f724c6",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hznu",
+   "title": "外国语学院关于2022级转专业工作的通知",
+   "url": "https://search.hznu.edu.cn/zcms/ui/browsepriv/content?ID=2843064&platformID=pc",
+   "date": "2023-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "用户协议",
+     "url": "https://authserver.hznu.edu.cn/pdf/杭州师范大学智慧校园服务平台用户协议.pdf"
+    },
+    {
+     "name": "隐私政策",
+     "url": "https://authserver.hznu.edu.cn/pdf/杭州师范大学智慧校园服务平台隐私政策.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0ed07dba849348e3",
+   "sourceId": "sxxy-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hznu",
+   "title": "数学学院关于陈建功大讲堂之学术沙龙活动 （第二届）报名的通知",
+   "url": "http://sxxy.hznu.edu.cn/c/2022-09-22/2755858.shtml",
+   "date": "2022-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "2e3c63c957d508db",
+   "sourceId": "sxxy-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hznu",
+   "title": "关于2022年研究生数学建模竞赛培训的通知",
+   "url": "http://sxxy.hznu.edu.cn/c/2022-06-10/2729155.shtml",
+   "date": "2022-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "07f24ab3e6e71f61",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hznu",
+   "title": "外国语学院转专业2021级考核规则",
+   "url": "http://wgyxy.hznu.edu.cn/c/2022-05-25/2716645.shtml",
+   "date": "2022-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "外国语学院2021级转专业考核规则",
+     "url": "http://wgyxy.hznu.edu.cn/upload/resources/file/2022/05/25/QZWXS2XFQY6XQPPDEQ5XSQN2K65XW.doc"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "b88b53155e1e77b3",
+   "sourceId": "sxxy-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "hznu",
+   "title": "转发：关于2022年夏季学位论文格式规范智能检测平台使用的通知",
+   "url": "http://sxxy.hznu.edu.cn/c/2022-03-17/2677781.shtml",
+   "date": "2022-03-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "d7fc6b1311ca17da",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hznu",
+   "title": "关于2020年9月份全国大学英语四、六级考试报名的通知",
+   "url": "http://wgyxy.hznu.edu.cn/c/2020-07-07/2436412.shtml",
+   "date": "2020-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "http://wgyxy.hznu.edu.cn/c/2020-04-14/2362062.shtml",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ff67f0e81cbff192",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hznu",
+   "title": "关于 2020 年上半年全国大学英语四、六级考试报名的通知",
+   "url": "http://wgyxy.hznu.edu.cn/c/2020-06-12/2419955.shtml",
+   "date": "2020-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ff56d765cf1e5e2c",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hznu",
+   "title": "关于2020年全国高等学校英语专四、八级考试的通知",
+   "url": "http://wgyxy.hznu.edu.cn/c/2020-03-07/2326242.shtml",
+   "date": "2020-03-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:25.399Z",
+   "unit": "外国语学院"
   }
  ]
 }

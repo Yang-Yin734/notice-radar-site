@@ -3,18 +3,18 @@
  "name": "北京信息科技大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-30T09:28:18.600Z",
- "total": 70,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 67,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 4
   },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
-   "count": 18
+   "count": 17
   },
   {
    "sourceId": "mse-tzgg",
@@ -24,7 +24,7 @@
   {
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
-   "count": 11
+   "count": 10
   },
   {
    "sourceId": "instrument-tzgg",
@@ -49,15 +49,7 @@
    "sources": [
     "计算机学院·通知公告"
    ],
-   "count": 18
-  },
-  {
-   "id": "商学院",
-   "name": "商学院",
-   "sources": [
-    "商学院·通知公告"
-   ],
-   "count": 11
+   "count": 17
   },
   {
    "id": "管理科学与工程学院",
@@ -72,6 +64,14 @@
    "name": "国际交流学院",
    "sources": [
     "国际交流学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [
+    "商学院·通知公告"
    ],
    "count": 10
   },
@@ -97,7 +97,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -204,21 +204,6 @@
  },
  "items": [
   {
-   "id": "37d6c32af16831f6",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4111011232",
-   "title": "北京信息科技大学图书馆2027年服务外包项目成交公告",
-   "url": "https://www.bistu.edu.cn/tzgg/141b1ebfe23f4c9d8d14d680f0ecd4d4.html",
-   "date": "2026-12-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:20:40.527Z",
-   "unit": "教务"
-  },
-  {
    "id": "c19c92304ef7b6bd",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -245,7 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-22T02:20:31.039Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -294,6 +279,21 @@
    "unit": "管理科学与工程学院"
   },
   {
+   "id": "eb5e4097a0d3a93e",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4111011232",
+   "title": "2027年全国高校商业精英挑战赛品牌策划竞赛品牌策划赛道报名通知",
+   "url": "https://bs.bistu.edu.cn/tzgg/4ff5c40d3a6b409481a8b19951d6ec8a.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
+   "unit": "商学院"
+  },
+  {
    "id": "4d72bd08a4fbb75d",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -309,20 +309,19 @@
    "unit": "教务"
   },
   {
-   "id": "eb5e4097a0d3a93e",
+   "id": "b168ae8800a529f1",
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "school": "4111011232",
-   "title": "2027年全国高校商业精英挑战赛品牌策划竞赛品牌策划赛道报名通知",
-   "url": "https://bs.bistu.edu.cn/tzgg/4ff5c40d3a6b409481a8b19951d6ec8a.htm",
-   "date": "2026-11-16",
+   "title": "商学院2026届硕士研究生答辩公示（七）",
+   "url": "https://bs.bistu.edu.cn/tzgg/98c1b7d353bb401b82d279333235f6f7.htm",
+   "date": "2026-11-13",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
-   "unit": "商学院",
-   "deadline": "2026-11-30"
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
+   "unit": "商学院"
   },
   {
    "id": "33ff53daacaaf863",
@@ -355,21 +354,6 @@
    "unit": "教务"
   },
   {
-   "id": "b168ae8800a529f1",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4111011232",
-   "title": "商学院2026届硕士研究生答辩公示（七）",
-   "url": "https://bs.bistu.edu.cn/tzgg/98c1b7d353bb401b82d279333235f6f7.htm",
-   "date": "2026-11-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
-   "unit": "商学院"
-  },
-  {
    "id": "913d2cfa1b676b86",
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
@@ -381,9 +365,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
-   "unit": "商学院",
-   "deadline": "2026-11-25"
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
+   "unit": "商学院"
   },
   {
    "id": "60382608a08ac015",
@@ -396,10 +379,9 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
-   "unit": "商学院",
-   "deadline": "2026-12-16"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
+   "unit": "商学院"
   },
   {
    "id": "ff8eef7a966b9d7e",
@@ -413,7 +395,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "商学院"
   },
   {
@@ -428,7 +410,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -443,7 +425,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -458,7 +440,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "商学院"
   },
   {
@@ -473,7 +455,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "管理科学与工程学院"
   },
   {
@@ -488,7 +470,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "商学院"
   },
   {
@@ -503,38 +485,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "管理科学与工程学院"
-  },
-  {
-   "id": "1c3eb8582e36b353",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4111011232",
-   "title": "北京信息科技大学商学院2027年接收硕士推免生工商管理学硕士综合考核预通知",
-   "url": "https://bs.bistu.edu.cn/tzgg/45c0914cd2024440aaf41af412b903a0.htm",
-   "date": "2026-09-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "272e5146f8e68686",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4111011232",
-   "title": "北京信息科技大学商学院2027年接收硕士推免生会计专硕综合考核预通知",
-   "url": "https://bs.bistu.edu.cn/tzgg/0e2d4bae0c064bb29ff2f96d8b3a7b3e.htm",
-   "date": "2026-09-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
-   "unit": "商学院"
   },
   {
    "id": "79e9d1b4f219b96f",
@@ -548,23 +500,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "商学院"
   },
   {
-   "id": "13191890eff68679",
-   "sourceId": "instrument-tzgg",
-   "sourceName": "仪器科学与光电工程学院·通知公告",
+   "id": "1c3eb8582e36b353",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
    "school": "4111011232",
-   "title": "北京信息科技大学仪器科学与光电工程学院2027年接收推免生进入考核名单公示",
-   "url": "https://gd.bistu.edu.cn/tzgg/fc75a38cea9c4e0e883e98a52cd12191.htm",
-   "date": "2026-09-23",
+   "title": "北京信息科技大学商学院2027年接收硕士推免生工商管理学硕士综合考核预通知",
+   "url": "https://bs.bistu.edu.cn/tzgg/45c0914cd2024440aaf41af412b903a0.htm",
+   "date": "2026-09-24",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
-   "unit": "仪器科学与光电工程学院"
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
+   "unit": "商学院"
   },
   {
    "id": "bfeb9955d14789d4",
@@ -578,7 +530,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
+   "unit": "仪器科学与光电工程学院"
+  },
+  {
+   "id": "13191890eff68679",
+   "sourceId": "instrument-tzgg",
+   "sourceName": "仪器科学与光电工程学院·通知公告",
+   "school": "4111011232",
+   "title": "北京信息科技大学仪器科学与光电工程学院2027年接收推免生进入考核名单公示",
+   "url": "https://gd.bistu.edu.cn/tzgg/fc75a38cea9c4e0e883e98a52cd12191.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "仪器科学与光电工程学院"
   },
   {
@@ -608,7 +575,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "马克思主义学院"
   },
   {
@@ -623,7 +590,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "管理科学与工程学院"
   },
   {
@@ -638,7 +605,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -653,7 +620,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "管理科学与工程学院"
   },
   {
@@ -668,9 +635,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
-   "unit": "管理科学与工程学院",
-   "deadline": "2026-09-11"
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
+   "unit": "管理科学与工程学院"
   },
   {
    "id": "1fc8bea221f9d61f",
@@ -684,7 +650,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -699,7 +665,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "仪器科学与光电工程学院"
   },
   {
@@ -714,7 +680,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -729,7 +695,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "仪器科学与光电工程学院"
   },
   {
@@ -744,8 +710,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "国际交流学院"
+  },
+  {
+   "id": "fc86e617ff384bde",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4111011232",
+   "title": "北京信息科技大学计算机学院2026年博士研究生拟录取名单",
+   "url": "https://jsjxy.bistu.edu.cn/tzgg/831fa28321c2449b97299a4093171799.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
+   "unit": "计算机学院"
   },
   {
    "id": "11525caeb0d7869b",
@@ -759,7 +740,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "仪器科学与光电工程学院"
   },
   {
@@ -774,23 +755,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "仪器科学与光电工程学院"
-  },
-  {
-   "id": "fc86e617ff384bde",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "school": "4111011232",
-   "title": "北京信息科技大学计算机学院2026年博士研究生拟录取名单",
-   "url": "https://jsjxy.bistu.edu.cn/tzgg/831fa28321c2449b97299a4093171799.htm",
-   "date": "2026-06-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
-   "unit": "计算机学院"
   },
   {
    "id": "127d162d1fd48eba",
@@ -804,7 +770,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "仪器科学与光电工程学院"
   },
   {
@@ -819,7 +785,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -834,7 +800,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -849,7 +815,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -864,7 +830,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -879,7 +845,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -894,7 +860,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -909,7 +875,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -924,7 +890,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -939,7 +905,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -954,22 +920,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
-   "unit": "计算机学院"
-  },
-  {
-   "id": "ab1855c2b959ca44",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "school": "4111011232",
-   "title": "2026年计算机学院本科学生勤信实验班增补情况公示",
-   "url": "https://jsjxy.bistu.edu.cn/docs/2026-05/47bde1aacbcf441dbe14ccdc62a9ad4a.pdf",
-   "date": "2026-05-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "计算机学院"
   },
   {
@@ -984,7 +935,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "管理科学与工程学院"
   },
   {
@@ -999,7 +950,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1014,7 +965,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "管理科学与工程学院"
   },
   {
@@ -1029,7 +980,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1044,7 +995,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1059,7 +1010,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1074,7 +1025,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "马克思主义学院"
   },
   {
@@ -1089,7 +1040,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "国际交流学院"
   },
   {
@@ -1104,7 +1055,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "国际交流学院"
   },
   {
@@ -1119,7 +1070,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:34.529Z",
+   "firstSeenAt": "2026-12-28T11:31:51.448Z",
    "unit": "马克思主义学院"
   },
   {

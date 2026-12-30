@@ -3,60 +3,16 @@
  "name": "伊犁师范大学",
  "province": "新疆维吾尔自治区",
  "city": "伊犁哈萨克自治州",
- "generatedAt": "2026-12-30T09:31:58.468Z",
- "total": 24,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 4,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 8
-  },
-  {
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "count": 7
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 8
-  },
-  {
-   "id": "资源与环境学院",
-   "name": "资源与环境学院",
-   "sources": [
-    "资源与环境学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
-   "id": "化学化工学院",
-   "name": "化学化工学院",
-   "sources": [
-    "化学化工学院·通知公告"
-   ],
-   "count": 4
-  },
   {
    "id": "教务",
    "name": "教务",
@@ -66,22 +22,38 @@
    "count": 4
   },
   {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 1
-  },
-  {
    "id": "电子工程学院",
    "name": "电子工程学院",
    "sources": [],
    "count": 0
   },
   {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "化学化工学院",
+   "name": "化学化工学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "中国语言文学学院",
    "name": "中国语言文学学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "资源与环境学院",
+   "name": "资源与环境学院",
    "sources": [],
    "count": 0
   }
@@ -153,7 +125,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:21.698Z",
+   "firstSeenAt": "2026-12-28T11:24:50.014Z",
    "unit": "教务"
   },
   {
@@ -168,9 +140,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:21.698Z",
-   "unit": "教务",
-   "deadline": "2026-11-07"
+   "firstSeenAt": "2026-12-28T11:24:50.014Z",
+   "unit": "教务"
   },
   {
    "id": "4e165931e8d3a1f8",
@@ -184,7 +155,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:21.698Z",
+   "firstSeenAt": "2026-12-28T11:24:50.014Z",
    "unit": "教务"
   },
   {
@@ -199,308 +170,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:21.698Z",
+   "firstSeenAt": "2026-12-28T11:24:50.014Z",
    "unit": "教务"
-  },
-  {
-   "id": "75cd18f4839b7de9",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4165010764",
-   "title": "伊犁师范大学化学化工学院2026年硕士研究生招生第2次调剂考生复试成绩及拟录取名单公示",
-   "url": "https://hxx.ylnu.edu.cn/info/1441/21211.htm",
-   "date": "2026-04-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "化学化工学院"
-  },
-  {
-   "id": "d9b750dd946e0ab0",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4165010764",
-   "title": "伊犁师范大学外国语学院2026年第二次调剂进入复试考生名单",
-   "url": "https://sfl.ylnu.edu.cn/info/1008/10861.htm",
-   "date": "2026-04-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "acdd4e290584ff2d",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4165010764",
-   "title": "伊犁师范大学化学化工学院2026年第1次调剂考生复试成绩及拟录取公示",
-   "url": "https://hxx.ylnu.edu.cn/info/1441/21111.htm",
-   "date": "2026-04-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "化学化工学院"
-  },
-  {
-   "id": "9a8593e0046a24f5",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "伊犁师范大学资源与环境学院2026年第1次调剂进入复试考生名单（28人）",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/9481.htm",
-   "date": "2026-04-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "f2c1ed4bf2364606",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4165010764",
-   "title": "伊犁师范大学化学化工学院2026年第1次调剂进入复试考生名单",
-   "url": "https://hxx.ylnu.edu.cn/info/1441/21091.htm",
-   "date": "2026-04-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "化学化工学院"
-  },
-  {
-   "id": "6803f7ed08288702",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4165010764",
-   "title": "2025年度绩效核算情况的公示通知",
-   "url": "https://sfl.ylnu.edu.cn/info/1008/10751.htm",
-   "date": "2026-03-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "ac1cc3ee4adeb37f",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4165010764",
-   "title": "关于外国语学院选派2026年春季学期实习支教指导教师的公示",
-   "url": "https://sfl.ylnu.edu.cn/info/1008/10371.htm",
-   "date": "2025-11-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "fc5502f9a9e382f4",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4165010764",
-   "title": "外国语学院2025年职称评审结果公示",
-   "url": "https://sfl.ylnu.edu.cn/info/1008/10361.htm",
-   "date": "2025-11-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "4bdfd0270502a055",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4165010764",
-   "title": "外国语学院2025年职称评审评前公示",
-   "url": "https://sfl.ylnu.edu.cn/info/1008/10351.htm",
-   "date": "2025-11-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "53c71489364afd46",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4165010764",
-   "title": "关于推选2025/2026年度俄罗斯互换奖学金（中俄政府奖学金）遴选人员的公示",
-   "url": "https://sfl.ylnu.edu.cn/info/1008/10381.htm",
-   "date": "2025-11-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "7b07cb40d3c8efa3",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4165010764",
-   "title": "伊犁师范大学化学化工学院关于做好2025年秋季学期普通本科学生转专业工作方案",
-   "url": "https://hxx.ylnu.edu.cn/info/1441/19101.htm",
-   "date": "2025-11-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "化学化工学院"
-  },
-  {
-   "id": "9cb7d12380992839",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "资源与环境学院关于转发伊犁师范大学“C Green公益助教计划”奖学金的评选通知",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/8361.htm",
-   "date": "2025-11-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "924bc47892f1a8ec",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "资源与环境学院2025年秋季学期普通本科学生转专业工作方案",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/8291.htm",
-   "date": "2025-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "4275a0f38b395488",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4165010764",
-   "title": "关于为毕业生党员开具党员档案情况说明的通知",
-   "url": "https://fxy.ylnu.edu.cn/info/1068/14195.htm",
-   "date": "2025-10-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "fff41f0fe2b319d3",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "资源与环境学院2024-2025学年国家励志、自治区人民政府高校励志奖学金评选结果公示",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/7991.htm",
-   "date": "2025-10-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "2a121958e7f3d10a",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "资源与环境学院关于转发《关于做好2024-2025学年国家励志、自治区人民政府高校励志奖学金评选工作的通知》的通知",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/7901.htm",
-   "date": "2025-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "537d471f84c7cc64",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "资源与环境学院关于2024-2025学年本科生国家奖学金候选推荐人选的公示",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/7891.htm",
-   "date": "2025-09-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "1e67fea39122fd71",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4165010764",
-   "title": "·关于开展资源与环境学院2024-2025学年本科生国家奖学金评选工作的通知",
-   "url": "https://zyhj.ylnu.edu.cn/info/1281/7881.htm",
-   "date": "2025-09-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "9e032fcae50bc507",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4165010764",
-   "title": "伊犁师范大学2025届本科生授予学士学位名单公示",
-   "url": "https://jwc.ylnu.edu.cn/info/1003/10184.htm",
-   "date": "2025-06-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "26088c246d5be878",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4165010764",
-   "title": "关于2025年上半年全国大学英语四、六级考试（CET4～6）听力试音时间安排的通知",
-   "url": "https://jwc.ylnu.edu.cn/info/1004/2474.htm",
-   "date": "2025-05-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:47.785Z",
-   "unit": "外国语学院"
   }
  ]
 }

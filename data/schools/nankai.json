@@ -3,8 +3,8 @@
  "name": "南开大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-30T09:32:19.492Z",
- "total": 83,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 75,
  "bySource": [
   {
    "sourceId": "law-tzgg",
@@ -14,22 +14,22 @@
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
-   "count": 8
+   "count": 7
   },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
-   "count": 12
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 23
+   "count": 7
   },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
-   "count": 7
+   "count": 6
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 22
   },
   {
    "sourceId": "physics-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 23
+   "count": 22
   },
   {
    "id": "法学院",
@@ -60,28 +60,12 @@
    "count": 15
   },
   {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [
-    "经济学院·通知公告"
-   ],
-   "count": 12
-  },
-  {
    "id": "商学院",
    "name": "商学院",
    "sources": [
     "商学院·通知公告"
    ],
    "count": 10
-  },
-  {
-   "id": "数学学院",
-   "name": "数学学院",
-   "sources": [
-    "数学学院·通知公告"
-   ],
-   "count": 8
   },
   {
    "id": "物理学院",
@@ -92,12 +76,28 @@
    "count": 8
   },
   {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "数学学院",
+   "name": "数学学院",
+   "sources": [
+    "数学学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "化学学院",
    "name": "化学学院",
    "sources": [
     "化学学院·通知公告"
    ],
-   "count": 7
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -147,59 +147,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:44:03.462Z",
-   "lastSuccessAt": "2026-12-14T04:18:53.676Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:54.038Z",
+   "lastSuccessAt": "2026-12-30T17:25:54.038Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:01.938Z",
-   "lastSuccessAt": "2026-12-14T04:18:51.437Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:52.073Z",
+   "lastSuccessAt": "2026-12-30T17:25:52.073Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "physics-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:01.938Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:52.073Z",
+   "lastSuccessAt": "2026-12-30T17:25:52.073Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 26
   },
   "chem-tzgg": {
    "name": "化学学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:01.938Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:52.073Z",
+   "lastSuccessAt": "2026-12-30T17:25:52.073Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "sem-tzgg": {
    "name": "商学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:01.938Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:52.073Z",
+   "lastSuccessAt": "2026-12-30T17:25:52.073Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:01.938Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:52.073Z",
+   "lastSuccessAt": "2026-12-30T17:25:52.073Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:01.938Z",
-   "lastSuccessAt": "2026-12-14T04:18:51.437Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:52.073Z",
+   "lastSuccessAt": "2026-12-30T17:25:52.073Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 28
   }
  },
  "items": [
@@ -214,9 +214,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "actionUrl": "https://webplus3.nankai.edu.cn/_s77/_t176/main.psp",
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T08:34:26.992Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "法学院"
   },
   {
@@ -231,22 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T02:30:34.002Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "106c2d974be6cb14",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "nankai",
-   "title": "数学学院2026-2027（1）期末缓考安排",
-   "url": "https://math.nankai.edu.cn/2026/1224/c34388a609697/page.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-24T10:35:01.184Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "数学学院"
   },
   {
@@ -261,23 +245,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T10:35:01.184Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "经济学院"
-  },
-  {
-   "id": "78fa4acedd59e23f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "nankai",
-   "title": "南开大学微专业建设示范案例申报情况公示",
-   "url": "https://jwc.nankai.edu.cn/2026/1223/c35436a609650/page.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T10:31:14.039Z",
-   "unit": "教务处"
   },
   {
    "id": "1fc03fe8235a089a",
@@ -291,37 +260,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-23T08:31:51.647Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "48402e50c622f03c",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "nankai",
-   "title": "关于MINHEE CHAE因公访问韩国出访报告的公示",
-   "url": "https://economics.nankai.edu.cn/2026/1223/c16001a609618/page.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T08:31:51.647Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "2383533411d27f3a",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "nankai",
-   "title": "经济学院2027年少数民族高层次骨干人才计划博士研究生材料审核结果公示",
-   "url": "https://economics.nankai.edu.cn/2026/1221/c16001a609436/page.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-22T04:31:51.736Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "经济学院"
   },
   {
@@ -336,22 +275,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T08:30:08.302Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "经济学院"
   },
   {
-   "id": "29412653725454c3",
+   "id": "2383533411d27f3a",
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
    "school": "nankai",
-   "title": "【博士招生】经济学院2027年“申请-考核”制博士研究生综合考核成绩（第一批）公示",
-   "url": "https://economics.nankai.edu.cn/2026/1218/c16001a609350/page.htm",
-   "date": "2026-12-18",
+   "title": "【博士招生】经济学院2027年少数民族高层次骨干人才计划博士研究生材料审核结果公示",
+   "url": "https://economics.nankai.edu.cn/2026/1221/c16001a609436/page.htm",
+   "date": "2026-12-21",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:31:15.826Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "经济学院"
   },
   {
@@ -365,9 +304,35 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026-2027学年第二学期化学学院课程表.doc",
+     "url": "https://chem.nankai.edu.cn/_upload/article/files/fe/a0/3876dcf14ef3946dd5189d17e4d8/c655159f-4b54-49f8-bc94-7dcbb95f1842.doc"
+    },
+    {
+     "name": "生命科学学院本科生2026-2027学年第二学期课表.doc",
+     "url": "https://chem.nankai.edu.cn/_upload/article/files/fe/a0/3876dcf14ef3946dd5189d17e4d8/63965edc-13bd-4e15-8574-9abd95249d83.doc"
+    }
+   ],
+   "actionUrl": "http://chem.nankai.edu.cn/2024/0229/c35244a536673/page.htm",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-18T04:29:54.868Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "化学学院"
+  },
+  {
+   "id": "29412653725454c3",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "nankai",
+   "title": "【博士招生】经济学院2027年“申请-考核”制博士研究生综合考核成绩（第一批）公示",
+   "url": "https://economics.nankai.edu.cn/2026/1218/c16001a609350/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
+   "unit": "经济学院"
   },
   {
    "id": "6285607a734fb4ca",
@@ -381,7 +346,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T02:30:25.634Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "法学院"
   },
   {
@@ -395,8 +360,41 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "申报材料.zip",
+     "url": "https://jwc.nankai.edu.cn/_upload/article/files/2d/19/3f2d389942e2aab678bb093d082b/658ff12e-dd6d-497d-96e7-cc56b4b3df28.zip"
+    }
+   ],
+   "actionUrl": "https://jwc.nankai.edu.cn/xkgl/list.htm",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-16T10:30:42.347Z",
+   "firstSeenAt": "2026-12-30T17:25:54.084Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "2a78ebd80467f15a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nankai",
+   "title": "南开大学2026-2027学年第二学期本科生选课通知",
+   "url": "https://jwc.nankai.edu.cn/2026/1215/c35436a609061/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：开课单位教学办公室联系电话.pdf",
+     "url": "https://jwc.nankai.edu.cn/_upload/article/files/35/74/a08745b64ba89839c7d09059e855/3645a947-719b-414c-9830-0eb312fd414e.pdf"
+    },
+    {
+     "name": "2026-2027学年第二学期选课手册（2026.12.23更新）.pdf",
+     "url": "https://jwc.nankai.edu.cn/_upload/article/files/35/74/a08745b64ba89839c7d09059e855/a66f524c-376c-4c7f-be6e-e831fead2047.pdf"
+    }
+   ],
+   "actionUrl": "https://jwc.nankai.edu.cn/xkgl/list.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:54.084Z",
    "unit": "教务处"
   },
   {
@@ -411,38 +409,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T08:31:30.005Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "数学学院"
-  },
-  {
-   "id": "2a78ebd80467f15a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "nankai",
-   "title": "南开大学2026-2027学年第二学期本科生选课通知",
-   "url": "https://jwc.nankai.edu.cn/2026/1215/c35436a609061/page.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:41.874Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "8893442882e9d230",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "nankai",
-   "title": "法学院2027年“申请-考核”制博士招生综合考核结果公示",
-   "url": "https://law.nankai.edu.cn/2026/1215/c33634a609094/page.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
-   "unit": "法学院"
   },
   {
    "id": "f7e544b5026ab1c8",
@@ -456,8 +424,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "经济学院"
+  },
+  {
+   "id": "8893442882e9d230",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "法学院2027年“申请-考核”制博士招生综合考核结果公示",
+   "url": "https://law.nankai.edu.cn/2026/1215/c33634a609094/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
+   "unit": "法学院"
   },
   {
    "id": "3c7a72d5093f4c63",
@@ -471,23 +454,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "物理学院"
-  },
-  {
-   "id": "35e7f0af7db0ba7b",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "nankai",
-   "title": "关于李月因公访问中国澳门出访报告的公示",
-   "url": "https://economics.nankai.edu.cn/2026/1209/c16001a608626/page.htm",
-   "date": "2026-12-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
-   "unit": "经济学院"
   },
   {
    "id": "4e077f1923c4ddba",
@@ -501,7 +469,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "物理学院"
   },
   {
@@ -531,7 +499,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "化学学院"
   },
   {
@@ -546,11 +514,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "化学学院"
   },
   {
-   "id": "607572a4fd6dd85b",
+   "id": "4d498f76b2f81312",
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "school": "nankai",
@@ -561,7 +529,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "数学学院"
   },
   {
@@ -606,7 +574,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "物理学院"
   },
   {
@@ -621,7 +589,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "经济学院"
   },
   {
@@ -640,21 +608,6 @@
    "unit": "教务处"
   },
   {
-   "id": "908c31fe106c179a",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "nankai",
-   "title": "252026-11 2025-2026学年度南开大学陈炳富奖学金获得情况公示",
-   "url": "https://bs.nankai.edu.cn/2026/1125/c9482a607615/page.htm",
-   "date": "2026-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
-   "unit": "商学院"
-  },
-  {
    "id": "c06d265a887f7eba",
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
@@ -666,16 +619,31 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "商学院"
   },
   {
-   "id": "a52fae2b798bf77d",
+   "id": "908c31fe106c179a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "nankai",
+   "title": "252026-11 2025-2026学年度南开大学陈炳富奖学金获得情况公示",
+   "url": "https://bs.nankai.edu.cn/2026/1125/c9482a607615/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "e8f357eb7dd676cd",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "nankai",
-   "title": "2026-2027学年第一学期本科课堂教学质量评价结论公示",
-   "url": "https://jwc.nankai.edu.cn/2026/1125/c35436a607560/page.htm",
+   "title": "关于南开大学2023年教材建设立项项目（本科）第二批和2024年教材建设立项项目（本科）首批结题验收结果公示",
+   "url": "https://jwc.nankai.edu.cn/2026/1125/c35436a607622/page.htm",
    "date": "2026-11-25",
    "tag": null,
    "category": null,
@@ -685,12 +653,12 @@
    "unit": "教务处"
   },
   {
-   "id": "e8f357eb7dd676cd",
+   "id": "a52fae2b798bf77d",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "nankai",
-   "title": "关于南开大学2023年教材建设立项项目（本科）第二批和2024年教材建设立项项目（本科）首批结题验收结果公示",
-   "url": "https://jwc.nankai.edu.cn/2026/1125/c35436a607622/page.htm",
+   "title": "2026-2027学年第一学期本科课堂教学质量评价结论公示",
+   "url": "https://jwc.nankai.edu.cn/2026/1125/c35436a607560/page.htm",
    "date": "2026-11-25",
    "tag": null,
    "category": null,
@@ -741,7 +709,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "化学学院"
   },
   {
@@ -756,7 +724,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "商学院"
   },
   {
@@ -846,7 +814,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "商学院"
   },
   {
@@ -876,7 +844,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "商学院"
   },
   {
@@ -891,7 +859,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "化学学院"
   },
   {
@@ -921,7 +889,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "商学院"
   },
   {
@@ -967,8 +935,7 @@
     "化学学院·通知公告"
    ],
    "firstSeenAt": "2026-10-29T14:27:02.211Z",
-   "unit": "教务处",
-   "tier": "digest"
+   "unit": "教务处"
   },
   {
    "id": "c873062262075a31",
@@ -995,8 +962,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "20261021物理科学学院2023级本科毕业论文安排.pdf",
+     "url": "https://physics.nankai.edu.cn/_upload/article/files/2f/f2/01f5c46840c2bb8fbc736b2f8a2e/9098a605-1598-4423-abea-0a858eb35d2e.pdf"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "物理学院"
   },
   {
@@ -1023,25 +996,9 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-11-05",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "化学学院"
-  },
-  {
-   "id": "701abc89ec7a04f8",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "nankai",
-   "title": "142026-10 商学院关于2026年“南开大学大学生士兵奋斗者”荣誉称号评选推荐名单的公示",
-   "url": "https://bs.nankai.edu.cn/2026/1014/c9482a604330/page.htm",
-   "date": "2026-10-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
-   "unit": "商学院"
   },
   {
    "id": "d8b0c4b5d1faddb3",
@@ -1055,23 +1012,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "商学院"
   },
   {
-   "id": "ae4b852987dfc88f",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
+   "id": "701abc89ec7a04f8",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
    "school": "nankai",
-   "title": "南开大学经济学院2027年硕士研究生入学考试参考书目",
-   "url": "https://economics.nankai.edu.cn/2026/1012/c16001a604219/page.htm",
-   "date": "2026-10-12",
+   "title": "142026-10 商学院关于2026年“南开大学大学生士兵奋斗者”荣誉称号评选推荐名单的公示",
+   "url": "https://bs.nankai.edu.cn/2026/1014/c9482a604330/page.htm",
+   "date": "2026-10-14",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
-   "unit": "经济学院"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
+   "unit": "商学院"
   },
   {
    "id": "a944ce59ae2b71b2",
@@ -1087,36 +1044,6 @@
    "unit": "教务处"
   },
   {
-   "id": "8aa972deedc28eca",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "nankai",
-   "title": "082026-10 商学院2026-2027年度本科生助学金获得情况公示",
-   "url": "https://bs.nankai.edu.cn/2026/1008/c9482a603828/page.htm",
-   "date": "2026-10-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "b1a777e0d8cc8991",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "nankai",
-   "title": "2023级本科毕业论文（设计）拟到校外做毕设工作的通知",
-   "url": "https://chem.nankai.edu.cn/2026/1008/c24081a603868/page.htm",
-   "date": "2026-10-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
-   "unit": "化学学院"
-  },
-  {
    "id": "d3579f0b7f75279e",
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
@@ -1128,7 +1055,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "8aa972deedc28eca",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "nankai",
+   "title": "082026-10 商学院2026-2027年度本科生助学金获得情况公示",
+   "url": "https://bs.nankai.edu.cn/2026/1008/c9482a603828/page.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "商学院"
   },
   {
@@ -1145,21 +1087,6 @@
    "unit": "教务处"
   },
   {
-   "id": "a741050ce927f34f",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "nankai",
-   "title": "【推免第二批】经济学院关于接收2027年推荐免试生报名的通知 （第二批次）",
-   "url": "https://economics.nankai.edu.cn/2026/0924/c16001a603405/page.htm",
-   "date": "2026-09-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
-   "unit": "经济学院"
-  },
-  {
    "id": "01505744a860cf90",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -1171,21 +1098,6 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-04T06:43:29.510Z",
    "unit": "教务处"
-  },
-  {
-   "id": "1a254a89f32b3955",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "nankai",
-   "title": "【推免】南开大学经济学院接收2027年推荐免试(含直博)生工作实施细则",
-   "url": "https://economics.nankai.edu.cn/2026/0920/c16001a603083/page.htm",
-   "date": "2026-09-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T16:31:19.746Z",
-   "unit": "经济学院"
   },
   {
    "id": "59ee941fe3da48f2",
@@ -1224,8 +1136,18 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "立项名单.pdf",
+     "url": "https://physics.nankai.edu.cn/_upload/article/files/00/1b/9f53413b4e9b85bfbde05fce0354/1eabdd56-a177-4d1b-a26c-ecb04c511c5e.pdf"
+    },
+    {
+     "name": "附件2：教育部物理学育人模式改革虚拟教研室教学改革课题结题书.docx",
+     "url": "https://physics.nankai.edu.cn/_upload/article/files/00/1b/9f53413b4e9b85bfbde05fce0354/8d2c9232-5558-4445-8f8e-8bf9cd704f93.docx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "物理学院"
   },
   {
@@ -1252,8 +1174,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "0910推免名单递补公示.pdf",
+     "url": "https://physics.nankai.edu.cn/_upload/article/files/c6/f4/129cca0f41e2abbc835338c2d12a/352683e5-a5df-4222-90a6-fa931486fc6b.pdf"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "物理学院"
   },
   {
@@ -1267,8 +1195,18 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "0910助教选聘汇总表.xlsx",
+     "url": "https://physics.nankai.edu.cn/_upload/article/files/d8/5c/30a2454f45e0a000d43c54e25861/555e8aa1-efb2-4db4-bfb9-a62a404a13cb.xlsx"
+    },
+    {
+     "name": "0910本科专业课助教报名通知.pdf",
+     "url": "https://physics.nankai.edu.cn/_upload/article/files/d8/5c/30a2454f45e0a000d43c54e25861/e29989ea-42b4-4e0a-8ff7-522e8efd22f3.pdf"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "物理学院"
   },
   {
@@ -1282,17 +1220,23 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "0908特殊学术专长答辩结果公示.pdf",
+     "url": "https://physics.nankai.edu.cn/_upload/article/files/74/a7/1aed475744048611f97eb3ad0bdd/e1dd5000-5b07-4e30-98b8-0bfec52cb061.pdf"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.849Z",
+   "firstSeenAt": "2026-12-30T17:25:52.123Z",
    "unit": "物理学院"
   },
   {
-   "id": "5b66cd7a074ce6a1",
+   "id": "948d3656b8fe2baa",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "school": "nankai",
-   "title": "法学院2027年推荐免试研究生综合成绩和综合排名公示",
-   "url": "https://law.nankai.edu.cn/2026/0907/c4633a601972/page.htm",
+   "title": "法学院2027年推荐免试研究生名单公示",
+   "url": "https://law.nankai.edu.cn/2026/0907/c4633a601974/page.htm",
    "date": "2026-09-07",
    "tag": null,
    "category": null,
@@ -1302,12 +1246,12 @@
    "unit": "法学院"
   },
   {
-   "id": "948d3656b8fe2baa",
+   "id": "5b66cd7a074ce6a1",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "school": "nankai",
-   "title": "法学院2027年推荐免试研究生名单公示",
-   "url": "https://law.nankai.edu.cn/2026/0907/c4633a601974/page.htm",
+   "title": "法学院2027年推荐免试研究生综合成绩和综合排名公示",
+   "url": "https://law.nankai.edu.cn/2026/0907/c4633a601972/page.htm",
    "date": "2026-09-07",
    "tag": null,
    "category": null,
@@ -1332,12 +1276,12 @@
    "unit": "法学院"
   },
   {
-   "id": "2bb6d4dcc8330e04",
+   "id": "8817f5bf99162d4f",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "school": "nankai",
-   "title": "2026级涉外法治试验班拟录取及递补学生名单公示",
-   "url": "https://law.nankai.edu.cn/2026/0904/c4633a601793/page.htm",
+   "title": "2026级经管法班拟录取学生名单公示",
+   "url": "https://law.nankai.edu.cn/2026/0904/c4633a601845/page.htm",
    "date": "2026-09-04",
    "tag": null,
    "category": null,
@@ -1347,12 +1291,12 @@
    "unit": "法学院"
   },
   {
-   "id": "8817f5bf99162d4f",
+   "id": "2bb6d4dcc8330e04",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "school": "nankai",
-   "title": "2026级经管法班拟录取学生名单公示",
-   "url": "https://law.nankai.edu.cn/2026/0904/c4633a601845/page.htm",
+   "title": "2026级涉外法治试验班拟录取及递补学生名单公示",
+   "url": "https://law.nankai.edu.cn/2026/0904/c4633a601793/page.htm",
    "date": "2026-09-04",
    "tag": null,
    "category": null,
