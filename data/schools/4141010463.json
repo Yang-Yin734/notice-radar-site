@@ -3,9 +3,14 @@
  "name": "河南工业大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-30T01:50:14.811Z",
- "total": 60,
+ "generatedAt": "2026-12-30T08:40:11.864Z",
+ "total": 61,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -89,8 +94,10 @@
   {
    "id": "法学院",
    "name": "法学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -196,6 +203,27 @@
   }
  },
  "items": [
+  {
+   "id": "b18c3032633ad070",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010463",
+   "title": "法学院推荐优秀应届本科毕业生免试攻读硕士学位研究生工作执行方案",
+   "url": "https://law.haut.edu.cn/info/1003/20171.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "法学院政发〔2026〕10号法学院推荐优秀应届本科毕业生免试攻读硕士学位研究生工作执行方案.pdf",
+     "url": "https://law.haut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2088578654&wbfileid=6AF1955F12068B6F357FC46CDEE2850D"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T08:28:21.755Z",
+   "unit": "法学院"
+  },
   {
    "id": "27bc6bb481e74d97",
    "sourceId": "jwc-tzgg",

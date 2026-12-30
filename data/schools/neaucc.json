@@ -3,9 +3,14 @@
  "name": "东北师范大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-30T01:52:17.548Z",
- "total": 40,
+ "generatedAt": "2026-12-30T08:42:15.879Z",
+ "total": 41,
  "bySource": [
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "政法学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "count": 12
   }
  ],
  "units": [
@@ -34,7 +34,7 @@
    "sources": [
     "文学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "经济与管理学院",
@@ -182,6 +182,27 @@
   }
  },
  "items": [
+  {
+   "id": "9615a1c44ac8251a",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "neaucc",
+   "title": "文学院2026年度本科生创新创业实践学分认定公示",
+   "url": "https://chinese.nenu.edu.cn/info/1091/26661.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "东北师范大学本科生创新创业实践学分申请汇总表（文学院） - 副本.xls",
+     "url": "https://chinese.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2112430492&wbfileid=107138F7567341C77E4779730C9800E2"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T08:35:03.349Z",
+   "unit": "文学院"
+  },
   {
    "id": "095d143bbee59261",
    "sourceId": "law-tzgg",

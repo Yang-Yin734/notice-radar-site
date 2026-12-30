@@ -3,9 +3,14 @@
  "name": "西南财经大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-30T01:52:26.111Z",
- "total": 35,
+ "generatedAt": "2026-12-30T08:42:24.548Z",
+ "total": 36,
  "bySource": [
+  {
+   "sourceId": "sib-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "kj-tzgg",
    "sourceName": "会计学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "tyxy-tzgg",
    "sourceName": "体育学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "sib-tzgg",
-   "sourceName": "国际商学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "jwc-tzgg",
@@ -63,7 +63,7 @@
    "sources": [
     "国际商学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "体育学院",
@@ -141,6 +141,21 @@
   }
  },
  "items": [
+  {
+   "id": "888d75e2bd288149",
+   "sourceId": "sib-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "swufe",
+   "title": "国际商学院2025-2026学年刘诗白奖学金拟推荐名...",
+   "url": "https://sib.swufe.edu.cn/info/1159/16534.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T08:36:16.348Z",
+   "unit": "国际商学院"
+  },
   {
    "id": "c9040547775a8ead",
    "sourceId": "kj-tzgg",

@@ -3,18 +3,18 @@
  "name": "九江学院",
  "province": "江西省",
  "city": "九江市",
- "generatedAt": "2026-12-30T01:49:54.679Z",
- "total": 21,
+ "generatedAt": "2026-12-30T08:39:52.072Z",
+ "total": 22,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "env-tzgg",
    "sourceName": "资源环境学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
   },
   {
    "sourceId": "econ-tzgg",
@@ -50,7 +50,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "计算机与大数据科学学院",
@@ -110,6 +110,21 @@
   }
  },
  "items": [
+  {
+   "id": "08fcc572f65b5cd1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136011843",
+   "title": "学校召开学士学位授权专业质量评估专家评审会",
+   "url": "https://jwc.jju.edu.cn/info/1961/8927.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T08:27:35.525Z",
+   "unit": "教务"
+  },
   {
    "id": "f812856fa7134dee",
    "sourceId": "env-tzgg",

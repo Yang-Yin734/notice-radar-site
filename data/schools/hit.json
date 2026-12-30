@@ -3,9 +3,14 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-30T01:52:12.370Z",
- "total": 93,
+ "generatedAt": "2026-12-30T08:42:10.650Z",
+ "total": 94,
  "bySource": [
+  {
+   "sourceId": "seie-xygg",
+   "sourceName": "电子与信息工程学院·学院公告",
+   "count": 15
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -32,11 +37,6 @@
    "count": 5
   },
   {
-   "sourceId": "seie-xygg",
-   "sourceName": "电子与信息工程学院·学院公告",
-   "count": 14
-  },
-  {
    "sourceId": "sme-tzgg",
    "sourceName": "机电工程学院·通知公告",
    "count": 15
@@ -60,20 +60,20 @@
    "count": 17
   },
   {
+   "id": "电子与信息工程学院",
+   "name": "电子与信息工程学院",
+   "sources": [
+    "电子与信息工程学院·学院公告"
+   ],
+   "count": 15
+  },
+  {
    "id": "机电工程学院",
    "name": "机电工程学院",
    "sources": [
     "机电工程学院·通知公告"
    ],
    "count": 15
-  },
-  {
-   "id": "电子与信息工程学院",
-   "name": "电子与信息工程学院",
-   "sources": [
-    "电子与信息工程学院·学院公告"
-   ],
-   "count": 14
   },
   {
    "id": "计算学部",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "6a1a8cd2b66381c0",
+   "sourceId": "seie-xygg",
+   "sourceName": "电子与信息工程学院·学院公告",
+   "school": "hit",
+   "title": "电子与信息工程学院2026-2027年度黑龙江移动“青梧计划”助学金评选结果公示",
+   "url": "https://seie.hit.edu.cn/2026/1230/c9263a410096/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T08:35:53.772Z",
+   "unit": "电子与信息工程学院"
+  },
   {
    "id": "5bc8f0976467cdf7",
    "sourceId": "jwc-tzgg",
