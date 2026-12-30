@@ -3,13 +3,13 @@
  "name": "长江大学",
  "province": "湖北省",
  "city": "荆州市",
- "generatedAt": "2026-12-30T09:30:31.187Z",
- "total": 74,
+ "generatedAt": "2026-12-30T12:45:28.069Z",
+ "total": 75,
  "bySource": [
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 14
+   "count": 15
   },
   {
    "sourceId": "me-tzgg",
@@ -52,20 +52,20 @@
    "count": 19
   },
   {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
    "id": "物理与光电工程学院",
    "name": "物理与光电工程学院",
    "sources": [
     "物理与光电工程学院·通知公告"
    ],
    "count": 15
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 14
   },
   {
    "id": "资源与环境学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "d771750224b07d62",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010489",
+   "title": "关于2025-2026学年研究生先进集体、先进个人评选结果公示",
+   "url": "https://fxx.yangtzeu.edu.cn/info/1013/4850.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T12:27:32.459Z",
+   "unit": "法学院"
+  },
   {
    "id": "4044983727c21b0b",
    "sourceId": "law-tzgg",

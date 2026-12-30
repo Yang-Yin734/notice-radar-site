@@ -3,13 +3,13 @@
  "name": "北京物资学院",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-30T09:28:16.444Z",
- "total": 8,
+ "generatedAt": "2026-12-30T12:43:12.322Z",
+ "total": 10,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 8
+   "count": 10
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 8
+   "count": 10
   }
  ],
  "sourceCatalog": [
@@ -41,6 +41,60 @@
   }
  },
  "items": [
+  {
+   "id": "8713ef141cb9dd13",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010037",
+   "title": "关于2026-2027学年第二学期选课的通知",
+   "url": "https://news.bwu.edu.cn/info/1021/90805.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-06",
+   "attachments": [
+    {
+     "name": "附件1：2027春季学期法学院选课指导.zip",
+     "url": "https://news.bwu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1122654622&wbfileid=15101805"
+    },
+    {
+     "name": "附件2：2027春季学期物流学院选课指导.zip",
+     "url": "https://news.bwu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1122654622&wbfileid=15101804"
+    },
+    {
+     "name": "附件3：2027春季学期外国语言与国际流通学院选课指导.doc",
+     "url": "https://news.bwu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1122654622&wbfileid=15101803"
+    },
+    {
+     "name": "附件4：2027春季学期科技商学院选课指导.rar",
+     "url": "https://news.bwu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1122654622&wbfileid=15101808"
+    },
+    {
+     "name": "附件5：2027春季学期会计学院选课指导.zip",
+     "url": "https://news.bwu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1122654622&wbfileid=15101806"
+    }
+   ],
+   "actionUrl": "https://news.bwu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1122654622&wbfileid=15101805",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T12:20:19.155Z",
+   "unit": "教务"
+  },
+  {
+   "id": "aad9dd233c419b5c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010037",
+   "title": "关于召开2026-2027学年第一学期本科期末考试工作会的通知",
+   "url": "https://news.bwu.edu.cn/info/1021/90821.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T12:20:19.155Z",
+   "unit": "教务"
+  },
   {
    "id": "b44c8424a2efc8d1",
    "sourceId": "jwc-tzgg",

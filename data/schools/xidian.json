@@ -3,9 +3,14 @@
  "name": "西安电子科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-30T09:32:33.338Z",
- "total": 65,
+ "generatedAt": "2026-12-30T12:47:31.609Z",
+ "total": 66,
  "bySource": [
+  {
+   "sourceId": "ste-bkjy",
+   "sourceName": "通信工程学院·本科教育通知",
+   "count": 9
+  },
   {
    "sourceId": "phy-tzgg",
    "sourceName": "物理学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 15
-  },
-  {
-   "sourceId": "ste-bkjy",
-   "sourceName": "通信工程学院·本科教育通知",
-   "count": 8
   },
   {
    "sourceId": "math-tzgg",
@@ -73,7 +73,7 @@
    "sources": [
     "通信工程学院·本科教育通知"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "电子工程学院",
@@ -203,6 +203,27 @@
   }
  },
  "items": [
+  {
+   "id": "83df274521b4a918",
+   "sourceId": "ste-bkjy",
+   "sourceName": "通信工程学院·本科教育通知",
+   "school": "xidian",
+   "title": "通信工程学院关于2026年度本科教育教学改革项目立项结果的公示",
+   "url": "https://ste.xidian.edu.cn/info/1336/17176.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "通信工程学院关于2026年度本科教育教学改革项目立项结果的公示 .pdf",
+     "url": "https://ste.xidian.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1584620144&wbfileid=8AC9F2E92F53E8FB293787D699AE3640"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T12:34:12.528Z",
+   "unit": "通信工程学院"
+  },
   {
    "id": "cfd1cf3167595703",
    "sourceId": "phy-tzgg",
