@@ -3,18 +3,18 @@
  "name": "广东技术师范大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-30T01:50:54.518Z",
- "total": 129,
+ "generatedAt": "2026-12-30T04:40:52.360Z",
+ "total": 132,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 17
+  },
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学与传媒学院·通知公告",
    "count": 17
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 14
   },
   {
    "sourceId": "law-tzgg",
@@ -60,6 +60,14 @@
    "count": 27
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 17
+  },
+  {
    "id": "文学与传媒学院",
    "name": "文学与传媒学院",
    "sources": [
@@ -74,14 +82,6 @@
     "财经学院·通知公告"
    ],
    "count": 16
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 14
   },
   {
    "id": "法学与知识产权学院",
@@ -203,6 +203,81 @@
   }
  },
  "items": [
+  {
+   "id": "5ed2c274df529d86",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010588",
+   "title": "关于我校2026年度广东省本科教育教学改革研究项目拟推荐名单的公示",
+   "url": "https://jwc.gpnu.edu.cn/info/1165/13459.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "校历一览",
+     "url": "https://www.gpnu.edu.cn/dfiles/2025-2026xiaoli.pdf"
+    },
+    {
+     "name": "附件：2026年度广东省本科教育教学改革研究项目拟推荐名单.xlsx",
+     "url": "https://jwc.gpnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1847241065&wbfileid=16846317"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T04:30:19.736Z",
+   "unit": "教务"
+  },
+  {
+   "id": "60adf41f0d2d33d1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010588",
+   "title": "关于2026-2027学年第一学期期末考试安排的通知",
+   "url": "https://jwc.gpnu.edu.cn/info/1165/13457.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "校历一览",
+     "url": "https://www.gpnu.edu.cn/dfiles/2025-2026xiaoli.pdf"
+    },
+    {
+     "name": "附件1-5.zip",
+     "url": "https://jwc.gpnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1847241065&wbfileid=16846233"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T04:30:19.736Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b68a6dfd255f3b7a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010588",
+   "title": "关于我校2026年度广东省一流本科课程拟推荐名单的公示",
+   "url": "https://jwc.gpnu.edu.cn/info/1165/13458.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "校历一览",
+     "url": "https://www.gpnu.edu.cn/dfiles/2025-2026xiaoli.pdf"
+    },
+    {
+     "name": "附件：广东技术师范大学2026年度省一流本科课程拟推荐名单.xlsx",
+     "url": "https://jwc.gpnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1847241065&wbfileid=16846303"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T04:30:19.736Z",
+   "unit": "教务"
+  },
   {
    "id": "35f46569674b3836",
    "sourceId": "literature-tzgg",

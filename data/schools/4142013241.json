@@ -3,9 +3,14 @@
  "name": "武昌工学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-30T02:40:37.245Z",
- "total": 30,
+ "generatedAt": "2026-12-30T04:40:35.839Z",
+ "total": 32,
  "bySource": [
+  {
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "ai-tzgg",
    "sourceName": "信息与人工智能学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "education-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "会计学院·通知公告"
    ],
-   "count": 10
+   "count": 12
   },
   {
    "id": "人文与教育学院",
@@ -142,6 +142,21 @@
  },
  "items": [
   {
+   "id": "73aad7e1986749e9",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4142013241",
+   "title": "关于公布我院专利代理服务机构备案名单的公示",
+   "url": "https://kj.wuit.cn/info/1015/19325.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T04:28:43.358Z",
+   "unit": "会计学院"
+  },
+  {
    "id": "5cb62743c4385343",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -155,6 +170,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-30T02:28:09.782Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "08977ef03e47935b",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4142013241",
+   "title": "关于会计学院2026年度年终考核优秀教职工名单的公示",
+   "url": "https://kj.wuit.cn/info/1015/19285.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T04:28:43.358Z",
+   "unit": "会计学院"
   },
   {
    "id": "1b697eda589205ac",

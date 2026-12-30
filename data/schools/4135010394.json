@@ -3,9 +3,19 @@
  "name": "福建师范大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-30T01:49:44.107Z",
- "total": 44,
+ "generatedAt": "2026-12-30T04:39:42.183Z",
+ "total": 46,
  "bySource": [
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -17,19 +27,9 @@
    "count": 5
   },
   {
-   "sourceId": "education-tzgg",
-   "sourceName": "教育学院·通知公告",
-   "count": 6
-  },
-  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "jsjyxy-tzgg",
@@ -52,18 +52,18 @@
    "count": 13
   },
   {
-   "id": "教师教育学院",
-   "name": "教师教育学院",
-   "sources": [
-    "教师教育学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
    "id": "教育学院",
    "name": "教育学院",
    "sources": [
     "教育学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "教师教育学院",
+   "name": "教师教育学院",
+   "sources": [
+    "教师教育学院·通知公告"
    ],
    "count": 6
   },
@@ -76,18 +76,18 @@
    "count": 6
   },
   {
-   "id": "光电与信息工程学院",
-   "name": "光电与信息工程学院",
-   "sources": [
-    "光电与信息工程学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "数学与统计学院",
    "name": "数学与统计学院",
    "sources": [
     "数学与统计学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "光电与信息工程学院",
+   "name": "光电与信息工程学院",
+   "sources": [
+    "光电与信息工程学院·通知公告"
    ],
    "count": 5
   },
@@ -203,6 +203,36 @@
   }
  },
  "items": [
+  {
+   "id": "ab15e02faf0c0c4d",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教育学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则（修订）",
+   "url": "https://jyxy.fjnu.edu.cn/03/a5/c10950a459685/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T04:25:54.722Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "f5de33987f0b8f5b",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4135010394",
+   "title": "福建师范大学数学与统计学院 2027 年博士研究生招生选拔考核结果公示",
+   "url": "https://math.fjnu.edu.cn/03/95/c14965a459669/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T04:25:54.722Z",
+   "unit": "数学与统计学院"
+  },
   {
    "id": "1518564f9b638cde",
    "sourceId": "econ-tzgg",

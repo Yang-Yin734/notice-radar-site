@@ -3,9 +3,14 @@
  "name": "东华理工大学",
  "province": "江西省",
  "city": "抚州市",
- "generatedAt": "2026-12-30T01:49:51.579Z",
- "total": 14,
+ "generatedAt": "2026-12-30T04:39:49.714Z",
+ "total": 15,
  "bySource": [
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "水资源与环境工程学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -35,6 +40,14 @@
    "count": 6
   },
   {
+   "id": "水资源与环境工程学院",
+   "name": "水资源与环境工程学院",
+   "sources": [
+    "水资源与环境工程学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
    "id": "测绘与空间信息工程学院",
    "name": "测绘与空间信息工程学院",
    "sources": [],
@@ -49,12 +62,6 @@
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "水资源与环境工程学院",
-   "name": "水资源与环境工程学院",
    "sources": [],
    "count": 0
   },
@@ -120,6 +127,21 @@
   }
  },
  "items": [
+  {
+   "id": "0b561f00f8242096",
+   "sourceId": "env-tzgg",
+   "sourceName": "水资源与环境工程学院·通知公告",
+   "school": "4136010405",
+   "title": "关于授予张艳梅博士学位的公示",
+   "url": "https://shxy.ecut.edu.cn/47/bc/c8712a149436/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T04:25:47.154Z",
+   "unit": "水资源与环境工程学院"
+  },
   {
    "id": "809dc2bc38c1eb35",
    "sourceId": "jwc-tzgg",

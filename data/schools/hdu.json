@@ -3,18 +3,18 @@
  "name": "杭州电子科技大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-30T01:52:11.017Z",
- "total": 59,
+ "generatedAt": "2026-12-30T04:42:09.390Z",
+ "total": 60,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "mgmt-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 14
   },
   {
    "sourceId": "acc-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "管理学院",
@@ -155,6 +155,27 @@
   }
  },
  "items": [
+  {
+   "id": "962b28fd5ec1f6ae",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hdu",
+   "title": "关于2026-2027学年第一学期成绩报送工作的通知",
+   "url": "https://jwc.hdu.edu.cn/2026/1230/c13022a304205/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "教务系统成绩录入界面成绩导入操作指南.doc",
+     "url": "https://jwc.hdu.edu.cn/_upload/article/files/6a/80/df18956147bf902e4481c0d76399/3af630ee-440e-4183-ac39-5bbb1aacd8b3.doc"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T04:33:07.709Z",
+   "unit": "教务处"
+  },
   {
    "id": "9b189217cdd92289",
    "sourceId": "mgmt-tzgg",

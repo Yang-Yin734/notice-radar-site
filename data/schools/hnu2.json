@@ -3,13 +3,18 @@
  "name": "海南大学",
  "province": "海南省",
  "city": "海口市",
- "generatedAt": "2026-12-30T01:52:12.836Z",
- "total": 73,
+ "generatedAt": "2026-12-30T04:42:11.248Z",
+ "total": 75,
  "bySource": [
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
-   "count": 12
+   "count": 13
   },
   {
    "sourceId": "law-tzgg",
@@ -20,11 +25,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "国际商学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "count": 6
   },
   {
    "sourceId": "cs-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "数学与统计学院·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "国际商学院",
@@ -63,20 +63,20 @@
    "count": 9
   },
   {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [
+    "材料科学与工程学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 7
-  },
-  {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [
-    "材料科学与工程学院·通知公告"
-   ],
-   "count": 6
   },
   {
    "id": "计算机科学与技术学院",
@@ -204,6 +204,42 @@
   }
  },
  "items": [
+  {
+   "id": "0628b35139cbcae9",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "材料科学与工程学院关于开展高层次人才2026年度考核、聘期届中（届满）考核工作结果公示",
+   "url": "https://mse.hainanu.edu.cn/info/1013/15713.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T04:32:50.717Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "5fb5c1787c70648f",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学数学与统计学院 2028 届推免生奖励加分细则",
+   "url": "https://sms.hainanu.edu.cn/info/1431/9281.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：数学与统计学院推免奖励加分细则（2024级及以后）(1).xlsx",
+     "url": "https://sms.hainanu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1962984043&wbfileid=5A8A0A26AA4059D7F6F8635E35A8BFE7"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T04:32:50.717Z",
+   "unit": "数学与统计学院"
+  },
   {
    "id": "45aa70e0bbf8db1b",
    "sourceId": "math-tzgg",

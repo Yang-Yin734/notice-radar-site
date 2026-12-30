@@ -3,13 +3,13 @@
  "name": "华南师范大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-30T01:52:22.284Z",
- "total": 29,
+ "generatedAt": "2026-12-30T04:42:20.745Z",
+ "total": 30,
  "bySource": [
   {
    "sourceId": "em-tzgg",
    "sourceName": "经济与管理学院·通知公告",
-   "count": 4
+   "count": 5
   },
   {
    "sourceId": "jky-tzgg",
@@ -55,20 +55,20 @@
    "count": 6
   },
   {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "数学科学学院",
    "name": "数学科学学院",
    "sources": [
     "数学科学学院·最新通知"
    ],
    "count": 5
-  },
-  {
-   "id": "经济与管理学院",
-   "name": "经济与管理学院",
-   "sources": [
-    "经济与管理学院·通知公告"
-   ],
-   "count": 4
   },
   {
    "id": "心理学院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "eb5a6321ec8422d8",
+   "sourceId": "em-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "scnu",
+   "title": "经管学院2026-2027（1）学期本科期末考试安排（大学城/石牌/汕尾/南海）",
+   "url": "https://module.scnu.edu.cn/article-3691-11315-1.html",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T04:34:06.198Z",
+   "unit": "经济与管理学院"
+  },
   {
    "id": "3975dd1ef4b312f9",
    "sourceId": "em-tzgg",
