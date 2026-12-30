@@ -3,16 +3,34 @@
  "name": "聊城大学",
  "province": "山东省",
  "city": "聊城市",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 5,
+ "generatedAt": "2026-12-30T01:50:02.187Z",
+ "total": 14,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "人工智能与计算机学院·通知公告",
+   "count": 6
   }
  ],
  "units": [
+  {
+   "id": "人工智能与计算机学院",
+   "name": "人工智能与计算机学院",
+   "sources": [
+    "人工智能与计算机学院·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,20 +40,16 @@
    "count": 5
   },
   {
-   "id": "环境学院",
-   "name": "环境学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "人工智能与计算机学院",
-   "name": "人工智能与计算机学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "环境学院",
+   "name": "环境学院",
    "sources": [],
    "count": 0
   },
@@ -167,6 +181,21 @@
    "unit": "教务"
   },
   {
+   "id": "0f297f3a0d9be89c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010447",
+   "title": "关于开展2026年实验室安全准入考试的通知",
+   "url": "https://jwc.lcu.edu.cn/jwgg1/jstz/4396af22f4f94fc9b918b3341ff4bd42.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:04:42.260Z",
+   "unit": "教务"
+  },
+  {
    "id": "c1ed5bff385378ee",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -182,19 +211,139 @@
    "unit": "教务"
   },
   {
-   "id": "0f297f3a0d9be89c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "1d3f857c0437649b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
    "school": "4137010447",
-   "title": "关于开展2026年实验室安全准入考试的通知",
-   "url": "https://jwc.lcu.edu.cn/jwgg1/jstz/4396af22f4f94fc9b918b3341ff4bd42.htm",
-   "date": "2026-11-09",
+   "title": "2027年接收推荐免试攻读硕士学位研究生综合考核实施细则",
+   "url": "https://wgyxy.lcu.edu.cn/xwdt/tzgg/79034035a69d4cf89c01f724c50ce15f.htm",
+   "date": "2026-09-21",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-14T04:04:42.260Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:05:54.054Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "91aacde2186a0e39",
+   "sourceId": "cs-tzgg",
+   "sourceName": "人工智能与计算机学院·通知公告",
+   "school": "4137010447",
+   "title": "聊城大学人工智能与计算机学院2027年接收推荐免试攻读硕士学位研究生面试时间安排",
+   "url": "https://cs.lcu.edu.cn/xyxw/tzgg/bc783829aa4044a3881c449464196079.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:54.054Z",
+   "unit": "人工智能与计算机学院"
+  },
+  {
+   "id": "7e3c2e3058933485",
+   "sourceId": "cs-tzgg",
+   "sourceName": "人工智能与计算机学院·通知公告",
+   "school": "4137010447",
+   "title": "聊城大学人工智能与计算机学院2027年接收推荐免试攻读硕士学位研究生综合考核实施细则",
+   "url": "https://cs.lcu.edu.cn/xyxw/tzgg/aafeb58a9b704c6b8c3e30a7ab3d4aa5.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:54.054Z",
+   "unit": "人工智能与计算机学院"
+  },
+  {
+   "id": "903b888c1c606665",
+   "sourceId": "cs-tzgg",
+   "sourceName": "人工智能与计算机学院·通知公告",
+   "school": "4137010447",
+   "title": "2026年人工智能与计算机学院转专业拟录取名单",
+   "url": "https://cs.lcu.edu.cn/xyxw/tzgg/a5ecc2b582e74c4d950cfc7a6d1bd8d9.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:54.054Z",
+   "unit": "人工智能与计算机学院"
+  },
+  {
+   "id": "4acfadc9acb7279f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137010447",
+   "title": "外国语学院2026年转专业工作方案",
+   "url": "https://wgyxy.lcu.edu.cn/xwdt/tzgg/73b4a4ea1b6c43db96f9cd2f33c73112.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:54.054Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "edb6f88f435f251a",
+   "sourceId": "cs-tzgg",
+   "sourceName": "人工智能与计算机学院·通知公告",
+   "school": "4137010447",
+   "title": "人工智能与计算机学院2026年转专业工作方案",
+   "url": "https://cs.lcu.edu.cn/xyxw/tzgg/e9938974dfa3446c88fed9c9f58580df.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:54.054Z",
+   "unit": "人工智能与计算机学院"
+  },
+  {
+   "id": "edb5e5d0ddbeb521",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137010447",
+   "title": "外国语学院2025年转专业工作方案",
+   "url": "https://wgyxy.lcu.edu.cn/xwdt/tzgg/01c9b5723763416eb58ddcce1710cae8.htm",
+   "date": "2025-05-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:54.054Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "f44774f664a747bc",
+   "sourceId": "cs-tzgg",
+   "sourceName": "人工智能与计算机学院·通知公告",
+   "school": "4137010447",
+   "title": "计算机学院2025年转专业工作方案",
+   "url": "https://cs.lcu.edu.cn/xyxw/tzgg/608845.htm",
+   "date": "2025-05-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:54.054Z",
+   "unit": "人工智能与计算机学院"
+  },
+  {
+   "id": "753db5add313051c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "人工智能与计算机学院·通知公告",
+   "school": "4137010447",
+   "title": "聊城大学2025年上半年毕业研究生学位论文答辩",
+   "url": "https://cs.lcu.edu.cn/xyxw/tzgg/606869.htm",
+   "date": "2025-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:54.054Z",
+   "unit": "人工智能与计算机学院"
   }
  ]
 }

@@ -3,33 +3,46 @@
  "name": "东北师范大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 19,
+ "generatedAt": "2026-12-30T01:52:17.548Z",
+ "total": 40,
  "bySource": [
   {
    "sourceId": "law-tzgg",
    "sourceName": "政法学院·通知公告",
-   "count": 7
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 3
+   "count": 10
   },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济与管理学院·通知公告",
-   "count": 9
+   "count": 11
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 12
   }
  ],
  "units": [
+  {
+   "id": "文学院",
+   "name": "文学院",
+   "sources": [
+    "文学院·通知公告"
+   ],
+   "count": 12
+  },
   {
    "id": "经济与管理学院",
    "name": "经济与管理学院",
    "sources": [
     "经济与管理学院·通知公告"
    ],
-   "count": 9
+   "count": 11
   },
   {
    "id": "政法学院",
@@ -37,7 +50,7 @@
    "sources": [
     "政法学院·通知公告"
    ],
-   "count": 7
+   "count": 10
   },
   {
    "id": "教务处",
@@ -45,7 +58,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 3
+   "count": 7
   },
   {
    "id": "地理科学学院",
@@ -62,12 +75,6 @@
   {
    "id": "数学与统计学院",
    "name": "数学与统计学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "文学院",
-   "name": "文学院",
    "sources": [],
    "count": 0
   }
@@ -176,6 +183,129 @@
  },
  "items": [
   {
+   "id": "095d143bbee59261",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "neaucc",
+   "title": "2025级法律硕士学位论文开题答辩公告",
+   "url": "https://zf.nenu.edu.cn/info/1063/10948.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T00:31:23.719Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "35868d3dc6dae96a",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "neaucc",
+   "title": "经济与管理学院关于2026年教师岗位评聘推荐人选的公示",
+   "url": "https://bs.nenu.edu.cn/info/1045/9163.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T06:30:34.398Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "312e3fd882a811d0",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "neaucc",
+   "title": "政法学院关于2026年教师岗位评聘推荐人选的公示",
+   "url": "https://zf.nenu.edu.cn/info/1063/10878.htm",
+   "date": "2026-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-19T08:30:10.379Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "abd360378096ca85",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "neaucc",
+   "title": "关于2027年春季学期本科生选课的通知",
+   "url": "https://jwc.nenu.edu.cn/info/1084/15484.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T00:30:35.904Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "35f2dad9eb2078ea",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "neaucc",
+   "title": "文学院2026年度考核优秀人员结果公示",
+   "url": "https://chinese.nenu.edu.cn/info/1091/26651.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:43:35.298Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "be4600d83c11c699",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "neaucc",
+   "title": "东北师范大学政法学院2025级全日制教育硕士学科教学（思政）学位论文预答辩",
+   "url": "https://zf.nenu.edu.cn/info/1063/10858.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:32:31.842Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "dc695f91571e842e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "neaucc",
+   "title": "关于2027年1月大学英语水平测试报名的通知",
+   "url": "https://jwc.nenu.edu.cn/info/1084/15454.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-15",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:57.445Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "c9ec716c691f9342",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "neaucc",
+   "title": "经济与管理学院关于2026年教师岗位评聘申报人员材料的公示",
+   "url": "https://bs.nenu.edu.cn/info/1045/9153.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:16.092Z",
+   "unit": "经济与管理学院"
+  },
+  {
    "id": "6fbb3d9aebe3bc13",
    "sourceId": "law-tzgg",
    "sourceName": "政法学院·通知公告",
@@ -219,6 +349,126 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:36:46.826Z",
    "unit": "教务处"
+  },
+  {
+   "id": "ced4280d425f20e5",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "neaucc",
+   "title": "比较文学与世界文学专业博士学位论文答辩报告会海报",
+   "url": "https://chinese.nenu.edu.cn/info/1091/26571.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:43:35.298Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "d895679167434508",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "neaucc",
+   "title": "比较文学与世界文学专业博士学位论文预答辩报告会海报",
+   "url": "https://chinese.nenu.edu.cn/info/1091/26581.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:43:35.298Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "b0f3d82c6f022ec5",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "neaucc",
+   "title": "文艺学专业博士学位论文答辩报告会",
+   "url": "https://chinese.nenu.edu.cn/info/1091/26561.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:43:35.298Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "eda8189a6628f0e6",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "neaucc",
+   "title": "汉语言文字学专业博士学位论文答辩报告会",
+   "url": "https://chinese.nenu.edu.cn/info/1091/26551.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:43:35.298Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "5966c3c44441e422",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "neaucc",
+   "title": "中国古代文学专业博士学位论文预答辩报告会",
+   "url": "https://chinese.nenu.edu.cn/info/1091/26511.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:43:35.298Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "9b4e0833bb13cfa6",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "neaucc",
+   "title": "中国古代文学专业博士学位论文开题答辩报告会",
+   "url": "https://chinese.nenu.edu.cn/info/1091/26491.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:43:35.298Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "c3790557782872fe",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "neaucc",
+   "title": "东北师范大学学生留学公示名单",
+   "url": "https://chinese.nenu.edu.cn/info/1091/26521.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:43:35.298Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "c4bb047790eb717d",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "neaucc",
+   "title": "中国古代文学专业博士学位论文答辩报告会",
+   "url": "https://chinese.nenu.edu.cn/info/1091/26501.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:43:35.298Z",
+   "unit": "文学院"
   },
   {
    "id": "f05f607c9cc7f0f2",
@@ -296,6 +546,22 @@
    "unit": "经济与管理学院"
   },
   {
+   "id": "e145e3b5ec5cd854",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "neaucc",
+   "title": "关于推荐刘倩老师申报炜然奖教金的情况公示",
+   "url": "https://chinese.nenu.edu.cn/info/1091/26431.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-22",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:43:35.298Z",
+   "unit": "文学院"
+  },
+  {
    "id": "710d05d95a5d71eb",
    "sourceId": "econ-tzgg",
    "sourceName": "经济与管理学院·通知公告",
@@ -309,6 +575,42 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T03:18:19.120Z",
    "unit": "经济与管理学院"
+  },
+  {
+   "id": "7cdb482c3a3fbc2d",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "neaucc",
+   "title": "文学院2026年秋季学期硕博连读研究生公示名单",
+   "url": "https://chinese.nenu.edu.cn/info/1091/26421.htm",
+   "date": "2026-10-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:43:35.298Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "8fcb86806a25344f",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "neaucc",
+   "title": "文学院关于2026年专业技术职务评聘推荐人选的公示",
+   "url": "https://chinese.nenu.edu.cn/info/1091/26411.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "文学院2026年专业技术职务评聘推荐人选名单.docx",
+     "url": "https://chinese.nenu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2112430492&wbfileid=60D42E94F41060C2BFBD70D7E01D0122"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:43:35.298Z",
+   "unit": "文学院"
   },
   {
    "id": "1dd2afc0cf6cfcb9",
@@ -459,6 +761,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:48:55.353Z",
    "unit": "政法学院"
+  },
+  {
+   "id": "fa40e0b54bb87478",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "neaucc",
+   "title": "东北师范大学本科学籍学历管理高频事项速查手册",
+   "url": "https://jwc.nenu.edu.cn/info/2137/10424.htm",
+   "date": "2025-06-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:57.445Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "2fd305e311e60d1b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "neaucc",
+   "title": "学籍管理手册（辅导员）",
+   "url": "https://jwc.nenu.edu.cn/info/2137/10364.htm",
+   "date": "2025-05-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:57.445Z",
+   "unit": "教务处"
   }
  ]
 }

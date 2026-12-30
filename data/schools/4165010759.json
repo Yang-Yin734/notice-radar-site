@@ -3,13 +3,28 @@
  "name": "石河子大学",
  "province": "新疆维吾尔自治区",
  "city": "石河子市",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 5,
+ "generatedAt": "2026-12-30T01:51:54.685Z",
+ "total": 32,
  "bySource": [
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械电气工程学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 13
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学与技术学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
@@ -19,25 +34,31 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
-  },
-  {
-   "id": "化学化工学院",
-   "name": "化学化工学院",
-   "sources": [],
-   "count": 0
+   "count": 13
   },
   {
    "id": "机械电气工程学院",
    "name": "机械电气工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "机械电气工程学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "信息科学与技术学院",
    "name": "信息科学与技术学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "信息科学与技术学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "化学化工学院",
+   "name": "化学化工学院",
+   "sources": [
+    "化学化工学院·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -78,6 +99,65 @@
  },
  "items": [
   {
+   "id": "1524962811939bda",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械电气工程学院·通知公告",
+   "school": "4165010759",
+   "title": "机械电气工程学院2026年“筑梦奖学金”推荐学生公示",
+   "url": "https://jdxy.shzu.edu.cn/2026/1204/c1470a239197/page.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "机械电气工程学院"
+  },
+  {
+   "id": "0247603be20bedf5",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械电气工程学院·通知公告",
+   "school": "4165010759",
+   "title": "机械电气工程学院2026年秋季学期本科生优秀奖学金、专业奖学金推荐学生公示",
+   "url": "https://jdxy.shzu.edu.cn/2026/1104/c1470a237742/page.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "机械电气工程学院"
+  },
+  {
+   "id": "483912494926108b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165010759",
+   "title": "关于做好2026年度本科教学工作量核算工作的通知",
+   "url": "https://jwc.shzu.edu.cn/_t121/2026/1021/c12115a237204/page.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1.石大校办发〔2020〕25 号 关于印发《石河子大学本科教学工作量核算办法》的通知.pdf",
+     "url": "https://jwc.shzu.edu.cn/_upload/article/files/8f/1e/e64e3b1f4100a40c6e103e861810/d6685d70-33bd-44be-a7bc-2745c74efdf8.pdf"
+    },
+    {
+     "name": "附件2.教学单位2026年度本科教学工作量汇总表（样表）.docx",
+     "url": "https://jwc.shzu.edu.cn/_upload/article/files/8f/1e/e64e3b1f4100a40c6e103e861810/4802b8d6-62c3-4c7d-a46d-f3da281369b9.docx"
+    },
+    {
+     "name": "附件3.2026年度（2025-2026-2和2026-2027-1）教学工作量明细及汇总表.xlsx",
+     "url": "https://jwc.shzu.edu.cn/_upload/article/files/8f/1e/e64e3b1f4100a40c6e103e861810/1d2969c6-5c2d-4e20-a7e8-be6485f85c8b.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:33:06.641Z",
+   "unit": "教务"
+  },
+  {
    "id": "47ad6c79e02c589e",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -89,8 +169,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:49.050Z",
+   "firstSeenAt": "2026-12-28T04:29:00.877Z",
    "unit": "教务"
+  },
+  {
+   "id": "e0bb393b055d45bc",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械电气工程学院·通知公告",
+   "school": "4165010759",
+   "title": "机械电气工程学院2026年研究生兵团学业奖学金公示",
+   "url": "https://jdxy.shzu.edu.cn/2026/1016/c1470a237062/page.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "机械电气工程学院"
   },
   {
    "id": "50c1ce098004b5fd",
@@ -104,8 +199,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:49.050Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-25T06:28:26.796Z",
+   "unit": "教务",
+   "deadline": "2026-10-31"
   },
   {
    "id": "3d7515eca183b637",
@@ -119,8 +215,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:49.050Z",
+   "firstSeenAt": "2026-12-21T12:28:14.723Z",
    "unit": "教务"
+  },
+  {
+   "id": "15339b70c6cf08cf",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械电气工程学院·通知公告",
+   "school": "4165010759",
+   "title": "机械电气工程学院2026年研究生拔尖人才培优奖学金公示",
+   "url": "https://jdxy.shzu.edu.cn/2026/1013/c1470a236903/page.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "机械电气工程学院"
+  },
+  {
+   "id": "c64a4dba5889eb66",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械电气工程学院·通知公告",
+   "school": "4165010759",
+   "title": "机械电气工程学院2026年研究生国家奖学金推荐学生公示",
+   "url": "https://jdxy.shzu.edu.cn/2026/1013/c1470a236902/page.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "机械电气工程学院"
+  },
+  {
+   "id": "22ad0110569fe155",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械电气工程学院·通知公告",
+   "school": "4165010759",
+   "title": "机械电气工程学院2026年本科生国家励志奖学金推荐学生公示",
+   "url": "https://jdxy.shzu.edu.cn/2026/1011/c1470a236761/page.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "机械电气工程学院"
   },
   {
    "id": "a4845a31c14f55c8",
@@ -134,8 +275,280 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:49.050Z",
+   "firstSeenAt": "2026-12-15T05:10:22.682Z",
    "unit": "教务"
+  },
+  {
+   "id": "3126e7b927a7c3a5",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4165010759",
+   "title": "化学化工学院2027年硕士研究生招生考试自命题科目考试大纲",
+   "url": "https://hgxy.shzu.edu.cn/2026/0918/c11730a236102/page.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "d19212da3ae2a1d4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165010759",
+   "title": "关于 2026级新生购买全国大学英语四六级考试（CET4、CET6）考试专用接收机的通知",
+   "url": "https://jwc.shzu.edu.cn/_t121/2026/0917/c12115a236004/page.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:22.682Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b777754cc3de565e",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械电气工程学院·通知公告",
+   "school": "4165010759",
+   "title": "机械电气工程学院2026年宝钢优秀学生奖推荐学生公示",
+   "url": "https://jdxy.shzu.edu.cn/2026/0911/c1470a235773/page.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "机械电气工程学院"
+  },
+  {
+   "id": "0e258d31708ec303",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165010759",
+   "title": "关于组织参加2026年全国大学生数学竞赛新疆赛区竞赛的通知",
+   "url": "https://jwc.shzu.edu.cn/_t121/2026/0910/c12115a235643/page.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:22.682Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8944c792ebe091e0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165010759",
+   "title": "关于公布2026年9月12日全国中小学教师资格考试石河子大学考点考场平面示意图的通知",
+   "url": "https://jwc.shzu.edu.cn/_t121/2026/0909/c12115a235597/page.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:22.682Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f49c490e41b547a8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165010759",
+   "title": "关于石河子大学2026年下半年大学英语四六级考试报名通知",
+   "url": "https://jwc.shzu.edu.cn/_t121/2026/0909/c12115a235622/page.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-22",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:10:22.682Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f78c8cff29841fe0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165010759",
+   "title": "关于做好2026-2027学年第一学期大学外语课程免修申请及成绩认定工作的通知",
+   "url": "https://jwc.shzu.edu.cn/_t121/2026/0909/c12115a235592/page.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:22.682Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b01b1063c70f2db0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165010759",
+   "title": "关于举办石河子大学第八届大学生物理学术竞赛的通知",
+   "url": "https://jwc.shzu.edu.cn/_t121/2026/0908/c12115a235545/page.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:22.682Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6b6a42ad016a9eb5",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学与技术学院·通知公告",
+   "school": "4165010759",
+   "title": "信息科学与技术学院2026-2027学年第一学期拟接收转专业学生名单公示",
+   "url": "https://cs.shzu.edu.cn/2026/0904/c14868a235483/page.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "信息科学与技术学院"
+  },
+  {
+   "id": "558bd3237ba7ff1e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165010759",
+   "title": "关于申报2026年度校级本科教育教学改革研究项目的通知",
+   "url": "https://jwc.shzu.edu.cn/_t121/2026/0904/c12115a235469/page.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-28",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:10:22.682Z",
+   "unit": "教务"
+  },
+  {
+   "id": "694cef74ebb39a6e",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4165010759",
+   "title": "关于清退超学籍期限留学生博士学籍的公告",
+   "url": "https://hgxy.shzu.edu.cn/2026/0701/c11730a233890/page.htm",
+   "date": "2026-07-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "2a5cd3a0df733f0e",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学与技术学院·通知公告",
+   "school": "4165010759",
+   "title": "信息科学与技术学院（网络空间安全学院） 2026-2027 学年第一学期本科生转专业工作实施方案",
+   "url": "https://cs.shzu.edu.cn/2026/0630/c14868a233861/page.htm",
+   "date": "2026-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "信息科学与技术学院"
+  },
+  {
+   "id": "6827b601358bc310",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4165010759",
+   "title": "化学化工学院2026年第一批博士学位论文答辩安排（二）",
+   "url": "https://hgxy.shzu.edu.cn/2026/0513/c11730a232267/page.htm",
+   "date": "2026-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "f6e0859aba4038d2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4165010759",
+   "title": "化学化工学院2026年第一批硕士学位论文答辩安排（一）",
+   "url": "https://hgxy.shzu.edu.cn/2026/0513/c11730a232233/page.htm",
+   "date": "2026-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "19f2462c87affead",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械电气工程学院·通知公告",
+   "school": "4165010759",
+   "title": "机械电气工程学院2025-2026学年春季学期本科生优秀奖学金、专业奖学金推荐学生公示",
+   "url": "https://jdxy.shzu.edu.cn/2026/0512/c1470a232207/page.htm",
+   "date": "2026-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "机械电气工程学院"
+  },
+  {
+   "id": "85f5bd1cec6b6a40",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学与技术学院·通知公告",
+   "school": "4165010759",
+   "title": "信息科学与技术学院2025-2026学年第二学期拟接收递补转专业学生名单公示",
+   "url": "https://cs.shzu.edu.cn/2026/0312/c14868a229482/page.htm",
+   "date": "2026-03-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "信息科学与技术学院"
+  },
+  {
+   "id": "89549655f15501d4",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学与技术学院·通知公告",
+   "school": "4165010759",
+   "title": "信息科学与技术学院2025-2026学年第二学期拟接收转专业学生名单公示",
+   "url": "https://cs.shzu.edu.cn/2026/0310/c14868a229377/page.htm",
+   "date": "2026-03-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "信息科学与技术学院"
+  },
+  {
+   "id": "d215a7c2eebfaf27",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学与技术学院·通知公告",
+   "school": "4165010759",
+   "title": "信息科学与技术学院（网络空间安全学院）2025-2026学年第二学期本科生转专业工作实施方案",
+   "url": "https://cs.shzu.edu.cn/2025/1224/c14868a227764/page.htm",
+   "date": "2025-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "信息科学与技术学院"
   },
   {
    "id": "10026d6fc6082b36",
@@ -151,6 +564,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:24:49.050Z",
    "unit": "教务"
+  },
+  {
+   "id": "5ff69bced7051c2e",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学与技术学院·通知公告",
+   "school": "4165010759",
+   "title": "信息科学与技术学院2025-2026学年第一学期拟接收转专业学生名单公示",
+   "url": "https://cs.shzu.edu.cn/2025/0905/c14868a223216/page.htm",
+   "date": "2025-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "信息科学与技术学院"
+  },
+  {
+   "id": "fe8501552cdb8d44",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学与技术学院·通知公告",
+   "school": "4165010759",
+   "title": "信息科学与技术学院（网络空间安全学院） 2025-2026学年第一学期本科生转专业工作实施方案",
+   "url": "https://cs.shzu.edu.cn/2025/0630/c14868a221497/page.htm",
+   "date": "2025-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:16.786Z",
+   "unit": "信息科学与技术学院"
   }
  ]
 }

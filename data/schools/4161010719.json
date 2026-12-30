@@ -3,9 +3,14 @@
  "name": "延安大学",
  "province": "陕西省",
  "city": "延安市",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 74,
+ "generatedAt": "2026-12-30T01:51:41.350Z",
+ "total": 75,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理与电子信息学院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "literature-tzgg",
    "sourceName": "文学与新闻传播学院·通知公告",
    "count": 8
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
   },
   {
    "sourceId": "env-tzgg",
@@ -97,7 +97,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -204,6 +204,21 @@
  },
  "items": [
   {
+   "id": "4161010719:2a3e625ef68011f1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010719",
+   "title": "关于2027年元旦放假的通知",
+   "url": "https://yau.edu.cn/info/1117/385627.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:38:15.242Z",
+   "unit": "教务"
+  },
+  {
    "id": "012297c9bc3a0917",
    "sourceId": "physics-tzgg",
    "sourceName": "物理与电子信息学院·通知公告",
@@ -230,7 +245,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-22T08:30:04.121Z",
    "unit": "教育科学学院"
   },
   {
@@ -238,14 +253,14 @@
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "school": "4161010719",
-   "title": "外国语学院2027年春季教材征订计划公示",
+   "title": "外国语学院教材公示",
    "url": "https://wgyxy.yau.edu.cn/info/1597/22213.htm",
    "date": "2026-12-14",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "外国语学院"
   },
   {
@@ -260,8 +275,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
-   "unit": "历史文化学院"
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
+   "unit": "历史文化学院",
+   "deadline": "2026-10-20"
   },
   {
    "id": "0b6e2c5d6d1ee565",
@@ -320,7 +336,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "教育科学学院"
   },
   {
@@ -350,7 +366,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "外国语学院"
   },
   {
@@ -425,7 +441,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "教育科学学院"
   },
   {
@@ -485,7 +501,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "教育科学学院"
   },
   {
@@ -530,7 +546,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "外国语学院"
   },
   {
@@ -639,21 +655,6 @@
    "unit": "物理与电子信息学院"
   },
   {
-   "id": "909fba7e4dabfbac",
-   "sourceId": "chem-tzgg",
-   "sourceName": "历史文化学院·通知公告",
-   "school": "4161010719",
-   "title": "历史文化学院2026年硕士研究生招生考试第一轮调剂成绩公示",
-   "url": "https://lswhxy.yau.edu.cn/info/1986/11222.htm",
-   "date": "2026-04-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
-   "unit": "历史文化学院"
-  },
-  {
    "id": "6183e3db14b3580e",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -665,8 +666,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "909fba7e4dabfbac",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4161010719",
+   "title": "历史文化学院2026年硕士研究生招生考试第一轮调剂成绩公示",
+   "url": "https://lswhxy.yau.edu.cn/info/1986/11222.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
+   "unit": "历史文化学院"
   },
   {
    "id": "1b3e3910e11558ec",
@@ -725,7 +741,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "外国语学院"
   },
   {
@@ -740,7 +756,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "历史文化学院"
   },
   {
@@ -770,7 +786,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "教育科学学院"
   },
   {
@@ -800,8 +816,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
-   "unit": "教育科学学院"
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
+   "unit": "教育科学学院",
+   "deadline": "2026-01-11"
   },
   {
    "id": "0e42351a8b5c2007",
@@ -815,8 +832,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
-   "unit": "历史文化学院"
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
+   "unit": "历史文化学院",
+   "deadline": "2026-01-11"
   },
   {
    "id": "7d9f0fed3957176c",
@@ -845,7 +863,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "教育科学学院"
   },
   {
@@ -860,7 +878,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "外国语学院"
   },
   {
@@ -890,7 +908,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "教育科学学院"
   },
   {
@@ -920,7 +938,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "外国语学院"
   },
   {
@@ -950,7 +968,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "外国语学院"
   },
   {
@@ -965,7 +983,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "firstSeenAt": "2026-12-15T05:09:57.462Z",
    "unit": "外国语学院"
   },
   {
@@ -1194,19 +1212,19 @@
    "unit": "石油工程与环境工程学院"
   },
   {
-   "id": "7fca56636b9e24a2",
-   "sourceId": "chem-tzgg",
-   "sourceName": "历史文化学院·通知公告",
+   "id": "4161010719:0db4f27270f584ad",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
    "school": "4161010719",
    "title": "通知公告",
-   "url": "https://lswhxy.yau.edu.cn/index/tzgg.htm",
+   "url": "https://wgyxy.yau.edu.cn/index/tzgg.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:54.613Z",
-   "unit": "历史文化学院"
+   "unit": "外国语学院"
   },
   {
    "id": "4161010719:60b50fa1de097e31",
@@ -1224,34 +1242,19 @@
    "unit": "历史文化学院"
   },
   {
-   "id": "4161010719:0db4f27270f584ad",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
+   "id": "4161010719:9a1ff3b8adedbb20",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
    "school": "4161010719",
    "title": "通知公告",
-   "url": "https://wgyxy.yau.edu.cn/index/tzgg.htm",
+   "url": "https://wxy.yau.edu.cn/index/tzgg.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:54.613Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "da643b3e62c4f0ed",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4161010719",
-   "title": "教学科研",
-   "url": "https://wgyxy.yau.edu.cn/index/jxky.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:54.613Z",
-   "unit": "外国语学院"
+   "unit": "文学与新闻传播学院"
   },
   {
    "id": "4161010719:cc279d4d32c67fc2",
@@ -1267,6 +1270,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:54.613Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "7fca56636b9e24a2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4161010719",
+   "title": "通知公告",
+   "url": "https://lswhxy.yau.edu.cn/index/tzgg.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:54.613Z",
+   "unit": "历史文化学院"
   },
   {
    "id": "d2c423784a5cc654",
@@ -1299,19 +1317,19 @@
    "unit": "文学与新闻传播学院"
   },
   {
-   "id": "4161010719:9a1ff3b8adedbb20",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
+   "id": "da643b3e62c4f0ed",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
    "school": "4161010719",
-   "title": "通知公告",
-   "url": "https://wxy.yau.edu.cn/index/tzgg.htm",
+   "title": "教学科研",
+   "url": "https://wgyxy.yau.edu.cn/index/jxky.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:54.613Z",
-   "unit": "文学与新闻传播学院"
+   "unit": "外国语学院"
   }
  ]
 }

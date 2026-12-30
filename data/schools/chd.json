@@ -3,9 +3,24 @@
  "name": "长安大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 1,
+ "generatedAt": "2026-12-30T01:52:04.454Z",
+ "total": 19,
  "bySource": [
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -14,10 +29,34 @@
  ],
  "units": [
   {
+   "id": "能源与电气工程学院",
+   "name": "能源与电气工程学院",
+   "sources": [
+    "能源与电气工程学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
    ],
    "count": 1
   },
@@ -30,24 +69,6 @@
   {
    "id": "地质工程与测绘学院",
    "name": "地质工程与测绘学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "能源与电气工程学院",
-   "name": "能源与电气工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
    "sources": [],
    "count": 0
   },
@@ -162,6 +183,156 @@
  },
  "items": [
   {
+   "id": "5e27ab513cc797ba",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "chd",
+   "title": "马克思主义学院2027年招收攻读博士学位研究生实施细则",
+   "url": "https://mks.chd.edu.cn/info/1119/5606.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T10:30:25.095Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "4869ad056fde2bfe",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "能源与电气工程学院2026年度筑梦奖学金评审情况公示",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3757.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "a175297cdc4ac9cc",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "2026年秋季学期能电学院博士研究生马彦磊学位论文答辩公告",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3699.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "fe3c5a5234ef6979",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "2026年秋季学期能电学院博士研究生吉振华学位论文答辩公告",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3698.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "05f9395c26e7c1cb",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "能源与电气工程学院2026年研究生荣誉称号评选情况公示",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3679.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "fee66901b4d06d4a",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "关于能源与电气工程学院2026-2027学年校园地贷款补充认定家庭经济困难情况的公示",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3683.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "07c7b4c42afc8ce8",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "能源与电气工程学院2026年长安大学比亚迪奖学金拟推荐结果公示",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3680.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "e2aa61ae3e0a9ae0",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "能源与电气工程学院2026年长安大学齐鲁之星奖学金拟推荐结果公示",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3678.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "e56b95f7538c0cc6",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "能源与电气工程学院2026-2027学年本科生国家助学金评审情况公示",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3638.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "b641724690667b1b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "chd",
+   "title": "关于印发《长安大学外国语学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则》的通知",
+   "url": "https://sfs.chd.edu.cn/info/1044/4065.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "3881ea93f167f648",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -175,6 +346,128 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:35:22.292Z",
    "unit": "教务处"
+  },
+  {
+   "id": "e49596fea70613d5",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "chd",
+   "title": "长安大学外国语学院2027年接收推荐免试研究生预报名通知",
+   "url": "https://sfs.chd.edu.cn/info/1044/4061.htm",
+   "date": "2026-08-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "3ecb7a1496a0955b",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "2027年能电学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3548.htm",
+   "date": "2026-08-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "f3cf9d0b5e17fb2e",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "长安大学能源与电气工程学院2027年接收推荐免试研究生（含直博生）预报名通知",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3539.htm",
+   "date": "2026-07-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "7b41470554c7a0a8",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "长安大学能源与电气工程学院2026年博士研究生拟录取名单公示（第二批次）",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3498.htm",
+   "date": "2026-05-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "b8088487c5f1ce92",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "chd",
+   "title": "关于举办2026年暑期商业领导力与科技创新力提升赴澳项目宣讲会及报名事宜的通知",
+   "url": "https://sfs.chd.edu.cn/info/1044/3941.htm",
+   "date": "2026-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-31",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "aa0ba072f7a4e636",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "chd",
+   "title": "关于印发《外国语学院2026年本科生转专业实施细则》的通知",
+   "url": "https://sfs.chd.edu.cn/info/1044/3339.htm",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "444220be7f59dc61",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "chd",
+   "title": "关于开设雅思考试技巧提升公开课的通知",
+   "url": "https://sfs.chd.edu.cn/info/1044/3292.htm",
+   "date": "2026-03-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "d7a28488b6460b65",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "chd",
+   "title": "关于印发《长安大学外国语学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则》的通知",
+   "url": "https://sfs.chd.edu.cn/info/1044/2948.htm",
+   "date": "2025-07-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:05.179Z",
+   "unit": "外国语学院"
   }
  ]
 }

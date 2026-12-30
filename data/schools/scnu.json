@@ -3,18 +3,18 @@
  "name": "华南师范大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 22,
+ "generatedAt": "2026-12-30T01:52:22.284Z",
+ "total": 29,
  "bySource": [
-  {
-   "sourceId": "jky-tzgg",
-   "sourceName": "教育科学学院·通知公告",
-   "count": 7
-  },
   {
    "sourceId": "em-tzgg",
    "sourceName": "经济与管理学院·通知公告",
-   "count": 2
+   "count": 4
+  },
+  {
+   "sourceId": "jky-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "count": 8
   },
   {
    "sourceId": "maths-tzgg",
@@ -29,7 +29,12 @@
   {
    "sourceId": "fxy-bks-tzgg",
    "sourceName": "法学院·本科生教学通知公告",
-   "count": 4
+   "count": 6
+  },
+  {
+   "sourceId": "geo-yjs-tzgg",
+   "sourceName": "地理科学学院·研究生通知公告",
+   "count": 2
   }
  ],
  "units": [
@@ -39,7 +44,15 @@
    "sources": [
     "教育科学学院·通知公告"
    ],
-   "count": 7
+   "count": 8
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·本科生教学通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "数学科学学院",
@@ -50,10 +63,10 @@
    "count": 5
   },
   {
-   "id": "法学院",
-   "name": "法学院",
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
    "sources": [
-    "法学院·本科生教学通知公告"
+    "经济与管理学院·通知公告"
    ],
    "count": 4
   },
@@ -66,22 +79,16 @@
    "count": 4
   },
   {
-   "id": "经济与管理学院",
-   "name": "经济与管理学院",
+   "id": "地理科学学院",
+   "name": "地理科学学院",
    "sources": [
-    "经济与管理学院·通知公告"
+    "地理科学学院·研究生通知公告"
    ],
    "count": 2
   },
   {
    "id": "本科生院",
    "name": "本科生院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "地理科学学院",
-   "name": "地理科学学院",
    "sources": [],
    "count": 0
   }
@@ -190,6 +197,51 @@
  },
  "items": [
   {
+   "id": "3975dd1ef4b312f9",
+   "sourceId": "em-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "scnu",
+   "title": "【转发本科生院通知】关于做好2026-2027（1）学期全日制本科课程成绩录入工作的通知",
+   "url": "https://module.scnu.edu.cn/article-3691-11313-1.html",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:31:05.123Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "a48499e460bb7821",
+   "sourceId": "jky-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "scnu",
+   "title": "2027年卓越教师暑期训练项目拟推荐名单公示",
+   "url": "http://jky.scnu.edu.cn/a/20261223/6837.html",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T02:32:16.014Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "c0f01f6ec1b62c0b",
+   "sourceId": "em-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "scnu",
+   "title": "2025-2026学年华南师范大学“章文晋奖学金”推荐名单公示",
+   "url": "https://module.scnu.edu.cn/article-3692-11305-1.html",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-21T04:30:08.494Z",
+   "unit": "经济与管理学院"
+  },
+  {
    "id": "f39205540103a18d",
    "sourceId": "jky-tzgg",
    "sourceName": "教育科学学院·通知公告",
@@ -220,12 +272,12 @@
    "unit": "经济与管理学院"
   },
   {
-   "id": "b6f3bd4cf96bd669",
+   "id": "31c646c6acbf2b80",
    "sourceId": "jky-tzgg",
    "sourceName": "教育科学学院·通知公告",
    "school": "scnu",
-   "title": "关于评选第五届师范生“桃李奖学金”的通知",
-   "url": "http://jky.scnu.edu.cn/a/20261201/6814.html",
+   "title": "关于评选2025-2026学年华南师范大学“章文晋奖学金”的通知",
+   "url": "http://jky.scnu.edu.cn/a/20261201/6813.html",
    "date": "2026-12-01",
    "tag": null,
    "category": null,
@@ -235,12 +287,12 @@
    "unit": "教育科学学院"
   },
   {
-   "id": "31c646c6acbf2b80",
+   "id": "b6f3bd4cf96bd669",
    "sourceId": "jky-tzgg",
    "sourceName": "教育科学学院·通知公告",
    "school": "scnu",
-   "title": "关于评选2025-2026学年华南师范大学“章文晋奖学金”的通知",
-   "url": "http://jky.scnu.edu.cn/a/20261201/6813.html",
+   "title": "关于评选第五届师范生“桃李奖学金”的通知",
+   "url": "http://jky.scnu.edu.cn/a/20261201/6814.html",
    "date": "2026-12-01",
    "tag": null,
    "category": null,
@@ -518,6 +570,66 @@
    "deadline": "2026-04-02",
    "tier": "digest",
    "firstSeenAt": "2026-12-14T03:20:01.442Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "f0555761e9610c19",
+   "sourceId": "geo-yjs-tzgg",
+   "sourceName": "地理科学学院·研究生通知公告",
+   "school": "scnu",
+   "title": "地理科学学院2025年秋季博士学位答辩安排表",
+   "url": "http://geography.scnu.edu.cn/a/20250701/1908.html",
+   "date": "2025-07-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:18.540Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "90cc61b54b38790a",
+   "sourceId": "geo-yjs-tzgg",
+   "sourceName": "地理科学学院·研究生通知公告",
+   "school": "scnu",
+   "title": "地理科学学院2025年秋季硕士学位答辩安排表",
+   "url": "http://geography.scnu.edu.cn/a/20250605/1898.html",
+   "date": "2025-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:18.540Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "32b68bfe670dd619",
+   "sourceId": "fxy-bks-tzgg",
+   "sourceName": "法学院·本科生教学通知公告",
+   "school": "scnu",
+   "title": "2025年度法学院本科生转专业考核成绩（第一轮）",
+   "url": "http://fxy.scnu.edu.cn/a/20250418/1676.html",
+   "date": "2025-04-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:18.540Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "76584bd9d1507945",
+   "sourceId": "fxy-bks-tzgg",
+   "sourceName": "法学院·本科生教学通知公告",
+   "school": "scnu",
+   "title": "2025年度法学院本科生转专业笔试考核成绩（第一轮）公布和面试安排通知",
+   "url": "http://fxy.scnu.edu.cn/a/20250415/1674.html",
+   "date": "2025-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:18.540Z",
    "unit": "法学院"
   }
  ]

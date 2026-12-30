@@ -3,18 +3,23 @@
  "name": "集美大学",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 13,
+ "generatedAt": "2026-12-30T01:52:15.582Z",
+ "total": 21,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 5
+   "count": 8
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 4
   },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机工程学院·通知公告",
-   "count": 6
+   "count": 7
   },
   {
    "sourceId": "sem-tzgg",
@@ -24,20 +29,28 @@
  ],
  "units": [
   {
-   "id": "计算机工程学院",
-   "name": "计算机工程学院",
-   "sources": [
-    "计算机工程学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 5
+   "count": 8
+  },
+  {
+   "id": "计算机工程学院",
+   "name": "计算机工程学院",
+   "sources": [
+    "计算机工程学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "工商管理学院",
@@ -62,12 +75,6 @@
   {
    "id": "海洋信息工程学院",
    "name": "海洋信息工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
    "sources": [],
    "count": 0
   }
@@ -176,6 +183,109 @@
  },
  "items": [
   {
+   "id": "70b40820b16c2da3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "jmu",
+   "title": "关于2026-2027学年第一学期通识选修课成绩录入及基本材料上交的通知",
+   "url": "https://jwc.jmu.edu.cn/info/1221/49645.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T04:29:55.322Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "82a2f99839f39c6a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "外国语学院关于2026-2027学年第一学期转专业考核结果的公示",
+   "url": "https://sfl.jmu.edu.cn/info/1022/19002.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "外国语学院关于2026-2027学年第一学期转专业学生考核结果的公示.xlsx",
+     "url": "https://sfl.jmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1632964748&wbfileid=C776E80BD13F26F1345DB3265D973D6E"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:42:26.160Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "2fe4e41875c6daf6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "jmu",
+   "title": "关于做好2027年3月福建省全国计算机等级考试（NCRE）报考的通知",
+   "url": "https://jwc.jmu.edu.cn/info/1211/49615.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T04:31:45.850Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "c77ef53d6e8dbfb1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "jmu",
+   "title": "关于做好2027年全国大学生英语竞赛报名的通知",
+   "url": "https://jwc.jmu.edu.cn/info/1211/49605.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T04:31:45.850Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "f84f34a3376833fa",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院·通知公告",
+   "school": "jmu",
+   "title": "计算机工程学院2026 - 2027学年第二学期研究生教材选用公示",
+   "url": "https://cec.jmu.edu.cn/info/1073/20862.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:27.051Z",
+   "unit": "计算机工程学院"
+  },
+  {
+   "id": "6fde3e0efef1615b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "外国语学院关于2026-2027学年第一学期转专业面试名单的公布",
+   "url": "https://sfl.jmu.edu.cn/info/1022/18872.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026-2027学年第一学期参加外国语学院转专业面试名单.xlsx",
+     "url": "https://sfl.jmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1632964748&wbfileid=565294BBAE22F1FC5E44EA053ED78BA9"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:42:26.160Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "8dfa04dfa5e9fdc8",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -204,6 +314,60 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:56:16.754Z",
    "unit": "教务处"
+  },
+  {
+   "id": "d68dad11fabe2d4f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "外国语学院关于2026-2027学年第一学期本科学生申请转专业名单的通知 （含是否需要考试情况）",
+   "url": "https://sfl.jmu.edu.cn/info/1022/18512.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026-2027学年第一学期申请转入外国语学院学生名单（含是否需要考试情况）.xlsx",
+     "url": "https://sfl.jmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1632964748&wbfileid=6192AD874AA5644303726C4A59A8F26A"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:42:26.160Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "02cd3b6aa5e1eb22",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "集美大学外国语学院2026-2027学年第一学期转专业工作细则",
+   "url": "https://sfl.jmu.edu.cn/info/1022/18402.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：外国语学院2026-2027学年第一学期转专业工作细则.doc",
+     "url": "https://sfl.jmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1632964748&wbfileid=E801D0BFDAC10EDBD02534F70E74D07C"
+    },
+    {
+     "name": "附件2：外国语学院2026-2027学年第一学期转专业工作方案汇总表.xls",
+     "url": "https://sfl.jmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1632964748&wbfileid=6B448496C6CFC133135ECC88D0763318"
+    },
+    {
+     "name": "2026-2027学年第一学期外国语学院转专业英语科目考试大纲.docx",
+     "url": "https://sfl.jmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1632964748&wbfileid=4433368967629B2BE4B3421D9B7F234C"
+    },
+    {
+     "name": "2026-2027学年第一学期外国语学院转专业日语科目考试大纲.docx",
+     "url": "https://sfl.jmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1632964748&wbfileid=7F7C1015962C5E678AFEAF53FB1E8ADC"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:42:26.160Z",
+   "unit": "外国语学院"
   },
   {
    "id": "ee9be38be6591928",
