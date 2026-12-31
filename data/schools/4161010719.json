@@ -3,9 +3,14 @@
  "name": "延安大学",
  "province": "陕西省",
  "city": "延安市",
- "generatedAt": "2026-12-31T03:51:41.865Z",
- "total": 75,
+ "generatedAt": "2026-12-31T06:41:42.902Z",
+ "total": 76,
  "bySource": [
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "历史文化学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "env-tzgg",
@@ -68,20 +68,20 @@
    "count": 14
   },
   {
+   "id": "文学与新闻传播学院",
+   "name": "文学与新闻传播学院",
+   "sources": [
+    "文学与新闻传播学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
    "id": "物理与电子信息学院",
    "name": "物理与电子信息学院",
    "sources": [
     "物理与电子信息学院·通知公告"
    ],
    "count": 9
-  },
-  {
-   "id": "文学与新闻传播学院",
-   "name": "文学与新闻传播学院",
-   "sources": [
-    "文学与新闻传播学院·通知公告"
-   ],
-   "count": 8
   },
   {
    "id": "石油工程与环境工程学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "f9a5d500d784eb09",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "school": "4161010719",
+   "title": "文学院2027年春季教材征订计划公示",
+   "url": "https://wxy.yau.edu.cn/info/1003/47733.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T06:32:44.792Z",
+   "unit": "文学与新闻传播学院"
+  },
   {
    "id": "4161010719:2a3e625ef68011f1",
    "sourceId": "jwc-tzgg",

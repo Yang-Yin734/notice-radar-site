@@ -3,8 +3,8 @@
  "name": "广东海洋大学",
  "province": "广东省",
  "city": "湛江市",
- "generatedAt": "2026-12-31T04:40:50.191Z",
- "total": 49,
+ "generatedAt": "2026-12-31T06:40:53.568Z",
+ "total": 50,
  "bySource": [
   {
    "sourceId": "ee-tzgg",
@@ -34,7 +34,7 @@
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
-   "count": 2
+   "count": 3
   }
  ],
  "units": [
@@ -71,18 +71,18 @@
    "count": 5
   },
   {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [
-    "经济学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
    ],
    "count": 2
   }
@@ -842,6 +842,43 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-31T04:28:29.020Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "857845a8bd71aace",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144010566",
+   "title": "关于组织我校学生参加2026年全国大学生英语竞赛（NECCS）的通知",
+   "url": "https://wgyxy.gdou.edu.cn/info/1077/5427.htm",
+   "date": "2026-03-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年全国大学生英语竞赛(NECCS)通知及报名表（海滨校区考点）.doc",
+     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=8345A2B49FBD3E8AC86A17C5147A7FD9"
+    },
+    {
+     "name": "2026年全国大学生英语竞赛(NECCS)通知及报名表（湖光校区考点）.doc",
+     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=4BDD1B07B07EE8E626BFAC419664BEA8"
+    },
+    {
+     "name": "2026年全国大学生英语竞赛(NECCS)通知及报名表（阳江校区考点）.doc",
+     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=5EE14048ACC1DD94C485F30143AA647D"
+    },
+    {
+     "name": "2022年全国大学生英语竞赛试卷、答题纸、答案.rar",
+     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=E3D0299E964677B980BAC7B02E68C288"
+    },
+    {
+     "name": "2021年全国大学生英语竞赛试卷、答题纸、答案.rar",
+     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=7F307CCF16BFE00409405F4E94798F28"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T06:28:22.625Z",
    "unit": "外国语学院"
   },
   {
