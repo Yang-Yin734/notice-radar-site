@@ -3,17 +3,17 @@
  "name": "上海理工大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-31T08:42:32.168Z",
- "total": 42,
+ "generatedAt": "2026-12-31T10:42:26.445Z",
+ "total": 43,
  "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学运行管理",
-   "count": 14
-  },
   {
    "sourceId": "env-tzgg",
    "sourceName": "环境与建筑学院·通知公告",
+   "count": 15
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学运行管理",
    "count": 14
   },
   {
@@ -44,7 +44,7 @@
    "sources": [
     "环境与建筑学院·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "教务处",
@@ -176,6 +176,22 @@
   }
  },
  "items": [
+  {
+   "id": "85c9902c6c786135",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与建筑学院·通知公告",
+   "school": "usst",
+   "title": "2026年环境与建筑学院研究生导师招生资格审核结果公示",
+   "url": "http://sea.usst.edu.cn/2026/1231/c1761a378031/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-04",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T10:33:15.999Z",
+   "unit": "环境与建筑学院"
+  },
   {
    "id": "745a6a3cd88c2d97",
    "sourceId": "jwc-tzgg",

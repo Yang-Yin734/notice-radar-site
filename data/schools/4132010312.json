@@ -3,9 +3,14 @@
  "name": "南京医科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-31T03:49:10.772Z",
- "total": 47,
+ "generatedAt": "2026-12-31T10:39:08.950Z",
+ "total": 48,
  "bySource": [
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "基础医学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "erlin-tzgg",
    "sourceName": "第二临床医学院·通知公告",
@@ -29,11 +34,6 @@
   {
    "sourceId": "info-tzgg",
    "sourceName": "生物医学工程与信息学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "med-tzgg",
-   "sourceName": "基础医学院·通知公告",
    "count": 2
   },
   {
@@ -89,7 +89,7 @@
    "sources": [
     "基础医学院·通知公告"
    ],
-   "count": 2
+   "count": 3
   },
   {
    "id": "生物医学工程与信息学院",
@@ -203,6 +203,32 @@
   }
  },
  "items": [
+  {
+   "id": "e95e320612091019",
+   "sourceId": "med-tzgg",
+   "sourceName": "基础医学院·通知公告",
+   "school": "4132010312",
+   "title": "基础医学院2027年“申请-考核”制博士研究生招生入围综合考核人员名单公示",
+   "url": "https://jcyxy.njmu.edu.cn/2026/1231/c2180a313254/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-05",
+   "attachments": [
+    {
+     "name": "附件1 南京医科大学“申请-考核”制博士材料评审结果公布.xls",
+     "url": "https://jcyxy.njmu.edu.cn/_upload/article/files/c6/1f/9728dae44024b922afbbe8a8a569/ee4e03e3-ed08-4cb5-8207-2ed4507c909b.xls"
+    },
+    {
+     "name": "基础医学院-2027年全日制博士研究生招生“申请-考核”制实施细则.docx",
+     "url": "https://jcyxy.njmu.edu.cn/_upload/article/files/c6/1f/9728dae44024b922afbbe8a8a569/6c3393b0-a978-4dd9-80d6-8e28ab169055.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T10:23:19.888Z",
+   "unit": "基础医学院"
+  },
   {
    "id": "17253125d3eb5061",
    "sourceId": "erlin-tzgg",

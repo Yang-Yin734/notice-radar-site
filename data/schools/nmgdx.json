@@ -3,9 +3,14 @@
  "name": "内蒙古大学",
  "province": "内蒙古自治区",
  "city": "呼和浩特市",
- "generatedAt": "2026-12-31T08:42:21.696Z",
- "total": 20,
+ "generatedAt": "2026-12-31T10:42:16.756Z",
+ "total": 22,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "内蒙古大学法学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -14,11 +19,6 @@
   {
    "sourceId": "see-tzgg",
    "sourceName": "生态与环境学院·通知公告",
-   "count": 3
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "内蒙古大学法学院·通知公告",
    "count": 3
   },
   {
@@ -57,7 +57,7 @@
    "sources": [
     "内蒙古大学法学院·通知公告"
    ],
-   "count": 3
+   "count": 5
   },
   {
    "id": "生态与环境学院",
@@ -203,6 +203,36 @@
   }
  },
  "items": [
+  {
+   "id": "08245579c5e7b914",
+   "sourceId": "law-tzgg",
+   "sourceName": "内蒙古大学法学院·通知公告",
+   "school": "nmgdx",
+   "title": "内蒙古大学法学院2027年本科生转专业考试参考书目",
+   "url": "https://law.imu.edu.cn/info/1036/3492.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T10:33:34.290Z",
+   "unit": "内蒙古大学法学院"
+  },
+  {
+   "id": "c27d5b8bb99c8db0",
+   "sourceId": "law-tzgg",
+   "sourceName": "内蒙古大学法学院·通知公告",
+   "school": "nmgdx",
+   "title": "内蒙古大学法学院2027年本科生转专业实施细则",
+   "url": "https://law.imu.edu.cn/info/1036/3491.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T10:33:34.290Z",
+   "unit": "内蒙古大学法学院"
+  },
   {
    "id": "45492c0ffca93408",
    "sourceId": "jwc-tzgg",

@@ -3,18 +3,18 @@
  "name": "南京财经大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-31T08:39:10.354Z",
- "total": 84,
+ "generatedAt": "2026-12-31T10:39:09.871Z",
+ "total": 85,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 23
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
    "count": 17
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 22
   },
   {
    "sourceId": "mse-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 22
+   "count": 23
   },
   {
    "id": "经济学院",
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "3b9ffac9a7c5b3f2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010327",
+   "title": "关于公布2027年南京财经大学普通本科生转专业计划、考核方案的通知",
+   "url": "https://jwc.nufe.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1014&wbnewsid=18968",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T10:24:32.200Z",
+   "unit": "教务"
+  },
   {
    "id": "a7779dab13eefce1",
    "sourceId": "econ-tzgg",

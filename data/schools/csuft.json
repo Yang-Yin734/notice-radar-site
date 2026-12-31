@@ -3,9 +3,14 @@
  "name": "中南林业科技大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-31T08:42:07.385Z",
- "total": 123,
+ "generatedAt": "2026-12-31T10:42:03.033Z",
+ "total": 124,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 20
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -19,11 +24,6 @@
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学与技术学院·通知公告",
-   "count": 19
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
    "count": 19
   },
   {
@@ -65,7 +65,7 @@
    "sources": [
     "经济管理学院·通知公告"
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "生命科学与技术学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "607b7cdf2364d6bf",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "csuft",
+   "title": "经济管理学院2027年春季学期教材选用公示",
+   "url": "https://jgxy.csuft.edu.cn/info/1491/35041.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T10:31:54.777Z",
+   "unit": "经济管理学院"
+  },
   {
    "id": "28dfcf76a742f30e",
    "sourceId": "law-tzgg",

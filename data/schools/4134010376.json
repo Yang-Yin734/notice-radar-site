@@ -3,9 +3,14 @@
  "name": "皖西学院",
  "province": "安徽省",
  "city": "六安市",
- "generatedAt": "2026-12-31T08:39:33.763Z",
- "total": 32,
+ "generatedAt": "2026-12-31T10:39:33.029Z",
+ "total": 33,
  "bySource": [
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与车辆工程学院·通知公告",
+   "count": 10
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -14,11 +19,6 @@
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电气与光电工程学院·通知公告",
-   "count": 9
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械与车辆工程学院·通知公告",
    "count": 9
   },
   {
@@ -37,18 +37,18 @@
    "count": 11
   },
   {
-   "id": "电气与光电工程学院",
-   "name": "电气与光电工程学院",
-   "sources": [
-    "电气与光电工程学院·通知公告"
-   ],
-   "count": 9
-  },
-  {
    "id": "机械与车辆工程学院",
    "name": "机械与车辆工程学院",
    "sources": [
     "机械与车辆工程学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "电气与光电工程学院",
+   "name": "电气与光电工程学院",
+   "sources": [
+    "电气与光电工程学院·通知公告"
    ],
    "count": 9
   },
@@ -142,6 +142,21 @@
   }
  },
  "items": [
+  {
+   "id": "8e91ec6e4e17d57e",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与车辆工程学院·通知公告",
+   "school": "4134010376",
+   "title": "公示",
+   "url": "https://jdxy.wxc.edu.cn/2026/1231/c785a220381/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T10:24:28.852Z",
+   "unit": "机械与车辆工程学院"
+  },
   {
    "id": "333e1984584d6b0c",
    "sourceId": "jwc-tzgg",
