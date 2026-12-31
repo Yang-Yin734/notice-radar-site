@@ -3,9 +3,14 @@
  "name": "福建江夏学院",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-30T23:09:48.965Z",
- "total": 100,
+ "generatedAt": "2026-12-31T02:44:49.374Z",
+ "total": 101,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 27
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济贸易学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 26
   },
   {
    "sourceId": "ee-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 26
+   "count": 27
   },
   {
    "id": "海峡财经学院",
@@ -155,6 +155,21 @@
   }
  },
  "items": [
+  {
+   "id": "9c1ab6e1abf92a25",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4135013763",
+   "title": "外国语学院2025—2026学年度教职工考核和师德考核结果公示",
+   "url": "https://fld.fjjxu.edu.cn/2026/1231/c2273a126336/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T02:25:01.948Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "3fc641c2757cda22",
    "sourceId": "econ-tzgg",

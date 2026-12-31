@@ -3,17 +3,17 @@
  "name": "郑州工商学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-30T23:10:23.722Z",
- "total": 40,
+ "generatedAt": "2026-12-31T02:45:24.852Z",
+ "total": 41,
  "bySource": [
-  {
-   "sourceId": "engineering-tzgg",
-   "sourceName": "工学院·通知公告",
-   "count": 6
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工学院·通知公告",
    "count": 6
   },
   {
@@ -60,18 +60,18 @@
    "count": 8
   },
   {
-   "id": "工学院",
-   "name": "工学院",
-   "sources": [
-    "工学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "工学院",
+   "name": "工学院",
+   "sources": [
+    "工学院·通知公告"
    ],
    "count": 6
   },
@@ -203,6 +203,22 @@
   }
  },
  "items": [
+  {
+   "id": "887eb1203b94c40d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141013507",
+   "title": "关于2027年上半年全国计算机等级考试报名的通知",
+   "url": "http://jwc.ztbu.edu.cn/2026_12/31_09/content-79966.html",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-04",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T02:28:30.878Z",
+   "unit": "教务"
+  },
   {
    "id": "cdb45d3007e8556b",
    "sourceId": "engineering-tzgg",

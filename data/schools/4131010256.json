@@ -3,13 +3,13 @@
  "name": "上海电力大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-30T23:09:03.648Z",
- "total": 20,
+ "generatedAt": "2026-12-31T02:44:02.731Z",
+ "total": 22,
  "bySource": [
   {
    "sourceId": "chem-tzgg",
    "sourceName": "环境与化学工程学院·通知公告",
-   "count": 1
+   "count": 3
   },
   {
    "sourceId": "ai-tzgg",
@@ -32,20 +32,20 @@
    "count": 16
   },
   {
+   "id": "环境与化学工程学院",
+   "name": "环境与化学工程学院",
+   "sources": [
+    "环境与化学工程学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "环境与化学工程学院",
-   "name": "环境与化学工程学院",
-   "sources": [
-    "环境与化学工程学院·通知公告"
-   ],
-   "count": 1
   },
   {
    "id": "电气工程学部",
@@ -103,6 +103,36 @@
   }
  },
  "items": [
+  {
+   "id": "011b220df4abb05e",
+   "sourceId": "chem-tzgg",
+   "sourceName": "环境与化学工程学院·通知公告",
+   "school": "4131010256",
+   "title": "环化学院关于上海市化学化工学会2026年度优秀学生奖学金、清寒优秀学生助学金推荐名单公示",
+   "url": "https://hhxy.shiep.edu.cn/5d/15/c5559a285973/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T02:22:49.684Z",
+   "unit": "环境与化学工程学院"
+  },
+  {
+   "id": "c55014c821165a03",
+   "sourceId": "chem-tzgg",
+   "sourceName": "环境与化学工程学院·通知公告",
+   "school": "4131010256",
+   "title": "环化学院关于2026年下半年上海电力大学企业奖学金评选结果公示（本科生）",
+   "url": "https://hhxy.shiep.edu.cn/5d/17/c5559a285975/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T02:22:49.684Z",
+   "unit": "环境与化学工程学院"
+  },
   {
    "id": "e7ad689de2c34fae",
    "sourceId": "chem-tzgg",

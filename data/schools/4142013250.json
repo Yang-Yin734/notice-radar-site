@@ -3,8 +3,8 @@
  "name": "湖北恩施学院",
  "province": "湖北省",
  "city": "恩施土家族苗族自治州",
- "generatedAt": "2026-12-30T23:10:37.575Z",
- "total": 20,
+ "generatedAt": "2026-12-31T02:45:38.883Z",
+ "total": 21,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -20,6 +20,11 @@
    "sourceId": "art-tzgg",
    "sourceName": "艺术与体育学院·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "医学部·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -48,14 +53,16 @@
    "count": 2
   },
   {
-   "id": "文化与传媒学院",
-   "name": "文化与传媒学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "医学部",
    "name": "医学部",
+   "sources": [
+    "医学部·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "文化与传媒学院",
+   "name": "文化与传媒学院",
    "sources": [],
    "count": 0
   },
@@ -399,6 +406,27 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:42.331Z",
    "unit": "财经政法学院"
+  },
+  {
+   "id": "5d739a6d928bf715",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学部·通知公告",
+   "school": "4142013250",
+   "title": "关于健康学院2023-2024学年考研指导教师课时补贴的公示",
+   "url": "https://yxy.hbesxy.edu.cn/info/1025/3459.htm",
+   "date": "2025-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "健康学院考研指导补贴明细表.xlsx",
+     "url": "https://yxy.hbesxy.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1750719019&wbfileid=13217967"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T02:29:29.826Z",
+   "unit": "医学部"
   },
   {
    "id": "0bdd5f2111d0e350",

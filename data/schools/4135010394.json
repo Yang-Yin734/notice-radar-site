@@ -3,8 +3,8 @@
  "name": "福建师范大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-30T23:09:43.155Z",
- "total": 47,
+ "generatedAt": "2026-12-31T02:44:43.473Z",
+ "total": 48,
  "bySource": [
   {
    "sourceId": "econ-tzgg",
@@ -24,7 +24,7 @@
   {
    "sourceId": "info-tzgg",
    "sourceName": "光电与信息工程学院·通知公告",
-   "count": 5
+   "count": 6
   },
   {
    "sourceId": "jwc-tzgg",
@@ -68,6 +68,14 @@
    "count": 7
   },
   {
+   "id": "光电与信息工程学院",
+   "name": "光电与信息工程学院",
+   "sources": [
+    "光电与信息工程学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "教师教育学院",
    "name": "教师教育学院",
    "sources": [
@@ -82,14 +90,6 @@
     "数学与统计学院·通知公告"
    ],
    "count": 6
-  },
-  {
-   "id": "光电与信息工程学院",
-   "name": "光电与信息工程学院",
-   "sources": [
-    "光电与信息工程学院·通知公告"
-   ],
-   "count": 5
   },
   {
    "id": "教务",
@@ -461,6 +461,21 @@
    ],
    "tier": "urgent",
    "firstSeenAt": "2026-12-29T05:12:00.944Z",
+   "unit": "光电与信息工程学院"
+  },
+  {
+   "id": "a7ee44320224fbf2",
+   "sourceId": "info-tzgg",
+   "sourceName": "光电与信息工程学院·通知公告",
+   "school": "4135010394",
+   "title": "光电与信息工程学院关于招募中国青年志愿者第29届（2027-2028年度）福建师范大学研究生支教团候选人拟推荐名单的公示",
+   "url": "https://paee.fjnu.edu.cn/e0/69/c3133a450665/page.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T02:25:13.945Z",
    "unit": "光电与信息工程学院"
   },
   {
