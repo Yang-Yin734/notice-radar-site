@@ -3,28 +3,28 @@
  "name": "南京邮电大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-31T03:46:54.731Z",
- "total": 25,
+ "generatedAt": "2026-12-31T03:52:21.468Z",
+ "total": 35,
  "bySource": [
   {
    "sourceId": "coa-tzgg",
    "sourceName": "自动化学院·通知公告",
-   "count": 3
+   "count": 4
   },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 13
-  },
-  {
-   "sourceId": "ciot-tzgg",
-   "sourceName": "物联网学院·通知公告",
-   "count": 5
+   "count": 19
   },
   {
    "sourceId": "psu-tzgg",
    "sourceName": "波特兰学院·通知公告",
-   "count": 2
+   "count": 4
+  },
+  {
+   "sourceId": "ciot-tzgg",
+   "sourceName": "物联网学院·通知公告",
+   "count": 6
   },
   {
    "sourceId": "jjxy-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 13
+   "count": 19
   },
   {
    "id": "物联网学院",
@@ -47,15 +47,7 @@
    "sources": [
     "物联网学院·通知公告"
    ],
-   "count": 5
-  },
-  {
-   "id": "自动化学院",
-   "name": "自动化学院",
-   "sources": [
-    "自动化学院·通知公告"
-   ],
-   "count": 3
+   "count": 6
   },
   {
    "id": "波特兰学院",
@@ -63,7 +55,15 @@
    "sources": [
     "波特兰学院·通知公告"
    ],
-   "count": 2
+   "count": 4
+  },
+  {
+   "id": "自动化学院",
+   "name": "自动化学院",
+   "sources": [
+    "自动化学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "经济学院",
@@ -182,8 +182,38 @@
    "alsoIn": [],
    "actionUrl": "http://jwxt.njupt.edu.cn/",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:27:07.617Z",
+   "firstSeenAt": "2026-12-22T10:31:31.258Z",
    "unit": "自动化学院"
+  },
+  {
+   "id": "01427b96bb0d572d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njupt",
+   "title": "【综合办公室】关于南京邮电大学2026年申请新增学士学位授权专业的公示",
+   "url": "https://jwc.njupt.edu.cn/2026/1222/c1594a314338/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T10:30:43.250Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "15f2b44432bad0f3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njupt",
+   "title": "【综合办公室】南京邮电大学2027年拟新增双学士学位复合型人才培养项目公示",
+   "url": "https://jwc.njupt.edu.cn/2026/1222/c1594a314339/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T10:30:43.250Z",
+   "unit": "教务处"
   },
   {
    "id": "68cda264c8fb918f",
@@ -207,7 +237,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:27:11.054Z",
+   "firstSeenAt": "2026-12-21T04:29:35.264Z",
    "unit": "教务处"
   },
   {
@@ -223,7 +253,82 @@
    "alsoIn": [],
    "actionUrl": "https://jwc.njupt.edu.cn/1528/list.htm",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:27:11.054Z",
+   "firstSeenAt": "2026-12-21T02:30:08.679Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "c1944d252ed7f7e7",
+   "sourceId": "psu-tzgg",
+   "sourceName": "波特兰学院·通知公告",
+   "school": "njupt",
+   "title": "拟发展中共预备党员公示",
+   "url": "http://psu.njupt.edu.cn/2026/1218/c14669a314198/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T08:30:56.661Z",
+   "unit": "波特兰学院"
+  },
+  {
+   "id": "f411899d16b9344e",
+   "sourceId": "coa-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "njupt",
+   "title": "中共预备党员拟转正公示",
+   "url": "http://coa.njupt.edu.cn/2026/1217/c2238a313979/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T06:32:20.981Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "3c83a5375fb94893",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njupt",
+   "title": "【创新创业教育学院】2027年寒假英国剑桥大学、牛剑双校卓越计划项目推荐人选公示",
+   "url": "https://jwc.njupt.edu.cn/2026/1217/c1594a313958/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T06:31:57.261Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "e97696fef54f45e0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njupt",
+   "title": "【创新创业教育学院】2027年寒假新加坡国立大学访学项目推荐人选公示",
+   "url": "https://jwc.njupt.edu.cn/2026/1217/c1594a313957/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T06:31:57.261Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "fbc4ee8b87e7f59c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njupt",
+   "title": "【创新创业教育学院】2027年加拿大阿尔伯塔大学本科生实习奖学金项目候选人评选结果公示",
+   "url": "https://jwc.njupt.edu.cn/2026/1217/c1594a313956/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T06:31:57.261Z",
    "unit": "教务处"
   },
   {
@@ -239,7 +344,22 @@
    "alsoIn": [],
    "actionUrl": "https://jwc.njupt.edu.cn/1528/list.htm",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:27:11.054Z",
+   "firstSeenAt": "2026-12-15T05:11:40.592Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "9f7d6ae7db7faceb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "njupt",
+   "title": "【教务管理办公室】2026-2027学年第一学期考试安排表",
+   "url": "https://jwc.njupt.edu.cn/2026/1214/c1594a313631/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:40.592Z",
    "unit": "教务处"
   },
   {
@@ -270,7 +390,7 @@
    ],
    "actionUrl": "https://jwc.njupt.edu.cn/1528/list.htm",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:27:11.054Z",
+   "firstSeenAt": "2026-12-15T05:11:40.592Z",
    "unit": "教务处"
   },
   {
@@ -302,6 +422,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:36:59.526Z",
    "unit": "教务处"
+  },
+  {
+   "id": "b4670b279efb14b4",
+   "sourceId": "psu-tzgg",
+   "sourceName": "波特兰学院·通知公告",
+   "school": "njupt",
+   "title": "中共预备党员拟转正公示",
+   "url": "http://psu.njupt.edu.cn/2026/1208/c14669a313097/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:42.857Z",
+   "unit": "波特兰学院"
+  },
+  {
+   "id": "29fc3e28f8d809ae",
+   "sourceId": "ciot-tzgg",
+   "sourceName": "物联网学院·通知公告",
+   "school": "njupt",
+   "title": "预备党员转正公示",
+   "url": "http://ciot.njupt.edu.cn/2026/1207/c10653a312934/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:42.857Z",
+   "unit": "物联网学院"
   },
   {
    "id": "d47b35f35da07fd4",
@@ -360,7 +510,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:27:07.617Z",
+   "firstSeenAt": "2026-12-15T05:12:42.857Z",
    "unit": "物联网学院"
   },
   {
@@ -420,7 +570,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:27:07.617Z",
+   "firstSeenAt": "2026-12-15T05:12:42.857Z",
    "unit": "物联网学院"
   },
   {
@@ -435,7 +585,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:27:07.617Z",
+   "firstSeenAt": "2026-12-15T05:12:42.857Z",
    "unit": "物联网学院"
   },
   {
@@ -472,7 +622,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:27:07.617Z",
+   "firstSeenAt": "2026-12-15T05:12:42.857Z",
    "unit": "物联网学院"
   },
   {
@@ -487,7 +637,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:27:07.617Z",
+   "firstSeenAt": "2026-12-15T05:12:42.857Z",
    "unit": "物联网学院"
   },
   {
@@ -502,7 +652,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:27:07.617Z",
+   "firstSeenAt": "2026-12-15T10:31:34.127Z",
    "unit": "波特兰学院"
   },
   {
@@ -536,12 +686,12 @@
    "unit": "经济学院"
   },
   {
-   "id": "d01d8514d3f13398",
+   "id": "41aa4ec796cf0a50",
    "sourceId": "coa-tzgg",
    "sourceName": "自动化学院·通知公告",
    "school": "njupt",
-   "title": "【院士奖学金风采】何紫薇：我的科研之路——砥砺前行，责任与担当并重",
-   "url": "http://coa.njupt.edu.cn/2024/0418/c2245a260325/page.htm",
+   "title": "【院士奖学金风采】何家劲：科研路漫漫砥砺前行求新知",
+   "url": "http://coa.njupt.edu.cn/2024/0418/c2245a260315/page.htm",
    "date": "2024-04-18",
    "tag": null,
    "category": null,
@@ -551,12 +701,12 @@
    "unit": "自动化学院"
   },
   {
-   "id": "41aa4ec796cf0a50",
+   "id": "d01d8514d3f13398",
    "sourceId": "coa-tzgg",
    "sourceName": "自动化学院·通知公告",
    "school": "njupt",
-   "title": "【院士奖学金风采】何家劲：科研路漫漫砥砺前行求新知",
-   "url": "http://coa.njupt.edu.cn/2024/0418/c2245a260315/page.htm",
+   "title": "【院士奖学金风采】何紫薇：我的科研之路——砥砺前行，责任与担当并重",
+   "url": "http://coa.njupt.edu.cn/2024/0418/c2245a260325/page.htm",
    "date": "2024-04-18",
    "tag": null,
    "category": null,

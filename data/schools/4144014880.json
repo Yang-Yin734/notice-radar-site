@@ -3,13 +3,23 @@
  "name": "深圳理工大学",
  "province": "广东省",
  "city": "深圳市",
- "generatedAt": "2026-12-31T03:46:54.731Z",
- "total": 14,
+ "generatedAt": "2026-12-31T03:51:06.307Z",
+ "total": 18,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 14
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
@@ -24,18 +34,22 @@
   {
    "id": "计算机科学与人工智能学院",
    "name": "计算机科学与人工智能学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "算力微电子学院",
-   "name": "算力微电子学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "计算机科学与人工智能学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "药学院",
    "name": "药学院",
+   "sources": [
+    "药学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "算力微电子学院",
+   "name": "算力微电子学院",
    "sources": [],
    "count": 0
   }
@@ -89,7 +103,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-21T08:27:37.282Z",
    "unit": "教务"
   },
   {
@@ -104,8 +118,51 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
+   "unit": "教务",
+   "deadline": "2026-11-30"
+  },
+  {
+   "id": "79a3bdb550030dd6",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "school": "4144014880",
+   "title": "关于“2026年度四川省自然科学奖”的公示",
+   "url": "https://csce.suat-sz.edu.cn/info/1035/1521.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "公示材料Final.docx",
+     "url": "https://csce.suat-sz.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2027022765&wbfileid=17985994"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:37:51.591Z",
+   "unit": "计算机科学与人工智能学院"
+  },
+  {
+   "id": "57f33c3aa8360d53",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "school": "4144014880",
+   "title": "关于“2026年度湖南省科学技术奖拟提名项目”的公示",
+   "url": "https://csce.suat-sz.edu.cn/info/1035/1512.htm",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年度湖南省科学技术奖拟提名项目公示内容.docx",
+     "url": "https://csce.suat-sz.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2027022765&wbfileid=17985446"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:37:51.591Z",
+   "unit": "计算机科学与人工智能学院"
   },
   {
    "id": "0862afcaf064a375",
@@ -119,8 +176,55 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
+  },
+  {
+   "id": "74d7f43bfc9a71d2",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4144014880",
+   "title": "深圳理工大学药学院关于2026年度瑞沃德奖学金评选结果的公示",
+   "url": "https://pharm.suat-sz.edu.cn/info/1028/1572.htm",
+   "date": "2026-04-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "深圳理工院瑞德奖学金公示.pdf",
+     "url": "https://pharm.suat-sz.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2027022081&wbfileid=17979315"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:37:51.591Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "492c8c01920a85c0",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4144014880",
+   "title": "深圳理工大学药学院关于开展2026年度瑞沃德奖学金评审工作的通知",
+   "url": "https://pharm.suat-sz.edu.cn/info/1028/1569.htm",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-21",
+   "attachments": [
+    {
+     "name": "药学院-瑞沃德奖学金评审实施细则.docx",
+     "url": "https://pharm.suat-sz.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2027022081&wbfileid=17978783"
+    },
+    {
+     "name": "深圳理工大学药学院瑞沃德奖学金申请表.docx",
+     "url": "https://pharm.suat-sz.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2027022081&wbfileid=17978782"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:37:51.591Z",
+   "unit": "药学院"
   },
   {
    "id": "34e3a69bc3ffb824",
@@ -134,7 +238,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
   },
   {
@@ -149,7 +253,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
   },
   {
@@ -164,8 +268,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
+   "unit": "教务",
+   "deadline": "2026-01-27"
   },
   {
    "id": "dd6d754c4e83843f",
@@ -179,8 +284,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
+   "unit": "教务",
+   "deadline": "2026-01-09"
   },
   {
    "id": "123381ddcea9c106",
@@ -194,7 +300,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
   },
   {
@@ -209,7 +315,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
   },
   {
@@ -224,7 +330,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
   },
   {
@@ -239,8 +345,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
+   "unit": "教务",
+   "deadline": "2025-09-29"
   },
   {
    "id": "aa2e8e479e90d04b",
@@ -254,8 +361,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
+   "unit": "教务",
+   "deadline": "2025-08-07"
   },
   {
    "id": "edf25ea79256818b",
@@ -269,7 +377,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:22.408Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
   },
   {
@@ -290,7 +398,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:24:16.113Z",
+   "firstSeenAt": "2026-12-15T05:09:11.705Z",
    "unit": "教务"
   }
  ]
