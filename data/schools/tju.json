@@ -3,13 +3,23 @@
  "name": "天津大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-31T20:20:43.720Z",
- "total": 7,
+ "generatedAt": "2026-12-31T20:47:24.688Z",
+ "total": 12,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 2
   },
   {
    "sourceId": "oaa-tzgg",
@@ -35,20 +45,24 @@
    "count": 3
   },
   {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [],
-   "count": 0
+   "id": "数学学院",
+   "name": "数学学院",
+   "sources": [
+    "数学学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "计算机学院",
    "name": "计算机学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "计算机学院·通知公告"
+   ],
+   "count": 2
   },
   {
-   "id": "数学学院",
-   "name": "数学学院",
+   "id": "机械工程学院",
+   "name": "机械工程学院",
    "sources": [],
    "count": 0
   }
@@ -129,6 +143,27 @@
  },
  "items": [
   {
+   "id": "42dcbe8978549ac6",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "tju",
+   "title": "天津大学数学学院2027级推免生拟录取名单公示 10-19 根据教育部和天津大学关于招收2027级推荐优秀应届本科毕业生免试",
+   "url": "https://math.tju.edu.cn/info/1072/9806.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数学学院2027级拟录取推免生公示名单.pdf",
+     "url": "https://math.tju.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1541566604&wbfileid=9A5326D41D33A64708E8872A1BF7E123"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:44:20.309Z",
+   "unit": "数学学院"
+  },
+  {
    "id": "a72bbcaadef62e83",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -144,6 +179,61 @@
    "unit": "法学院"
   },
   {
+   "id": "2609e873718c196f",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "tju",
+   "title": "天津大学数学学院2027年推荐优秀应届本科毕业 09-17 推荐优秀应届本科毕业生免试攻读研究生是研究生多元招生体系的重",
+   "url": "https://math.tju.edu.cn/info/1072/9766.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "《报考天津大学博士学位研究生研究计划书》",
+     "url": "https://yzb.tju.edu.cn/xwzx/zxxx/202609/W020260908389983688995.doc"
+    },
+    {
+     "name": "《天津大学博士研究生招生专家推荐书》",
+     "url": "https://yzb.tju.edu.cn/xwzx/zxxx/202609/W020260908389983697884.doc"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:44:20.309Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "3bd5efa71c7420df",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "tju",
+   "title": "数学学院2027年推荐优秀应届本科生免试攻读研 09-14 公示期：2026年9月14日—9月21日公示地点：北洋园校区58楼208办",
+   "url": "https://math.tju.edu.cn/info/1072/9736.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:44:20.309Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "99a1bf3e62603444",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "tju",
+   "title": "2026级计算机科学与技术（拔尖班）选拔面试通知（公示已结束）",
+   "url": "https://cs.tju.edu.cn/info/1171/6271.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:44:20.309Z",
+   "unit": "计算机学院"
+  },
+  {
    "id": "4ce01a9eb6b3a92c",
    "sourceId": "oaa-tzgg",
    "sourceName": "本科生院·通知公告",
@@ -155,7 +245,37 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-03T17:07:59.243Z",
    "deadline": "2026-09-24",
-   "unit": "本科生院"
+   "unit": "本科生院",
+   "tier": "urgent"
+  },
+  {
+   "id": "ba2fff06615ea82c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "tju",
+   "title": "2026级计算机科学与技术（拔尖班）选拔考试安排",
+   "url": "https://cs.tju.edu.cn/info/1171/6221.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1-2026级计算机科学与技术（拔尖班）选拔笔试考场安排-数学.pdf 1 getClickTimes(153316",
+     "url": "https://cs.tju.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2131959329&wbfileid=0341DAAB8308E114A0632AF164A03551"
+    },
+    {
+     "name": "附件2-2026拔尖计划选拔上机测试须知.pdf 2 getClickTimes(15331650,2131959329",
+     "url": "https://cs.tju.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2131959329&wbfileid=99E74345DB4FEF79CE294AD14E895CE9"
+    },
+    {
+     "name": "附件3-2026级计算机科学与技术（拔尖班）选拔上机考场安排.pdf 3 getClickTimes(15331649,",
+     "url": "https://cs.tju.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2131959329&wbfileid=E7167FFA2B0F419001813631C270EAA4"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:44:20.309Z",
+   "unit": "计算机学院"
   },
   {
    "id": "defad59292f8363a",
@@ -183,7 +303,8 @@
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-03T17:07:59.243Z",
-   "unit": "本科生院"
+   "unit": "本科生院",
+   "tier": "digest"
   },
   {
    "id": "fb3ad4654705eaa8",
@@ -197,7 +318,8 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-03T17:07:59.243Z",
    "deadline": "2026-03-25",
-   "unit": "本科生院"
+   "unit": "本科生院",
+   "tier": "urgent"
   },
   {
    "id": "c2aafd7e96c11507",
@@ -210,7 +332,8 @@
    "tag": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-03T17:07:59.243Z",
-   "unit": "本科生院"
+   "unit": "本科生院",
+   "tier": "urgent"
   },
   {
    "id": "0b3697e8f0a63f11",

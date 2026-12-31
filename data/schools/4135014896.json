@@ -3,13 +3,23 @@
  "name": "福建福耀科技大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-31T20:20:43.720Z",
- "total": 8,
+ "generatedAt": "2026-12-31T20:44:48.693Z",
+ "total": 12,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "新材料与新能源学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "mea-tzgg",
+   "sourceName": "智造与未来技术学院·通知公告",
+   "count": 3
   }
  ],
  "units": [
@@ -22,20 +32,24 @@
    "count": 8
   },
   {
-   "id": "文理学院",
-   "name": "文理学院",
-   "sources": [],
-   "count": 0
+   "id": "智造与未来技术学院",
+   "name": "智造与未来技术学院",
+   "sources": [
+    "智造与未来技术学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "新材料与新能源学院",
    "name": "新材料与新能源学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "新材料与新能源学院·通知公告"
+   ],
+   "count": 1
   },
   {
-   "id": "智造与未来技术学院",
-   "name": "智造与未来技术学院",
+   "id": "文理学院",
+   "name": "文理学院",
    "sources": [],
    "count": 0
   }
@@ -89,7 +103,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:51.865Z",
+   "firstSeenAt": "2026-12-25T06:24:04.646Z",
    "unit": "教务"
   },
   {
@@ -104,8 +118,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:51.865Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:05:19.253Z",
+   "unit": "教务",
+   "deadline": "2026-11-02"
   },
   {
    "id": "1f58b1685c2471f7",
@@ -119,7 +134,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:51.865Z",
+   "firstSeenAt": "2026-12-15T05:05:19.253Z",
    "unit": "教务"
   },
   {
@@ -134,8 +149,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:51.865Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:05:19.253Z",
+   "unit": "教务",
+   "deadline": "2027-09-16"
   },
   {
    "id": "d21fd8a75033e44e",
@@ -196,6 +212,66 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:51.865Z",
    "unit": "教务"
+  },
+  {
+   "id": "33545267cfd78765",
+   "sourceId": "materials-tzgg",
+   "sourceName": "新材料与新能源学院·通知公告",
+   "school": "4135014896",
+   "title": "硅基材料教育部重点实验室（筹）2025年开放基金项目评审结果公示",
+   "url": "https://mse.fyust.edu.cn/info/1471/3301.htm",
+   "date": "2025-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:21.726Z",
+   "unit": "新材料与新能源学院"
+  },
+  {
+   "id": "79bb714a4607cb93",
+   "sourceId": "mea-tzgg",
+   "sourceName": "智造与未来技术学院·通知公告",
+   "school": "4135014896",
+   "title": "公示：推荐陈明教授当选“第四届全国创新争先先进个人”",
+   "url": "https://mea.fyust.edu.cn/info/1311/4581.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:21.726Z",
+   "unit": "智造与未来技术学院"
+  },
+  {
+   "id": "9e9667f5fd6d405d",
+   "sourceId": "mea-tzgg",
+   "sourceName": "智造与未来技术学院·通知公告",
+   "school": "4135014896",
+   "title": "公示：2025—2026学年福耀科技大学联合培养博士生科创奖学金（智造与未来技术学院评审结果）",
+   "url": "https://mea.fyust.edu.cn/info/1311/4991.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:21.726Z",
+   "unit": "智造与未来技术学院"
+  },
+  {
+   "id": "ef34c848a82a07ec",
+   "sourceId": "mea-tzgg",
+   "sourceName": "智造与未来技术学院·通知公告",
+   "school": "4135014896",
+   "title": "公示：2025—2026学年福耀科技大学联合培养硕士生科创奖学金（智造与未来技术学院评审结果）",
+   "url": "https://mea.fyust.edu.cn/info/1311/5001.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:21.726Z",
+   "unit": "智造与未来技术学院"
   }
  ]
 }

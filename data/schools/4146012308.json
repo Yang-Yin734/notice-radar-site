@@ -3,13 +3,13 @@
  "name": "海口经济学院",
  "province": "海南省",
  "city": "海口市",
- "generatedAt": "2026-12-31T20:20:43.720Z",
- "total": 3,
+ "generatedAt": "2026-12-31T20:46:10.500Z",
+ "total": 4,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 3
+   "count": 4
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 3
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -42,6 +42,21 @@
  },
  "items": [
   {
+   "id": "545a234292d0c712",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4146012308",
+   "title": "关于2026-2027学年第二学期往届未毕业学生不合格课程（含学位外语）重新学习的通知",
+   "url": "http://jwc.hkc.edu.cn/info/1052/10892.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T08:32:40.434Z",
+   "unit": "教务"
+  },
+  {
    "id": "cad339b269513d28",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -53,8 +68,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:26.535Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:09:31.800Z",
+   "unit": "教务",
+   "deadline": "2026-12-18"
   },
   {
    "id": "22a7234d3181f103",
@@ -68,7 +84,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:26.535Z",
+   "firstSeenAt": "2026-12-15T05:09:31.800Z",
    "unit": "教务"
   },
   {
@@ -83,7 +99,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:26.535Z",
+   "firstSeenAt": "2026-12-15T05:09:31.800Z",
    "unit": "教务"
   }
  ]

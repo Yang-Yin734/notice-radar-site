@@ -3,9 +3,19 @@
  "name": "上海电力大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-31T20:20:43.720Z",
- "total": 3,
+ "generatedAt": "2026-12-31T20:44:01.684Z",
+ "total": 23,
  "bySource": [
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "count": 17
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "环境与化学工程学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -13,6 +23,22 @@
   }
  ],
  "units": [
+  {
+   "id": "人工智能学部",
+   "name": "人工智能学部",
+   "sources": [
+    "人工智能学部·通知公告"
+   ],
+   "count": 17
+  },
+  {
+   "id": "环境与化学工程学院",
+   "name": "环境与化学工程学院",
+   "sources": [
+    "环境与化学工程学院·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -28,20 +54,8 @@
    "count": 0
   },
   {
-   "id": "环境与化学工程学院",
-   "name": "环境与化学工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "经济与管理学院",
    "name": "经济与管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "人工智能学部",
-   "name": "人工智能学部",
    "sources": [],
    "count": 0
   }
@@ -122,6 +136,87 @@
  },
  "items": [
   {
+   "id": "b9271ff480e0bf9b",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "关于第三届“明理杯”上海电力大学大学生课外学术科技作品竞赛人工智能学部初赛获奖结果的公示",
+   "url": "https://fai.shiep.edu.cn/5d/41/c6537a286017/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "第三届“明理杯”上海电力大学大学生课外学术科技作品竞赛人工智能学部初赛获奖名单.xlsx",
+     "url": "https://fai.shiep.edu.cn/_upload/article/files/e8/51/f84499404469aa654ce0f9bb51fa/c275e8db-ece1-47d0-b209-b33ea3242a66.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:23:20.361Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "011b220df4abb05e",
+   "sourceId": "chem-tzgg",
+   "sourceName": "环境与化学工程学院·通知公告",
+   "school": "4131010256",
+   "title": "环化学院关于上海市化学化工学会2026年度优秀学生奖学金、清寒优秀学生助学金推荐名单公示",
+   "url": "https://hhxy.shiep.edu.cn/5d/15/c5559a285973/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T02:22:49.684Z",
+   "unit": "环境与化学工程学院"
+  },
+  {
+   "id": "c55014c821165a03",
+   "sourceId": "chem-tzgg",
+   "sourceName": "环境与化学工程学院·通知公告",
+   "school": "4131010256",
+   "title": "环化学院关于2026年下半年上海电力大学企业奖学金评选结果公示（本科生）",
+   "url": "https://hhxy.shiep.edu.cn/5d/17/c5559a285975/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T02:22:49.684Z",
+   "unit": "环境与化学工程学院"
+  },
+  {
+   "id": "e7ad689de2c34fae",
+   "sourceId": "chem-tzgg",
+   "sourceName": "环境与化学工程学院·通知公告",
+   "school": "4131010256",
+   "title": "2026年上海电力大学环境与化学工程学院研究生“中天科技奖学金”评选结果公示",
+   "url": "https://hhxy.shiep.edu.cn/5c/c9/c5559a285897/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T14:24:11.295Z",
+   "unit": "环境与化学工程学院"
+  },
+  {
+   "id": "e88a91a1ea79ea8f",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "2026年上海电力大学研究生校长奖学金推荐名单公示",
+   "url": "https://fai.shiep.edu.cn/5c/58/c6521a285784/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T16:22:13.712Z",
+   "unit": "人工智能学部"
+  },
+  {
    "id": "70e961bef94c9235",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -133,7 +228,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:28.015Z",
+   "firstSeenAt": "2026-12-17T10:23:17.531Z",
    "unit": "教务"
   },
   {
@@ -148,8 +243,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:28.015Z",
+   "firstSeenAt": "2026-12-16T08:22:17.480Z",
    "unit": "教务"
+  },
+  {
+   "id": "036dc7c54540ed94",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "关于2027届本科毕业设计（论文）工作安排的通知",
+   "url": "https://fai.shiep.edu.cn/59/c8/c6515a285128/page.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "79b75615ebfa57d1",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "人工智能学部2026-2027学年第一学期人工智能学部新团员发展对象名单公示",
+   "url": "https://fai.shiep.edu.cn/59/ef/c6537a285167/page.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "468aabd1ffed78b5",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "人工智能学部2025—2026学年优秀志愿者、优秀志愿者标兵、优秀志愿项目推荐名单",
+   "url": "https://fai.shiep.edu.cn/59/a5/c6504a285093/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
   },
   {
    "id": "84db28111baac4ae",
@@ -163,8 +303,190 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:28.015Z",
+   "firstSeenAt": "2026-12-15T05:03:27.586Z",
    "unit": "教务"
+  },
+  {
+   "id": "9fbccaff7c36a4c9",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "2026-2027第1学期“电子信息工程”微专业选课通知",
+   "url": "https://fai.shiep.edu.cn/59/81/c6515a285057/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-23",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "fa0a8d948002f611",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "2026-2027第1学期“计算机科学与技术”微专业选课通知",
+   "url": "https://fai.shiep.edu.cn/59/80/c6515a285056/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-23",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "9328f2c24cf0b2f8",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "人工智能学部关于2026年度上海电力大学研究生指导教师人选的公示",
+   "url": "https://fai.shiep.edu.cn/58/cd/c6521a284877/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "9ee055fb2bce4748",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "2026年度人工智能学部研究生 “上海电力大学校长奖学金”评选办法",
+   "url": "https://fai.shiep.edu.cn/59/a2/c6521a285090/page.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "fcb6a3da957d8004",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "关于人工智能学部2027届毕业设计选题安排的通知",
+   "url": "https://fai.shiep.edu.cn/58/29/c6515a284713/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "0ff610cff3c21c1d",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "人工智能学部关于开展教师政治理论学习知识竞赛的通知",
+   "url": "https://fai.shiep.edu.cn/57/67/c6537a284519/page.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "f4529607251ca292",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "人工智能学部内设机构负责人任前公示",
+   "url": "https://fai.shiep.edu.cn/57/15/c6537a284437/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "afb47faa29d8f54c",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "人工智能学部关于2026年暑期“双耦合”实习评优表彰结果的公示",
+   "url": "https://fai.shiep.edu.cn/55/8a/c6504a284042/page.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "4756323fe4be1907",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "2025-2026学年人工智能学部优良学风集体、优良学风个人评选结果公示",
+   "url": "https://fai.shiep.edu.cn/54/99/c6504a283801/page.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "76bff5bbe63691c1",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "【公示】人工智能学部2026级硕士研究生入学奖学金获奖名单",
+   "url": "https://fai.shiep.edu.cn/51/12/c6521a282898/page.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "63f270cd9ac26ca9",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "【公示】2026年人工智能学部研究生国家奖学金候选人",
+   "url": "https://fai.shiep.edu.cn/4c/6b/c6521a281707/page.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
+  },
+  {
+   "id": "05cf6dec78c4f940",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "2026年度人工智能学部硕士研究生校外指导教师公示",
+   "url": "https://fai.shiep.edu.cn/4b/0e/c6521a281358/page.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:26.612Z",
+   "unit": "人工智能学部"
   }
  ]
 }

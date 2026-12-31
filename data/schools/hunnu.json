@@ -3,18 +3,18 @@
  "name": "湖南师范大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-31T20:20:43.720Z",
- "total": 48,
+ "generatedAt": "2026-12-31T20:47:11.393Z",
+ "total": 59,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 12
+   "count": 13
   },
   {
    "sourceId": "med-tzgg",
    "sourceName": "医学部·通知公告",
-   "count": 3
+   "count": 8
   },
   {
    "sourceId": "msxy-tzgg",
@@ -22,19 +22,19 @@
    "count": 2
   },
   {
-   "sourceId": "fxy-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 7
-  },
-  {
    "sourceId": "sdwxy-tzgg",
    "sourceName": "文学院·通知公告",
-   "count": 14
+   "count": 16
   },
   {
    "sourceId": "fsc-tzgg",
    "sourceName": "外国语学院·通知公告",
-   "count": 10
+   "count": 12
+  },
+  {
+   "sourceId": "fxy-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 8
   }
  ],
  "units": [
@@ -44,7 +44,7 @@
    "sources": [
     "文学院·通知公告"
    ],
-   "count": 14
+   "count": 16
   },
   {
    "id": "教务处",
@@ -52,7 +52,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "外国语学院",
@@ -60,7 +60,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 10
+   "count": 12
   },
   {
    "id": "法学院",
@@ -68,7 +68,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "医学部",
@@ -76,7 +76,7 @@
    "sources": [
     "医学部·通知公告"
    ],
-   "count": 3
+   "count": 8
   },
   {
    "id": "美术学院",
@@ -209,7 +209,7 @@
    "alsoIn": [],
    "deadline": "2027-01-09",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:24:09.007Z",
+   "firstSeenAt": "2026-12-30T10:33:06.860Z",
    "unit": "教务处"
   },
   {
@@ -224,23 +224,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-29T14:35:01.317Z",
    "unit": "医学部"
-  },
-  {
-   "id": "46394a4349c53af4",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hunnu",
-   "title": "关于公布2026年度“人工智能+本科教育教学”应用场景建设项目立项名单的通知",
-   "url": "https://jwc.hunnu.edu.cn/info/1094/11093.htm",
-   "date": "2026-12-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:09.007Z",
-   "unit": "教务处"
   },
   {
    "id": "6a948ffc7e29b92e",
@@ -254,8 +239,68 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-28T10:29:50.564Z",
    "unit": "美术学院"
+  },
+  {
+   "id": "46394a4349c53af4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hunnu",
+   "title": "关于公布2026年度“人工智能+本科教育教学”应用场景建设项目立项名单的通知",
+   "url": "https://jwc.hunnu.edu.cn/info/1094/11093.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T10:29:22.571Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "5c3f8e7d244ad17e",
+   "sourceId": "sdwxy-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "hunnu",
+   "title": "2026-2027度第一学期文学院对申请转入学生面试入围名单",
+   "url": "http://sdwxy.hunnu.edu.cn/info/1051/7613.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T02:29:35.732Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "7d871df3cc0f072a",
+   "sourceId": "fsc-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hunnu",
+   "title": "外国语学院关于2026年转专业报名资格审查通过名单的公示",
+   "url": "https://fsc.hunnu.edu.cn/info/1026/16963.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T02:29:19.040Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "56f5dde58a58652a",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学部·通知公告",
+   "school": "hunnu",
+   "title": "2026-2027年度第一学期医学部对申请转入学生报名资格审查情况公示表",
+   "url": "https://med.hunnu.edu.cn/info/1069/17800.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T12:29:37.700Z",
+   "unit": "医学部"
   },
   {
    "id": "cd1d111bc179faf4",
@@ -275,7 +320,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:09.007Z",
+   "firstSeenAt": "2026-12-23T04:30:30.062Z",
    "unit": "教务处"
   },
   {
@@ -289,24 +334,25 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
-   "unit": "法学院"
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T02:30:56.810Z",
+   "unit": "法学院",
+   "deadline": "2026-12-23"
   },
   {
-   "id": "56f5dde58a58652a",
-   "sourceId": "med-tzgg",
-   "sourceName": "医学部·通知公告",
+   "id": "6a3128b416badb9a",
+   "sourceId": "sdwxy-tzgg",
+   "sourceName": "文学院·通知公告",
    "school": "hunnu",
-   "title": "2026-2027年度第一学期医学部对申请转入学生报名资格审查情况公示表",
-   "url": "https://med.hunnu.edu.cn/info/1069/17800.htm",
-   "date": "2026-12-23",
+   "title": "2026-2027度第一学期文学院对申请转入学生报名资格审查情况公示表",
+   "url": "http://sdwxy.hunnu.edu.cn/info/1051/7603.htm",
+   "date": "2026-12-22",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
-   "unit": "医学部"
+   "firstSeenAt": "2026-12-22T12:32:25.299Z",
+   "unit": "文学院"
   },
   {
    "id": "ea81487c7d5b2652",
@@ -340,7 +386,7 @@
    ],
    "actionUrl": "https://jwc.hunnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1604081188&wbfileid=15576296",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:24:09.007Z",
+   "firstSeenAt": "2026-12-22T02:33:47.593Z",
    "unit": "教务处"
   },
   {
@@ -361,7 +407,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:09.007Z",
+   "firstSeenAt": "2026-12-18T08:30:04.829Z",
    "unit": "教务处"
   },
   {
@@ -376,7 +422,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-16T08:29:45.973Z",
    "unit": "法学院"
   },
   {
@@ -391,8 +437,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-16T02:31:22.926Z",
    "unit": "医学部"
+  },
+  {
+   "id": "8283da3a75c69491",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hunnu",
+   "title": "湖南师范大学2026年本科教育教学质量持续改进案例立项名单公示",
+   "url": "https://jwc.hunnu.edu.cn/info/1094/11071.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:44.603Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "4e7d8c8e78c5baf0",
+   "sourceId": "fsc-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hunnu",
+   "title": "外国语学院2026年转专业实施细则及遴选办法",
+   "url": "https://fsc.hunnu.edu.cn/info/1026/16946.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
+   "unit": "外国语学院"
   },
   {
    "id": "b36360d89bd36b02",
@@ -412,7 +488,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "文学院"
   },
   {
@@ -427,7 +503,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "法学院"
   },
   {
@@ -457,7 +533,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T10:30:51.125Z",
    "unit": "美术学院"
   },
   {
@@ -533,8 +609,39 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "文学院"
+  },
+  {
+   "id": "06946152c0d18519",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学部·通知公告",
+   "school": "hunnu",
+   "title": "湖南师范大学因公临时出国（境）团组信息公示表",
+   "url": "https://med.hunnu.edu.cn/info/1069/17547.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
+   "unit": "医学部"
+  },
+  {
+   "id": "59d1c13d897269e9",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学部·通知公告",
+   "school": "hunnu",
+   "title": "拟推荐湖南师范大学医学部祝益民教授参与申报“2026年度湖南省科学技术进步奖”公示",
+   "url": "https://med.hunnu.edu.cn/info/1069/17520.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-27",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
+   "unit": "医学部"
   },
   {
    "id": "cf52d30cc174081f",
@@ -563,8 +670,24 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "文学院"
+  },
+  {
+   "id": "b997cb142d53b971",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学部·通知公告",
+   "school": "hunnu",
+   "title": "拟推荐湖南师范大学医学部（药学院）邓日林副教授参与申报“2026年度湖南省科学技术进步奖”公示",
+   "url": "https://med.hunnu.edu.cn/info/1069/17509.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-23",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
+   "unit": "医学部"
   },
   {
    "id": "d881e877f2e902a9",
@@ -580,6 +703,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:36:26.965Z",
    "unit": "教务处"
+  },
+  {
+   "id": "08980ac18c3f9657",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学部·通知公告",
+   "school": "hunnu",
+   "title": "关于开展2026年医学部实验室安全知识竞赛的通知",
+   "url": "https://med.hunnu.edu.cn/info/1069/17450.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:32:37.130Z",
+   "unit": "医学部"
+  },
+  {
+   "id": "4b0ac804ad3d359a",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学部·通知公告",
+   "school": "hunnu",
+   "title": "医学部2027年度湖南省自然科学基金青年学生基础研究项目拟推荐名单公示",
+   "url": "https://med.hunnu.edu.cn/info/1069/17341.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T12:32:37.130Z",
+   "unit": "医学部"
   },
   {
    "id": "ca8c437b4622bab0",
@@ -599,7 +752,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "文学院"
   },
   {
@@ -620,7 +773,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "文学院"
   },
   {
@@ -635,7 +788,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "外国语学院"
   },
   {
@@ -650,7 +803,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "26ab173d3a46f07e",
+   "sourceId": "fxy-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hunnu",
+   "title": "2026年第五届“大数据与法律检索”暑期学校录取名单（线下学员）",
+   "url": "http://fxy.hunnu.edu.cn/info/1093/9283.htm",
+   "date": "2026-07-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "法学院"
   },
   {
@@ -665,23 +833,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "26ab173d3a46f07e",
-   "sourceId": "fxy-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "hunnu",
-   "title": "2026年第五届“大数据与法律检索”暑期学校录取名单（线下学员）",
-   "url": "http://fxy.hunnu.edu.cn/info/1093/9283.htm",
-   "date": "2026-07-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
-   "unit": "法学院"
   },
   {
    "id": "7834201c195655ed",
@@ -695,8 +848,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
-   "unit": "法学院"
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
+   "unit": "法学院",
+   "deadline": "2026-06-29"
   },
   {
    "id": "1e846a7de2589c3d",
@@ -710,7 +864,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "外国语学院"
   },
   {
@@ -725,7 +879,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "外国语学院"
   },
   {
@@ -740,7 +894,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "1eb584cffa57b873",
+   "sourceId": "fxy-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hunnu",
+   "title": "湖南师范大学法学院2026年本科生转专业实施细则",
+   "url": "http://fxy.hunnu.edu.cn/info/1093/9233.htm",
+   "date": "2026-06-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "法学院"
   },
   {
@@ -761,7 +930,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "文学院"
   },
   {
@@ -776,7 +945,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "文学院"
   },
   {
@@ -791,7 +960,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "外国语学院"
   },
   {
@@ -806,7 +975,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "外国语学院"
   },
   {
@@ -821,7 +990,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "文学院"
   },
   {
@@ -836,7 +1005,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "外国语学院"
   },
   {
@@ -851,7 +1020,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "外国语学院"
   },
   {
@@ -866,7 +1035,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "外国语学院"
   },
   {
@@ -887,7 +1056,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "文学院"
   },
   {
@@ -908,7 +1077,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "文学院"
   },
   {
@@ -923,7 +1092,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "外国语学院"
   },
   {
@@ -944,7 +1113,22 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "dfbe1797b2719052",
+   "sourceId": "sdwxy-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "hunnu",
+   "title": "湖南师范大学文学院2026年攻读硕士学位研究生复试工作方案",
+   "url": "http://sdwxy.hunnu.edu.cn/info/1051/6631.htm",
+   "date": "2026-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "文学院"
   },
   {
@@ -965,22 +1149,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
-   "unit": "文学院"
-  },
-  {
-   "id": "dfbe1797b2719052",
-   "sourceId": "sdwxy-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "hunnu",
-   "title": "湖南师范大学文学院2026年攻读硕士学位研究生复试工作方案",
-   "url": "http://sdwxy.hunnu.edu.cn/info/1051/6631.htm",
-   "date": "2026-03-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "文学院"
   },
   {
@@ -995,7 +1164,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:24:07.045Z",
+   "firstSeenAt": "2026-12-15T05:11:22.243Z",
    "unit": "文学院"
   }
  ]

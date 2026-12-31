@@ -3,13 +3,13 @@
  "name": "汕头大学",
  "province": "广东省",
  "city": "汕头市",
- "generatedAt": "2026-12-31T20:20:43.720Z",
- "total": 12,
+ "generatedAt": "2026-12-31T20:45:49.379Z",
+ "total": 15,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 12
+   "count": 15
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 12
+   "count": 15
   }
  ],
  "sourceCatalog": [
@@ -42,6 +42,84 @@
  },
  "items": [
   {
+   "id": "13f29d5a0be2703e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010560",
+   "title": "关于2027年上半年全国计算机等级考试报名的通知",
+   "url": "https://jwc.stu.edu.cn/info/1058/5367.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "全国计算机等级考试考试大纲目录、教程目录.pdf",
+     "url": "https://jwc.stu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1758513770&wbfileid=02278D8D982B4C23944E90E65302A06D"
+    },
+    {
+     "name": "NCRE考务系统考生网报手册.docx",
+     "url": "https://jwc.stu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1758513770&wbfileid=46570FB7E1A3ED917D3773A178349914"
+    },
+    {
+     "name": "全国计算机等级考试报名常见问题及解答.pdf",
+     "url": "https://jwc.stu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1758513770&wbfileid=716A4341D436C1A7DC691197EFD0ABF4"
+    },
+    {
+     "name": "具体开考科目及人次.xlsx",
+     "url": "https://jwc.stu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1758513770&wbfileid=F43C63B88D9A12E99B560BA0CA6B76D5"
+    }
+   ],
+   "actionUrl": "https://jwc.stu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1758513770&wbfileid=46570FB7E1A3ED917D3773A178349914",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T12:28:17.120Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a638e0f9e3e2a0c2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010560",
+   "title": "关于公示汕头大学拟推荐2026年度广东省本科教育教学改革研究项目的通知",
+   "url": "https://jwc.stu.edu.cn/info/1058/5347.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：汕头大学2026年度广东省本科教育教学改革研究项目拟推荐项目名单.xlsx",
+     "url": "https://jwc.stu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1758513770&wbfileid=6794713AEDAE6C071F1EF27D21EFCFEF"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T12:28:17.120Z",
+   "unit": "教务"
+  },
+  {
+   "id": "da0fe9ddd1ea0e12",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010560",
+   "title": "2026-12-302027年下半年全国英语等级考试报名通知",
+   "url": "https://jwc.stu.edu.cn/info/1058/5357.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-08",
+   "attachments": [
+    {
+     "name": "附件：全国英语等级考试考生报名程序.pdf",
+     "url": "https://jwc.stu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1758513770&wbfileid=D8BD299B18980E00A090370E1BF6DF4B"
+    }
+   ],
+   "actionUrl": "https://jwc.stu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1758513770&wbfileid=D8BD299B18980E00A090370E1BF6DF4B",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T12:28:17.120Z",
+   "unit": "教务"
+  },
+  {
    "id": "1cab9f3d00f3d682",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -53,7 +131,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:16.353Z",
+   "firstSeenAt": "2026-12-15T05:08:16.368Z",
    "unit": "教务"
   },
   {
@@ -68,8 +146,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:16.353Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:08:16.368Z",
+   "unit": "教务",
+   "deadline": "2026-11-04"
   },
   {
    "id": "acf0574c5f07fc99",
@@ -83,8 +162,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:16.353Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:08:16.368Z",
+   "unit": "教务",
+   "deadline": "2026-10-29"
   },
   {
    "id": "f8953dfd56abf200",
@@ -98,7 +178,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:16.353Z",
+   "firstSeenAt": "2026-12-15T05:08:16.368Z",
    "unit": "教务"
   },
   {
@@ -113,7 +193,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:16.353Z",
+   "firstSeenAt": "2026-12-15T05:08:16.368Z",
    "unit": "教务"
   },
   {
@@ -128,7 +208,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:16.353Z",
+   "firstSeenAt": "2026-12-15T05:08:16.368Z",
    "unit": "教务"
   },
   {
@@ -143,8 +223,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:16.353Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:08:16.368Z",
+   "unit": "教务",
+   "deadline": "2026-03-21"
   },
   {
    "id": "9f4cece04e7dbc11",
@@ -158,8 +239,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:16.353Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:08:16.368Z",
+   "unit": "教务",
+   "deadline": "2026-01-12"
   },
   {
    "id": "509bb0786b47411e",
@@ -173,22 +255,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:16.353Z",
-   "unit": "教务"
-  },
-  {
-   "id": "c635a3f6b789b615",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144010560",
-   "title": "关于2025年下半年全国计算机等级考试安排及注意事项的通知",
-   "url": "https://jwc.stu.edu.cn/info/1058/3167.htm",
-   "date": "2025-09-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:16.353Z",
+   "firstSeenAt": "2026-12-15T05:08:16.368Z",
    "unit": "教务"
   },
   {
@@ -203,7 +270,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:16.353Z",
+   "firstSeenAt": "2026-12-15T05:08:16.368Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c635a3f6b789b615",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010560",
+   "title": "关于2025年下半年全国计算机等级考试安排及注意事项的通知",
+   "url": "https://jwc.stu.edu.cn/info/1058/3167.htm",
+   "date": "2025-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:16.368Z",
    "unit": "教务"
   },
   {
