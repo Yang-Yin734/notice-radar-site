@@ -3,8 +3,8 @@
  "name": "福建中医药大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-31T12:42:05.530Z",
- "total": 56,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 54,
  "bySource": [
   {
    "sourceId": "marxism-tzgg",
@@ -14,12 +14,12 @@
   {
    "sourceId": "sem-tzgg",
    "sourceName": "人文与管理学院·通知公告",
-   "count": 13
+   "count": 12
   },
   {
    "sourceId": "acupuncture-tzgg",
    "sourceName": "针灸推拿学院·通知公告",
-   "count": 12
+   "count": 11
   },
   {
    "sourceId": "jwc-tzgg",
@@ -34,18 +34,18 @@
  ],
  "units": [
   {
-   "id": "人文与管理学院",
-   "name": "人文与管理学院",
-   "sources": [
-    "人文与管理学院·通知公告"
-   ],
-   "count": 13
-  },
-  {
    "id": "护理学院",
    "name": "护理学院",
    "sources": [
     "护理学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "人文与管理学院",
+   "name": "人文与管理学院",
+   "sources": [
+    "人文与管理学院·通知公告"
    ],
    "count": 12
   },
@@ -55,7 +55,7 @@
    "sources": [
     "针灸推拿学院·通知公告"
    ],
-   "count": 12
+   "count": 11
   },
   {
    "id": "马克思主义学院",
@@ -161,7 +161,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:31:13.580Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "马克思主义学院"
   },
   {
@@ -176,7 +176,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T08:31:16.735Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "人文与管理学院"
   },
   {
@@ -191,53 +191,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
-   "unit": "人文与管理学院",
-   "deadline": "2026-11-20"
-  },
-  {
-   "id": "870c4e8af3cc7a27",
-   "sourceId": "acupuncture-tzgg",
-   "sourceName": "针灸推拿学院·通知公告",
-   "school": "fjtcm",
-   "title": "针灸推拿学院关于2026年“福启新程·芳华圆梦”帮扶女大学生助学金拟推荐人选的公示",
-   "url": "https://zj.fjtcm.edu.cn/2026/1211/c265a118150/page.htm",
-   "date": "2026-12-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-18T04:29:43.823Z",
-   "unit": "针灸推拿学院"
-  },
-  {
-   "id": "0ab6f78ec7ca5ff2",
-   "sourceId": "acupuncture-tzgg",
-   "sourceName": "针灸推拿学院·通知公告",
-   "school": "fjtcm",
-   "title": "针灸推拿学院关于2026-2027学年贵云助学金拟推荐人选的公示",
-   "url": "https://zj.fjtcm.edu.cn/2026/1211/c265a118151/page.htm",
-   "date": "2026-12-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
-   "unit": "针灸推拿学院"
-  },
-  {
-   "id": "49606c975b4e1f0d",
-   "sourceId": "sem-tzgg",
-   "sourceName": "人文与管理学院·通知公告",
-   "school": "fjtcm",
-   "title": "人文与管理学院2026年下半年体测免测名单公示（第三批增补）",
-   "url": "https://gl.fjtcm.edu.cn/2026/1211/c226a118174/page.htm",
-   "date": "2026-12-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "人文与管理学院"
   },
   {
@@ -252,8 +206,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "针灸推拿学院"
+  },
+  {
+   "id": "0ab6f78ec7ca5ff2",
+   "sourceId": "acupuncture-tzgg",
+   "sourceName": "针灸推拿学院·通知公告",
+   "school": "fjtcm",
+   "title": "针灸推拿学院关于2026-2027学年贵云助学金拟推荐人选的公示",
+   "url": "https://zj.fjtcm.edu.cn/2026/1211/c265a118151/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
+   "unit": "针灸推拿学院"
+  },
+  {
+   "id": "870c4e8af3cc7a27",
+   "sourceId": "acupuncture-tzgg",
+   "sourceName": "针灸推拿学院·通知公告",
+   "school": "fjtcm",
+   "title": "针灸推拿学院关于2026年“福启新程·芳华圆梦”帮扶女大学生助学金拟推荐人选的公示",
+   "url": "https://zj.fjtcm.edu.cn/2026/1211/c265a118150/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
+   "unit": "针灸推拿学院"
+  },
+  {
+   "id": "49606c975b4e1f0d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "人文与管理学院·通知公告",
+   "school": "fjtcm",
+   "title": "人文与管理学院2026年下半年体测免测名单公示（第三批增补）",
+   "url": "https://gl.fjtcm.edu.cn/2026/1211/c226a118174/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
+   "unit": "人文与管理学院"
   },
   {
    "id": "1e77dcf5657b0fe9",
@@ -267,7 +266,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "人文与管理学院"
   },
   {
@@ -282,7 +281,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "人文与管理学院"
   },
   {
@@ -297,7 +296,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "针灸推拿学院"
   },
   {
@@ -312,7 +311,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "人文与管理学院"
   },
   {
@@ -327,7 +326,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "针灸推拿学院"
   },
   {
@@ -342,7 +341,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "针灸推拿学院"
   },
   {
@@ -357,7 +356,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "针灸推拿学院"
   },
   {
@@ -372,9 +371,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:56.699Z",
-   "unit": "教务处",
-   "deadline": "2026-10-28"
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
+   "unit": "教务处"
   },
   {
    "id": "b406691e46b2700d",
@@ -388,7 +386,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "人文与管理学院"
   },
   {
@@ -403,7 +401,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "人文与管理学院"
   },
   {
@@ -418,7 +416,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "人文与管理学院"
   },
   {
@@ -433,22 +431,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
-   "unit": "人文与管理学院"
-  },
-  {
-   "id": "d5f163e0917246d8",
-   "sourceId": "sem-tzgg",
-   "sourceName": "人文与管理学院·通知公告",
-   "school": "fjtcm",
-   "title": "人文与管理学院2025-2026学年本科生学年奖学金拟推荐名单公示",
-   "url": "https://gl.fjtcm.edu.cn/2026/0930/c226a116410/page.htm",
-   "date": "2026-09-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "人文与管理学院"
   },
   {
@@ -463,7 +446,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "人文与管理学院"
   },
   {
@@ -478,8 +461,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "人文与管理学院"
+  },
+  {
+   "id": "8665b58da2e11df5",
+   "sourceId": "acupuncture-tzgg",
+   "sourceName": "针灸推拿学院·通知公告",
+   "school": "fjtcm",
+   "title": "针灸推拿学院关于2025-2026学年华侨李先生奖助金拟推荐人选的公示",
+   "url": "https://zj.fjtcm.edu.cn/2026/0924/c265a116295/page.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
+   "unit": "针灸推拿学院"
   },
   {
    "id": "1426edd262956cf5",
@@ -493,7 +491,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "针灸推拿学院"
   },
   {
@@ -508,22 +506,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
-   "unit": "针灸推拿学院"
-  },
-  {
-   "id": "8665b58da2e11df5",
-   "sourceId": "acupuncture-tzgg",
-   "sourceName": "针灸推拿学院·通知公告",
-   "school": "fjtcm",
-   "title": "针灸推拿学院关于2025-2026学年华侨李先生奖助金拟推荐人选的公示",
-   "url": "https://zj.fjtcm.edu.cn/2026/0924/c265a116295/page.htm",
-   "date": "2026-09-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "针灸推拿学院"
   },
   {
@@ -538,22 +521,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
-   "unit": "针灸推拿学院"
-  },
-  {
-   "id": "cd7a17a0c4f5e9b3",
-   "sourceId": "acupuncture-tzgg",
-   "sourceName": "针灸推拿学院·通知公告",
-   "school": "fjtcm",
-   "title": "针灸推拿学院关于推荐2025-2026学年本科生学业奖学金候选人的公示",
-   "url": "https://zj.fjtcm.edu.cn/2026/0924/c265a116288/page.htm",
-   "date": "2026-09-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "针灸推拿学院"
   },
   {
@@ -568,7 +536,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:56.699Z",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
    "unit": "教务处"
   },
   {
@@ -583,9 +551,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:56.699Z",
-   "unit": "教务处",
-   "deadline": "2026-04-03"
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
+   "unit": "教务处"
   },
   {
    "id": "700cfa6cb6f11449",
@@ -599,7 +566,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:56.699Z",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
    "unit": "教务处"
   },
   {
@@ -614,7 +581,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:56.699Z",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
    "unit": "教务处"
   },
   {
@@ -629,7 +596,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:56.699Z",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
    "unit": "教务处"
   },
   {
@@ -644,7 +611,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:56.699Z",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
    "unit": "教务处"
   },
   {
@@ -665,7 +632,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "护理学院"
   },
   {
@@ -680,9 +647,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:56.699Z",
-   "unit": "教务处",
-   "deadline": "2025-12-14"
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "3c897e8a3d9af841",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "fjtcm",
+   "title": "关于2025年华侨李先生奖助金拟推荐参评人选的公示",
+   "url": "https://hl.fjtcm.edu.cn/2025/1002/c196a108148/page.htm",
+   "date": "2025-10-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
+   "unit": "护理学院"
   },
   {
    "id": "254c5c4ed207dca4",
@@ -696,7 +677,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "护理学院"
   },
   {
@@ -711,22 +692,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
-   "unit": "护理学院"
-  },
-  {
-   "id": "3c897e8a3d9af841",
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "school": "fjtcm",
-   "title": "关于2025年华侨李先生奖助金拟推荐参评人选的公示",
-   "url": "https://hl.fjtcm.edu.cn/2025/1002/c196a108148/page.htm",
-   "date": "2025-10-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "护理学院"
   },
   {
@@ -747,7 +713,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "护理学院"
   },
   {
@@ -768,7 +734,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "护理学院"
   },
   {
@@ -789,7 +755,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:34.202Z",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "护理学院"
   },
   {
@@ -804,7 +770,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:56.699Z",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
    "unit": "教务处"
   },
   {
@@ -868,6 +834,21 @@
    "unit": "护理学院"
   },
   {
+   "id": "a30182b6f1434af6",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "fjtcm",
+   "title": "护理学院2023-2024学年研究生国家奖学金名单公示",
+   "url": "https://hl.fjtcm.edu.cn/2024/0930/c196a100085/page.htm",
+   "date": "2024-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:37.671Z",
+   "unit": "护理学院"
+  },
+  {
    "id": "25e72587af5958cc",
    "sourceId": "nursing-tzgg",
    "sourceName": "护理学院·通知公告",
@@ -884,21 +865,6 @@
      "url": "https://hl.fjtcm.edu.cn/_upload/article/files/d2/e3/5838ba544d3aa7718b4d8346021e/cde1b03b-1c93-4078-be1d-345e79584e3b.xls"
     }
    ],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:19:37.671Z",
-   "unit": "护理学院"
-  },
-  {
-   "id": "a30182b6f1434af6",
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "school": "fjtcm",
-   "title": "护理学院2023-2024学年研究生国家奖学金名单公示",
-   "url": "https://hl.fjtcm.edu.cn/2024/0930/c196a100085/page.htm",
-   "date": "2024-09-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-30T17:19:37.671Z",
    "unit": "护理学院"
@@ -964,12 +930,12 @@
    "unit": "马克思主义学院"
   },
   {
-   "id": "bc1e8c80580fea01",
+   "id": "f1554aa46418d113",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "school": "fjtcm",
-   "title": "马克思主义学院2022年度个人工作绩效考评结果公示",
-   "url": "https://sz.fjtcm.edu.cn/2023/0303/c450a59174/page.htm",
+   "title": "马克思主义学院2022年度教职工师德师风考核结果公示",
+   "url": "https://sz.fjtcm.edu.cn/2023/0303/c450a59175/page.htm",
    "date": "2023-03-03",
    "tag": null,
    "category": null,
@@ -979,12 +945,12 @@
    "unit": "马克思主义学院"
   },
   {
-   "id": "f1554aa46418d113",
+   "id": "bc1e8c80580fea01",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "school": "fjtcm",
-   "title": "马克思主义学院2022年度教职工师德师风考核结果公示",
-   "url": "https://sz.fjtcm.edu.cn/2023/0303/c450a59175/page.htm",
+   "title": "马克思主义学院2022年度个人工作绩效考评结果公示",
+   "url": "https://sz.fjtcm.edu.cn/2023/0303/c450a59174/page.htm",
    "date": "2023-03-03",
    "tag": null,
    "category": null,

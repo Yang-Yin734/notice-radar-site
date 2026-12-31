@@ -3,18 +3,18 @@
  "name": "南昌大学",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-31T16:42:30.867Z",
- "total": 51,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 47,
  "bySource": [
   {
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境学院·通知公告",
-   "count": 15
+   "count": 13
   },
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
-   "count": 7
+   "count": 5
   },
   {
    "sourceId": "jwc-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "资源与环境学院·通知公告"
    ],
-   "count": 15
+   "count": 13
   },
   {
    "id": "数学与计算机学院",
@@ -68,14 +68,6 @@
    "count": 7
   },
   {
-   "id": "信息工程学院",
-   "name": "信息工程学院",
-   "sources": [
-    "信息工程学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
@@ -88,6 +80,14 @@
    "name": "软件学院",
    "sources": [
     "软件学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "信息工程学院",
+   "name": "信息工程学院",
+   "sources": [
+    "信息工程学院·通知公告"
    ],
    "count": 5
   },
@@ -204,21 +204,6 @@
  },
  "items": [
   {
-   "id": "3c4020f472140874",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "ncu",
-   "title": "2027年南昌大学博士研究生（普通招考、硕博连读）综合考核成绩汇总表（第一批）公示",
-   "url": "https://zhxy.ncu.edu.cn/xtzgg/e0468623038c4129874f8cff59b8c7b6.htm",
-   "date": "2026-12-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T16:33:59.037Z",
-   "unit": "资源与环境学院"
-  },
-  {
    "id": "cd5214b5a8359579",
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境学院·通知公告",
@@ -230,7 +215,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T16:33:55.045Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "资源与环境学院"
   },
   {
@@ -245,7 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T14:29:29.824Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "信息工程学院"
   },
   {
@@ -260,7 +245,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-22T02:34:09.702Z",
+   "firstSeenAt": "2026-12-30T17:26:03.622Z",
    "unit": "教务处"
   },
   {
@@ -275,23 +260,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:31:29.701Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "资源与环境学院"
-  },
-  {
-   "id": "4c8045363b67888c",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "ncu",
-   "title": "南昌大学2025级电气工程研究生开题答辩安排公示",
-   "url": "https://ie.ncu.edu.cn/info/1028/22671.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
-   "unit": "信息工程学院"
   },
   {
    "id": "13ab7e361b0aff19",
@@ -305,8 +275,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:56.309Z",
+   "firstSeenAt": "2026-12-30T17:26:03.622Z",
    "unit": "教务处"
+  },
+  {
+   "id": "4c8045363b67888c",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "ncu",
+   "title": "南昌大学2025级电气工程研究生开题答辩安排公示",
+   "url": "https://ie.ncu.edu.cn/info/1028/22671.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
+   "unit": "信息工程学院"
   },
   {
    "id": "77e9d5a7b2dfda7e",
@@ -320,7 +305,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "信息工程学院"
   },
   {
@@ -335,7 +320,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "信息工程学院"
   },
   {
@@ -350,37 +335,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
-   "unit": "信息工程学院"
-  },
-  {
-   "id": "9c5ee93565dddc0e",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "ncu",
-   "title": "南昌大学信息工程学院2026届硕士研究生答辩公示",
-   "url": "https://ie.ncu.edu.cn/info/1028/22371.htm",
-   "date": "2026-11-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
-   "unit": "信息工程学院"
-  },
-  {
-   "id": "cc543ddebaf24cdb",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "ncu",
-   "title": "硕士研究生学位论文答辩公示",
-   "url": "https://ie.ncu.edu.cn/info/1028/22391.htm",
-   "date": "2026-11-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "信息工程学院"
   },
   {
@@ -395,7 +350,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "数学与计算机学院"
   },
   {
@@ -410,7 +365,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "法学院"
   },
   {
@@ -425,7 +380,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "外国语学院"
   },
   {
@@ -440,7 +395,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "外国语学院"
   },
   {
@@ -456,7 +411,7 @@
    "alsoIn": [],
    "deadline": "2027-10-07",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "数学与计算机学院"
   },
   {
@@ -472,7 +427,7 @@
    "alsoIn": [],
    "deadline": "2026-09-13",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "数学与计算机学院"
   },
   {
@@ -488,7 +443,7 @@
    "alsoIn": [],
    "deadline": "2026-09-04",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "资源与环境学院"
   },
   {
@@ -504,22 +459,7 @@
    "alsoIn": [],
    "deadline": "2026-09-07",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "145c76f0e52a2442",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "ncu",
-   "title": "2026年南昌大学资源与环境学院博士研究生（普通招考、硕博连读）综合考核结果（第二批）公示",
-   "url": "https://zhxy.ncu.edu.cn/xtzgg/0bdae8ae69a14561bc0d7f3d76bfcc93.htm",
-   "date": "2026-06-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "资源与环境学院"
   },
   {
@@ -534,8 +474,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "数学与计算机学院"
+  },
+  {
+   "id": "145c76f0e52a2442",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "ncu",
+   "title": "2026年南昌大学资源与环境学院博士研究生（普通招考、硕博连读）综合考核结果（第二批）公示",
+   "url": "https://zhxy.ncu.edu.cn/xtzgg/0bdae8ae69a14561bc0d7f3d76bfcc93.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
+   "unit": "资源与环境学院"
   },
   {
    "id": "c6239e781e7acda1",
@@ -549,9 +504,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
-   "unit": "资源与环境学院",
-   "deadline": "2026-06-10"
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
+   "unit": "资源与环境学院"
   },
   {
    "id": "904669524c44bcc5",
@@ -565,7 +519,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "数学与计算机学院"
   },
   {
@@ -580,7 +534,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "数学与计算机学院"
   },
   {
@@ -595,37 +549,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "079cca67d0059439",
-   "sourceId": "cs-tzgg",
-   "sourceName": "数学与计算机学院·通知公告",
-   "school": "ncu",
-   "title": "2026届计算机系硕士学位论文答辩公告（一）2026-05-28",
-   "url": "https://smcs.ncu.edu.cn/xydt/tzgg/9d4736530ccb49409f11ff66077a65f5.htm",
-   "date": "2026-05-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
-   "unit": "数学与计算机学院"
-  },
-  {
-   "id": "0aa876c01d67874f",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "ncu",
-   "title": "资源与环境学院2026届本科毕业论文（设计）答辩安排公示",
-   "url": "https://zhxy.ncu.edu.cn/xtzgg/71c9bca86e1c4cd192eca4bd3e4cc6b7.htm",
-   "date": "2026-05-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "资源与环境学院"
   },
   {
@@ -640,8 +564,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "数学与计算机学院"
+  },
+  {
+   "id": "079cca67d0059439",
+   "sourceId": "cs-tzgg",
+   "sourceName": "数学与计算机学院·通知公告",
+   "school": "ncu",
+   "title": "2026届计算机系硕士学位论文答辩公告（一）2026-05-28",
+   "url": "https://smcs.ncu.edu.cn/xydt/tzgg/9d4736530ccb49409f11ff66077a65f5.htm",
+   "date": "2026-05-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
+   "unit": "数学与计算机学院"
+  },
+  {
+   "id": "0aa876c01d67874f",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "ncu",
+   "title": "资源与环境学院2026届本科毕业论文（设计）答辩安排公示",
+   "url": "https://zhxy.ncu.edu.cn/xtzgg/71c9bca86e1c4cd192eca4bd3e4cc6b7.htm",
+   "date": "2026-05-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
+   "unit": "资源与环境学院"
   },
   {
    "id": "63343a3ed2334362",
@@ -655,7 +609,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "资源与环境学院"
   },
   {
@@ -670,7 +624,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "资源与环境学院"
   },
   {
@@ -685,7 +639,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "资源与环境学院"
   },
   {
@@ -700,7 +654,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "资源与环境学院"
   },
   {
@@ -715,22 +669,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "35bf88fb7e59f1d8",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "ncu",
-   "title": "南昌大学资源与环境学院2026年硕士研究生调剂复试成绩公示",
-   "url": "https://zhxy.ncu.edu.cn/xtzgg/781b4eafa3bb473b923e7b70117f0dc4.htm",
-   "date": "2026-04-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "资源与环境学院"
   },
   {
@@ -745,7 +684,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "法学院"
   },
   {
@@ -760,7 +699,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "法学院"
   },
   {
@@ -775,7 +714,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "外国语学院"
   },
   {
@@ -790,7 +729,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "外国语学院"
   },
   {
@@ -820,7 +759,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "法学院"
   },
   {
@@ -835,7 +774,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "法学院"
   },
   {
@@ -850,7 +789,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:14.349Z",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
    "unit": "法学院"
   },
   {
@@ -884,19 +823,19 @@
    "unit": "外国语学院"
   },
   {
-   "id": "075dbd9705fe9947",
-   "sourceId": "software-tzgg",
-   "sourceName": "软件学院·通知公告",
+   "id": "a60e73e7a5c85389",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
    "school": "ncu",
-   "title": "南昌大学软件学院2026级研究生培养方案公示",
-   "url": "https://soft.ncu.edu.cn/info/1028/14881.htm",
+   "title": "双学位培养",
+   "url": "https://law.ncu.edu.cn/gxgl/sxwpy/index.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
+   "tier": "urgent",
    "firstSeenAt": "2026-12-30T17:26:00.549Z",
-   "unit": "软件学院"
+   "unit": "法学院"
   },
   {
    "id": "1ac5c4cbeb71301f",
@@ -944,27 +883,27 @@
    "unit": "软件学院"
   },
   {
-   "id": "a60e73e7a5c85389",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "ncu",
-   "title": "双学位培养",
-   "url": "https://law.ncu.edu.cn/gxgl/sxwpy/index.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:26:00.549Z",
-   "unit": "法学院"
-  },
-  {
    "id": "d631f26dc67edf26",
    "sourceId": "software-tzgg",
    "sourceName": "软件学院·通知公告",
    "school": "ncu",
    "title": "南昌大学软件学院2027年接收推荐免试研究生预报名通知",
    "url": "https://soft.ncu.edu.cn/info/1028/15651.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:00.549Z",
+   "unit": "软件学院"
+  },
+  {
+   "id": "075dbd9705fe9947",
+   "sourceId": "software-tzgg",
+   "sourceName": "软件学院·通知公告",
+   "school": "ncu",
+   "title": "南昌大学软件学院2026级研究生培养方案公示",
+   "url": "https://soft.ncu.edu.cn/info/1028/14881.htm",
    "date": null,
    "tag": null,
    "category": null,

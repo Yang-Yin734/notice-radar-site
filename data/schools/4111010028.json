@@ -3,13 +3,13 @@
  "name": "首都师范大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-31T12:38:09.998Z",
- "total": 55,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 79,
  "bySource": [
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
-   "count": 1
+   "count": 5
   },
   {
    "sourceId": "jwc-tzgg",
@@ -19,12 +19,12 @@
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学与材料工程学院·通知公告",
-   "count": 11
+   "count": 13
   },
   {
    "sourceId": "env-tzgg",
    "sourceName": "资源环境与旅游学院·通知公告",
-   "count": 10
+   "count": 13
   },
   {
    "sourceId": "sem-tzgg",
@@ -34,12 +34,12 @@
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
-   "count": 7
+   "count": 13
   },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理与光电工程学院·通知公告",
-   "count": 4
+   "count": 13
   }
  ],
  "units": [
@@ -57,15 +57,7 @@
    "sources": [
     "化学与材料工程学院·通知公告"
    ],
-   "count": 11
-  },
-  {
-   "id": "资源环境与旅游学院",
-   "name": "资源环境与旅游学院",
-   "sources": [
-    "资源环境与旅游学院·通知公告"
-   ],
-   "count": 10
+   "count": 13
   },
   {
    "id": "生命科学学院",
@@ -73,7 +65,31 @@
    "sources": [
     "生命科学学院·通知公告"
    ],
-   "count": 7
+   "count": 13
+  },
+  {
+   "id": "物理与光电工程学院",
+   "name": "物理与光电工程学院",
+   "sources": [
+    "物理与光电工程学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "资源环境与旅游学院",
+   "name": "资源环境与旅游学院",
+   "sources": [
+    "资源环境与旅游学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "文学院",
+   "name": "文学院",
+   "sources": [
+    "文学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "教务",
@@ -82,22 +98,6 @@
     "教务·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "物理与光电工程学院",
-   "name": "物理与光电工程学院",
-   "sources": [
-    "物理与光电工程学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "文学院",
-   "name": "文学院",
-   "sources": [
-    "文学院·通知公告"
-   ],
-   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -147,64 +147,64 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T20:27:11.285Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:10:59.856Z",
+   "lastSuccessAt": "2026-12-31T20:10:59.856Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 44
   },
   "env-tzgg": {
    "name": "资源环境与旅游学院·通知公告",
-   "checkedAt": "2026-12-29T20:27:10.445Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:10:58.241Z",
+   "lastSuccessAt": "2026-12-31T20:10:58.241Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
   },
   "chem-tzgg": {
    "name": "化学与材料工程学院·通知公告",
-   "checkedAt": "2026-12-29T20:27:10.445Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:10:58.241Z",
+   "lastSuccessAt": "2026-12-31T20:10:58.241Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "sem-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-29T20:27:10.445Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:10:58.241Z",
+   "lastSuccessAt": "2026-12-31T20:10:58.241Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 67
   },
   "literature-tzgg": {
    "name": "文学院·通知公告",
-   "checkedAt": "2026-12-29T20:27:10.445Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:10:58.241Z",
+   "lastSuccessAt": "2026-12-31T20:10:58.241Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 60
   },
   "physics-tzgg": {
    "name": "物理与光电工程学院·通知公告",
-   "checkedAt": "2026-12-29T20:27:10.445Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:10:58.241Z",
+   "lastSuccessAt": "2026-12-31T20:10:58.241Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-29T20:27:10.445Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:10:58.241Z",
+   "lastSuccessAt": "2026-12-31T20:10:58.241Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
  "items": [
   {
-   "id": "35e1575daa8f93ba",
+   "id": "5bfd11161c60d3bc",
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
    "school": "4111010028",
@@ -215,7 +215,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "文学院"
   },
   {
@@ -230,7 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:18.173Z",
+   "firstSeenAt": "2026-12-28T11:14:15.098Z",
    "unit": "教务"
   },
   {
@@ -244,8 +244,18 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2027年度实验室开放基金项目（开放探索类）申报汇总表.xls",
+     "url": "https://hxx.cnu.edu.cn/docs//2026-12/6d86dfbbb5ca4db5b1d64ce13479196a.xls"
+    },
+    {
+     "name": "2027年度实验室开放基金项目（专题研究类）申报汇总表.xlsx",
+     "url": "https://hxx.cnu.edu.cn/docs//2026-11/e2f6c4bcf30e41098111b1f75b5aefcb.xlsx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "化学与材料工程学院"
   },
   {
@@ -260,7 +270,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "资源环境与旅游学院"
   },
   {
@@ -275,11 +285,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:18.173Z",
+   "firstSeenAt": "2026-12-28T11:14:15.098Z",
    "unit": "教务"
   },
   {
-   "id": "2159d8dcaee490be",
+   "id": "2d4bc28fdbcf174c",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -289,13 +299,12 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-10-26",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
-   "id": "8321dc863898a38a",
+   "id": "7b4fac0e46e85f75",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -306,11 +315,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
-   "id": "ef32090eb4b4429d",
+   "id": "44bd5301444e02a5",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -321,11 +330,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
-   "id": "f3ce6a4d3d689d5b",
+   "id": "e56a1986f1dcca3f",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -335,9 +344,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-10-13",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
@@ -352,11 +360,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:18.173Z",
+   "firstSeenAt": "2026-12-28T11:14:15.098Z",
    "unit": "教务"
   },
   {
-   "id": "8372e66c1cfeed20",
+   "id": "fc9050b92084ea84",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -367,11 +375,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
-   "id": "c7b0dd30ecdd3ed1",
+   "id": "f41199ea96f89530",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -382,11 +390,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
-   "id": "7134e34b068b893f",
+   "id": "8c3d1102bdee6650",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -397,11 +405,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
-   "id": "234b68d32e66e4b8",
+   "id": "b859a69a7768b8a7",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -412,7 +420,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
@@ -427,9 +435,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:18.173Z",
-   "unit": "教务",
-   "deadline": "2026-09-11"
+   "firstSeenAt": "2026-12-28T11:14:15.098Z",
+   "unit": "教务"
   },
   {
    "id": "64256d04700aa8f5",
@@ -443,7 +450,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "生命科学学院"
   },
   {
@@ -457,12 +464,26 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "化学系推荐优秀应届本科毕业生免试攻读2027年硕士研究生工作办法.pdf",
+     "url": "https://hxx.cnu.edu.cn/docs//2026-09/4829093f6240445f8957a2a501705a06.pdf"
+    },
+    {
+     "name": "附件8：诚信承诺书.docx",
+     "url": "https://hxx.cnu.edu.cn/docs//2026-09/229e437e197b4e368bf44ca0a9c828e8.docx"
+    },
+    {
+     "name": "化学系推免生申请书.doc",
+     "url": "https://hxx.cnu.edu.cn/docs//2026-09/a40c62069e53445ab94b5aa99a229e0e.doc"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "化学与材料工程学院"
   },
   {
-   "id": "73057f096f344d8e",
+   "id": "11b888cc05126a39",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -473,8 +494,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "97fcf5b5d61d73f4",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4111010028",
+   "title": "物理系学生申请免试攻读硕士学位研究生提交材料要求",
+   "url": "javascript:void(0);",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "934f6876e4325b51",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4111010028",
+   "title": "物理系推荐优秀应届本科毕业生免试攻读硕士学位研究生奖励加分审核认定办法",
+   "url": "javascript:void(0);",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "b17633b0cc93ac8c",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4111010028",
+   "title": "物理系推荐优秀应届本科毕业生免试攻读2027年硕士学位研究生工作办法",
+   "url": "javascript:void(0);",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "物理与光电工程学院"
   },
   {
    "id": "8d85470e13e3e0d8",
@@ -488,23 +554,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "生命科学学院"
-  },
-  {
-   "id": "97fcf5b5d61d73f4",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与光电工程学院·通知公告",
-   "school": "4111010028",
-   "title": "物理系推荐优秀应届本科毕业生免试攻读2027年硕士学位研究生工作办法",
-   "url": "javascript:void(0);",
-   "date": "2026-09-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
-   "unit": "物理与光电工程学院"
   },
   {
    "id": "757b3345faadf225",
@@ -518,7 +569,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "物理与光电工程学院"
   },
   {
@@ -533,11 +584,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "物理与光电工程学院"
   },
   {
-   "id": "3cd8ab57e89b3a64",
+   "id": "1a99fea0d49c8340",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -548,7 +599,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
@@ -563,7 +614,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "资源环境与旅游学院"
   },
   {
@@ -578,7 +629,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "资源环境与旅游学院"
   },
   {
@@ -593,7 +644,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "资源环境与旅游学院"
   },
   {
@@ -608,7 +659,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "化学与材料工程学院"
   },
   {
@@ -622,8 +673,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026首都师范大学本科生转专业审核汇总表.xlsx",
+     "url": "https://hxx.cnu.edu.cn/docs//2026-04/3609502ede2a495e9b752b6036ddcd3d.xlsx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "化学与材料工程学院"
   },
   {
@@ -638,7 +695,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "资源环境与旅游学院"
   },
   {
@@ -653,11 +710,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "生命科学学院"
   },
   {
-   "id": "62ccfa42979cc286",
+   "id": "4db1d848eeedda1a",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -668,7 +725,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
@@ -682,8 +739,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "本科生申请转专业考核结果20260416.xls",
+     "url": "https://hxx.cnu.edu.cn/docs//2026-04/22102e5950d74b75aa092b1e3232ef05.xls"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "化学与材料工程学院"
   },
   {
@@ -698,7 +761,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "生命科学学院"
   },
   {
@@ -706,17 +769,66 @@
    "sourceId": "env-tzgg",
    "sourceName": "资源环境与旅游学院·通知公告",
    "school": "4111010028",
+   "title": "资源环境与旅游学院2026年本科生转专业遴选工作办法",
+   "url": "javascript:void(0);",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "资源环境与旅游学院"
+  },
+  {
+   "id": "f6ee84b5f217c2d3",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4111010028",
+   "title": "化学系2026年度本科生转专业工作方案",
+   "url": "https://hxx.cnu.edu.cn/tzgg/ec4cbd6b3dd043f88bbec963b6f38cc3.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "化学系2026年转专业工作方案 .pdf",
+     "url": "https://hxx.cnu.edu.cn/docs//2026-04/8f38c5c8479d404294cd4e93644de5ab.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "04efcdf1ada991ff",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4111010028",
+   "title": "物理系物理学（师范）专业2026年本科生转专业工作方案",
+   "url": "javascript:void(0);",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "6d575998996117cf",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4111010028",
    "title": "物理系光电信息科学与工程专业2026年本科生转专业工作方案",
    "url": "javascript:void(0);",
    "date": "2026-04-08",
    "tag": null,
    "category": null,
-   "alsoIn": [
-    "物理与光电工程学院·通知公告"
-   ],
+   "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
-   "unit": "资源环境与旅游学院"
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "物理与光电工程学院"
   },
   {
    "id": "8cae221eb5dfe401",
@@ -730,26 +842,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "生命科学学院"
   },
   {
-   "id": "f6ee84b5f217c2d3",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料工程学院·通知公告",
-   "school": "4111010028",
-   "title": "化学系2026年度本科生转专业工作方案",
-   "url": "https://hxx.cnu.edu.cn/tzgg/ec4cbd6b3dd043f88bbec963b6f38cc3.htm",
-   "date": "2026-04-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
-   "unit": "化学与材料工程学院"
-  },
-  {
-   "id": "232d62e1ab5fefa7",
+   "id": "73117fae8eaf6998",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -760,7 +857,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
@@ -775,11 +872,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "资源环境与旅游学院"
   },
   {
-   "id": "999659511c40632f",
+   "id": "9d9ce6570953189c",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -790,7 +887,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
@@ -804,8 +901,30 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：中科先行奖学金管理办法（试行）",
+     "url": "https://hxx.cnu.edu.cn/docs/2026-03/6793243f4167479aa80e64a0aa6d878d.pdf"
+    },
+    {
+     "name": "附件2：中科先行奖学金申请表-学术创新奖",
+     "url": "https://hxx.cnu.edu.cn/docs/2026-03/5b635d09777849df84277d9ca5a95237.docx"
+    },
+    {
+     "name": "附件3：中科先行奖学金申请表-专业实践奖",
+     "url": "https://hxx.cnu.edu.cn/docs/2026-03/43a55006766c43218e85be29acc8d9f0.docx"
+    },
+    {
+     "name": "附件4：中科先行奖学金（学术创新奖）汇总表",
+     "url": "https://hxx.cnu.edu.cn/docs/2026-03/e4a4ecf48c9c4cd9bc00a456f655c576.xls"
+    },
+    {
+     "name": "附件5：中科先行奖学金（专业实践奖）名单汇总表",
+     "url": "https://hxx.cnu.edu.cn/docs/2026-03/d8d439ab085046e2a6ae67af6fcf44bf.xlsx"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "化学与材料工程学院"
   },
   {
@@ -820,7 +939,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "物理与光电工程学院"
   },
   {
@@ -835,7 +954,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "资源环境与旅游学院"
   },
   {
@@ -849,12 +968,33 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年度实验室开放基金项目申报汇总表.xls",
+     "url": "https://hxx.cnu.edu.cn/docs/2025-12/feb77b8c688f4bc3be788be798a800e3.xls"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "化学与材料工程学院"
   },
   {
    "id": "cf7663c3a23ec0c3",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源环境与旅游学院·通知公告",
+   "school": "4111010028",
+   "title": "资源环境与旅游学院2025届硕士学位论文答辩会",
+   "url": "javascript:void(0);",
+   "date": "2025-11-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "资源环境与旅游学院"
+  },
+  {
+   "id": "15b4d838903ce353",
    "sourceId": "env-tzgg",
    "sourceName": "资源环境与旅游学院·通知公告",
    "school": "4111010028",
@@ -865,11 +1005,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "资源环境与旅游学院"
   },
   {
-   "id": "fc6140aa9f873a83",
+   "id": "ee9ec984a4efedb7",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -880,7 +1020,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
@@ -894,12 +1034,18 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "报名学生名单查看.xlsx",
+     "url": "https://hxx.cnu.edu.cn/docs//2025-10/cd5309612b134147b89b7c323e7c08b3.xlsx"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "化学与材料工程学院"
   },
   {
-   "id": "c62da81448809073",
+   "id": "b3fefce4f6c8b725",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -910,11 +1056,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
-   "id": "6ecd633e838fe107",
+   "id": "979f17bf2517caf5",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -925,11 +1071,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
-   "id": "893ce20278893aa7",
+   "id": "6efd951982eda902",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -939,13 +1085,12 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-10-22",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
-   "id": "d4a84a514f340093",
+   "id": "db10ef56f5a603e6",
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "school": "4111010028",
@@ -956,7 +1101,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "管理学院"
   },
   {
@@ -972,8 +1117,30 @@
    "alsoIn": [
     "文学院·通知公告"
    ],
+   "attachments": [
+    {
+     "name": "附件1：各培养单位研究生国家奖学金名额分配表（2025）.pdf",
+     "url": "https://hxx.cnu.edu.cn/docs//2025-09/454da0e925434e3aa8fbee23cf60d440.pdf"
+    },
+    {
+     "name": "附件2：普通高等学校研究生国家奖学金评审办法.pdf",
+     "url": "https://hxx.cnu.edu.cn/docs//2025-09/56c8b16b8bc14c4b97f0bca356b6466a.pdf"
+    },
+    {
+     "name": "附件3：研究生国家奖学金申请审批表.doc",
+     "url": "https://hxx.cnu.edu.cn/docs//2025-09/f5b4b913717a4a5b9b87e9d9b9d86178.doc"
+    },
+    {
+     "name": "附件4：博士研究生国家奖学金院系推荐汇总表.docx",
+     "url": "https://hxx.cnu.edu.cn/docs//2025-09/22270124780e48caa8beae02a3cf2347.docx"
+    },
+    {
+     "name": "附件5：硕士研究生国家奖学金院系推荐汇总表.docx",
+     "url": "https://hxx.cnu.edu.cn/docs//2025-09/676ae7a3bd60458c8b60651d4362fb55.docx"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "化学与材料工程学院"
   },
   {
@@ -988,7 +1155,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "生命科学学院"
   },
   {
@@ -996,17 +1163,45 @@
    "sourceId": "env-tzgg",
    "sourceName": "资源环境与旅游学院·通知公告",
    "school": "4111010028",
+   "title": "资源环境与旅游学院招募优秀应届本科毕业生参加团中央第28届、首都师范大学第25届研究生支教团工作实施细则",
+   "url": "javascript:void(0);",
+   "date": "2025-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "资源环境与旅游学院"
+  },
+  {
+   "id": "85c201f3687c3660",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4111010028",
+   "title": "物理系学生申请免试攻读硕士学位研究生提交材料要求",
+   "url": "javascript:void(0);",
+   "date": "2025-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "63b9c797994304bb",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4111010028",
    "title": "物理系推荐优秀应届本科毕业生免试攻读2026年硕士学位研究生工作办法",
    "url": "javascript:void(0);",
    "date": "2025-09-09",
    "tag": null,
    "category": null,
-   "alsoIn": [
-    "物理与光电工程学院·通知公告"
-   ],
+   "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
-   "unit": "资源环境与旅游学院"
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "物理与光电工程学院"
   },
   {
    "id": "1635945d3a6b7251",
@@ -1019,8 +1214,22 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "化学系推荐优秀应届本科毕业生免试攻读 2026年硕士研究生工作办法.pdf",
+     "url": "https://hxx.cnu.edu.cn/docs//2025-09/7f726d99443b40039d4c75b6c8714f5f.pdf"
+    },
+    {
+     "name": "诚信承诺书.docx",
+     "url": "https://hxx.cnu.edu.cn/docs//2025-09/30e5adb9c2724e37965d90182ded302b.docx"
+    },
+    {
+     "name": "化学系推免生申请书.doc",
+     "url": "https://hxx.cnu.edu.cn/docs//2025-09/8996f8bcb74b4cbdb04a7fddf88b2e1e.doc"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "化学与材料工程学院"
   },
   {
@@ -1035,8 +1244,269 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:25.785Z",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
    "unit": "生命科学学院"
+  },
+  {
+   "id": "09e52810b2695943",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源环境与旅游学院·通知公告",
+   "school": "4111010028",
+   "title": "2025届研究生学位论文答辩会信息汇总（持续更新）",
+   "url": "javascript:void(0);",
+   "date": "2025-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "资源环境与旅游学院"
+  },
+  {
+   "id": "a22a5b80342b018b",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4111010028",
+   "title": "文学院2025年“向未来”文化使者助学金获奖推荐名单公示",
+   "url": "https://chinese.cnu.edu.cn/xsgz/tzgg4/56a61b8914e445708688c36c0fc75307.htm",
+   "date": "2025-04-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "2ba0c511a82876d1",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4111010028",
+   "title": "关于2025年本科生转专业拟录取结果的公示",
+   "url": "https://smkxxy.cnu.edu.cn/tzgg3/2ce680d00e5e40e8b7e473f8bce48bc8.htm",
+   "date": "2025-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "456bf3887e5b3b87",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4111010028",
+   "title": "生命科学学院2025年本科生转专业通过院系报名资格审核名单公示",
+   "url": "https://smkxxy.cnu.edu.cn/tzgg3/f3c914d0e07442f8a05f9b69631605d6.htm",
+   "date": "2025-03-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "bd8c379d0c666858",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4111010028",
+   "title": "物理系（物理学师范专业）2025年度本科生转专业工作方案",
+   "url": "javascript:void(0);",
+   "date": "2025-03-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "a712814f02d20c9e",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4111010028",
+   "title": "生命科学学院关于2025年度本科生转专业工作的通知",
+   "url": "https://smkxxy.cnu.edu.cn/tzgg3/c87d60dc9e4a4070b6fd467ebbb3d0f1.htm",
+   "date": "2025-03-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "4b2ba61d4c0a074b",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4111010028",
+   "title": "关于2024-2025学年第二学期研究生申请学位工作安排",
+   "url": "javascript:void(0);",
+   "date": "2025-03-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "f83386a657310723",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4111010028",
+   "title": "化学系关于2025年实验室开放基金申报项目推荐名单的通知",
+   "url": "https://hxx.cnu.edu.cn/tzgg/3bfe2e5150bc4c198163d0db6e273809.htm",
+   "date": "2024-11-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "02-2025年度实验室开放基金项目申报汇总表.xls",
+     "url": "https://hxx.cnu.edu.cn/docs//2024-11/39e56c24c0a64669ba00455f31d5ab30.xls"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "4a15cd9eeaad7ce7",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4111010028",
+   "title": "首都师范大学化学系“中科先行奖学金” 评选通知",
+   "url": "https://hxx.cnu.edu.cn/tzgg/6879357f71824b74926b8877e88acd78.htm",
+   "date": "2024-11-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "f5a4013192027923",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4111010028",
+   "title": "物理系学生申请免试攻读硕士学位研究生提交材料要求",
+   "url": "javascript:void(0);",
+   "date": "2024-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "0f6a4fb2a5703777",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4111010028",
+   "title": "首都师范大学生命科学学院2025届本科生推免名单公示",
+   "url": "https://smkxxy.cnu.edu.cn/tzgg3/816144b596f643b5acb3a36fe0f9c644.htm",
+   "date": "2024-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "cb80a26874097f26",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4111010028",
+   "title": "生命科学学院推荐2025届优秀应届本科毕业生免试攻读研究生工作的办法",
+   "url": "https://smkxxy.cnu.edu.cn/tzgg3/51a8add3401046c0ba9ab7f2d00b9a8e.htm",
+   "date": "2024-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "3eebbad65d00d70c",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源环境与旅游学院·通知公告",
+   "school": "4111010028",
+   "title": "2024届研究生学位论文答辩会信息汇总（持续更新）",
+   "url": "javascript:void(0);",
+   "date": "2024-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "资源环境与旅游学院"
+  },
+  {
+   "id": "c1daa88373eba8af",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4111010028",
+   "title": "关于2024年本科生转专业拟录取结果的公示",
+   "url": "https://smkxxy.cnu.edu.cn/tzgg3/c2f0e006345c4598a2fe23baa81eb092.htm",
+   "date": "2024-04-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "059fcff6ead63d59",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4111010028",
+   "title": "文学院关于开展“2024年校长奖学金”评选工作的通知（研究生）",
+   "url": "https://chinese.cnu.edu.cn/xsgz/tzgg4/559e272b77e741a898a55865e57800f7.htm",
+   "date": "2024-03-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "69c3fa89e6329faa",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4111010028",
+   "title": "关于开展2023年研究生国家奖学金评选工作的通知",
+   "url": "https://chinese.cnu.edu.cn/xsgz/tzgg4/ef2a49dcd3614a75909781104516ee2d.htm",
+   "date": "2023-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "7e1eddfaf7ee8124",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4111010028",
+   "title": "文学院关于选拔推荐2021届支教保研候选人的通知",
+   "url": "https://chinese.cnu.edu.cn/xsgz/tzgg4/5b6d8fc5c0294747892868623ddf3752.htm",
+   "date": "2020-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:10:58.289Z",
+   "unit": "文学院"
   }
  ]
 }

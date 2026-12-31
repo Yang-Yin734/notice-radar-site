@@ -3,88 +3,53 @@
  "name": "广东海洋大学",
  "province": "广东省",
  "city": "湛江市",
- "generatedAt": "2026-12-31T12:40:49.482Z",
- "total": 50,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 9,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 12
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "count": 13
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "count": 14
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "count": 5
+   "count": 9
   }
  ],
  "units": [
-  {
-   "id": "文学与新闻传播学院",
-   "name": "文学与新闻传播学院",
-   "sources": [
-    "文学与新闻传播学院·通知公告"
-   ],
-   "count": 14
-  },
-  {
-   "id": "电子与信息工程学院",
-   "name": "电子与信息工程学院",
-   "sources": [
-    "电子与信息工程学院·通知公告"
-   ],
-   "count": 13
-  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 12
+   "count": 9
   },
   {
    "id": "材料科学与工程学院",
    "name": "材料科学与工程学院",
-   "sources": [
-    "材料科学与工程学院·通知公告"
-   ],
-   "count": 5
+   "sources": [],
+   "count": 0
   },
   {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 4
+   "id": "电子与信息工程学院",
+   "name": "电子与信息工程学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "经济学院",
    "name": "经济学院",
-   "sources": [
-    "经济学院·通知公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "文学与新闻传播学院",
+   "name": "文学与新闻传播学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -177,57 +142,6 @@
  },
  "items": [
   {
-   "id": "3dbb8173c8dd206b",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144010566",
-   "title": "关于同意学生吴文羲、黄歆迪转专业的公示",
-   "url": "https://jwc.gdou.edu.cn/info/1151/13574.htm",
-   "date": "2026-12-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T08:30:40.580Z",
-   "unit": "教务"
-  },
-  {
-   "id": "122b99537c41bc9e",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4144010566",
-   "title": "外国语学院关于2025-2026学年第2学期班主任工作考核情况的公示",
-   "url": "https://wgyxy.gdou.edu.cn/info/1077/6266.htm",
-   "date": "2026-12-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "附件：外国语学院2025-2026学年第2学期班主任考评汇总表.xlsx",
-     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=BCBEE97B603CE8810246D3566BDFC33F"
-    }
-   ],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T08:29:37.101Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "3e3c8188310aec53",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4144010566",
-   "title": "电子与信息工程学院2025-2026学年第二学期班主任工作考评结果公示",
-   "url": "https://dxxy.gdou.edu.cn/info/1053/8912.htm",
-   "date": "2026-12-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-25T08:26:44.555Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
    "id": "3e9ae40336d82ba1",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -239,7 +153,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-25T08:26:38.669Z",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
    "unit": "教务"
   },
   {
@@ -254,23 +168,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-22T08:28:17.665Z",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
    "unit": "教务"
-  },
-  {
-   "id": "0d3d233f1dd03662",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "2026年度广东省本科教育教学改革研究项目拟推荐对象公示",
-   "url": "https://wxy.gdou.edu.cn/info/1017/6553.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T02:26:17.853Z",
-   "unit": "文学与新闻传播学院"
   },
   {
    "id": "33bb1dae3617dfb6",
@@ -284,69 +183,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:18.270Z",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
    "unit": "教务"
-  },
-  {
-   "id": "97b4fe4ece1ac15e",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "2026级中国语言文学学科跨专业拔尖创新人才实验班选拔拟录取结果公示",
-   "url": "https://wxy.gdou.edu.cn/info/1017/6373.htm",
-   "date": "2026-11-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "文学与新闻传播学院"
-  },
-  {
-   "id": "f5c4f48b65124fd3",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4144010566",
-   "title": "电子与信息工程学院2026年学生创新团队立项申报和考核验收评审结果公示",
-   "url": "https://dxxy.gdou.edu.cn/info/1053/8612.htm",
-   "date": "2026-11-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-14",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "e4a003f4e717753e",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "文学与新闻传播学院2025～2026学年优秀学生奖学金拟获奖名单公示",
-   "url": "https://wxy.gdou.edu.cn/info/1017/6233.htm",
-   "date": "2026-10-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "文学与新闻传播学院"
-  },
-  {
-   "id": "3a4d3f2e398ae4c1",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "文学与新闻传播学院2025-2026学年国家励志奖学金名单公示",
-   "url": "https://wxy.gdou.edu.cn/info/1017/6113.htm",
-   "date": "2026-10-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "文学与新闻传播学院"
   },
   {
    "id": "8a9efab85b60ae31",
@@ -360,143 +198,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:18.270Z",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
    "unit": "教务"
-  },
-  {
-   "id": "9bc49ceb02335d65",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "2027年“新闻与传播”招生考试参考书目",
-   "url": "https://wxy.gdou.edu.cn/info/1017/6053.htm",
-   "date": "2026-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "文学与新闻传播学院"
-  },
-  {
-   "id": "afb34f502f42f401",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4144010566",
-   "title": "经济学院2027年硕士研究生初试及复试科目考试大纲",
-   "url": "https://jjxy.gdou.edu.cn/info/1149/7062.htm",
-   "date": "2026-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "b61abe9fa30173c0",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "广东海洋大学2027年全国硕士研究生招生考试初试自命题科目考试大纲（“新闻与传播”专硕）",
-   "url": "https://wxy.gdou.edu.cn/info/1017/6063.htm",
-   "date": "2026-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "文学与新闻传播学院"
-  },
-  {
-   "id": "75cd36784398583d",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "2026年度学校研究生奖助学金评审拟推荐名单公示",
-   "url": "https://wxy.gdou.edu.cn/info/1017/6033.htm",
-   "date": "2026-09-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "文学与新闻传播学院"
-  },
-  {
-   "id": "77de1dfd2f1e622b",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "广东海洋大学文学与新闻传播学院2026年研究生国家奖学金拟推荐名单公示",
-   "url": "https://wxy.gdou.edu.cn/info/1017/6023.htm",
-   "date": "2026-09-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "文学与新闻传播学院"
-  },
-  {
-   "id": "7d98b628919c11ee",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "广东海洋大学文学与新闻传播学院2025-2026学年度研究生综合测评结果公示",
-   "url": "https://wxy.gdou.edu.cn/info/1017/6043.htm",
-   "date": "2026-09-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "文学与新闻传播学院"
-  },
-  {
-   "id": "5b64ce00fdf88f04",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4144010566",
-   "title": "经济学院2026年硕士研究生初试及复试科目考试大纲",
-   "url": "https://jjxy.gdou.edu.cn/info/1149/5013.htm",
-   "date": "2026-09-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "694adac939586037",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "文学与新闻传播学院2025-2026学年国家奖学金名单公示",
-   "url": "https://wxy.gdou.edu.cn/info/1017/5993.htm",
-   "date": "2026-09-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "文学与新闻传播学院"
-  },
-  {
-   "id": "f90b9150b1c8820d",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "文学与新闻传播学院2025～2026学年第二学期班主任工作考核结果公示",
-   "url": "https://wxy.gdou.edu.cn/info/1017/6003.htm",
-   "date": "2026-09-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "文学与新闻传播学院"
   },
   {
    "id": "3472bed66f3c857c",
@@ -510,23 +213,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:18.270Z",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
    "unit": "教务"
-  },
-  {
-   "id": "cdce0ebffd389bf1",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "文学与新闻传播学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则",
-   "url": "https://wxy.gdou.edu.cn/info/1017/5833.htm",
-   "date": "2026-08-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "文学与新闻传播学院"
   },
   {
    "id": "bf96a2b9715b3196",
@@ -540,7 +228,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:18.270Z",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
    "unit": "教务"
   },
   {
@@ -555,38 +243,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:18.270Z",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
    "unit": "教务"
-  },
-  {
-   "id": "20d0712ffd6e65e9",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "4144010566",
-   "title": "广东海洋大学材料科学与工程学院 2025年度优秀班主任公示",
-   "url": "https://www.gdou.edu.cn/clxy/info/1047/1606.htm",
-   "date": "2026-07-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "cac4003be99c8084",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "文传学院2025年度十佳辅导员、十佳班主任和优秀班主任拟推荐候选人名单公示",
-   "url": "https://wxy.gdou.edu.cn/info/1017/5811.htm",
-   "date": "2026-07-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "文学与新闻传播学院"
   },
   {
    "id": "c22fe70edf66a0b3",
@@ -600,7 +258,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:18.270Z",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
    "unit": "教务"
   },
   {
@@ -615,368 +273,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:18.270Z",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
    "unit": "教务"
-  },
-  {
-   "id": "d5eb189ddbe7713c",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4144010566",
-   "title": "电子与信息工程学院2026年申请转专业转入学生考核及录取公示",
-   "url": "https://dxxy.gdou.edu.cn/info/1053/8065.htm",
-   "date": "2026-06-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-06-15",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "d7d61e9565f9d73f",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4144010566",
-   "title": "2026年校级教学名师拟推荐对象公示",
-   "url": "https://wxy.gdou.edu.cn/info/1017/5742.htm",
-   "date": "2026-06-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T02:27:52.158Z",
-   "unit": "文学与新闻传播学院"
-  },
-  {
-   "id": "9393e33c2a0e4948",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144010566",
-   "title": "关于2026届毕业生毕业资格及学士学位授予资格初审结果的公示",
-   "url": "https://jwc.gdou.edu.cn/info/1151/11825.htm",
-   "date": "2026-06-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:18.270Z",
-   "unit": "教务"
-  },
-  {
-   "id": "21842aa99cfade07",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144010566",
-   "title": "关于拟对满昊等6名学生变更学籍信息的公示",
-   "url": "https://jwc.gdou.edu.cn/info/1151/11763.htm",
-   "date": "2026-05-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:18.270Z",
-   "unit": "教务"
-  },
-  {
-   "id": "bea24b3446879bdf",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "4144010566",
-   "title": "材料科学与工程学院2026年“双师双能型”及具有工程背景、行业背景教师认定申请名单公示",
-   "url": "https://www.gdou.edu.cn/clxy/info/1047/1603.htm",
-   "date": "2026-05-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "93102ef853228895",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4144010566",
-   "title": "电子与信息工程学院2026年转专业申请转出学生审核结果公示",
-   "url": "https://dxxy.gdou.edu.cn/info/1053/7981.htm",
-   "date": "2026-05-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-05-21",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "18feb0e1c6dbab72",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4144010566",
-   "title": "电子与信息工程学院2026年本科学生转专业遴选实施细则",
-   "url": "https://dxxy.gdou.edu.cn/info/1053/7933.htm",
-   "date": "2026-04-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "d773b06a75e4105f",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "4144010566",
-   "title": "材料科学与工程学院2026年硕士研究生招生调剂复试成绩及拟录取名单公示（第四批）",
-   "url": "https://www.gdou.edu.cn/clxy/info/1047/1178.htm",
-   "date": "2026-04-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-04-29",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "f1ffe19e62573503",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "4144010566",
-   "title": "材料科学与工程学院2026年硕士研究生招生调剂复试成绩及拟录取名单公示（第三批）",
-   "url": "https://www.gdou.edu.cn/clxy/info/1047/1179.htm",
-   "date": "2026-04-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-04-22",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "d613f8e0b87e43b3",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4144010566",
-   "title": "电子与信息工程学院2025—2026学年春季学期拟获国家助学金学生名单公示",
-   "url": "https://dxxy.gdou.edu.cn/info/1053/7902.htm",
-   "date": "2026-04-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "ed5ea972e47ee844",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4144010566",
-   "title": "电子与信息工程学院2026年硕士研究生招生调剂复试成绩及录取情况（第一批）",
-   "url": "https://dxxy.gdou.edu.cn/info/1053/7891.htm",
-   "date": "2026-04-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "eada468dba4b3ebb",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4144010566",
-   "title": "广东海洋大学2026年全国大学生英语竞赛（初赛）考场安排",
-   "url": "https://wgyxy.gdou.edu.cn/info/1077/5497.htm",
-   "date": "2026-04-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "2026年全国大学生英语竞赛（B类）考场安排表：湖光校区考点.doc",
-     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=C15EDF11F0C2FDF1BCFCEA791C53D54A"
-    },
-    {
-     "name": "2026年全国大学生英语竞赛（C类）考场安排表：湖光校区考点.doc",
-     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=9B7B90A3CA49613999B7A21A74F4C2FB"
-    },
-    {
-     "name": "2026年全国大学生英语竞赛（C类）考场安排表：海滨校区考点.doc",
-     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=C064A882EFE8A5DC9B5FDCF367EE8CCC"
-    },
-    {
-     "name": "2026年全国大学生英语竞赛（C类）考场安排表：阳江校区考点.docx",
-     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=30082266B653FBE20D7D46A808835C04"
-    }
-   ],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T04:28:29.020Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "bf070dded4ceaa4a",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4144010566",
-   "title": "电子与信息工程学院2025-2026学年第一学期班主任工作考评结果公示",
-   "url": "https://dxxy.gdou.edu.cn/info/1053/7882.htm",
-   "date": "2026-04-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "62504c292a60b10e",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "4144010566",
-   "title": "材料科学与工程学院2026年硕士研究生招生第一志愿考生拟录取结果公示",
-   "url": "https://www.gdou.edu.cn/clxy/info/1047/1183.htm",
-   "date": "2026-03-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
-   "id": "aab9eb2c18cea1f4",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4144010566",
-   "title": "电子与信息工程学院2026年硕士研究生第一志愿考生复试结果公示",
-   "url": "https://dxxy.gdou.edu.cn/info/1053/7841.htm",
-   "date": "2026-03-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "3ac9023953ceb21a",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4144010566",
-   "title": "兴教楼及博文楼B栋部分实验室监控设备安装工程验收公示",
-   "url": "https://wgyxy.gdou.edu.cn/info/1077/5435.htm",
-   "date": "2026-03-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T04:28:29.020Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "857845a8bd71aace",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4144010566",
-   "title": "关于组织我校学生参加2026年全国大学生英语竞赛（NECCS）的通知",
-   "url": "https://wgyxy.gdou.edu.cn/info/1077/5427.htm",
-   "date": "2026-03-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "2026年全国大学生英语竞赛(NECCS)通知及报名表（海滨校区考点）.doc",
-     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=8345A2B49FBD3E8AC86A17C5147A7FD9"
-    },
-    {
-     "name": "2026年全国大学生英语竞赛(NECCS)通知及报名表（湖光校区考点）.doc",
-     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=4BDD1B07B07EE8E626BFAC419664BEA8"
-    },
-    {
-     "name": "2026年全国大学生英语竞赛(NECCS)通知及报名表（阳江校区考点）.doc",
-     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=5EE14048ACC1DD94C485F30143AA647D"
-    },
-    {
-     "name": "2022年全国大学生英语竞赛试卷、答题纸、答案.rar",
-     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=E3D0299E964677B980BAC7B02E68C288"
-    },
-    {
-     "name": "2021年全国大学生英语竞赛试卷、答题纸、答案.rar",
-     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=7F307CCF16BFE00409405F4E94798F28"
-    }
-   ],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T06:28:22.625Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "4109d0154af60358",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4144010566",
-   "title": "电子与信息工程学院卓越人才培养及创新创业竞赛资助管理办法（试行）",
-   "url": "https://dxxy.gdou.edu.cn/info/1053/7585.htm",
-   "date": "2025-12-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "ae50f4e5cac6fe21",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4144010566",
-   "title": "关于电子与信息工程学院2024-2025学年先进集体、先进个人拟获评名单及“十佳大学生”“十佳班集体”候选推荐的公示",
-   "url": "https://dxxy.gdou.edu.cn/info/1053/7574.htm",
-   "date": "2025-11-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "56642d5585205cf3",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4144010566",
-   "title": "电子与信息工程学院2025年学生创新团队立项申报和考核验收评审结果公示",
-   "url": "https://dxxy.gdou.edu.cn/info/1053/7521.htm",
-   "date": "2025-11-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-11-10",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "a27c5b7cc43ea257",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4144010566",
-   "title": "电子与信息工程学院2025年国家奖学金初审名单公示",
-   "url": "https://dxxy.gdou.edu.cn/info/1053/7441.htm",
-   "date": "2025-09-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:03.791Z",
-   "unit": "电子与信息工程学院"
   }
  ]
 }

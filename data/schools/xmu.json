@@ -3,23 +3,18 @@
  "name": "厦门大学",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-31T12:42:29.594Z",
- "total": 60,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 79,
  "bySource": [
-  {
-   "sourceId": "pharm-tzgg",
-   "sourceName": "药学院·通知公告",
-   "count": 1
-  },
   {
    "sourceId": "history-tzgg",
    "sourceName": "历史与文化遗产学院·通知公告",
-   "count": 10
+   "count": 8
   },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 28
+   "count": 27
   },
   {
    "sourceId": "journalism-tzgg",
@@ -29,7 +24,22 @@
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 7
+   "count": 6
+  },
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "auto-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "count": 15
   }
  ],
  "units": [
@@ -39,7 +49,15 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 28
+   "count": 27
+  },
+  {
+   "id": "建筑与土木工程学院",
+   "name": "建筑与土木工程学院",
+   "sources": [
+    "建筑与土木工程学院·通知公告"
+   ],
+   "count": 15
   },
   {
    "id": "新闻传播学院",
@@ -55,7 +73,7 @@
    "sources": [
     "历史与文化遗产学院·通知公告"
    ],
-   "count": 10
+   "count": 8
   },
   {
    "id": "法学院",
@@ -63,7 +81,15 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 7
+   "count": 6
+  },
+  {
+   "id": "航空航天学院",
+   "name": "航空航天学院",
+   "sources": [
+    "航空航天学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "药学院",
@@ -71,19 +97,7 @@
    "sources": [
     "药学院·通知公告"
    ],
-   "count": 1
-  },
-  {
-   "id": "航空航天学院",
-   "name": "航空航天学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "建筑与土木工程学院",
-   "name": "建筑与土木工程学院",
-   "sources": [],
-   "count": 0
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -133,79 +147,62 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-29T20:24:56.686Z",
-   "lastSuccessAt": "2026-12-10T06:19:56.868Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:09:10.467Z",
+   "lastSuccessAt": "2026-12-31T20:09:10.467Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "journalism-tzgg": {
    "name": "新闻传播学院·通知公告",
-   "checkedAt": "2026-12-29T20:24:55.772Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:09:08.056Z",
+   "lastSuccessAt": "2026-12-31T20:09:08.056Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-29T20:24:55.772Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:09:08.056Z",
+   "lastSuccessAt": "2026-12-31T20:09:08.056Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "history-tzgg": {
    "name": "历史与文化遗产学院·通知公告",
-   "checkedAt": "2026-12-29T20:24:55.772Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:09:08.056Z",
+   "lastSuccessAt": "2026-12-31T20:09:08.056Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "pharm-tzgg": {
    "name": "药学院·通知公告",
-   "checkedAt": "2026-12-29T20:24:55.772Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:09:08.056Z",
+   "lastSuccessAt": "2026-12-31T20:09:08.056Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "auto-tzgg": {
    "name": "航空航天学院·通知公告",
-   "checkedAt": "2026-12-29T20:24:55.772Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:09:08.056Z",
+   "lastSuccessAt": "2026-12-31T20:09:08.056Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "arch-tzgg": {
    "name": "建筑与土木工程学院·通知公告",
-   "checkedAt": "2026-12-29T20:24:55.772Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:09:08.056Z",
+   "lastSuccessAt": "2026-12-31T20:09:08.056Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
-  {
-   "id": "c7182410b9235679",
-   "sourceId": "pharm-tzgg",
-   "sourceName": "药学院·通知公告",
-   "school": "xmu",
-   "title": "关于2027年寒假新加坡国立大学寒假访学项目的报名通知",
-   "url": "https://pharm.xmu.edu.cn/info/1047/113841.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-01-06",
-   "actionUrl": "http://10.26.2.94:99/jsyy/",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T10:34:34.579Z",
-   "unit": "药学院"
-  },
   {
    "id": "b8edb516d550582d",
    "sourceId": "history-tzgg",
@@ -218,7 +215,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T04:31:24.573Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "历史与文化遗产学院"
   },
   {
@@ -233,22 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-25T02:30:55.705Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "ee3f3123c266de1f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "xmu",
-   "title": "关于福建省高等教育学会2026年度高等教育科学研究实验室研究专项课题推荐名单的公示",
-   "url": "https://jwc.xmu.edu.cn/info/1941/70282.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T10:32:25.507Z",
+   "firstSeenAt": "2026-12-31T20:09:10.516Z",
    "unit": "教务处"
   },
   {
@@ -264,7 +246,7 @@
    "alsoIn": [],
    "deadline": "2027-03-28",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-23T02:32:33.147Z",
+   "firstSeenAt": "2026-12-31T20:09:10.516Z",
    "unit": "教务处"
   },
   {
@@ -279,8 +261,23 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2027-01-08",
+   "attachments": [
+    {
+     "name": "附件1：本科学生选课系统操作指南.pdf",
+     "url": "https://jwc.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1850577293&wbfileid=3E016A2FB727D5B378523606E25677F6"
+    },
+    {
+     "name": "附件2.2026-2027学年春季学期体育课选课注意事项.doc",
+     "url": "https://jwc.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1850577293&wbfileid=67D0B1AD471E3FAEA01463D313D59CBC"
+    },
+    {
+     "name": "附件3.各学院教学秘书联系方式.xlsx",
+     "url": "https://jwc.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1850577293&wbfileid=F2A4DE2DC61423FBDFBC4D46E369C6A9"
+    }
+   ],
+   "actionUrl": "https://jwc.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1850577293&wbfileid=3E016A2FB727D5B378523606E25677F6",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T02:31:35.538Z",
+   "firstSeenAt": "2026-12-31T20:09:10.516Z",
    "unit": "教务处"
   },
   {
@@ -294,24 +291,19 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：2026-2027学年第二学期厦门大学派往境内高校交流本科生名单.xlsx",
+     "url": "https://jwc.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1850577293&wbfileid=75941FE4906ADE69E3B25ADF0BE29CE2"
+    },
+    {
+     "name": "附件2：2026-2027学年第二学期境内高校派往厦门大学交流本科生名单.xlsx",
+     "url": "https://jwc.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1850577293&wbfileid=1F63BBFDF757D93D5BE8FE9889DEA651"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T02:31:35.538Z",
+   "firstSeenAt": "2026-12-31T20:09:10.516Z",
    "unit": "教务处"
-  },
-  {
-   "id": "1b3b97d5963bc88a",
-   "sourceId": "history-tzgg",
-   "sourceName": "历史与文化遗产学院·通知公告",
-   "school": "xmu",
-   "title": "历史与文化遗产学院关于2026年福建省研究生优秀学位论文推荐名单的公示",
-   "url": "https://history.xmu.edu.cn/info/1251/31172.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-16T02:33:00.656Z",
-   "unit": "历史与文化遗产学院"
   },
   {
    "id": "dec89f94b6717dde",
@@ -325,7 +317,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:29.829Z",
+   "firstSeenAt": "2026-12-31T20:09:10.516Z",
    "unit": "教务处"
   },
   {
@@ -354,8 +346,26 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "1厦门大学家庭经济困难学生认定和资助工作实施暂行办法（2019年修订）（厦大学〔2019〕45号）.pdf",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=340182B64144F1F741FA4F24B98A157B"
+    },
+    {
+     "name": "2厦门大学2026-2027学年各资助项目详细情况（资助标准、申请条件、报送材料要求、简介）.docx",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=D00F17B51C94E932F7E6487A12793ECB"
+    },
+    {
+     "name": "3申请材料.zip",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=855E179B9FA3F5856065087265E31F8B"
+    },
+    {
+     "name": "4感谢信撰写指南（2026年修订）.docx",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=18AEEF8154912F47DB560A823FDB6221"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "新闻传播学院"
   },
   {
@@ -385,7 +395,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "法学院"
   },
   {
@@ -399,8 +409,26 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "1.厦门大学“吴宣恭科研奖学金”论文评价指标体系表_.pdf",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=5CC7F273167EB03BCFFF0DDC51E09399"
+    },
+    {
+     "name": "2.厦门大学“吴宣恭科研奖学金”推荐名单汇总表.xlsx",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=7DFCD3584543F803D8F5B36DE32DFF08"
+    },
+    {
+     "name": "3.厦门大学“吴宣恭科研奖学金”申请表.docx",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=C45FE6D3EBA0471B0A74E1391AAC170B"
+    },
+    {
+     "name": "4.厦门大学“吴宣恭科研奖学金”评审办法.docx",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=733B56D3E5355F1DAD6A44FFF5A33DA2"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "新闻传播学院"
   },
   {
@@ -435,19 +463,19 @@
    "unit": "教务处"
   },
   {
-   "id": "4e1db201e58abbca",
-   "sourceId": "history-tzgg",
-   "sourceName": "历史与文化遗产学院·通知公告",
+   "id": "fb597c1f988e9e58",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
    "school": "xmu",
-   "title": "历史与文化遗产学院2026年下半年本科生优秀学生奖学金评奖结果公示",
-   "url": "https://history.xmu.edu.cn/info/1251/30982.htm",
-   "date": "2026-11-18",
+   "title": "关于征集2027年大学生创新训练计划教师科研课题项目的通知",
+   "url": "https://jwc.xmu.edu.cn/info/1951/70022.htm",
+   "date": "2026-11-16",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
-   "unit": "历史与文化遗产学院"
+   "tier": "digest",
+   "firstSeenAt": "2026-11-21T03:33:33.093Z",
+   "unit": "教务处"
   },
   {
    "id": "c86bfc19895267b7",
@@ -461,21 +489,6 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-11-21T03:33:33.093Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "fb597c1f988e9e58",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "xmu",
-   "title": "关于征集2027年大学生创新训练计划教师科研课题项目的通知",
-   "url": "https://jwc.xmu.edu.cn/info/1951/70022.htm",
-   "date": "2026-11-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
    "firstSeenAt": "2026-11-21T03:33:33.093Z",
    "unit": "教务处"
   },
@@ -505,8 +518,22 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "（厦大学〔2013〕18 号）厦门大学学生表彰奖励暂行规定.doc",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=1A9A7F56C4E3F8F83A11DF4D404734D5"
+    },
+    {
+     "name": "（厦大学〔2013〕19 号）厦门大学本科生优秀学生奖学金评定暂行管理办法.doc",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=289555A38A6A0CD59E5A2F6E58248C32"
+    },
+    {
+     "name": "3.厦门大学本科生优秀学生奖学金申请表.doc",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=48D915CF46DC0341390C6364A51DEB29"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "新闻传播学院"
   },
   {
@@ -550,8 +577,7 @@
    "category": null,
    "alsoIn": [],
    "firstSeenAt": "2026-10-26T19:23:13.322Z",
-   "unit": "教务处",
-   "tier": "urgent"
+   "unit": "教务处"
   },
   {
    "id": "5188584de55a45cf",
@@ -565,8 +591,23 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-10-30",
+   "attachments": [
+    {
+     "name": "《厦门大学国际学生奖学金评审办法》.docx",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=BAA2717B93F0FE7991299FB3FC5DA612"
+    },
+    {
+     "name": "厦门大学新闻传播学院林延-绍英奖学金评审方法.docx",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=DD572AD16F718043793694C9D1D465ED"
+    },
+    {
+     "name": "厦门大学新闻传播学院林延-绍英奖学金申请表.doc",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=31C77866564430159B87CE29AFC0D7C7"
+    }
+   ],
+   "actionUrl": "https://cmsadmin.xmu.edu.cn/system/login.jsp",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "新闻传播学院"
   },
   {
@@ -581,8 +622,21 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "历史与文化遗产学院"
+  },
+  {
+   "id": "c294a2303fad660b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xmu",
+   "title": "关于2026年12月12日全国大学英语四、六级考试教学楼封闭的通知",
+   "url": "https://jwc.xmu.edu.cn/info/1921/69912.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "alsoIn": [],
+   "firstSeenAt": "2026-10-09T14:40:20.324Z",
+   "unit": "教务处"
   },
   {
    "id": "b9cc8351aa2320a3",
@@ -596,20 +650,6 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-09T14:40:20.324Z",
    "unit": "教务处"
-  },
-  {
-   "id": "c294a2303fad660b",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "xmu",
-   "title": "关于2026年12月12日全国大学英语四、六级考试教学楼封闭的通知",
-   "url": "https://jwc.xmu.edu.cn/info/1921/69912.htm",
-   "date": "2026-10-09",
-   "tag": null,
-   "alsoIn": [],
-   "firstSeenAt": "2026-10-09T14:40:20.324Z",
-   "unit": "教务处",
-   "tier": "urgent"
   },
   {
    "id": "301f2df9e815a714",
@@ -662,7 +702,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "法学院"
   },
   {
@@ -677,7 +717,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "历史与文化遗产学院"
   },
   {
@@ -692,23 +732,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "法学院"
-  },
-  {
-   "id": "3964470423089315",
-   "sourceId": "journalism-tzgg",
-   "sourceName": "新闻传播学院·通知公告",
-   "school": "xmu",
-   "title": "新闻传播学院关于开展厦门大学2026年度教育部、福建省教育厅港澳台侨学生奖学金评审工作的通知（研究生）",
-   "url": "https://comm.xmu.edu.cn/info/2231/67902.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
-   "unit": "新闻传播学院"
   },
   {
    "id": "944512f62b09d42b",
@@ -722,8 +747,53 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-09-24",
+   "attachments": [
+    {
+     "name": "1.名额分配表.pdf",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=94E74346D38C3E54D076598308AB8928"
+    },
+    {
+     "name": "2.评审办法.rar",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=DDE3786E653A8DDF96BB9806CAEB5981"
+    },
+    {
+     "name": "3.申请表和汇总表.rar",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=C2A1EA00FF204C92CD9FCDE06AA3C331"
+    }
+   ],
+   "actionUrl": "https://cmsadmin.xmu.edu.cn/system/login.jsp",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "新闻传播学院"
+  },
+  {
+   "id": "3964470423089315",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "新闻传播学院·通知公告",
+   "school": "xmu",
+   "title": "新闻传播学院关于开展厦门大学2026年度教育部、福建省教育厅港澳台侨学生奖学金评审工作的通知（研究生）",
+   "url": "https://comm.xmu.edu.cn/info/2231/67902.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "1.名额分配表.pdf",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=B4D01E87485286621C4DAC2596656051"
+    },
+    {
+     "name": "2.评审办法.rar",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=E4DEA899D2BE8B53C8BBCAC4B9D99AF3"
+    },
+    {
+     "name": "3.需提交材料.rar",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=A73358A71CD0F2896B7E182BB1F7E135"
+    }
+   ],
+   "actionUrl": "https://cmsadmin.xmu.edu.cn/system/login.jsp",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "新闻传播学院"
   },
   {
@@ -738,7 +808,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "法学院"
   },
   {
@@ -752,8 +822,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年下半年校级奖学金-发送.zip",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=B1C1D23669AF31079A88EF61D4491BC5"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "新闻传播学院"
   },
   {
@@ -767,8 +843,30 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "1.厦门大学2026年本科生国家奖学金、国家励志奖学金奖励名额、奖励金额及奖励对象.doc",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=565451B789D2CF2D85C0F2E0DD0409B4"
+    },
+    {
+     "name": "2.厦门大学2026年本科生国家奖学金、国家励志奖学金各学院名额分配.xls",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=A4C73ABC7C465F5645A59BB669FF9C75"
+    },
+    {
+     "name": "3.奖学金评审办法.zip",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=737F7253AAAE269FD4583F237BC20DD4"
+    },
+    {
+     "name": "4.厦门大学2026年本科生本科生国家奖学金、国家励志奖学金评审需要提交的材料及要求.xls",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=D75200B0B4FC7A215342FCA948CF7BB9"
+    },
+    {
+     "name": "5.审批表、汇总表、申请表、备案表、填写规范、民主评议表等.zip",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=3E92CD88E7989DDF9FABCADFC3105E39"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "新闻传播学院"
   },
   {
@@ -782,8 +880,31 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "1.（厦大学〔2013〕18 号）厦门大学学生表彰奖励暂行规定.doc",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=76F280960D370B376DCA1F28AA4BFF0D"
+    },
+    {
+     "name": "2.厦门大学燕宝奖学金评审办法.doc",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=C0FA638CDD537A98773426EF7E918C13"
+    },
+    {
+     "name": "3.厦门大学2026年燕宝奖学金名额分配（本、预科生）.xlsx",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=F6FFFC095A4EE3C1492E19AB355B62A2"
+    },
+    {
+     "name": "4.厦门大学燕宝奖学金学生申请表.docx",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=70448BF73468940C7C2E8FF00A16CB23"
+    },
+    {
+     "name": "5.XXX院系-厦门大学2026年燕宝奖学推荐获奖学生信息汇总表.xlsx",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=26EDC680A1A8510A382DD26CF735EFCC"
+    }
+   ],
+   "actionUrl": "https://cmsadmin.xmu.edu.cn/system/login.jsp",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "新闻传播学院"
   },
   {
@@ -797,8 +918,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1-6.zip",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=6BDCD6E458DDB36F1ACA1A8A6F9400F0"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "新闻传播学院"
   },
   {
@@ -813,7 +940,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "历史与文化遗产学院"
   },
   {
@@ -831,34 +958,41 @@
    "unit": "教务处"
   },
   {
-   "id": "08d142fa9d096ec1",
-   "sourceId": "history-tzgg",
-   "sourceName": "历史与文化遗产学院·通知公告",
+   "id": "6011850f00c19d60",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "新闻传播学院·通知公告",
    "school": "xmu",
-   "title": "历史与文化遗产学院关于组织开展2026年本科生国家奖学金、国家励志奖学金评奖工作的通知",
-   "url": "https://history.xmu.edu.cn/info/1231/30152.htm",
+   "title": "新闻传播学院关于开展2026年燕宝奖学金评奖工作的通知（研究生）",
+   "url": "https://comm.xmu.edu.cn/info/2231/67742.htm",
    "date": "2026-09-16",
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "1.（厦大学〔2013〕18 号）厦门大学学生表彰奖励暂行规定.doc",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=46713ECE4FA5D1656E045077397C3538"
+    },
+    {
+     "name": "2.（厦大学〔2019〕51 号）厦门大学校级奖学金(研究生)评审办法（2019年9月修订）.doc",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=018785826A322CAA0D3A9E5BE4D6D498"
+    },
+    {
+     "name": "3.厦门大学燕宝奖学金评审办法.doc",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=804293F5F61696F594CA0B16DEBD9921"
+    },
+    {
+     "name": "4.厦门大学新闻传播学院研究生国家奖学金评审办法（2023年修订版）.pdf",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=AA3A1DB16B297F3E0F355695366BE778"
+    },
+    {
+     "name": "5.厦门大学燕宝奖学金学生申请表.docx",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=2DCDFAA8E581C89C15E88B82D0F3A389"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
-   "unit": "历史与文化遗产学院"
-  },
-  {
-   "id": "2da4c6dc3e399515",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "xmu",
-   "title": "法学院（知识产权研究院）关于组织开展2026下半年校级奖学金（研究生）评奖工作的通知",
-   "url": "https://law.xmu.edu.cn/info/1054/309071.htm",
-   "date": "2026-09-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
-   "unit": "法学院"
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "新闻传播学院"
   },
   {
    "id": "3d24cea3801de9d8",
@@ -871,8 +1005,30 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "1.承诺书.docx",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=6DF057D430417E49CFD2EB77354E42FC"
+    },
+    {
+     "name": "2.研究生国家奖学金申请审批表.doc",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=5AC7AC7697BEC244188A39647A640282"
+    },
+    {
+     "name": "3.规范使用填写《研究生国家奖学金申请审批表》.doc",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=F61290478D84FDA8605D3224F82639B1"
+    },
+    {
+     "name": "4.厦门大学研究生国家奖学金评审暂行办法（厦大学[2013]51号）.pdf",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=F4D2293E776A72169CE39D6C2EDA05F1"
+    },
+    {
+     "name": "5.（厦大学〔2013〕18 号）厦门大学学生表彰奖励暂行规定.doc",
+     "url": "https://comm.xmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2135055038&wbfileid=0CA2C5CB71D9D8798508A4E50C20B9A3"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "新闻传播学院"
   },
   {
@@ -887,23 +1043,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "新闻传播学院"
   },
   {
-   "id": "6011850f00c19d60",
-   "sourceId": "journalism-tzgg",
-   "sourceName": "新闻传播学院·通知公告",
+   "id": "2da4c6dc3e399515",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
    "school": "xmu",
-   "title": "新闻传播学院关于开展2026年燕宝奖学金评奖工作的通知（研究生）",
-   "url": "https://comm.xmu.edu.cn/info/2231/67742.htm",
+   "title": "法学院（知识产权研究院）关于组织开展2026下半年校级奖学金（研究生）评奖工作的通知",
+   "url": "https://law.xmu.edu.cn/info/1054/309071.htm",
    "date": "2026-09-16",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
-   "unit": "新闻传播学院"
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "法学院"
   },
   {
    "id": "9f71cb40e5c18c18",
@@ -917,7 +1073,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "历史与文化遗产学院"
+  },
+  {
+   "id": "08d142fa9d096ec1",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史与文化遗产学院·通知公告",
+   "school": "xmu",
+   "title": "历史与文化遗产学院关于组织开展2026年本科生国家奖学金、国家励志奖学金评奖工作的通知",
+   "url": "https://history.xmu.edu.cn/info/1231/30152.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "历史与文化遗产学院"
   },
   {
@@ -934,19 +1105,19 @@
    "unit": "教务处"
   },
   {
-   "id": "303de81b1f795d3e",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
+   "id": "5a062d959c207ec2",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "新闻传播学院·通知公告",
    "school": "xmu",
-   "title": "法学院（知识产权研究院）关于组织开展2026年度宝钢港澳台优秀学生奖学金（研究生）评审工作的通知",
-   "url": "https://law.xmu.edu.cn/info/1054/308991.htm",
+   "title": "新闻传播学院关于开展厦门大学2026年度宝钢港澳台优秀学生奖学金评审工作的通知（研究生）",
+   "url": "https://comm.xmu.edu.cn/info/2231/67592.htm",
    "date": "2026-09-15",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
-   "unit": "法学院"
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "新闻传播学院"
   },
   {
    "id": "435818af0412fe23",
@@ -960,23 +1131,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "法学院"
-  },
-  {
-   "id": "5a062d959c207ec2",
-   "sourceId": "journalism-tzgg",
-   "sourceName": "新闻传播学院·通知公告",
-   "school": "xmu",
-   "title": "新闻传播学院关于开展厦门大学2026年度宝钢港澳台优秀学生奖学金评审工作的通知（研究生）",
-   "url": "https://comm.xmu.edu.cn/info/2231/67592.htm",
-   "date": "2026-09-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
-   "unit": "新闻传播学院"
   },
   {
    "id": "4a90abc7a7a8f2e3",
@@ -989,9 +1145,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-09-10",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "历史与文化遗产学院"
   },
   {
@@ -1072,10 +1227,369 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-07-14",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:06.877Z",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
    "unit": "历史与文化遗产学院"
+  },
+  {
+   "id": "c7182410b9235679",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "xmu",
+   "title": "关于2027年寒假新加坡国立大学寒假访学项目的报名通知",
+   "url": "https://pharm.xmu.edu.cn/info/1047/113841.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "631671255d7eb121",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "xmu",
+   "title": "药学院关于做好2026-2027学年秋季学期本科生助学金评定工作的通知",
+   "url": "https://pharm.xmu.edu.cn/info/1047/113381.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "f1294b2b84156ca2",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "xmu",
+   "title": "药学院关于做好2026-2027学年秋季学期研究生助学金评定工作的通知",
+   "url": "https://pharm.xmu.edu.cn/info/1047/113341.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "8f231908e613b693",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "xmu",
+   "title": "关于组织开展2026年下半年本科生优秀学生奖学金评奖工作的通知",
+   "url": "https://pharm.xmu.edu.cn/info/1047/112991.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "224b4f2c50df41a0",
+   "sourceId": "auto-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "xmu",
+   "title": "厦门大学自动化02级毕业20周年重聚：风雨无阻，初心如磐",
+   "url": "https://auto.xmu.edu.cn/info/1032/3870.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "航空航天学院"
+  },
+  {
+   "id": "ec15559c689ddb42",
+   "sourceId": "auto-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "xmu",
+   "title": "关于评选航空航天学院自动化系“卓越之星”奖学金的通知",
+   "url": "https://auto.xmu.edu.cn/info/1031/3810.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "航空航天学院"
+  },
+  {
+   "id": "f74c3bdc5cdda199",
+   "sourceId": "auto-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "xmu",
+   "title": "厦门大学自动化系2025年“卓越之星”及“本科生优秀毕业论文”",
+   "url": "https://auto.xmu.edu.cn/info/1031/3670.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "航空航天学院"
+  },
+  {
+   "id": "ab284194a923699a",
+   "sourceId": "auto-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "xmu",
+   "title": "2025年3月全国计算机等级考试（NCRE）报名通知",
+   "url": "https://auto.xmu.edu.cn/info/1031/3599.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "航空航天学院"
+  },
+  {
+   "id": "fe511437a10de920",
+   "sourceId": "auto-tzgg",
+   "sourceName": "航空航天学院·通知公告",
+   "school": "xmu",
+   "title": "厦门大学自动化系“卓越之星”及“本科生优秀毕业论文”评选结果公告",
+   "url": "https://auto.xmu.edu.cn/info/1031/3429.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "航空航天学院"
+  },
+  {
+   "id": "14cd9b9fe13a0756",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "建筑与土木工程学院2026-2027学年第一学期拟接收转专业学生名单公示",
+   "url": "https://arch.xmu.edu.cn/info/1043/20204.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "29385db6047eb056",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "建筑与土木工程学院关于2026年燕宝奖学金（本科生）评选结果的公示",
+   "url": "https://arch.xmu.edu.cn/info/1043/19984.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "1fb8a3b60d8d237a",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "建筑与土木工程学院关于2026年下半年校级奖学金（本科生）评选结果的公示",
+   "url": "https://arch.xmu.edu.cn/info/1043/19994.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "0f1c3db6b4211c25",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "建筑与土木工程学院关于“土木工程+法学”双学士学位项目2026-2027学年第一学期选拔拟录取学生名单的公示",
+   "url": "https://arch.xmu.edu.cn/info/1043/19374.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "64de198be0725780",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "关于“平潭龙景路运动馆酒店综合体项目方案设计”关联交易合同的公示",
+   "url": "https://arch.xmu.edu.cn/info/1043/19304.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "306414586a9897a0",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "建筑与土木工程学院2025-2026学年第二学期第一志愿拟接收转专业名单公示",
+   "url": "https://arch.xmu.edu.cn/info/1043/18344.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "6685ee4570252a8b",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "2026年国家公派研究生项目学院推荐名单公示",
+   "url": "https://arch.xmu.edu.cn/info/1043/17804.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "a0aa8be0c87b0809",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "关于建筑与土木工程学院2025年校级行业导师拟聘名单公示",
+   "url": "https://arch.xmu.edu.cn/info/1043/17394.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "1cfd458c89f3e33c",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "关于建筑与土木工程学院参评2025年福建省研究生优秀学位论文拟推荐名单的公示",
+   "url": "https://arch.xmu.edu.cn/info/1043/17294.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "d6cccf47f51a3add",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "建筑与土木工程学院2025-2026学年第一学期拟接收转专业名单公示",
+   "url": "https://arch.xmu.edu.cn/info/1043/17184.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "f7cb06eb6a95d158",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "关于建筑与土木工程学院参评2024年福建省研究生优秀学位论文拟推荐名单的公示",
+   "url": "https://arch.xmu.edu.cn/info/1043/16464.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "8565b3418e5b9129",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "厦门大学建筑学学位授权点2022年建设年度报告",
+   "url": "https://arch.xmu.edu.cn/info/1043/15954.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "882558959aedc44e",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "厦门大学建筑学位授权点2024年建设年度报告",
+   "url": "https://arch.xmu.edu.cn/info/1043/15944.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "04b377a23815308e",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "厦门大学建筑学位授权点2023年建设年度报告",
+   "url": "https://arch.xmu.edu.cn/info/1043/15934.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "41e776be12a94139",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑与土木工程学院·通知公告",
+   "school": "xmu",
+   "title": "厦门大学土木工程学位授权点2024年建设年度报告",
+   "url": "https://arch.xmu.edu.cn/info/1043/15924.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:08.110Z",
+   "unit": "建筑与土木工程学院"
   }
  ]
 }

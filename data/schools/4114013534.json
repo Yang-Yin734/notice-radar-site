@@ -3,44 +3,16 @@
  "name": "山西工学院",
  "province": "山西省",
  "city": "朔州市",
- "generatedAt": "2026-12-31T12:38:34.761Z",
- "total": 26,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 7,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "education-tzgg",
-   "sourceName": "通识教育学院·通知公告",
-   "count": 11
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "engineering-tzgg",
-   "sourceName": "智能制造工程学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "count": 2
   }
  ],
  "units": [
-  {
-   "id": "通识教育学院",
-   "name": "通识教育学院",
-   "sources": [
-    "通识教育学院·通知公告"
-   ],
-   "count": 11
-  },
   {
    "id": "教务",
    "name": "教务",
@@ -50,38 +22,38 @@
    "count": 7
   },
   {
-   "id": "经济与管理学院",
-   "name": "经济与管理学院",
-   "sources": [
-    "经济与管理学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "信息工程学院",
-   "name": "信息工程学院",
-   "sources": [
-    "信息工程学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
-   "id": "智能制造工程学院",
-   "name": "智能制造工程学院",
-   "sources": [
-    "智能制造工程学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
    "id": "电力工程学院",
    "name": "电力工程学院",
    "sources": [],
    "count": 0
   },
   {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "通识教育学院",
+   "name": "通识教育学院",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "文旅与陶瓷学院",
    "name": "文旅与陶瓷学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "信息工程学院",
+   "name": "信息工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "智能制造工程学院",
+   "name": "智能制造工程学院",
    "sources": [],
    "count": 0
   }
@@ -133,7 +105,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-30T22:56:34.418Z",
+   "checkedAt": "2026-12-31T20:19:06.905Z",
    "lastSuccessAt": "2026-12-28T11:23:12.240Z",
    "outcome": "network",
    "status": null,
@@ -141,7 +113,7 @@
   },
   "econ-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-30T22:56:23.617Z",
+   "checkedAt": "2026-12-31T20:18:56.142Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -149,7 +121,7 @@
   },
   "info-tzgg": {
    "name": "信息工程学院·通知公告",
-   "checkedAt": "2026-12-30T22:56:23.617Z",
+   "checkedAt": "2026-12-31T20:18:56.142Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -157,7 +129,7 @@
   },
   "wlxy-tzgg": {
    "name": "文旅与陶瓷学院·通知公告",
-   "checkedAt": "2026-12-30T22:56:23.617Z",
+   "checkedAt": "2026-12-31T20:18:56.142Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -165,7 +137,7 @@
   },
   "education-tzgg": {
    "name": "通识教育学院·通知公告",
-   "checkedAt": "2026-12-30T22:56:23.617Z",
+   "checkedAt": "2026-12-31T20:18:56.142Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -173,7 +145,7 @@
   },
   "engineering-tzgg": {
    "name": "智能制造工程学院·通知公告",
-   "checkedAt": "2026-12-30T22:56:23.617Z",
+   "checkedAt": "2026-12-31T20:18:56.142Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -181,7 +153,7 @@
   },
   "dlgc-tzgg": {
    "name": "电力工程学院·通知公告",
-   "checkedAt": "2026-12-30T22:56:23.617Z",
+   "checkedAt": "2026-12-31T20:18:56.142Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -201,7 +173,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:53.789Z",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
    "unit": "教务"
   },
   {
@@ -216,54 +188,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:53.789Z",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
    "unit": "教务"
-  },
-  {
-   "id": "95a079ed23b07174",
-   "sourceId": "education-tzgg",
-   "sourceName": "通识教育学院·通知公告",
-   "school": "4114013534",
-   "title": "关于组织参加第十八届全国大学生数学竞赛山西赛区初赛的报名通知",
-   "url": "https://tsjy.sxct.edu.cn/info/1035/5361.htm",
-   "date": "2026-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-10-11",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "通识教育学院"
-  },
-  {
-   "id": "23350c327a4d5ae0",
-   "sourceId": "education-tzgg",
-   "sourceName": "通识教育学院·通知公告",
-   "school": "4114013534",
-   "title": "我校第四届大学生数学竞赛圆满举行",
-   "url": "https://tsjy.sxct.edu.cn/info/1035/5331.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "通识教育学院"
-  },
-  {
-   "id": "8603e1364777fd99",
-   "sourceId": "education-tzgg",
-   "sourceName": "通识教育学院·通知公告",
-   "school": "4114013534",
-   "title": "我校学子在2026年山西省大学生数学建模竞赛中斩获佳绩",
-   "url": "https://tsjy.sxct.edu.cn/info/1035/5311.htm",
-   "date": "2026-09-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "通识教育学院"
   },
   {
    "id": "5c7e5d14f0b81ec1",
@@ -277,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:53.789Z",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
    "unit": "教务"
   },
   {
@@ -292,40 +218,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:53.789Z",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
    "unit": "教务"
-  },
-  {
-   "id": "9735a8f5f98f3d31",
-   "sourceId": "education-tzgg",
-   "sourceName": "通识教育学院·通知公告",
-   "school": "4114013534",
-   "title": "关于山西工学院2026“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛演讲赛项校级初赛的报名通知",
-   "url": "https://tsjy.sxct.edu.cn/info/1035/5211.htm",
-   "date": "2026-09-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-09-28",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "通识教育学院"
-  },
-  {
-   "id": "a69695972bf49e8c",
-   "sourceId": "education-tzgg",
-   "sourceName": "通识教育学院·通知公告",
-   "school": "4114013534",
-   "title": "关于山西工学院2026“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛综合能力与笔译赛项校级初赛的报名通知",
-   "url": "https://tsjy.sxct.edu.cn/info/1035/5201.htm",
-   "date": "2026-09-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-10-04",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "通识教育学院"
   },
   {
    "id": "cd9f0e4015ab10ba",
@@ -339,7 +233,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:53.789Z",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
    "unit": "教务"
   },
   {
@@ -354,7 +248,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:53.789Z",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
    "unit": "教务"
   },
   {
@@ -369,218 +263,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:53.789Z",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
    "unit": "教务"
-  },
-  {
-   "id": "5cee687df5612fab",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "school": "4114013534",
-   "title": "经济与管理学院2026年度转专业拟录取名单公示",
-   "url": "https://jjgl.sxct.edu.cn/info/1041/4341.htm",
-   "date": "2026-08-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "经济与管理学院"
-  },
-  {
-   "id": "7b122041752cca08",
-   "sourceId": "engineering-tzgg",
-   "sourceName": "智能制造工程学院·通知公告",
-   "school": "4114013534",
-   "title": "关于2026年度智能制造工程学院本科学生转专业结果公示",
-   "url": "https://znzz.sxct.edu.cn/info/1035/4501.htm",
-   "date": "2026-08-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "智能制造工程学院"
-  },
-  {
-   "id": "debc9c8e7a4f430c",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "school": "4114013534",
-   "title": "经济与管理学院2026年度转专业（转出）初审结果公示",
-   "url": "https://jjgl.sxct.edu.cn/info/1041/4321.htm",
-   "date": "2026-08-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "经济与管理学院"
-  },
-  {
-   "id": "a1939404127c3d6c",
-   "sourceId": "education-tzgg",
-   "sourceName": "通识教育学院·通知公告",
-   "school": "4114013534",
-   "title": "关于山西工学院2026“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛“四新”专项赛的报名通知",
-   "url": "https://tsjy.sxct.edu.cn/info/1035/5141.htm",
-   "date": "2026-07-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "通识教育学院"
-  },
-  {
-   "id": "389ec172722d356a",
-   "sourceId": "education-tzgg",
-   "sourceName": "通识教育学院·通知公告",
-   "school": "4114013534",
-   "title": "关于山西工学院2026“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛短视频赛项的报名通知",
-   "url": "https://tsjy.sxct.edu.cn/info/1035/5131.htm",
-   "date": "2026-07-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "通识教育学院"
-  },
-  {
-   "id": "86bb9b7147989513",
-   "sourceId": "education-tzgg",
-   "sourceName": "通识教育学院·通知公告",
-   "school": "4114013534",
-   "title": "关于组织参加2026“高教社杯”全国大学生数学建模竞赛的通知",
-   "url": "https://tsjy.sxct.edu.cn/info/1035/5101.htm",
-   "date": "2026-07-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "通识教育学院"
-  },
-  {
-   "id": "3cb794d2ef23ca7c",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4114013534",
-   "title": "山西工学院信息工程学院2026年度转专业通知",
-   "url": "https://xxgc.sxct.edu.cn/info/1191/4241.htm",
-   "date": "2026-07-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "信息工程学院"
-  },
-  {
-   "id": "2946dae8a66d59ec",
-   "sourceId": "education-tzgg",
-   "sourceName": "通识教育学院·通知公告",
-   "school": "4114013534",
-   "title": "2026年全国大学生数学建模竞赛山西工学院选拔赛成绩公布",
-   "url": "https://tsjy.sxct.edu.cn/info/1035/5071.htm",
-   "date": "2026-07-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "通识教育学院"
-  },
-  {
-   "id": "c55c935f0909a71c",
-   "sourceId": "engineering-tzgg",
-   "sourceName": "智能制造工程学院·通知公告",
-   "school": "4114013534",
-   "title": "关于组织开展2026年度转专业工作的通知",
-   "url": "https://znzz.sxct.edu.cn/info/1035/4491.htm",
-   "date": "2026-06-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "智能制造工程学院"
-  },
-  {
-   "id": "22495f206ae08944",
-   "sourceId": "education-tzgg",
-   "sourceName": "通识教育学院·通知公告",
-   "school": "4114013534",
-   "title": "关于第九届“外教社杯”全国高校学生跨文化能力大赛山西工学院校赛成绩公布的通知",
-   "url": "https://tsjy.sxct.edu.cn/info/1035/5011.htm",
-   "date": "2026-06-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "通识教育学院"
-  },
-  {
-   "id": "e963f6065930422a",
-   "sourceId": "education-tzgg",
-   "sourceName": "通识教育学院·通知公告",
-   "school": "4114013534",
-   "title": "第六届“外教社·词达人杯”全国大学生英语词汇能力大赛山西工学院校赛成绩公布",
-   "url": "https://tsjy.sxct.edu.cn/info/1035/4851.htm",
-   "date": "2026-05-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "通识教育学院"
-  },
-  {
-   "id": "45f88d5a3024cca9",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "school": "4114013534",
-   "title": "经济与管理学院转专业拟录取名单公示",
-   "url": "https://jjgl.sxct.edu.cn/info/1041/3631.htm",
-   "date": "2025-09-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "经济与管理学院"
-  },
-  {
-   "id": "6562e43bc92b2718",
-   "sourceId": "info-tzgg",
-   "sourceName": "信息工程学院·通知公告",
-   "school": "4114013534",
-   "title": "2025年下半年全国大学英语四、六级考试笔试报名公告",
-   "url": "https://xxgc.sxct.edu.cn/info/1191/3411.htm",
-   "date": "2025-09-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "信息工程学院"
-  },
-  {
-   "id": "3eb0b118b7182809",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "school": "4114013534",
-   "title": "经济与管理学院2025年度转专业转出名单初审结果公示",
-   "url": "https://jjgl.sxct.edu.cn/info/1041/3641.htm",
-   "date": "2025-09-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:13.484Z",
-   "unit": "经济与管理学院"
   }
  ]
 }
