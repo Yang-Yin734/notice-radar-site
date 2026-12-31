@@ -3,18 +3,18 @@
  "name": "南昌交通学院",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-31T12:39:53.916Z",
- "total": 22,
+ "generatedAt": "2026-12-31T16:39:54.667Z",
+ "total": 23,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "文法学院·通知公告",
    "count": 1
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 7
   },
   {
    "sourceId": "transport-tzgg",
@@ -39,7 +39,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "智能制造学院",
@@ -129,6 +129,33 @@
   }
  },
  "items": [
+  {
+   "id": "4136013431:443f99ba2575f1ba",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013431",
+   "title": "关于2027年3月全国计算机等级考试报名的通知",
+   "url": "https://jwc.ncjti.edu.cn/info/1025/2995.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "attachments": [
+    {
+     "name": "附件2全国计算机等级考试考试大纲和教材目录(1).docx",
+     "url": "https://jwc.ncjti.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2091481928&wbfileid=18169081"
+    },
+    {
+     "name": "附件1全国计算机等级考试科目设置及获证条件(1).docx",
+     "url": "https://jwc.ncjti.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2091481928&wbfileid=18169082"
+    }
+   ],
+   "actionUrl": "https://jwc.ncjti.edu.cn/info/1025/2993.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T16:25:25.321Z",
+   "unit": "教务"
+  },
   {
    "id": "09c765b58d7a46ec",
    "sourceId": "law-tzgg",
