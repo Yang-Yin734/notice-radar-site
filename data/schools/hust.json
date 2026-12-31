@@ -3,18 +3,18 @@
  "name": "华中科技大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-31T03:52:16.572Z",
- "total": 93,
+ "generatedAt": "2026-12-31T04:42:13.233Z",
+ "total": 94,
  "bySource": [
+  {
+   "sourceId": "ugs-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "count": 32
+  },
   {
    "sourceId": "aia-tzgg",
    "sourceName": "人工智能与自动化学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "ugs-tzgg",
-   "sourceName": "本科生院·通知公告",
-   "count": 31
   },
   {
    "sourceId": "cs-bks-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "本科生院·通知公告"
    ],
-   "count": 31
+   "count": 32
   },
   {
    "id": "生命科学与技术学院",
@@ -203,6 +203,27 @@
   }
  },
  "items": [
+  {
+   "id": "52d7be962b07acaf",
+   "sourceId": "ugs-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "hust",
+   "title": "关于开展2026年度本研衔接实验班绩效考核工作的通知",
+   "url": "https://ugs.hust.edu.cn/info/1142/7790.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：华中科技大学本研衔接实验班年度绩效考核评分表（试行）.doc",
+     "url": "https://ugs.hust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1727907868&wbfileid=17868470"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T04:34:17.862Z",
+   "unit": "本科生院"
+  },
   {
    "id": "16cc4cdb95025909",
    "sourceId": "aia-tzgg",

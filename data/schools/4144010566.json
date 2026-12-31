@@ -3,8 +3,8 @@
  "name": "广东海洋大学",
  "province": "广东省",
  "city": "湛江市",
- "generatedAt": "2026-12-31T03:50:52.905Z",
- "total": 47,
+ "generatedAt": "2026-12-31T04:40:50.191Z",
+ "total": 49,
  "bySource": [
   {
    "sourceId": "ee-tzgg",
@@ -30,6 +30,11 @@
    "sourceId": "materials-tzgg",
    "sourceName": "材料科学与工程学院·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
@@ -76,8 +81,10 @@
   {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -745,6 +752,39 @@
    "unit": "电子与信息工程学院"
   },
   {
+   "id": "eada468dba4b3ebb",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144010566",
+   "title": "广东海洋大学2026年全国大学生英语竞赛（初赛）考场安排",
+   "url": "https://wgyxy.gdou.edu.cn/info/1077/5497.htm",
+   "date": "2026-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年全国大学生英语竞赛（B类）考场安排表：湖光校区考点.doc",
+     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=C15EDF11F0C2FDF1BCFCEA791C53D54A"
+    },
+    {
+     "name": "2026年全国大学生英语竞赛（C类）考场安排表：湖光校区考点.doc",
+     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=9B7B90A3CA49613999B7A21A74F4C2FB"
+    },
+    {
+     "name": "2026年全国大学生英语竞赛（C类）考场安排表：海滨校区考点.doc",
+     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=C064A882EFE8A5DC9B5FDCF367EE8CCC"
+    },
+    {
+     "name": "2026年全国大学生英语竞赛（C类）考场安排表：阳江校区考点.docx",
+     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=30082266B653FBE20D7D46A808835C04"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T04:28:29.020Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "bf070dded4ceaa4a",
    "sourceId": "ee-tzgg",
    "sourceName": "电子与信息工程学院·通知公告",
@@ -788,6 +828,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:08:03.791Z",
    "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "3ac9023953ceb21a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144010566",
+   "title": "兴教楼及博文楼B栋部分实验室监控设备安装工程验收公示",
+   "url": "https://wgyxy.gdou.edu.cn/info/1077/5435.htm",
+   "date": "2026-03-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T04:28:29.020Z",
+   "unit": "外国语学院"
   },
   {
    "id": "4109d0154af60358",

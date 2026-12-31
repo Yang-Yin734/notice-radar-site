@@ -3,9 +3,14 @@
  "name": "北京理工大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-31T03:52:03.010Z",
- "total": 66,
+ "generatedAt": "2026-12-31T04:42:00.511Z",
+ "total": 67,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 16
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "chem-tzgg",
    "sourceName": "化学与化工学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理学院·通知公告",
-   "count": 15
   },
   {
    "sourceId": "law-tzgg",
@@ -47,7 +47,7 @@
    "sources": [
     "物理学院·通知公告"
    ],
-   "count": 15
+   "count": 16
   },
   {
    "id": "数学与统计学院",
@@ -189,6 +189,22 @@
   }
  },
  "items": [
+  {
+   "id": "feeae4b1ba02e293",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "bit",
+   "title": "物理学院关于延长 2027 年博士研究生招生报名时间的补充通知",
+   "url": "http://physics.bit.edu.cn/tzgg4/33668bb0e0144fc29e9514211563d411.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-02",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T04:32:21.150Z",
+   "unit": "物理学院"
+  },
   {
    "id": "4f9ce04794ed81d4",
    "sourceId": "jwc-tzgg",

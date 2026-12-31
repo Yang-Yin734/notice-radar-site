@@ -3,9 +3,14 @@
  "name": "南京航空航天大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-31T03:52:21.907Z",
- "total": 94,
+ "generatedAt": "2026-12-31T04:42:18.432Z",
+ "total": 95,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "aero-tzgg",
    "sourceName": "通用航空与飞行学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 25
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "materials-tzgg",
@@ -68,6 +68,14 @@
    "count": 12
   },
   {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "通用航空与飞行学院",
    "name": "通用航空与飞行学院",
    "sources": [
@@ -80,14 +88,6 @@
    "name": "航天学院",
    "sources": [
     "航天学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
-   "id": "经济与管理学院",
-   "name": "经济与管理学院",
-   "sources": [
-    "经济与管理学院·通知公告"
    ],
    "count": 11
   },
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "40e025b94a7d3375",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "nuaa",
+   "title": "【博士复试名单】经济与管理学院 2027 年申请考核制博士拟考核名单",
+   "url": "http://cem.nuaa.edu.cn/2026/1231/c3621a421845/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T04:33:32.953Z",
+   "unit": "经济与管理学院"
+  },
   {
    "id": "c5529dd07357cd96",
    "sourceId": "aero-tzgg",

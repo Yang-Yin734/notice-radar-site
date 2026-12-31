@@ -3,9 +3,14 @@
  "name": "江苏海洋大学",
  "province": "江苏省",
  "city": "连云港市",
- "generatedAt": "2026-12-31T03:49:13.892Z",
- "total": 16,
+ "generatedAt": "2026-12-31T04:39:11.565Z",
+ "total": 17,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -35,6 +40,14 @@
    "count": 5
   },
   {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
    "id": "计算机工程学院",
    "name": "计算机工程学院",
    "sources": [],
@@ -43,12 +56,6 @@
   {
    "id": "土木与港海工程学院",
    "name": "土木与港海工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
    "sources": [],
    "count": 0
   }
@@ -128,6 +135,21 @@
   }
  },
  "items": [
+  {
+   "id": "60a7428ec9d22347",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132011641",
+   "title": "2027届困难毕业生就业求职补贴公示",
+   "url": "https://sfl.jou.edu.cn/info/1035/9013.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T04:23:46.417Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "7121c01cf0caeec0",
    "sourceId": "jwc-tzgg",

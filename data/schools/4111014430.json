@@ -3,9 +3,14 @@
  "name": "中国科学院大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-31T03:48:17.637Z",
- "total": 315,
+ "generatedAt": "2026-12-31T04:38:15.565Z",
+ "total": 316,
  "bySource": [
+  {
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "电子电气与通信工程学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与技术学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
    "count": 240
-  },
-  {
-   "sourceId": "comm-eng-tzgg",
-   "sourceName": "电子电气与通信工程学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "jwc-tzgg",
@@ -76,7 +76,7 @@
    "sources": [
     "电子电气与通信工程学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "教务",
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "b6fdab23ea80cae1",
+   "sourceId": "comm-eng-tzgg",
+   "sourceName": "电子电气与通信工程学院·通知公告",
+   "school": "4111014430",
+   "title": "关于电子电气与通信工程学院在用教材审核结果的公示",
+   "url": "https://eece.ucas.ac.cn/index.php/zh-cn/2014-06-13-06-44-38/2014-06-13-06-45-50/2743-2026-12-31-03-18-44",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T04:20:30.342Z",
+   "unit": "电子电气与通信工程学院"
+  },
   {
    "id": "d79f66a488ecf826",
    "sourceId": "cs-tzgg",

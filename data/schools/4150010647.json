@@ -3,18 +3,18 @@
  "name": "长江师范学院",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-31T03:51:15.665Z",
- "total": 67,
+ "generatedAt": "2026-12-31T04:41:13.013Z",
+ "total": 68,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学化工学院·通知公告",
    "count": 18
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 10
   },
   {
    "sourceId": "math-tzgg",
@@ -71,7 +71,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "音乐学院",
@@ -169,6 +169,27 @@
   }
  },
  "items": [
+  {
+   "id": "827c428480bbe653",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4150010647",
+   "title": "外国语学院关于研究生指导教师考核结果公示",
+   "url": "https://wgyxy.yznu.edu.cn/2026/1231/c1297a292370/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "外国语学院研究生指导教师考核结果名单.xlsx",
+     "url": "https://wgyxy.yznu.edu.cn/_upload/article/files/7b/51/cdb0b33d46a480b283e574886a30/0cc7f118-846e-47ce-9da1-66b8f973f0e5.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T04:30:17.171Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "8f9f414e629f50a2",
    "sourceId": "chemeng-tzgg",

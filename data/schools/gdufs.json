@@ -3,9 +3,14 @@
  "name": "广东外语外贸大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-31T03:52:10.562Z",
- "total": 46,
+ "generatedAt": "2026-12-31T04:42:07.083Z",
+ "total": 47,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "社会与公共管理学院·通知公告",
+   "count": 10
+  },
   {
    "sourceId": "education-tzgg",
    "sourceName": "英语教育学院·通知公告",
@@ -14,11 +19,6 @@
   {
    "sourceId": "chem-tzgg",
    "sourceName": "亚非语言文化学院·通知公告",
-   "count": 9
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "社会与公共管理学院·通知公告",
    "count": 9
   },
   {
@@ -44,20 +44,20 @@
  ],
  "units": [
   {
+   "id": "社会与公共管理学院",
+   "name": "社会与公共管理学院",
+   "sources": [
+    "社会与公共管理学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "英语语言文化学院",
    "name": "英语语言文化学院",
    "sources": [
     "英语语言文化学院·通知公告"
    ],
    "count": 10
-  },
-  {
-   "id": "社会与公共管理学院",
-   "name": "社会与公共管理学院",
-   "sources": [
-    "社会与公共管理学院·通知公告"
-   ],
-   "count": 9
   },
   {
    "id": "亚非语言文化学院",
@@ -203,6 +203,40 @@
   }
  },
  "items": [
+  {
+   "id": "c771e929483faa19",
+   "sourceId": "sem-tzgg",
+   "sourceName": "社会与公共管理学院·通知公告",
+   "school": "gdufs",
+   "title": "关于粤港澳大湾区跨境群体社会融入与社会服务实践项目的报名选拔通知",
+   "url": "https://zg.gdufs.edu.cn/info/1003/15599.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-24",
+   "attachments": [
+    {
+     "name": "附件：1.《广东外语外贸大学高水平大学建设学生国（境）外访学项目管理办法》（广外校〔2019〕1号）(1).pdf",
+     "url": "https://zg.gdufs.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992027032&wbfileid=2599CAD604233E74AFE5D4F4F8174526"
+    },
+    {
+     "name": "附件2.广东外语外贸大学社会与公共管理学院赴国（境）外开展实习实践活动的申请表(1).doc",
+     "url": "https://zg.gdufs.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992027032&wbfileid=1E5FEB96B9B71BC0EDC1365CF38EBF34"
+    },
+    {
+     "name": "附件：3.广东外语外贸大学研究生国（境）外寒暑期项目协议书(1).doc",
+     "url": "https://zg.gdufs.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992027032&wbfileid=C31F586EBFE269E21CFF5346AF4B62F6"
+    },
+    {
+     "name": "附件：4.研究生国（境）外寒暑期项目安全承诺书(1).doc",
+     "url": "https://zg.gdufs.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1992027032&wbfileid=F9673328082D1FEFB69313B20F212767"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T04:32:10.977Z",
+   "unit": "社会与公共管理学院"
+  },
   {
    "id": "42379b4e1215d90e",
    "sourceId": "education-tzgg",
