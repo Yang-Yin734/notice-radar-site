@@ -3,9 +3,14 @@
  "name": "南京航空航天大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-30T23:12:17.608Z",
- "total": 93,
+ "generatedAt": "2026-12-31T00:42:17.390Z",
+ "total": 94,
  "bySource": [
+  {
+   "sourceId": "aero-tzgg",
+   "sourceName": "通用航空与飞行学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息工程学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "materials-tzgg",
    "sourceName": "材料科学与技术学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "aero-tzgg",
-   "sourceName": "通用航空与飞行学院·通知公告",
-   "count": 11
   },
   {
    "sourceId": "astro-tzgg",
@@ -68,6 +68,14 @@
    "count": 12
   },
   {
+   "id": "通用航空与飞行学院",
+   "name": "通用航空与飞行学院",
+   "sources": [
+    "通用航空与飞行学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "航天学院",
    "name": "航天学院",
    "sources": [
@@ -80,14 +88,6 @@
    "name": "经济与管理学院",
    "sources": [
     "经济与管理学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
-   "id": "通用航空与飞行学院",
-   "name": "通用航空与飞行学院",
-   "sources": [
-    "通用航空与飞行学院·通知公告"
    ],
    "count": 11
   },
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "c5529dd07357cd96",
+   "sourceId": "aero-tzgg",
+   "sourceName": "通用航空与飞行学院·通知公告",
+   "school": "nuaa",
+   "title": "通用航空与飞行学院2026-2027-2学期本科生教材选用公示",
+   "url": "http://cgaf.nuaa.edu.cn/2026/1215/c14832a420312/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T00:33:27.143Z",
+   "unit": "通用航空与飞行学院"
+  },
   {
    "id": "c1c314f1fbdf8e18",
    "sourceId": "ee-tzgg",

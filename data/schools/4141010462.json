@@ -3,9 +3,14 @@
  "name": "郑州轻工业大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-30T23:10:13.574Z",
- "total": 32,
+ "generatedAt": "2026-12-31T00:40:11.633Z",
+ "total": 33,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与信息科学学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机与人工智能学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 12
   },
   {
    "sourceId": "software-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 12
+   "count": 13
   },
   {
    "id": "计算机与人工智能学院",
@@ -176,6 +176,27 @@
   }
  },
  "items": [
+  {
+   "id": "75d139df0d1b416e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010462",
+   "title": "关于2026-2027学年第一学期期末考试校级巡视和视频巡视安排的通知",
+   "url": "https://jwc.zzuli.edu.cn/2026/1231/c3160a368401/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "郑州轻工业大学2026-2027学年第一学期期末考试巡视安排.docx",
+     "url": "https://jwc.zzuli.edu.cn/_upload/article/files/ce/24/2f497c024c95ad6b88078050f64d/2e86352a-5952-4d4b-85a6-6cde852a85b7.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T00:26:32.143Z",
+   "unit": "教务"
+  },
   {
    "id": "910214c3b6b12e72",
    "sourceId": "math-tzgg",
