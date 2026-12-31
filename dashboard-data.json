@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-31T03:52:35.804Z",
- "total": 24295,
+ "generatedAt": "2026-12-31T04:12:29.724Z",
+ "total": 24297,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -273,6 +273,11 @@
    "count": 33
   },
   {
+   "sourceId": "news-notice",
+   "sourceName": "新闻网·公告",
+   "count": 32
+  },
+  {
    "sourceId": "ocean-tzgg",
    "sourceName": "海洋科学与工程学院·通知公告",
    "count": 32
@@ -281,11 +286,6 @@
    "sourceId": "notice-list",
    "sourceName": "官网·通知公告",
    "count": 32
-  },
-  {
-   "sourceId": "news-notice",
-   "sourceName": "新闻网·公告",
-   "count": 31
   },
   {
    "sourceId": "sxy-tzgg",
@@ -428,6 +428,11 @@
    "count": 20
   },
   {
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "count": 19
+  },
+  {
    "sourceId": "psych-tzgg",
    "sourceName": "心理学部·通知公告",
    "count": 19
@@ -470,11 +475,6 @@
   {
    "sourceId": "cie-tzgg",
    "sourceName": "创新创业学院·通知公告",
-   "count": 18
-  },
-  {
-   "sourceId": "yingcai-tzgg",
-   "sourceName": "英才实验学院·通知公告",
    "count": 18
   },
   {
@@ -1739,6 +1739,37 @@
   }
  ],
  "items": [
+  {
+   "id": "ceda5513917fc408",
+   "sourceId": "yingcai-tzgg",
+   "sourceName": "英才实验学院·通知公告",
+   "school": "uestc",
+   "title": "【教学管理】关于开展2027年春季学期优秀本科生申请课程免听或免修的通知",
+   "url": "https://www.yingcai.uestc.edu.cn/info/1112/7222.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T04:02:36.292Z"
+  },
+  {
+   "id": "53b72493e816c5fe",
+   "sourceId": "news-notice",
+   "sourceName": "新闻网·公告",
+   "school": "uestc",
+   "title": "学者论坛：基于“化学剪刀”策略的层状碳氮化物材料结构编辑与性能调控",
+   "url": "https://news.uestc.edu.cn/info/1015/47125.htm",
+   "date": "2026-12-31",
+   "tag": "学术",
+   "category": null,
+   "alsoIn": [
+    "新闻网·学术"
+   ],
+   "actionUrl": "https://vi.uestc.edu.cn/",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:57:18.349Z"
+  },
   {
    "id": "133c07b66bd49a39",
    "sourceId": "news-notice",
