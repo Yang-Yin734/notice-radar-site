@@ -3,18 +3,18 @@
  "name": "北京师范大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-31T06:42:04.738Z",
- "total": 89,
+ "generatedAt": "2026-12-31T08:42:05.055Z",
+ "total": 91,
  "bySource": [
   {
    "sourceId": "jwb-tzgg",
    "sourceName": "教务部·通知公告",
-   "count": 42
+   "count": 43
   },
   {
    "sourceId": "psych-tzgg",
    "sourceName": "心理学部·通知公告",
-   "count": 14
+   "count": 15
   },
   {
    "sourceId": "history-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "教务部·通知公告"
    ],
-   "count": 42
+   "count": 43
   },
   {
    "id": "心理学部",
@@ -52,7 +52,7 @@
    "sources": [
     "心理学部·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "哲学院",
@@ -196,6 +196,36 @@
   }
  },
  "items": [
+  {
+   "id": "cadfe2c8f4392bdd",
+   "sourceId": "jwb-tzgg",
+   "sourceName": "教务部·通知公告",
+   "school": "bnu",
+   "title": "【国际交流】 关于启动2027年韩国互换奖学金遴选工作的通知",
+   "url": "https://jwb.bnu.edu.cn/pygc/gjjl/gjgpxmxsl/27487a5cb9834149bcd44d00751b2d02.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T08:33:07.534Z",
+   "unit": "教务部"
+  },
+  {
+   "id": "eac4287e999d4fea",
+   "sourceId": "psych-tzgg",
+   "sourceName": "心理学部·通知公告",
+   "school": "bnu",
+   "title": "【公示】心理学部2027年寒假返乡调研立项公示",
+   "url": "https://psych.bnu.edu.cn/xwzx/tzgg/6b89e29c77db4306afcabf2f14619aab.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:33:05.735Z",
+   "unit": "心理学部"
+  },
   {
    "id": "d1e9131e2f962296",
    "sourceId": "jwb-tzgg",

@@ -3,9 +3,19 @@
  "name": "西安财经大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-31T04:41:42.019Z",
- "total": 70,
+ "generatedAt": "2026-12-31T08:41:45.584Z",
+ "total": 73,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -22,19 +32,9 @@
    "count": 18
   },
   {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "count": 6
-  },
-  {
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "count": 9
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 11
   }
  ],
  "units": [
@@ -68,7 +68,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "数学学院",
@@ -84,7 +84,7 @@
    "sources": [
     "文学院·通知公告"
    ],
-   "count": 6
+   "count": 8
   }
  ],
  "sourceCatalog": [
@@ -136,6 +136,51 @@
   }
  },
  "items": [
+  {
+   "id": "319bf8b8006cf5ca",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4161011560",
+   "title": "外国语学院2026年度科级干部考核结果公示",
+   "url": "https://wgyxy.xaufe.edu.cn/info/1098/9130.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:31:47.886Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "bdac1ff9c988c28d",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4161011560",
+   "title": "文学院2026年教师师德考核结果公示",
+   "url": "https://wenxue.xaufe.edu.cn/info/1117/7109.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:31:47.886Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "db7b0f88f0e6ec55",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4161011560",
+   "title": "文学院2026年教职工年度考核结果公示",
+   "url": "https://wenxue.xaufe.edu.cn/info/1117/7119.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:31:47.886Z",
+   "unit": "文学院"
+  },
   {
    "id": "3f4876f797a10496",
    "sourceId": "law-tzgg",

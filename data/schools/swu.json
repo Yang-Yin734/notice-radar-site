@@ -3,8 +3,8 @@
  "name": "西南大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-31T03:52:28.407Z",
- "total": 63,
+ "generatedAt": "2026-12-31T08:42:29.151Z",
+ "total": 64,
  "bySource": [
   {
    "sourceId": "cs-tzgg",
@@ -22,14 +22,14 @@
    "count": 12
   },
   {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 17
+  },
+  {
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "count": 16
   },
   {
    "sourceId": "law-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "数学与统计学院·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "本科生院",
@@ -220,6 +220,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-25T02:30:47.814Z",
    "unit": "化学化工学院"
+  },
+  {
+   "id": "4d7f85b54c0ebc6a",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "swu",
+   "title": "西南大学数学与统计学院2027年博士研究生招生参加综合考核考生名单公示表",
+   "url": "https://math.swu.edu.cn/info/1070/4900.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:34:47.718Z",
+   "unit": "数学与统计学院"
   },
   {
    "id": "769640c1fa256767",

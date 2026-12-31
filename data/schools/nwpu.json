@@ -3,9 +3,14 @@
  "name": "西北工业大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-31T06:42:22.568Z",
- "total": 72,
+ "generatedAt": "2026-12-31T08:42:22.401Z",
+ "total": 73,
  "bySource": [
+  {
+   "sourceId": "jiaowu-tzgg",
+   "sourceName": "教务部·通知公告",
+   "count": 36
+  },
   {
    "sourceId": "cailiao-xs-tzgg",
    "sourceName": "材料学院·学生通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "huaxue-tzgg",
    "sourceName": "化学与化工学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "jiaowu-tzgg",
-   "sourceName": "教务部·通知公告",
-   "count": 35
   },
   {
    "sourceId": "hangtian-tzgg",
@@ -54,7 +54,7 @@
    "sources": [
     "教务部·通知公告"
    ],
-   "count": 35
+   "count": 36
   },
   {
    "id": "数学与统计学院",
@@ -250,6 +250,40 @@
   }
  },
  "items": [
+  {
+   "id": "5c41babe132b410c",
+   "sourceId": "jiaowu-tzgg",
+   "sourceName": "教务部·通知公告",
+   "school": "nwpu",
+   "title": "关于2026-2027学年春季学期本科生查看课表及选课的通知",
+   "url": "https://jiaowu.nwpu.edu.cn/info/1164/31288.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：西北工业大学本科生选课办法.pdf",
+     "url": "https://jiaowu.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=866967863&wbfileid=DCC1352C38D1E2680FBD1776280762F0"
+    },
+    {
+     "name": "附件2：西北工业大学本科生选修研究生课程管理办法.pdf",
+     "url": "https://jiaowu.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=866967863&wbfileid=45ACF02187932DAD270B4D2C4097D443"
+    },
+    {
+     "name": "附件3：本科生课程补选操作流程.pdf",
+     "url": "https://jiaowu.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=866967863&wbfileid=9234568ECD8504E28DAAD3909A840CCA"
+    },
+    {
+     "name": "附件4：选课操作说明.pdf",
+     "url": "https://jiaowu.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=866967863&wbfileid=B00D6BABBD5507C409726E52BC02CF8B"
+    }
+   ],
+   "actionUrl": "https://jiaowu.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=866967863&wbfileid=DCC1352C38D1E2680FBD1776280762F0",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T08:33:53.314Z",
+   "unit": "教务部"
+  },
   {
    "id": "8ed397e6b6b268c2",
    "sourceId": "cailiao-xs-tzgg",

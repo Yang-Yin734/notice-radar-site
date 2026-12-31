@@ -3,9 +3,14 @@
  "name": "武昌工学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-31T03:50:38.434Z",
- "total": 32,
+ "generatedAt": "2026-12-31T08:40:38.329Z",
+ "total": 33,
  "bySource": [
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "信息与人工智能学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "accounting-tzgg",
    "sourceName": "会计学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 1
-  },
-  {
-   "sourceId": "ai-tzgg",
-   "sourceName": "信息与人工智能学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "education-tzgg",
@@ -63,7 +63,7 @@
    "sources": [
     "信息与人工智能学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "马克思主义学院",
@@ -141,6 +141,21 @@
   }
  },
  "items": [
+  {
+   "id": "96cde9a5f5ffeb03",
+   "sourceId": "ai-tzgg",
+   "sourceName": "信息与人工智能学院·通知公告",
+   "school": "4142013241",
+   "title": "关于信息与人工智能学院2026年度师德师风考核结果的公示",
+   "url": "https://dq.wuit.cn/info/1033/23499.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:28:47.819Z",
+   "unit": "信息与人工智能学院"
+  },
   {
    "id": "73aad7e1986749e9",
    "sourceId": "accounting-tzgg",

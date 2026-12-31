@@ -3,9 +3,14 @@
  "name": "广州城市理工学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-31T03:50:58.977Z",
- "total": 78,
+ "generatedAt": "2026-12-31T08:40:59.399Z",
+ "total": 79,
  "bySource": [
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院/机器人工程学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院/机器人工程学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "arch-tzgg",
@@ -55,6 +55,14 @@
    "count": 17
   },
   {
+   "id": "机械工程学院/机器人工程学院",
+   "name": "机械工程学院/机器人工程学院",
+   "sources": [
+    "机械工程学院/机器人工程学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
    "id": "建筑学院",
    "name": "建筑学院",
    "sources": [
@@ -69,14 +77,6 @@
     "土木工程学院·通知公告"
    ],
    "count": 13
-  },
-  {
-   "id": "机械工程学院/机器人工程学院",
-   "name": "机械工程学院/机器人工程学院",
-   "sources": [
-    "机械工程学院/机器人工程学院·通知公告"
-   ],
-   "count": 12
   },
   {
    "id": "教务",
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "7c6740b97c2d60c0",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院/机器人工程学院·通知公告",
+   "school": "4144012617",
+   "title": "关于机械工程学院/机器人工程学院2026-2027学年第二学期教材征订审核情况的公示",
+   "url": "https://jx.gcut.edu.cn/2026/1231/c405a217123/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:29:58.093Z",
+   "unit": "机械工程学院/机器人工程学院"
+  },
   {
    "id": "7a9dbbb5083c5874",
    "sourceId": "sem-tzgg",

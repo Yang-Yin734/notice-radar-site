@@ -3,18 +3,18 @@
  "name": "上海电力大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-31T03:49:04.245Z",
- "total": 22,
+ "generatedAt": "2026-12-31T08:39:02.906Z",
+ "total": 23,
  "bySource": [
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "count": 17
+  },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "环境与化学工程学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "ai-tzgg",
-   "sourceName": "人工智能学部·通知公告",
-   "count": 16
   },
   {
    "sourceId": "jwc-tzgg",
@@ -29,7 +29,7 @@
    "sources": [
     "人工智能学部·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "环境与化学工程学院",
@@ -135,6 +135,27 @@
   }
  },
  "items": [
+  {
+   "id": "b9271ff480e0bf9b",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学部·通知公告",
+   "school": "4131010256",
+   "title": "关于第三届“明理杯”上海电力大学大学生课外学术科技作品竞赛人工智能学部初赛获奖结果的公示",
+   "url": "https://fai.shiep.edu.cn/5d/41/c6537a286017/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "第三届“明理杯”上海电力大学大学生课外学术科技作品竞赛人工智能学部初赛获奖名单.xlsx",
+     "url": "https://fai.shiep.edu.cn/_upload/article/files/e8/51/f84499404469aa654ce0f9bb51fa/c275e8db-ece1-47d0-b209-b33ea3242a66.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:23:20.361Z",
+   "unit": "人工智能学部"
+  },
   {
    "id": "011b220df4abb05e",
    "sourceId": "chem-tzgg",

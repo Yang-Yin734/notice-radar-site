@@ -3,9 +3,14 @@
  "name": "中南林业科技大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-31T03:52:06.368Z",
- "total": 122,
+ "generatedAt": "2026-12-31T08:42:07.385Z",
+ "total": 123,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 17
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "本科生院·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息工程学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 16
   },
   {
    "sourceId": "econ2-tzgg",
@@ -81,7 +81,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 16
+   "count": 17
   },
   {
    "id": "电子信息工程学院",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "28dfcf76a742f30e",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "csuft",
+   "title": "法学院2027年春季学期教材选用公示",
+   "url": "https://fxy.csuft.edu.cn/info/1091/18701.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:33:43.009Z",
+   "unit": "法学院"
+  },
   {
    "id": "8033bb21b673e75c",
    "sourceId": "jwc-tzgg",

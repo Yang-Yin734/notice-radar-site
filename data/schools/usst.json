@@ -3,18 +3,18 @@
  "name": "上海理工大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-31T03:52:31.449Z",
- "total": 41,
+ "generatedAt": "2026-12-31T08:42:32.168Z",
+ "total": 42,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学运行管理",
+   "count": 14
+  },
   {
    "sourceId": "env-tzgg",
    "sourceName": "环境与建筑学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学运行管理",
-   "count": 13
   },
   {
    "sourceId": "cs-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "教务处·教学运行管理"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "光电信息与计算机工程学院",
@@ -176,6 +176,21 @@
   }
  },
  "items": [
+  {
+   "id": "745a6a3cd88c2d97",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学运行管理",
+   "school": "usst",
+   "title": "各学院2027年本科生转专业实施方案汇总",
+   "url": "https://jwc.usst.edu.cn/2026/1231/c10239a378027/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:34:59.964Z",
+   "unit": "教务处"
+  },
   {
    "id": "d2761ac6c244aab4",
    "sourceId": "env-tzgg",

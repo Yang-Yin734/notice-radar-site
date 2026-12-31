@@ -3,9 +3,14 @@
  "name": "南京大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-31T04:42:17.540Z",
- "total": 54,
+ "generatedAt": "2026-12-31T08:42:20.985Z",
+ "total": 55,
  "bySource": [
+  {
+   "sourceId": "nubs-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jw-ggtz",
    "sourceName": "本科生院·公告通知",
@@ -15,11 +20,6 @@
    "sourceId": "med-tzgg",
    "sourceName": "医学院·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "nubs-tzgg",
-   "sourceName": "商学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "law-tzgg",
@@ -55,18 +55,18 @@
    "count": 10
   },
   {
-   "id": "计算机学院",
-   "name": "计算机学院",
-   "sources": [
-    "计算机学院·院内公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "商学院",
    "name": "商学院",
    "sources": [
     "商学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [
+    "计算机学院·院内公告"
    ],
    "count": 5
   },
@@ -196,6 +196,21 @@
   }
  },
  "items": [
+  {
+   "id": "aab8f1e6db206ff3",
+   "sourceId": "nubs-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "nju",
+   "title": "南京大学商学院2027年元旦值班人员名单",
+   "url": "https://nubs.nju.edu.cn/05/8a/c8896a853386/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:35:22.866Z",
+   "unit": "商学院"
+  },
   {
    "id": "dc39675c1f4e1798",
    "sourceId": "jw-ggtz",

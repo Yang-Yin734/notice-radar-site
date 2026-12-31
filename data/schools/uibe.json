@@ -3,13 +3,18 @@
  "name": "对外经济贸易大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-31T03:52:30.771Z",
- "total": 31,
+ "generatedAt": "2026-12-31T08:42:31.505Z",
+ "total": 32,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "政府管理学院·通知公告",
+   "count": 14
   },
   {
    "sourceId": "econ-tzgg",
@@ -20,11 +25,6 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 4
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "政府管理学院·通知公告",
-   "count": 13
   }
  ],
  "units": [
@@ -34,7 +34,7 @@
    "sources": [
     "政府管理学院·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "经济学院",
@@ -156,6 +156,27 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T04:31:01.764Z",
    "unit": "教务处"
+  },
+  {
+   "id": "39221b613f90c936",
+   "sourceId": "sem-tzgg",
+   "sourceName": "政府管理学院·通知公告",
+   "school": "uibe",
+   "title": "2026年下半年同等学力人员获学位公布及证书发放安排",
+   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/3c3f87dcd41b4e57be77b40dbf0fedb4.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年下半年同等学力人员学位授予名单.pdf",
+     "url": "https://gs.uibe.edu.cn/cms/downloadTheolFile.do?id=DBCPDCDDDEDEDHDFCPDCDADCDGMEOKMPMCLAOLMEOKMNKMLFMINBKHMBKGMIMLNELBNBKHMOLLMKNKNDOILJKLMKLOCOHAGEGG"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T08:35:32.103Z",
+   "unit": "政府管理学院"
   },
   {
    "id": "e312ad0f6461ff51",

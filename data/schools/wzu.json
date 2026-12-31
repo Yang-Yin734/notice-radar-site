@@ -3,17 +3,17 @@
  "name": "温州大学",
  "province": "浙江省",
  "city": "温州市",
- "generatedAt": "2026-12-31T03:52:32.585Z",
- "total": 16,
+ "generatedAt": "2026-12-31T08:42:33.320Z",
+ "total": 18,
  "bySource": [
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料工程学院·通知公告",
-   "count": 5
-  },
   {
    "sourceId": "life-tzgg",
    "sourceName": "生命与环境科学学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
    "count": 5
   },
   {
@@ -29,6 +29,14 @@
  ],
  "units": [
   {
+   "id": "生命与环境科学学院",
+   "name": "生命与环境科学学院",
+   "sources": [
+    "生命与环境科学学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "化学与材料工程学院",
    "name": "化学与材料工程学院",
    "sources": [
@@ -41,14 +49,6 @@
    "name": "教务处",
    "sources": [
     "教务处·教师/学生公告"
-   ],
-   "count": 5
-  },
-  {
-   "id": "生命与环境科学学院",
-   "name": "生命与环境科学学院",
-   "sources": [
-    "生命与环境科学学院·通知公告"
    ],
    "count": 5
   },
@@ -98,6 +98,49 @@
   }
  },
  "items": [
+  {
+   "id": "30626ad9eec752cc",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "school": "wzu",
+   "title": "关于2027年（上半年）拟毕业研究生毕业资格审查工作的通知",
+   "url": "https://shxy.wzu.edu.cn/info/1040/166241.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-15",
+   "attachments": [
+    {
+     "name": "2027年（上半年）拟毕业资格预审查相关附件.zip",
+     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=8CABF674F89163DB269B872C9481B33B"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:35:25.300Z",
+   "unit": "生命与环境科学学院"
+  },
+  {
+   "id": "878a227696f7d5f0",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "school": "wzu",
+   "title": "关于做好2027年（上半年）硕士研究生毕业审查、论文（实践成果）评阅、答辩及学位授予工作的通知",
+   "url": "https://shxy.wzu.edu.cn/info/1040/166261.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2027年（上半年）硕士研究生毕业及学位授予相关附件.rar",
+     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=B3B37396B94A5EBFB0862ED47F5A769B"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T08:35:25.300Z",
+   "unit": "生命与环境科学学院"
+  },
   {
    "id": "1b092a73daba03a9",
    "sourceId": "chem-tzgg",

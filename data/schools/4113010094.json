@@ -3,18 +3,18 @@
  "name": "河北师范大学",
  "province": "河北省",
  "city": "石家庄市",
- "generatedAt": "2026-12-31T03:48:25.474Z",
- "total": 47,
+ "generatedAt": "2026-12-31T08:38:24.180Z",
+ "total": 48,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "education-tzgg",
    "sourceName": "教师教育学院·通知公告",
    "count": 1
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 6
   },
   {
    "sourceId": "foreign-tzgg",
@@ -76,7 +76,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "教师教育学院",
@@ -176,6 +176,36 @@
   }
  },
  "items": [
+  {
+   "id": "857318fa3e18f6b1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010094",
+   "title": "河北师范大学关于组织开展2027年“全国大学生英语竞赛”报名的...",
+   "url": "https://jwc.hebtu.edu.cn/a/2026/12/31/EDD67CE3A0CF4EE0AA2F6AFE2C5AC405.html",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2027年全国大学生英语竞赛通知.pdf",
+     "url": "https://jwc.hebtu.edu.cn/dynamic/download.jsp?id=d15de3bc28c746ba9a505b200b86f5cb"
+    },
+    {
+     "name": "关于组织河北省高校参加2027年全国大学生英语竞赛的通知.doc",
+     "url": "https://jwc.hebtu.edu.cn/dynamic/download.jsp?id=3fbe0bb2044640feb88c0be1ba05dbfd"
+    },
+    {
+     "name": "2027年全国大学生英语竞赛参赛者报名流程.pdf",
+     "url": "https://jwc.hebtu.edu.cn/dynamic/download.jsp?id=9a1589ee415647ca9ee004eaa12f948b"
+    }
+   ],
+   "actionUrl": "https://jwc.hebtu.edu.cn/dynamic/download.jsp?id=9a1589ee415647ca9ee004eaa12f948b",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:21:16.737Z",
+   "unit": "教务"
+  },
   {
    "id": "46f468ed6964fa87",
    "sourceId": "education-tzgg",

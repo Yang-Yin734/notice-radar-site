@@ -3,9 +3,14 @@
  "name": "西华师范大学",
  "province": "四川省",
  "city": "南充市",
- "generatedAt": "2026-12-31T03:51:21.590Z",
- "total": 89,
+ "generatedAt": "2026-12-31T08:41:22.370Z",
+ "total": 90,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "sem-tzgg",
    "sourceName": "管理学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 10
   },
   {
    "sourceId": "chemeng-tzgg",
@@ -76,7 +76,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "化学化工学院",
@@ -148,6 +148,32 @@
   }
  },
  "items": [
+  {
+   "id": "409cd681db0c6f6a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010638",
+   "title": "2027年上半年中小学教师资格考试（笔试） 报名公告",
+   "url": "https://www.sceea.cn/Html/202612/Newsdetail_5091.html",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-20",
+   "attachments": [
+    {
+     "name": "1.中小学教师资格考试（笔试）科目代码列表",
+     "url": "https://www.sceea.cn/Upload/file/20261224/20261224101936_6396.docx"
+    },
+    {
+     "name": "2.四川省中小学教师资格考试各市（州）咨询电话",
+     "url": "https://www.sceea.cn/Upload/file/20261224/20261224101952_6812.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T08:31:03.741Z",
+   "unit": "教务"
+  },
   {
    "id": "60551c22dc762493",
    "sourceId": "foreign-tzgg",

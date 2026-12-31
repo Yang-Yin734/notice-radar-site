@@ -3,18 +3,23 @@
  "name": "广东海洋大学",
  "province": "广东省",
  "city": "湛江市",
- "generatedAt": "2026-12-31T06:40:53.568Z",
- "total": 50,
+ "generatedAt": "2026-12-31T08:40:53.149Z",
+ "total": 52,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电子与信息工程学院·通知公告",
    "count": 15
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 11
   },
   {
    "sourceId": "literature-tzgg",
@@ -30,11 +35,6 @@
    "sourceId": "materials-tzgg",
    "sourceName": "材料科学与工程学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 3
   }
  ],
  "units": [
@@ -60,7 +60,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "材料科学与工程学院",
@@ -76,7 +76,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "经济学院",
@@ -176,6 +176,42 @@
   }
  },
  "items": [
+  {
+   "id": "3dbb8173c8dd206b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010566",
+   "title": "关于同意学生吴文羲、黄歆迪转专业的公示",
+   "url": "https://jwc.gdou.edu.cn/info/1151/13574.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:30:40.580Z",
+   "unit": "教务"
+  },
+  {
+   "id": "122b99537c41bc9e",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144010566",
+   "title": "外国语学院关于2025-2026学年第2学期班主任工作考核情况的公示",
+   "url": "https://wgyxy.gdou.edu.cn/info/1077/6266.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：外国语学院2025-2026学年第2学期班主任考评汇总表.xlsx",
+     "url": "https://wgyxy.gdou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1615348106&wbfileid=BCBEE97B603CE8810246D3566BDFC33F"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:29:37.101Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "3e3c8188310aec53",
    "sourceId": "ee-tzgg",
