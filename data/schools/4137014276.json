@@ -3,16 +3,65 @@
  "name": "齐鲁师范学院",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-31T12:20:25.334Z",
- "total": 2,
+ "generatedAt": "2026-12-31T12:40:10.045Z",
+ "total": 20,
  "bySource": [
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理与旅游学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "化学与化工学院",
+   "name": "化学与化工学院",
+   "sources": [
+    "化学与化工学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "体育学院",
+   "name": "体育学院",
+   "sources": [
+    "体育学院·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -24,36 +73,22 @@
   {
    "id": "地理与旅游学院",
    "name": "地理与旅游学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "化学与化工学院",
-   "name": "化学与化工学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教师教育学院",
-   "name": "教师教育学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "地理与旅游学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "数学学院",
    "name": "数学学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "数学学院·通知公告"
+   ],
+   "count": 1
   },
   {
-   "id": "体育学院",
-   "name": "体育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
+   "id": "教师教育学院",
+   "name": "教师教育学院",
    "sources": [],
    "count": 0
   }
@@ -162,6 +197,73 @@
  },
  "items": [
   {
+   "id": "28b0a86b629675c9",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "4137014276",
+   "title": "关于做好山东省2027年普通高等教育专科升本科招生考试报名工作的通知",
+   "url": "https://hxhgn.qlnu.edu.cn/info/1047/21102.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-02-19",
+   "attachments": [
+    {
+     "name": "1.山东省2027年普通高校专科应届毕业生学籍证明（参考模板）.doc",
+     "url": "https://www.sdzk.cn/Floadup/file/20261222/6393355046220917974762210.doc"
+    },
+    {
+     "name": "2.山东省2027年普通专升本招生考试工作日程表.doc",
+     "url": "https://www.sdzk.cn/Floadup/file/20261222/6393355047217738799581996.doc"
+    },
+    {
+     "name": "3.各市教育招生考试机构地址及联系方式.doc",
+     "url": "https://www.sdzk.cn/Floadup/file/20261222/6393355048605075776443105.doc"
+    },
+    {
+     "name": "4.山东省2027年普通高校专升本专业类别设置及考试科目.doc",
+     "url": "https://www.sdzk.cn/Floadup/file/20261222/6393355050456750098487163.doc"
+    }
+   ],
+   "actionUrl": "https://hxhgn.qlnu.edu.cn/info/1047/21112.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T14:29:23.832Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "ecaedf54ead7dd87",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "4137014276",
+   "title": "2027年普通专升本考试报名问题解答（30问）",
+   "url": "https://hxhgn.qlnu.edu.cn/info/1047/21112.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-11",
+   "actionUrl": "https://hxhgn.qlnu.edu.cn/info/1047/21102.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T14:29:23.832Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "6d2346461e84978b",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "4137014276",
+   "title": "关于2025-2026学年省政府奖学金和励志奖学金获奖学生名单的公告",
+   "url": "https://hxhgn.qlnu.edu.cn/info/1047/20922.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T14:24:42.162Z",
+   "unit": "化学与化工学院"
+  },
+  {
    "id": "994ef26f5850f103",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -173,8 +275,236 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:00.127Z",
+   "firstSeenAt": "2026-12-18T04:24:57.970Z",
    "unit": "教务"
+  },
+  {
+   "id": "26af569c6d871b4b",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4137014276",
+   "title": "关于 2026-2027 学年度第一学期期末考试（考查）的通知",
+   "url": "https://shuxue.qlnu.edu.cn/info/1431/33665.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "bd7889dcf9d2adb7",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "4137014276",
+   "title": "关于做好2027年普通高等教育专科升本科考试招生工作的通知",
+   "url": "https://hxhgn.qlnu.edu.cn/info/1047/20732.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "c751b86ad71f99aa",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137014276",
+   "title": "2027年英语专业四级、八级考试（齐鲁师范学院考点）报考通知",
+   "url": "https://wgy.qlnu.edu.cn/info/1032/58991.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "4221a728549c8829",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4137014276",
+   "title": "2027山东研考网上报名信息审核10月26日开始！注意事项来啦！",
+   "url": "https://tyxyn.qlnu.edu.cn/info/1120/6743.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-31",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "038efad9794f12c8",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137014276",
+   "title": "关于已毕业学生领取2026年英语专业四级证书通知",
+   "url": "https://wgy.qlnu.edu.cn/info/1032/57251.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "2d4b2749c35348f6",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4137014276",
+   "title": "关于做好2026年下半年高等学校教师岗前培训考试暨教师资格笔试工作的通知",
+   "url": "https://tyxyn.qlnu.edu.cn/info/1120/6583.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "2eed9fae1d143421",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4137014276",
+   "title": "关于举办第十八届全国大学生数学竞赛暨第十七届山东省大学生数学竞赛的通知",
+   "url": "https://tyxyn.qlnu.edu.cn/info/1120/6593.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "2576c685f0e17240",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "4137014276",
+   "title": "关于开展 2026-2027 学年第一学期课程重修的通知",
+   "url": "https://hxhgn.qlnu.edu.cn/info/1047/19692.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "52a6d29099665bc0",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "4137014276",
+   "title": "关于2026-2027学年度第一学期本科生（不含专升本）“四史”通识必修课程的选课通知",
+   "url": "https://hxhgn.qlnu.edu.cn/info/1047/19642.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-01",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "561d053d6304c7ec",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理与旅游学院·通知公告",
+   "school": "4137014276",
+   "title": "地理与旅游学院举办2026届毕业生毕业典礼暨学位授予仪式",
+   "url": "https://dlly.qlnu.edu.cn/info/1114/15521.htm",
+   "date": "2026-06-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "地理与旅游学院"
+  },
+  {
+   "id": "492ed1fd12154fad",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137014276",
+   "title": "2026年英语专业四级考试提醒",
+   "url": "https://wgy.qlnu.edu.cn/info/1032/54121.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "497bc9c42fae8f21",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137014276",
+   "title": "关于已毕业学生领取2026年英语专业八级证书通知",
+   "url": "https://wgy.qlnu.edu.cn/info/1032/54111.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "49302f43835d7d6a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137014276",
+   "title": "2026年英语专业八级考试提醒",
+   "url": "https://wgy.qlnu.edu.cn/info/1032/52011.htm",
+   "date": "2026-03-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "3ace296691bed8e4",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137014276",
+   "title": "2026年英语专业四级、八级考试（齐鲁师范学院考点）报考通知",
+   "url": "https://wgy.qlnu.edu.cn/info/1032/49381.htm",
+   "date": "2025-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "2f657a45336d7d96",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137014276",
+   "title": "关于已毕业学生领取2025年英语专业四级证书通知",
+   "url": "https://wgy.qlnu.edu.cn/info/1032/6934.htm",
+   "date": "2025-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:05.610Z",
+   "unit": "外国语学院"
   },
   {
    "id": "d4d0d4d8b6e257ae",

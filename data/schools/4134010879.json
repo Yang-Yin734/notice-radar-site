@@ -3,13 +3,18 @@
  "name": "安徽科技学院",
  "province": "安徽省",
  "city": "滁州市",
- "generatedAt": "2026-12-31T12:20:25.334Z",
- "total": 9,
+ "generatedAt": "2026-12-31T12:39:33.846Z",
+ "total": 10,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -24,8 +29,10 @@
   {
    "id": "管理学院",
    "name": "管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "化学与材料工程学院",
@@ -113,7 +120,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:46.882Z",
+   "firstSeenAt": "2026-12-15T05:04:37.805Z",
    "unit": "教务"
   },
   {
@@ -128,7 +135,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:46.882Z",
+   "firstSeenAt": "2026-12-15T05:04:37.805Z",
    "unit": "教务"
   },
   {
@@ -143,7 +150,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:46.882Z",
+   "firstSeenAt": "2026-12-15T05:04:37.805Z",
    "unit": "教务"
   },
   {
@@ -158,7 +165,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:46.882Z",
+   "firstSeenAt": "2026-12-15T05:04:37.805Z",
    "unit": "教务"
   },
   {
@@ -173,8 +180,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:46.882Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:04:37.805Z",
+   "unit": "教务",
+   "deadline": "2026-08-21"
   },
   {
    "id": "25c647d0ebcb5ebe",
@@ -188,7 +196,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:46.882Z",
+   "firstSeenAt": "2026-12-15T05:04:37.805Z",
    "unit": "教务"
   },
   {
@@ -203,7 +211,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:46.882Z",
+   "firstSeenAt": "2026-12-15T05:04:37.805Z",
    "unit": "教务"
   },
   {
@@ -218,7 +226,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:46.882Z",
+   "firstSeenAt": "2026-12-15T05:04:37.805Z",
    "unit": "教务"
   },
   {
@@ -233,8 +241,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:46.882Z",
+   "firstSeenAt": "2026-12-15T05:04:37.805Z",
    "unit": "教务"
+  },
+  {
+   "id": "3a9b42a98009fc44",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4134010879",
+   "title": "管理学院2025年教学助理面试成绩公示",
+   "url": "https://www.ahstu.edu.cn/glxy/info/1048/13175.htm",
+   "date": "2025-08-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:51.220Z",
+   "unit": "管理学院"
   }
  ]
 }

@@ -3,8 +3,8 @@
  "name": "北京大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-31T12:20:25.334Z",
- "total": 16,
+ "generatedAt": "2026-12-31T12:42:19.145Z",
+ "total": 17,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -19,7 +19,7 @@
   {
    "sourceId": "math-zygg",
    "sourceName": "数学科学学院·重要公告",
-   "count": 2
+   "count": 3
   },
   {
    "sourceId": "bio-tzgg",
@@ -50,7 +50,7 @@
    "sources": [
     "数学科学学院·重要公告"
    ],
-   "count": 2
+   "count": 3
   },
   {
    "id": "信息科学技术学院",
@@ -209,7 +209,7 @@
    "category": "教务",
    "alsoIn": [],
    "deadline": "2026-11-25",
-   "tier": "urgent",
+   "tier": "digest",
    "firstSeenAt": "2026-11-19T09:17:53.962Z",
    "unit": "教务"
   },
@@ -425,6 +425,22 @@
    "deadline": "2026-04-16",
    "tier": "digest",
    "firstSeenAt": "2026-12-13T17:26:27.068Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "687c7a3afb3c04d8",
+   "sourceId": "math-zygg",
+   "sourceName": "数学科学学院·重要公告",
+   "school": "pku",
+   "title": "北京大学数学学院关于接收2026年推荐免试研究生的报名说明",
+   "url": "https://math.pku.edu.cn/zygg/1081math169641.htm",
+   "date": "2025-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-09-10",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:48.403Z",
    "unit": "数学科学学院"
   }
  ]
