@@ -3,39 +3,16 @@
  "name": "宁波工程学院",
  "province": "浙江省",
  "city": "宁波市",
- "generatedAt": "2026-12-30T23:09:23.576Z",
- "total": 34,
+ "generatedAt": "2026-12-31T03:46:54.731Z",
+ "total": 10,
  "bySource": [
-  {
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "count": 13
-  },
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "网络空间安全学院·通知公告",
-   "count": 9
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 10
-  },
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 2
   }
  ],
  "units": [
-  {
-   "id": "电子与信息工程学院",
-   "name": "电子与信息工程学院",
-   "sources": [
-    "电子与信息工程学院·通知公告"
-   ],
-   "count": 13
-  },
   {
    "id": "教务",
    "name": "教务",
@@ -45,20 +22,22 @@
    "count": 10
   },
   {
-   "id": "网络空间安全学院",
-   "name": "网络空间安全学院",
-   "sources": [
-    "网络空间安全学院·通知公告"
-   ],
-   "count": 9
+   "id": "电子与信息工程学院",
+   "name": "电子与信息工程学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "网络空间安全学院",
+   "name": "网络空间安全学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -123,102 +102,6 @@
  },
  "items": [
   {
-   "id": "5d11804a933ddd09",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4133011058",
-   "title": "2026-2027-1学期电信学院期末考试安排（含公共课、校统考）",
-   "url": "https://dx.nbut.edu.cn/info/1047/5966.htm",
-   "date": "2026-12-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "2026-2027-1电信学院期末考试安排 -学生.xlsx",
-     "url": "https://dx.nbut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1889271798&wbfileid=14809699"
-    }
-   ],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T04:24:17.762Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "feb33682652ae3df",
-   "sourceId": "cs-tzgg",
-   "sourceName": "网络空间安全学院·通知公告",
-   "school": "4133011058",
-   "title": "网安学院2026-2027-1期末考试通知",
-   "url": "https://cse.nbut.edu.cn/info/1044/2181.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-21T02:22:54.884Z",
-   "unit": "网络空间安全学院"
-  },
-  {
-   "id": "26327f6d387a049f",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4133011058",
-   "title": "2026-2027-1学期电信学院期中考试安排、高等数学A1期中考试安排",
-   "url": "https://dx.nbut.edu.cn/info/1047/5915.htm",
-   "date": "2026-10-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "5ed5b2364a0a8c26",
-   "sourceId": "cs-tzgg",
-   "sourceName": "网络空间安全学院·通知公告",
-   "school": "4133011058",
-   "title": "网安学院2026-2027-1期中考试通知",
-   "url": "https://cse.nbut.edu.cn/info/1044/2156.htm",
-   "date": "2026-10-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "网络空间安全学院"
-  },
-  {
-   "id": "7902d18cd8ffba3b",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4133011058",
-   "title": "2026年下半年省高校计算机等级考试报名通知",
-   "url": "https://dx.nbut.edu.cn/info/1047/5901.htm",
-   "date": "2026-10-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "e7f101c7a2c2ebfd",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4133011058",
-   "title": "宁波工程学院2026年12月份大学外语等级考试的报名通知",
-   "url": "https://dx.nbut.edu.cn/info/1047/5900.htm",
-   "date": "2026-10-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
    "id": "2ad4ec70fbd42a2c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -230,23 +113,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:17.834Z",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
    "unit": "教务"
-  },
-  {
-   "id": "d9c406d65b9afd51",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4133011058",
-   "title": "2026-2027-1期初电信学院补（缓）考安排及校公共课补考相关安排",
-   "url": "https://dx.nbut.edu.cn/info/1047/5895.htm",
-   "date": "2026-09-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "电子与信息工程学院"
   },
   {
    "id": "fad0ffc83aafbf58",
@@ -260,98 +128,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:17.834Z",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
    "unit": "教务"
-  },
-  {
-   "id": "4c83fb5f4f9685a2",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4133011058",
-   "title": "2025-2026-2学期电信学院期末考试安排（含公共课、校统考）",
-   "url": "https://dx.nbut.edu.cn/info/1047/5833.htm",
-   "date": "2026-06-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "e51380a10f5047a8",
-   "sourceId": "cs-tzgg",
-   "sourceName": "网络空间安全学院·通知公告",
-   "school": "4133011058",
-   "title": "网安学院2025-2026-2期末考试通知",
-   "url": "https://cse.nbut.edu.cn/info/1044/2126.htm",
-   "date": "2026-06-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "网络空间安全学院"
-  },
-  {
-   "id": "81c25523c8457b28",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4133011058",
-   "title": "2025-2026-2学期电信学院期中考试安排、高等数学AⅡ期中考试安排",
-   "url": "https://dx.nbut.edu.cn/info/1047/5781.htm",
-   "date": "2026-04-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "bea20eadec5637ca",
-   "sourceId": "cs-tzgg",
-   "sourceName": "网络空间安全学院·通知公告",
-   "school": "4133011058",
-   "title": "网安学院2025-2026-2期中考试通知",
-   "url": "https://cse.nbut.edu.cn/info/1044/2091.htm",
-   "date": "2026-04-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "网络空间安全学院"
-  },
-  {
-   "id": "8cbfe996a514360a",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4133011058",
-   "title": "2026年“双师双能型”教师资格认定（第一批）拟通过人员名单公示",
-   "url": "https://marxism.nbut.edu.cn/info/1063/1868.htm",
-   "date": "2026-03-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:23:31.545Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "7c857fd4984308cc",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4133011058",
-   "title": "宁工教务〔2026〕1号关于公布宁波工程学院第六届教师教学创新大赛获奖名单的通知",
-   "url": "https://marxism.nbut.edu.cn/info/1063/1869.htm",
-   "date": "2026-03-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:23:31.545Z",
-   "unit": "马克思主义学院"
   },
   {
    "id": "71b5d72d781bea85",
@@ -365,84 +143,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:17.834Z",
-   "unit": "教务",
-   "deadline": "2026-04-02"
-  },
-  {
-   "id": "734f5bb760eb05bf",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4133011058",
-   "title": "宁波工程学院2026年6月份大学英语等级考试报名通知",
-   "url": "https://dx.nbut.edu.cn/info/1047/5742.htm",
-   "date": "2026-03-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "3dd7c746e775624d",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4133011058",
-   "title": "2025-2026-2期初电信学院补（缓）考安排及校公共课补考相关安排",
-   "url": "https://dx.nbut.edu.cn/info/1047/5739.htm",
-   "date": "2026-03-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "c410912a08fda5a5",
-   "sourceId": "cs-tzgg",
-   "sourceName": "网络空间安全学院·通知公告",
-   "school": "4133011058",
-   "title": "涉网安学院2025-2026-2期初补考通知",
-   "url": "https://cse.nbut.edu.cn/info/1044/2090.htm",
-   "date": "2026-03-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "网络空间安全学院"
-  },
-  {
-   "id": "46a748e9fc462ead",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4133011058",
-   "title": "2025-2026-1学期电信学院期末考试安排（含公共课、校统考）",
-   "url": "https://dx.nbut.edu.cn/info/1047/5726.htm",
-   "date": "2026-01-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "bdf1d95c1b30fc09",
-   "sourceId": "cs-tzgg",
-   "sourceName": "网络空间安全学院·通知公告",
-   "school": "4133011058",
-   "title": "网安学院2025-2026-1期末考试通知",
-   "url": "https://cse.nbut.edu.cn/info/1044/2020.htm",
-   "date": "2025-12-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "网络空间安全学院"
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
+   "unit": "教务"
   },
   {
    "id": "ac55212c9f076171",
@@ -456,53 +158,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:17.834Z",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
    "unit": "教务"
-  },
-  {
-   "id": "1330779e9578e8bd",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4133011058",
-   "title": "2025-2026-1学期电信学院期中考试安排、高等数学期中考试安排",
-   "url": "https://dx.nbut.edu.cn/info/1047/5713.htm",
-   "date": "2025-11-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "ee82475e0c93ac1d",
-   "sourceId": "cs-tzgg",
-   "sourceName": "网络空间安全学院·通知公告",
-   "school": "4133011058",
-   "title": "网安学院关于2025-2026-1期中考试通知",
-   "url": "https://cse.nbut.edu.cn/info/1044/1982.htm",
-   "date": "2025-10-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "网络空间安全学院"
-  },
-  {
-   "id": "a66c35850fe860b7",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4133011058",
-   "title": "2025-2026-1期初电信学院补（缓）考安排及校公共课补考相关安排",
-   "url": "https://dx.nbut.edu.cn/info/1047/5675.htm",
-   "date": "2025-09-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "电子与信息工程学院"
   },
   {
    "id": "a941d289b8106f15",
@@ -514,27 +171,10 @@
    "date": "2025-09-11",
    "tag": null,
    "category": null,
-   "alsoIn": [
-    "电子与信息工程学院·通知公告"
-   ],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "教务"
-  },
-  {
-   "id": "87338bdcbab8155e",
-   "sourceId": "cs-tzgg",
-   "sourceName": "网络空间安全学院·通知公告",
-   "school": "4133011058",
-   "title": "关于2025-2026第一学期涉网安学院补考安排的通知",
-   "url": "https://cse.nbut.edu.cn/info/1044/1951.htm",
-   "date": "2025-09-10",
-   "tag": null,
-   "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "网络空间安全学院"
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
+   "unit": "教务"
   },
   {
    "id": "10b00adb0784b486",
@@ -548,7 +188,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:17.834Z",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
    "unit": "教务"
   },
   {
@@ -563,38 +203,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:17.834Z",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
    "unit": "教务"
-  },
-  {
-   "id": "3edd172884522b07",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子与信息工程学院·通知公告",
-   "school": "4133011058",
-   "title": "2024-2025-2学期电信学院期末考试安排（含公共课、校统考）",
-   "url": "https://dx.nbut.edu.cn/info/1047/5633.htm",
-   "date": "2025-06-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "电子与信息工程学院"
-  },
-  {
-   "id": "8256faee407022aa",
-   "sourceId": "cs-tzgg",
-   "sourceName": "网络空间安全学院·通知公告",
-   "school": "4133011058",
-   "title": "关于2024-2025第二学期网安学院期末考试安排的通知",
-   "url": "https://cse.nbut.edu.cn/info/1044/1919.htm",
-   "date": "2025-05-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:06.660Z",
-   "unit": "网络空间安全学院"
   },
   {
    "id": "b2645220f630873b",

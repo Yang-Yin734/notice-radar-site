@@ -3,14 +3,9 @@
  "name": "锦州医科大学",
  "province": "辽宁省",
  "city": "锦州市",
- "generatedAt": "2026-12-30T23:08:46.527Z",
- "total": 20,
+ "generatedAt": "2026-12-31T03:46:54.731Z",
+ "total": 16,
  "bySource": [
-  {
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "count": 3
-  },
   {
    "sourceId": "pharm-tzgg",
    "sourceName": "药学院·通知公告",
@@ -34,7 +29,7 @@
   {
    "sourceId": "jzmu2h-tzgg",
    "sourceName": "口腔医学院·通知公告",
-   "count": 2
+   "count": 1
   }
  ],
  "units": [
@@ -53,14 +48,6 @@
     "食品与健康学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "护理学院",
-   "name": "护理学院",
-   "sources": [
-    "护理学院·通知公告"
-   ],
-   "count": 3
   },
   {
    "id": "药学院",
@@ -84,7 +71,13 @@
    "sources": [
     "口腔医学院·通知公告"
    ],
-   "count": 2
+   "count": 1
+  },
+  {
+   "id": "护理学院",
+   "name": "护理学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "基础医学院",
@@ -197,21 +190,6 @@
  },
  "items": [
   {
-   "id": "ad93a23936020c76",
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "school": "4121010160",
-   "title": "护理学院关于2027年辽宁省选调生推荐报名人选的公示",
-   "url": "https://hlxy.jzmu.edu.cn/info/1150/3492.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T02:22:11.383Z",
-   "unit": "护理学院"
-  },
-  {
    "id": "ba137dec8c4daeaa",
    "sourceId": "pharm-tzgg",
    "sourceName": "药学院·通知公告",
@@ -230,7 +208,7 @@
    ],
    "actionUrl": "https://yxy.jzmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1837655705&wbfileid=3765491",
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T02:22:11.383Z",
+   "firstSeenAt": "2026-12-30T23:00:03.655Z",
    "unit": "药学院"
   },
   {
@@ -251,7 +229,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:22:06.445Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "食品与健康学院"
   },
   {
@@ -296,38 +274,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "智能医学学院"
-  },
-  {
-   "id": "907907b7152d99a5",
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "school": "4121010160",
-   "title": "明晰开题规范，夯实科研根基—— 护理学院举办本科毕业论文开题报告撰写指导培训会",
-   "url": "https://hlxy.jzmu.edu.cn/info/1076/3481.htm",
-   "date": "2026-10-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
-   "unit": "护理学院"
-  },
-  {
-   "id": "e8c4bb8b89f09da5",
-   "sourceId": "nursing-tzgg",
-   "sourceName": "护理学院·通知公告",
-   "school": "4121010160",
-   "title": "护耀青春，拨穗启航——护理学院2026届毕业典礼暨学位授予仪式",
-   "url": "https://hlxy.jzmu.edu.cn/info/1076/3462.htm",
-   "date": "2026-06-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
-   "unit": "护理学院"
   },
   {
    "id": "161776d758a35a46",
@@ -347,7 +295,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "智能医学学院"
   },
   {
@@ -383,7 +331,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "智能医学学院"
   },
   {
@@ -419,7 +367,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "智能医学学院"
   },
   {
@@ -440,23 +388,8 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "智能医学学院"
-  },
-  {
-   "id": "d96132b25881048f",
-   "sourceId": "jzmu2h-tzgg",
-   "sourceName": "口腔医学院·通知公告",
-   "school": "4121010160",
-   "title": "锦州医科大学附属口腔医院2025年辽宁省科技进步奖项目提名公示信息",
-   "url": "https://jzmu2h.jzmu.edu.cn/info/1014/1824.htm",
-   "date": "2025-12-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
-   "unit": "口腔医学院"
   },
   {
    "id": "c665037f5f0a7cf3",
@@ -470,7 +403,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "药学院"
   },
   {
@@ -491,7 +424,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:02:40.103Z",
+   "firstSeenAt": "2026-12-30T01:39:44.948Z",
    "unit": "智能医学学院"
   },
   {
