@@ -3,7 +3,7 @@
  "name": "广东梅州职业技术学院",
  "province": "广东省",
  "city": "梅州市",
- "generatedAt": "2026-12-31T03:51:05.870Z",
+ "generatedAt": "2026-12-31T12:20:25.334Z",
  "total": 6,
  "bySource": [
   {
@@ -33,59 +33,14 @@
  "sourceChecks": {
   "tzgg": {
    "name": "官网·通知公告",
-   "checkedAt": "2026-12-29T12:23:37.067Z",
+   "checkedAt": "2026-12-31T12:15:10.693Z",
    "lastSuccessAt": "2026-12-29T12:23:37.067Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 6
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
-  {
-   "id": "2375365acea40f19",
-   "sourceId": "tzgg",
-   "sourceName": "官网·通知公告",
-   "school": "4144014758",
-   "title": "广东梅州职业技术学院2026年夏季高考投档情况及录取查询",
-   "url": "https://mp.weixin.qq.com/s/BKP5Si92RQet7XZ_KxuOFg",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T04:54:21.237Z",
-   "unit": "官网"
-  },
-  {
-   "id": "2d5648beb42c6c3e",
-   "sourceId": "tzgg",
-   "sourceName": "官网·通知公告",
-   "school": "4144014758",
-   "title": "广东梅州职业技术学院2026年自主招生（退役军人现代学徒制专项试点）考试成绩公示",
-   "url": "https://mp.weixin.qq.com/s/cyzbDrz6xoYQCW2G7yTOPg",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T04:54:21.237Z",
-   "unit": "官网"
-  },
-  {
-   "id": "55a6b5aed7c889a7",
-   "sourceId": "tzgg",
-   "sourceName": "官网·通知公告",
-   "school": "4144014758",
-   "title": "广东梅州职业技术学院2026年自主招生退役军人现代学徒制专项试点录取结果查询",
-   "url": "https://mp.weixin.qq.com/s/U1Nas9do9DwoejvTc523yQ",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T04:54:21.237Z",
-   "unit": "官网"
-  },
   {
    "id": "5e98c8eae7fb0abf",
    "sourceId": "tzgg",
@@ -93,6 +48,36 @@
    "school": "4144014758",
    "title": "广东梅州职业技术学院2026年春季高考招生计划",
    "url": "https://mp.weixin.qq.com/s/nPUH3WFqrBh-ft2pahlyuQ",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T04:54:21.237Z",
+   "unit": "官网"
+  },
+  {
+   "id": "f9af22b16fca436c",
+   "sourceId": "tzgg",
+   "sourceName": "官网·通知公告",
+   "school": "4144014758",
+   "title": "广东梅州职业技术学院2026年夏季高考征集志愿录取查询",
+   "url": "https://mp.weixin.qq.com/s/BPjrZijH5zdcQ7r2Unj95Q",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T04:54:21.237Z",
+   "unit": "官网"
+  },
+  {
+   "id": "2375365acea40f19",
+   "sourceId": "tzgg",
+   "sourceName": "官网·通知公告",
+   "school": "4144014758",
+   "title": "广东梅州职业技术学院2026年夏季高考投档情况及录取查询",
+   "url": "https://mp.weixin.qq.com/s/BKP5Si92RQet7XZ_KxuOFg",
    "date": null,
    "tag": null,
    "category": null,
@@ -117,17 +102,32 @@
    "unit": "官网"
   },
   {
-   "id": "f9af22b16fca436c",
+   "id": "55a6b5aed7c889a7",
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
    "school": "4144014758",
-   "title": "广东梅州职业技术学院2026年夏季高考征集志愿录取查询",
-   "url": "https://mp.weixin.qq.com/s/BPjrZijH5zdcQ7r2Unj95Q",
+   "title": "广东梅州职业技术学院2026年自主招生退役军人现代学徒制专项试点录取结果查询",
+   "url": "https://mp.weixin.qq.com/s/U1Nas9do9DwoejvTc523yQ",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
+   "firstSeenAt": "2026-12-29T04:54:21.237Z",
+   "unit": "官网"
+  },
+  {
+   "id": "2d5648beb42c6c3e",
+   "sourceId": "tzgg",
+   "sourceName": "官网·通知公告",
+   "school": "4144014758",
+   "title": "广东梅州职业技术学院2026年自主招生（退役军人现代学徒制专项试点）考试成绩公示",
+   "url": "https://mp.weixin.qq.com/s/cyzbDrz6xoYQCW2G7yTOPg",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
    "firstSeenAt": "2026-12-29T04:54:21.237Z",
    "unit": "官网"
   }

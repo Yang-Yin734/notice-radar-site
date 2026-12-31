@@ -3,43 +3,13 @@
  "name": "三峡大学",
  "province": "湖北省",
  "city": "宜昌市",
- "generatedAt": "2026-12-31T03:50:33.391Z",
- "total": 93,
+ "generatedAt": "2026-12-31T12:20:25.334Z",
+ "total": 27,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 28
-  },
-  {
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "count": 18
-  },
-  {
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "count": 15
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 11
-  },
-  {
-   "sourceId": "math-tzgg",
-   "sourceName": "数理学院数学科学学院·通知公告",
-   "count": 3
-  },
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 7
-  },
-  {
-   "sourceId": "life-tzgg",
-   "sourceName": "生物与制药学院·通知公告",
-   "count": 11
+   "count": 27
   }
  ],
  "units": [
@@ -49,55 +19,43 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 28
+   "count": 27
   },
   {
    "id": "电气工程学院",
    "name": "电气工程学院",
-   "sources": [
-    "电气工程学院·通知公告"
-   ],
-   "count": 18
-  },
-  {
-   "id": "艺术学院",
-   "name": "艺术学院",
-   "sources": [
-    "艺术学院·通知公告"
-   ],
-   "count": 15
-  },
-  {
-   "id": "生物与制药学院",
-   "name": "生物与制药学院",
-   "sources": [
-    "生物与制药学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 11
+   "sources": [],
+   "count": 0
   },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 7
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "生物与制药学院",
+   "name": "生物与制药学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "数理学院数学科学学院",
    "name": "数理学院数学科学学院",
-   "sources": [
-    "数理学院数学科学学院·通知公告"
-   ],
-   "count": 3
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "艺术学院",
+   "name": "艺术学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -204,220 +162,6 @@
  },
  "items": [
   {
-   "id": "0d992a91ae0949fe",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4142011075",
-   "title": "关于做好2027年春季学期选课工作的通知",
-   "url": "http://sxdxjwc.ctgu.edu.cn/info/1011/15159.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [
-    "电气工程学院·通知公告"
-   ],
-   "deadline": "2027-01-11",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T02:25:50.301Z",
-   "unit": "教务"
-  },
-  {
-   "id": "54f5a9c4c0ac09ea",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "2026年秋季学期《电力系统分析（一）》期末考试安排",
-   "url": "https://newee.ctgu.edu.cn/info/1022/51102.htm",
-   "date": "2026-12-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T10:26:28.983Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "41a52a45800a27c8",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "艺术学院2026级本科生转专业具有转出资格学生名单公示",
-   "url": "https://ysxy.ctgu.edu.cn/info/1013/11660.htm",
-   "date": "2026-12-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-29",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T08:25:58.217Z",
-   "unit": "艺术学院"
-  },
-  {
-   "id": "34822299eae0192f",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4142011075",
-   "title": "外国语学院2026级本科生第一次转专业名单公示",
-   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19759.htm",
-   "date": "2026-12-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-25T08:26:07.551Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "ad6533c7d417dde0",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "关于举办电气工程学院“挑战杯”“国创赛 ”T类竞赛常态化路演活动的通知",
-   "url": "https://newee.ctgu.edu.cn/info/1073/51072.htm",
-   "date": "2026-12-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-25T00:25:38.923Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "4e13ee1181d7fcaa",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "关于组织开展湖北省2027年“挑战杯”大学生课外学术科技作品竞赛三峡大学电气工程学院选拔赛的通知",
-   "url": "https://newee.ctgu.edu.cn/info/1073/50992.htm",
-   "date": "2026-12-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-18T08:25:51.836Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "0181f221a2130b10",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "2026秋季学期《电路原理（二）网选18班》考试安排",
-   "url": "https://newee.ctgu.edu.cn/info/1022/51002.htm",
-   "date": "2026-12-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-18T02:26:33.720Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "dd141e47a6dabb09",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "艺术学院关于发布2026年“挑战杯”大学生创业计划竞赛院内选拔赛的通知",
-   "url": "https://ysxy.ctgu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1108&wbnewsid=10150",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T08:28:42.878Z",
-   "unit": "艺术学院"
-  },
-  {
-   "id": "c905637000d34f6b",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "2026秋季学期《工程电磁场网选（4-8班》考试安排",
-   "url": "https://newee.ctgu.edu.cn/info/1022/50982.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:26:44.129Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "d33855c4068f732e",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "2026秋季学期《高电压技术》期末考试安排",
-   "url": "https://newee.ctgu.edu.cn/info/1022/50972.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:26:44.129Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "edb45ec070fbd877",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "2026秋季学期《电力系统信号分析与处理》考试安排",
-   "url": "https://newee.ctgu.edu.cn/info/1022/50962.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:26:44.129Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "b019bdaf075de6fd",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "艺术学院2026年秋季学期期末考试安排表",
-   "url": "https://ysxy.ctgu.edu.cn/info/1014/11590.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
-  },
-  {
-   "id": "5ad4fc90146ca839",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "艺术学院2023级音乐、美术师范专业《教育实习》课程接实习生回校相关经费公示",
-   "url": "https://ysxy.ctgu.edu.cn/info/1014/11610.htm",
-   "date": "2026-12-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
-  },
-  {
-   "id": "2800cdc767b04a81",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "电气工程学院2026级本科生转专业工作实施方案",
-   "url": "https://newee.ctgu.edu.cn/info/1073/50772.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "电气工程学院"
-  },
-  {
    "id": "581357499a8e63f1",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -429,38 +173,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
-  },
-  {
-   "id": "7f0110ac67300031",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4142011075",
-   "title": "2026年“田家炳”杯师范生教学技能竞赛校外专家实践指导费公示表",
-   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19589.htm",
-   "date": "2026-12-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:28:03.651Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "cb3f7170dbd75234",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4142011075",
-   "title": "三峡大学外国语学院2026级本科生转专业工作实施方案",
-   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19569.htm",
-   "date": "2026-12-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:28:03.651Z",
-   "unit": "外国语学院"
   },
   {
    "id": "2a1df099da934871",
@@ -474,83 +188,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
-  },
-  {
-   "id": "48c6868570d1f697",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "2026年秋季学期《自动化工程导论》期末考试安排",
-   "url": "https://newee.ctgu.edu.cn/info/1022/50422.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "53ee55e1deb6f8ff",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "2026年秋季学期《电力系统分析基础》期末考试安排",
-   "url": "https://newee.ctgu.edu.cn/info/1022/50392.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "59ca744507587c62",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "2026年秋季学期《新能源发电技术》期末考试安排",
-   "url": "https://newee.ctgu.edu.cn/info/1022/50432.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "7c8a30d4bdc81e86",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "2026年秋季学期《输电杆塔及基础设计》期末考试安排",
-   "url": "https://newee.ctgu.edu.cn/info/1022/50402.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "f0ae9e64af2f3c54",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "2026年秋季学期《电力电缆输电线路设计》期末考试安排",
-   "url": "https://newee.ctgu.edu.cn/info/1022/50442.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "电气工程学院"
   },
   {
    "id": "87f04476a2852c6c",
@@ -564,105 +203,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
-  },
-  {
-   "id": "5e80bd7877dd424a",
-   "sourceId": "math-tzgg",
-   "sourceName": "数理学院数学科学学院·通知公告",
-   "school": "4142011075",
-   "title": "2026年数理学院职称评审评议推荐结果公示",
-   "url": "https://lxy.ctgu.edu.cn/info/1059/57613.htm",
-   "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "数理学院数学科学学院"
-  },
-  {
-   "id": "b3bfea7952a215dc",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "电气工程学院2026年秋季学期研究生转专业工作方案",
-   "url": "https://newee.ctgu.edu.cn/info/1073/50352.htm",
-   "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "c027299167ba3df8",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142011075",
-   "title": "马克思主义学院2026年职称评审工作小组推荐通过人员名单公示",
-   "url": "https://sxdxmkszyxy.ctgu.edu.cn/info/1521/27091.htm",
-   "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-11-30",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "e8fc9afe948d7071",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "2026年秋季学期《自动控制理论Ⅱ、自动控制理论Ⅱ（双语）》期末考试安排",
-   "url": "https://newee.ctgu.edu.cn/info/1022/50302.htm",
-   "date": "2026-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "fee3d622c4910c67",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "2026年秋季学期《自动控制理论Ⅰ（一）》期末考试安排",
-   "url": "https://newee.ctgu.edu.cn/info/1022/50312.htm",
-   "date": "2026-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "649af434dfc00072",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "2027年春季学期教材选用结果公示",
-   "url": "https://newee.ctgu.edu.cn/info/1074/50262.htm",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "电气工程学院2027年春季学期教学用书计划表.xlsx",
-     "url": "https://newee.ctgu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1964751564&wbfileid=BD7CD4A084DFEFCD5D1838DB43B6567E"
-    }
-   ],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T10:27:11.337Z",
-   "unit": "电气工程学院"
   },
   {
    "id": "75c7b33a0d6a5edc",
@@ -676,38 +218,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
-  },
-  {
-   "id": "773e63fe398e51c2",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "2026年12月毕业硕士研究生学位授予科研学术成果审查表",
-   "url": "https://ysxy.ctgu.edu.cn/info/1023/11530.htm",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
-  },
-  {
-   "id": "66c7dabed491243b",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "艺术学院2027年春季学期教学用书计划公示",
-   "url": "https://ysxy.ctgu.edu.cn/info/1013/11570.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
   },
   {
    "id": "9ff3db75a51fb30c",
@@ -721,38 +233,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
-  },
-  {
-   "id": "ca644bb8a03998e7",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4142011075",
-   "title": "2026届硕士毕业生学位授予科研（实践）成果公示（第二批）",
-   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19489.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T12:28:03.651Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "d2c07d23d06c4eb0",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4142011075",
-   "title": "教育实习中期巡视执行情况及经费使用公示表",
-   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19329.htm",
-   "date": "2026-11-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:28:03.651Z",
-   "unit": "外国语学院"
   },
   {
    "id": "46a167ef305fd7d9",
@@ -766,68 +248,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
-  },
-  {
-   "id": "bc2a80623b6ba30c",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气工程学院·通知公告",
-   "school": "4142011075",
-   "title": "关于组织开展2027年全国大学生智能汽车竞赛三峡大学校赛的通知",
-   "url": "https://newee.ctgu.edu.cn/info/1073/50152.htm",
-   "date": "2026-11-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "电气工程学院"
-  },
-  {
-   "id": "0c49b13b1a5af259",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4142011075",
-   "title": "三峡大学外国语学院法语、日语专业实习经费公示表",
-   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19239.htm",
-   "date": "2026-11-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:28:03.651Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "5064bf307232d8c3",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4142011075",
-   "title": "三峡大学外国语学院英语专业实习经费公示表",
-   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19229.htm",
-   "date": "2026-11-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:28:03.651Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "a13105d8a9e4e235",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4142011075",
-   "title": "实习执行情况及经费使用公示表",
-   "url": "https://wgyxy.ctgu.edu.cn/info/1048/19289.htm",
-   "date": "2026-11-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:28:03.651Z",
-   "unit": "外国语学院"
   },
   {
    "id": "faf627b0d48cb946",
@@ -841,7 +263,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
   },
   {
@@ -856,23 +278,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
-  },
-  {
-   "id": "1e316d34ec95f35b",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "艺术学院召开2026年“挑战杯”与“国创赛”竞赛项目筹备打磨座谈会",
-   "url": "https://ysxy.ctgu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1107&wbnewsid=9780",
-   "date": "2026-10-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
   },
   {
    "id": "f8cc8dd7f097ed91",
@@ -886,23 +293,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
-  },
-  {
-   "id": "8b280be8a53c4364",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "艺术学院关于2025年研究生国家奖学金评选结果公示",
-   "url": "https://ysxy.ctgu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1108&wbnewsid=9560",
-   "date": "2026-10-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
   },
   {
    "id": "29fec363a63d3273",
@@ -916,7 +308,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
   },
   {
@@ -931,158 +323,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
-  },
-  {
-   "id": "6b9e14754ff7af01",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142011075",
-   "title": "马克思主义学院2027级全日制研究生推免生拟录取名单公示",
-   "url": "https://sxdxmkszyxy.ctgu.edu.cn/info/1521/26801.htm",
-   "date": "2026-10-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "688173a7197b2f52",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "艺术学院2027级全日制研究生推免生拟录取名单",
-   "url": "https://ysxy.ctgu.edu.cn/info/1025/11290.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
-  },
-  {
-   "id": "6ef987b0acaacd44",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4142011075",
-   "title": "2023级教育实习经费公示表",
-   "url": "https://wgyxy.ctgu.edu.cn/info/1048/18719.htm",
-   "date": "2026-09-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:28:03.651Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "1e8275b14abcc16a",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "艺术学院接收2027级推免生复试录取工作实施细则",
-   "url": "https://ysxy.ctgu.edu.cn/info/1025/11260.htm",
-   "date": "2026-09-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
-  },
-  {
-   "id": "a3a3e0759281a6ff",
-   "sourceId": "math-tzgg",
-   "sourceName": "数理学院数学科学学院·通知公告",
-   "school": "4142011075",
-   "title": "数理学院接收2027级硕士推免生复试录取工作方案",
-   "url": "https://lxy.ctgu.edu.cn/info/1059/55883.htm",
-   "date": "2026-09-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "数理学院数学科学学院"
-  },
-  {
-   "id": "c4f210753609269f",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4142011075",
-   "title": "三峡大学外国语学院接收2027级推免生复试录取工作实施细则",
-   "url": "https://wgyxy.ctgu.edu.cn/info/1048/18699.htm",
-   "date": "2026-09-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T12:28:03.651Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "2ecc4fa393d708ef",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4142011075",
-   "title": "出版教材公示",
-   "url": "https://wgyxy.ctgu.edu.cn/info/1048/18649.htm",
-   "date": "2026-09-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T12:28:03.651Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "1680e71c52a0ab39",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物与制药学院·通知公告",
-   "school": "4142011075",
-   "title": "生物与制药学院2027级推免生复试录取工作实施细则",
-   "url": "https://syxy.ctgu.edu.cn/info/1049/20254.htm",
-   "date": "2026-09-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "生物与制药学院"
-  },
-  {
-   "id": "0888a3a0992a6c0e",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "艺术学院2023级音乐、美术师范专业《教育实习》保险购买经费公示",
-   "url": "https://ysxy.ctgu.edu.cn/info/1013/11240.htm",
-   "date": "2026-09-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
-  },
-  {
-   "id": "409369a567156287",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物与制药学院·通知公告",
-   "school": "4142011075",
-   "title": "生物与制药学院2026年硕士研究生导师招生指标公示（第四批）",
-   "url": "https://syxy.ctgu.edu.cn/info/1049/20234.htm",
-   "date": "2026-09-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "生物与制药学院"
   },
   {
    "id": "002145833a4d12c2",
@@ -1096,7 +338,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
   },
   {
@@ -1111,7 +353,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
   },
   {
@@ -1126,7 +368,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
   },
   {
@@ -1141,7 +383,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
   },
   {
@@ -1156,23 +398,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
-  },
-  {
-   "id": "8ab4eae8986aad65",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "2025年艺术学院各学生组织部门负责人换届名单公示",
-   "url": "https://ysxy.ctgu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1108&wbnewsid=9210",
-   "date": "2026-06-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
   },
   {
    "id": "5427f1e32c2b6924",
@@ -1186,9 +413,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
-   "unit": "教务",
-   "deadline": "2026-06-27"
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
+   "unit": "教务"
   },
   {
    "id": "ea8c581e785bcb79",
@@ -1202,38 +428,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
-  },
-  {
-   "id": "048c5a8085b47378",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物与制药学院·通知公告",
-   "school": "4142011075",
-   "title": "2026届硕士毕业生学位授予科研（学术）成果审查",
-   "url": "https://syxy.ctgu.edu.cn/info/1049/19514.htm",
-   "date": "2026-06-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "生物与制药学院"
-  },
-  {
-   "id": "49200cba0d5f562c",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "艺术学院硕士研究生学位授予科研（学术）成果审查表",
-   "url": "https://ysxy.ctgu.edu.cn/info/1023/10950.htm",
-   "date": "2026-05-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
   },
   {
    "id": "ea49d270fe9531e3",
@@ -1247,7 +443,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
   },
   {
@@ -1262,7 +458,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
   },
   {
@@ -1277,7 +473,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
   },
   {
@@ -1292,7 +488,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
   },
   {
@@ -1307,7 +503,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
   },
   {
@@ -1322,173 +518,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
-  },
-  {
-   "id": "f023816e8d08e9b1",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "2026年艺术学院学生组织主席团换届名单公示",
-   "url": "https://ysxy.ctgu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1108&wbnewsid=10820",
-   "date": "2026-05-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
-  },
-  {
-   "id": "46a79e9e8392a782",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物与制药学院·通知公告",
-   "school": "4142011075",
-   "title": "三峡大学生物与制药学院2026届硕士研究生学位论文答辩公告",
-   "url": "https://syxy.ctgu.edu.cn/info/1049/19114.htm",
-   "date": "2026-05-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "生物与制药学院"
-  },
-  {
-   "id": "b3b105d7e0a9d1a9",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物与制药学院·通知公告",
-   "school": "4142011075",
-   "title": "生物与制药学院2026年硕士研究生导师招生指标公示（第三批）",
-   "url": "https://syxy.ctgu.edu.cn/info/1049/18944.htm",
-   "date": "2026-04-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "生物与制药学院"
-  },
-  {
-   "id": "ce6610cd59e22136",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物与制药学院·通知公告",
-   "school": "4142011075",
-   "title": "生物与制药学院2026年硕士研究生导师招生指标公示（第二批）",
-   "url": "https://syxy.ctgu.edu.cn/info/1049/18914.htm",
-   "date": "2026-04-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "生物与制药学院"
-  },
-  {
-   "id": "41aaca9fab27a22a",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142011075",
-   "title": "马克思主义学院学院2026年硕士研究生拟录取考生名单公示(调剂第一批)",
-   "url": "https://sxdxmkszyxy.ctgu.edu.cn/info/1521/25471.htm",
-   "date": "2026-04-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "cbf5f80e4362940d",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4142011075",
-   "title": "艺术学院2025年秋季学期期末考试安排",
-   "url": "https://ysxy.ctgu.edu.cn/info/1024/10420.htm",
-   "date": "2026-04-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "艺术学院"
-  },
-  {
-   "id": "f4a1428ce8363931",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142011075",
-   "title": "马克思主义学院2026年硕士研究生拟录取考生名单公示(非全日制第一批)",
-   "url": "https://sxdxmkszyxy.ctgu.edu.cn/info/1521/25181.htm",
-   "date": "2026-03-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "ea87dde630bc8e36",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物与制药学院·通知公告",
-   "school": "4142011075",
-   "title": "生物与制药学院2026年硕士研究生导师招生指标公示（第一批）",
-   "url": "https://syxy.ctgu.edu.cn/info/1049/18584.htm",
-   "date": "2026-03-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "生物与制药学院"
-  },
-  {
-   "id": "fd6a6d38f030cfa3",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142011075",
-   "title": "马克思主义学院2026年参加第一批复试名单（非全日制）",
-   "url": "https://sxdxmkszyxy.ctgu.edu.cn/info/1521/25021.htm",
-   "date": "2026-03-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "7f73382852ee022e",
-   "sourceId": "math-tzgg",
-   "sourceName": "数理学院数学科学学院·通知公告",
-   "school": "4142011075",
-   "title": "关于举办2026年三峡大学物理实验创新设计竞赛的通知",
-   "url": "https://lxy.ctgu.edu.cn/info/1059/53803.htm",
-   "date": "2026-03-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "数理学院数学科学学院"
-  },
-  {
-   "id": "43dc9a61dd00d861",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142011075",
-   "title": "马克思主义学院2025年职工年度考核结果公示",
-   "url": "https://sxdxmkszyxy.ctgu.edu.cn/info/1521/24861.htm",
-   "date": "2026-01-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "马克思主义学院"
   },
   {
    "id": "ea827b5329945f4d",
@@ -1502,7 +533,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
   },
   {
@@ -1517,84 +548,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:17.031Z",
+   "firstSeenAt": "2026-12-28T11:24:07.935Z",
    "unit": "教务"
-  },
-  {
-   "id": "94a1501863edba59",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物与制药学院·通知公告",
-   "school": "4142011075",
-   "title": "关于2025年硕士研究生指导教师遴选结果的公示",
-   "url": "https://syxy.ctgu.edu.cn/info/1049/17314.htm",
-   "date": "2025-12-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "生物与制药学院"
-  },
-  {
-   "id": "b20cc8ac9cec26d6",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4142011075",
-   "title": "马克思主义学院2025年职称评审工作小组推荐通过人员名单公示",
-   "url": "https://sxdxmkszyxy.ctgu.edu.cn/info/1521/24501.htm",
-   "date": "2025-11-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-11-14",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "0f4f12817f277df5",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物与制药学院·通知公告",
-   "school": "4142011075",
-   "title": "生物与制药学院2026级推免生复试录取工作实施细则",
-   "url": "https://syxy.ctgu.edu.cn/info/1049/16524.htm",
-   "date": "2025-09-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "生物与制药学院"
-  },
-  {
-   "id": "7aa579851924bf4e",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物与制药学院·通知公告",
-   "school": "4142011075",
-   "title": "生物与制药学院2025级硕士研究生联培名单公示（一）",
-   "url": "https://syxy.ctgu.edu.cn/info/1049/15894.htm",
-   "date": "2025-06-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "生物与制药学院"
-  },
-  {
-   "id": "c6826b8700acfb99",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物与制药学院·通知公告",
-   "school": "4142011075",
-   "title": "2025届硕士毕业生学位授予科研（学术）成果审查",
-   "url": "https://syxy.ctgu.edu.cn/info/1049/15524.htm",
-   "date": "2025-05-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:07:15.237Z",
-   "unit": "生物与制药学院"
   },
   {
    "id": "4142011075:b63e50fc140b5ea7",
