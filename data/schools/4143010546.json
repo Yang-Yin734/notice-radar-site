@@ -3,8 +3,8 @@
  "name": "衡阳师范学院",
  "province": "湖南省",
  "city": "衡阳市",
- "generatedAt": "2026-12-31T12:40:40.942Z",
- "total": 12,
+ "generatedAt": "2026-12-31T14:40:44.876Z",
+ "total": 13,
  "bySource": [
   {
    "sourceId": "education-tzgg",
@@ -12,14 +12,14 @@
    "count": 6
   },
   {
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理与旅游学院·通知公告",
+   "count": 2
+  },
+  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "geo-tzgg",
-   "sourceName": "地理与旅游学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
@@ -45,7 +45,7 @@
    "sources": [
     "地理与旅游学院·通知公告"
    ],
-   "count": 1
+   "count": 2
   },
   {
    "id": "外国语学院",
@@ -180,6 +180,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-15T05:07:33.504Z",
    "unit": "教育科学学院"
+  },
+  {
+   "id": "0ea1e27ace6e66de",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理与旅游学院·通知公告",
+   "school": "4143010546",
+   "title": "地理与旅游学院2026年本科生转专业工作实施方案",
+   "url": "https://clxy.hynu.edu.cn/info/1055/9486.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T14:27:40.215Z",
+   "unit": "地理与旅游学院"
   },
   {
    "id": "1175665617922e2e",
