@@ -3,8 +3,8 @@
  "name": "太原理工大学",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2027-01-01T10:02:20.549Z",
- "total": 8,
+ "generatedAt": "2027-01-01T18:17:49.245Z",
+ "total": 5,
  "bySource": [
   {
    "sourceId": "chem-tzgg",
@@ -20,22 +20,9 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 3
   }
  ],
  "units": [
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 3
-  },
   {
    "id": "化学工程与技术学院",
    "name": "化学工程与技术学院",
@@ -59,6 +46,12 @@
     "物理与光电工程学院·通知公告"
    ],
    "count": 1
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "经济管理学院",
@@ -102,40 +95,40 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T13:48:59.182Z",
-   "lastSuccessAt": "2026-12-26T13:48:59.182Z",
+   "checkedAt": "2027-01-01T18:12:27.060Z",
+   "lastSuccessAt": "2027-01-01T18:12:27.060Z",
    "outcome": "ok",
    "status": 200,
    "items": 5
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-26T13:48:41.494Z",
-   "lastSuccessAt": "2026-12-26T13:48:41.494Z",
+   "checkedAt": "2027-01-01T18:12:25.236Z",
+   "lastSuccessAt": "2027-01-01T18:12:25.236Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "physics-tzgg": {
    "name": "物理与光电工程学院·通知公告",
-   "checkedAt": "2026-12-26T13:48:41.494Z",
-   "lastSuccessAt": "2026-12-26T13:48:41.494Z",
+   "checkedAt": "2027-01-01T18:12:25.236Z",
+   "lastSuccessAt": "2027-01-01T18:12:25.236Z",
    "outcome": "ok",
    "status": 200,
    "items": 5
   },
   "chem-tzgg": {
    "name": "化学工程与技术学院·通知公告",
-   "checkedAt": "2026-12-26T13:48:41.494Z",
-   "lastSuccessAt": "2026-12-26T13:48:41.494Z",
+   "checkedAt": "2027-01-01T18:12:25.236Z",
+   "lastSuccessAt": "2027-01-01T18:12:25.236Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-26T13:48:41.494Z",
-   "lastSuccessAt": "2026-12-26T13:48:41.494Z",
+   "checkedAt": "2027-01-01T18:12:25.236Z",
+   "lastSuccessAt": "2027-01-01T18:12:25.236Z",
    "outcome": "ok",
    "status": 200,
    "items": 6
@@ -154,7 +147,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T04:30:53.044Z",
+   "firstSeenAt": "2027-01-01T18:12:25.276Z",
    "unit": "化学工程与技术学院"
   },
   {
@@ -216,51 +209,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T03:22:05.525Z",
    "unit": "数学学院"
-  },
-  {
-   "id": "fe87f65510fd17b8",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "tyut",
-   "title": "关于组织申报2027年山西省本科教学改革试点计划项目的通知",
-   "url": "https://jwc.tyut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1057&wbnewsid=16945",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-24T14:35:03.965Z",
-   "unit": "教务"
-  },
-  {
-   "id": "520b357b99a28b04",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "tyut",
-   "title": "关于2027届毕业生图像信息采集的通知",
-   "url": "https://jwc.tyut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1057&wbnewsid=16915",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:29.097Z",
-   "unit": "教务"
-  },
-  {
-   "id": "5ce3733f613a1569",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "tyut",
-   "title": "关于开展2026年微专业报名与选修工作的通知",
-   "url": "https://jwc.tyut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1057&wbnewsid=16875",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:13:29.097Z",
-   "unit": "教务"
   }
  ]
 }

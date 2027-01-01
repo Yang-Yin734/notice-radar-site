@@ -3,7 +3,7 @@
  "name": "暨南大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2027-01-01T10:02:09.031Z",
+ "generatedAt": "2027-01-01T18:17:49.245Z",
  "total": 20,
  "bySource": [
   {
@@ -90,32 +90,32 @@
  "sourceChecks": {
   "notice-list": {
    "name": "官网·学校公告",
-   "checkedAt": "2026-12-30T17:25:20.299Z",
-   "lastSuccessAt": "2026-12-30T17:25:20.299Z",
+   "checkedAt": "2027-01-01T18:07:41.193Z",
+   "lastSuccessAt": "2027-01-01T18:07:41.193Z",
    "outcome": "ok",
    "status": 200,
    "items": 13
   },
   "physics-tzgg": {
    "name": "物理与光电工程学院·通知公告",
-   "checkedAt": "2026-12-30T17:25:18.812Z",
-   "lastSuccessAt": "2026-12-30T17:25:18.812Z",
+   "checkedAt": "2027-01-01T18:07:40.114Z",
+   "lastSuccessAt": "2027-01-01T18:07:40.114Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-30T17:25:18.812Z",
-   "lastSuccessAt": "2026-12-30T17:25:18.812Z",
+   "checkedAt": "2027-01-01T18:07:40.114Z",
+   "lastSuccessAt": "2027-01-01T18:07:40.114Z",
    "outcome": "ok",
    "status": 200,
    "items": 6
   },
   "econ-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-30T17:25:18.812Z",
-   "lastSuccessAt": "2026-12-30T17:25:18.812Z",
+   "checkedAt": "2027-01-01T18:07:40.114Z",
+   "lastSuccessAt": "2027-01-01T18:07:40.114Z",
    "outcome": "ok",
    "status": 200,
    "items": 11
@@ -123,27 +123,12 @@
  },
  "items": [
   {
-   "id": "1d2fe8b5cf0a75fd",
+   "id": "f564f80b62c99109",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "school": "jnu",
-   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(十九) | 知识产权(1P)法律与管理系列演讲",
-   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868223/page.htm",
-   "date": "2026-12-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T03:17:40.364Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "2c21b6813e9e15c2",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "jnu",
-   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(十七) | 欧洲统一专利法院:成立三年以来的实践回顾",
-   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868221/page.htm",
+   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(二十二) | 巴西:知识产权、创新与对华商业机遇",
+   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868226/page.htm",
    "date": "2026-12-02",
    "tag": null,
    "category": null,
@@ -183,6 +168,21 @@
    "unit": "法学院"
   },
   {
+   "id": "1d2fe8b5cf0a75fd",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jnu",
+   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(十九) | 知识产权(1P)法律与管理系列演讲",
+   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868223/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "法学院"
+  },
+  {
    "id": "a18ba0e5c68125d9",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -198,12 +198,12 @@
    "unit": "法学院"
   },
   {
-   "id": "f564f80b62c99109",
+   "id": "2c21b6813e9e15c2",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "school": "jnu",
-   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(二十二) | 巴西:知识产权、创新与对华商业机遇",
-   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868226/page.htm",
+   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(十七) | 欧洲统一专利法院:成立三年以来的实践回顾",
+   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868221/page.htm",
    "date": "2026-12-02",
    "tag": null,
    "category": null,

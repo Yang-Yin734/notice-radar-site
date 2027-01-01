@@ -3,18 +3,18 @@
  "name": "广州大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2027-01-01T10:02:03.097Z",
- "total": 43,
+ "generatedAt": "2027-01-01T18:17:49.245Z",
+ "total": 34,
  "bySource": [
-  {
-   "sourceId": "rw-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "count": 6
-  },
   {
    "sourceId": "fs-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 11
+  },
+  {
+   "sourceId": "rw-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 6
   },
   {
    "sourceId": "lifesciences-tzgg",
@@ -27,19 +27,9 @@
    "count": 5
   },
   {
-   "sourceId": "gupa-tzgg",
-   "sourceName": "公共管理学院·通知公告",
-   "count": 5
-  },
-  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教学通知",
    "count": 6
-  },
-  {
-   "sourceId": "ai-tzgg",
-   "sourceName": "人工智能学院·通知公告",
-   "count": 4
   }
  ],
  "units": [
@@ -76,14 +66,6 @@
    "count": 6
   },
   {
-   "id": "公共管理学院",
-   "name": "公共管理学院",
-   "sources": [
-    "公共管理学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "体育学院",
    "name": "体育学院",
    "sources": [
@@ -92,12 +74,16 @@
    "count": 5
   },
   {
+   "id": "公共管理学院",
+   "name": "公共管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "人工智能学院",
    "name": "人工智能学院",
-   "sources": [
-    "人工智能学院·通知公告"
-   ],
-   "count": 4
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -204,21 +190,6 @@
  },
  "items": [
   {
-   "id": "3db5522209728ba8",
-   "sourceId": "rw-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "gzhu",
-   "title": "人文学院2025级本科第三轮转专业拟录取结果公示",
-   "url": "http://rw.gzhu.edu.cn/info/1340/14982.htm",
-   "date": "2026-11-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
-   "unit": "人文学院"
-  },
-  {
    "id": "4456c0b1f677460d",
    "sourceId": "fs-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -230,8 +201,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "3db5522209728ba8",
+   "sourceId": "rw-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "gzhu",
+   "title": "人文学院2025级本科第三轮转专业拟录取结果公示",
+   "url": "http://rw.gzhu.edu.cn/info/1340/14982.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
+   "unit": "人文学院"
   },
   {
    "id": "bc5a55d71c66ced4",
@@ -245,7 +231,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "人文学院"
   },
   {
@@ -260,7 +246,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "生命科学学院"
   },
   {
@@ -281,7 +267,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "体育学院"
   },
   {
@@ -296,7 +282,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "生命科学学院"
   },
   {
@@ -311,7 +297,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "体育学院"
   },
   {
@@ -326,7 +312,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "外国语学院"
   },
   {
@@ -341,23 +327,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "生命科学学院"
-  },
-  {
-   "id": "22294ac56878566c",
-   "sourceId": "gupa-tzgg",
-   "sourceName": "公共管理学院·通知公告",
-   "school": "gzhu",
-   "title": "公共管理学院拟推荐2027届优秀应届本科毕业生免试攻读硕士学位研究生人选公示",
-   "url": "http://gupa.gzhu.edu.cn/info/1045/19579.htm",
-   "date": "2026-09-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
-   "unit": "公共管理学院"
   },
   {
    "id": "ce7c96eff761432c",
@@ -371,7 +342,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "体育学院"
   },
   {
@@ -387,8 +358,7 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:18.894Z",
-   "unit": "教务处",
-   "deadline": "2026-09-15"
+   "unit": "教务处"
   },
   {
    "id": "a99fd532f752cf35",
@@ -402,7 +372,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "外国语学院"
   },
   {
@@ -417,23 +387,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "生命科学学院"
-  },
-  {
-   "id": "c16c737e93265002",
-   "sourceId": "ai-tzgg",
-   "sourceName": "人工智能学院·通知公告",
-   "school": "gzhu",
-   "title": "人工智能学院推荐2027届优秀应届本科毕业生免试攻读研究生工作方案",
-   "url": "http://ai.gzhu.edu.cn/info/1200/2562.htm",
-   "date": "2026-08-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
-   "unit": "人工智能学院"
   },
   {
    "id": "847b3273afb781ca",
@@ -447,7 +402,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "体育学院"
   },
   {
@@ -462,24 +417,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "体育学院"
-  },
-  {
-   "id": "4200c49e9e6d1141",
-   "sourceId": "gupa-tzgg",
-   "sourceName": "公共管理学院·通知公告",
-   "school": "gzhu",
-   "title": "公共管理学院关于2026年度研究生导师任职资格推荐名单的公示",
-   "url": "http://gupa.gzhu.edu.cn/info/1045/19429.htm",
-   "date": "2026-05-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-05-29",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
-   "unit": "公共管理学院"
   },
   {
    "id": "a68e931de04264b1",
@@ -493,7 +432,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "生命科学学院"
   },
   {
@@ -508,23 +447,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "f7c7e0123abb0286",
-   "sourceId": "ai-tzgg",
-   "sourceName": "人工智能学院·通知公告",
-   "school": "gzhu",
-   "title": "人工智能学院2025-2026学年第二学期2025级学生第二轮转专业结果公示",
-   "url": "http://ai.gzhu.edu.cn/info/1200/2232.htm",
-   "date": "2026-05-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
-   "unit": "人工智能学院"
   },
   {
    "id": "230d9a05e2e3e471",
@@ -538,7 +462,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "生命科学学院"
   },
   {
@@ -553,23 +477,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "4ae4ac5e5bf0a86d",
-   "sourceId": "ai-tzgg",
-   "sourceName": "人工智能学院·通知公告",
-   "school": "gzhu",
-   "title": "人工智能学院2026年硕士研究生拟录取考生名单补充公告",
-   "url": "http://ai.gzhu.edu.cn/info/1200/2132.htm",
-   "date": "2026-04-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
-   "unit": "人工智能学院"
   },
   {
    "id": "0169771d97fea07d",
@@ -583,38 +492,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "ec540c7ec533e1ec",
-   "sourceId": "ai-tzgg",
-   "sourceName": "人工智能学院·通知公告",
-   "school": "gzhu",
-   "title": "广州大学人工智能学院2026年硕士研究生复试结果公示",
-   "url": "http://ai.gzhu.edu.cn/info/1200/2022.htm",
-   "date": "2026-03-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
-   "unit": "人工智能学院"
-  },
-  {
-   "id": "41cbf3a5fee74472",
-   "sourceId": "gupa-tzgg",
-   "sourceName": "公共管理学院·通知公告",
-   "school": "gzhu",
-   "title": "关于2026年硕士研究生招生享受少数民族照顾政策进入复试名单的公告",
-   "url": "http://gupa.gzhu.edu.cn/info/1045/19179.htm",
-   "date": "2026-03-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
-   "unit": "公共管理学院"
   },
   {
    "id": "1179cbb96d11b038",
@@ -629,8 +508,7 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:18.894Z",
-   "unit": "教务处",
-   "deadline": "2026-03-13"
+   "unit": "教务处"
   },
   {
    "id": "10271d127ce6350f",
@@ -644,22 +522,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "3881522fe5ba08bf",
-   "sourceId": "rw-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "gzhu",
-   "title": "人文学院2024级本科第三轮转专业拟录取结果公示",
-   "url": "http://rw.gzhu.edu.cn/info/1340/12192.htm",
-   "date": "2025-11-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "人文学院"
   },
   {
@@ -674,8 +537,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "3881522fe5ba08bf",
+   "sourceId": "rw-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "gzhu",
+   "title": "人文学院2024级本科第三轮转专业拟录取结果公示",
+   "url": "http://rw.gzhu.edu.cn/info/1340/12192.htm",
+   "date": "2025-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
+   "unit": "人文学院"
   },
   {
    "id": "fb71e5c42b55675d",
@@ -689,7 +567,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "人文学院"
   },
   {
@@ -704,7 +582,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "外国语学院"
   },
   {
@@ -719,23 +597,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "人文学院"
-  },
-  {
-   "id": "857eef3b856c0509",
-   "sourceId": "gupa-tzgg",
-   "sourceName": "公共管理学院·通知公告",
-   "school": "gzhu",
-   "title": "公共管理学院拟推荐2026届优秀应届本科毕业生免试攻读硕士学位研究生人选公示",
-   "url": "http://gupa.gzhu.edu.cn/info/1045/18619.htm",
-   "date": "2025-09-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
-   "unit": "公共管理学院"
   },
   {
    "id": "037037c09da1adfe",
@@ -749,23 +612,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "c65a7fae82e55dfa",
-   "sourceId": "gupa-tzgg",
-   "sourceName": "公共管理学院·通知公告",
-   "school": "gzhu",
-   "title": "广州大学公共管理学院2026年接收推免生公告",
-   "url": "http://gupa.gzhu.edu.cn/info/1045/18609.htm",
-   "date": "2025-09-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
-   "unit": "公共管理学院"
   },
   {
    "id": "83bfa0ff5844522d",
@@ -779,24 +627,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:28.086Z",
+   "firstSeenAt": "2026-12-30T17:20:56.779Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "0214d82ecf1869c7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于做好2025-2026学年第一学期结业生重修选课工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/4815.htm",
-   "date": "2025-08-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:18.894Z",
-   "unit": "教务处",
-   "deadline": "2025-09-12"
   },
   {
    "id": "d8f8e96b304786ac",
@@ -811,8 +643,22 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:18.894Z",
-   "unit": "教务处",
-   "deadline": "2025-09-08"
+   "unit": "教务处"
+  },
+  {
+   "id": "0214d82ecf1869c7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学通知",
+   "school": "gzhu",
+   "title": "关于做好2025-2026学年第一学期结业生重修选课工作的通知",
+   "url": "https://jwc.gzhu.edu.cn/info/1014/4815.htm",
+   "date": "2025-08-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:18.894Z",
+   "unit": "教务处"
   },
   {
    "id": "1c67c05a437523db",

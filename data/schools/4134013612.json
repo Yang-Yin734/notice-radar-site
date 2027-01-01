@@ -3,13 +3,13 @@
  "name": "合肥理工学院",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2027-01-01T09:59:35.531Z",
- "total": 29,
+ "generatedAt": "2027-01-01T18:17:49.245Z",
+ "total": 25,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 13
+   "count": 9
   },
   {
    "sourceId": "energy-tzgg",
@@ -34,7 +34,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 13
+   "count": 9
   },
   {
    "id": "新能源工程学院",
@@ -123,39 +123,6 @@
  },
  "items": [
   {
-   "id": "4b6401f96949978f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134013612",
-   "title": "关于2026-2027学年第一学期第20周考试安排的通知",
-   "url": "https://jwc.hfit.edu.cn/2026/1231/c347a4626/page.htm",
-   "date": "2026-12-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "附件1：20周考试考场安排.xlsx",
-     "url": "https://jwc.hfit.edu.cn/_upload/article/files/4d/dc/5e7f3e514187bc6c51e923dc3f05/a655ef2d-befd-4cef-966d-a9313ef85507.xlsx"
-    },
-    {
-     "name": "附件2：合肥理工学院巡考情况记录表.docx",
-     "url": "https://jwc.hfit.edu.cn/_upload/article/files/4d/dc/5e7f3e514187bc6c51e923dc3f05/0ebcfbb0-af1b-491d-96a4-870bec269ff7.docx"
-    },
-    {
-     "name": "附件3：考试记录表.doc",
-     "url": "https://jwc.hfit.edu.cn/_upload/article/files/4d/dc/5e7f3e514187bc6c51e923dc3f05/0ffd0c5b-9be9-4ab4-a318-448cb7147dd7.doc"
-    },
-    {
-     "name": "附件4：考试签到表.docx",
-     "url": "https://jwc.hfit.edu.cn/_upload/article/files/4d/dc/5e7f3e514187bc6c51e923dc3f05/9983f105-f5b6-4cfd-a7e3-24277d2e80a6.docx"
-    }
-   ],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-31T02:24:59.507Z",
-   "unit": "教务"
-  },
-  {
    "id": "1bf9529e7875b475",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -185,7 +152,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T04:23:47.964Z",
+   "firstSeenAt": "2026-12-29T05:10:35.001Z",
    "unit": "教务"
   },
   {
@@ -200,7 +167,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T02:23:35.458Z",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
    "unit": "教务"
   },
   {
@@ -215,22 +182,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T04:23:27.570Z",
-   "unit": "教务"
-  },
-  {
-   "id": "218ab070a9ff663c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134013612",
-   "title": "关于2026-2027学年第二学期学生选课安排的通知",
-   "url": "https://jwc.hfit.edu.cn/2026/1221/c347a4571/page.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-21T08:24:07.683Z",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
    "unit": "教务"
   },
   {
@@ -245,9 +197,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-21T08:24:07.683Z",
-   "unit": "教务",
-   "deadline": "2027-03-29"
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
+   "unit": "教务"
+  },
+  {
+   "id": "218ab070a9ff663c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013612",
+   "title": "关于2026-2027学年第二学期学生选课安排的通知",
+   "url": "https://jwc.hfit.edu.cn/2026/1221/c347a4571/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
+   "unit": "教务"
   },
   {
    "id": "bb9c1a2e0a614476",
@@ -261,7 +227,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-18T06:25:18.260Z",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
    "unit": "教务"
   },
   {
@@ -276,23 +242,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:48.274Z",
-   "unit": "教务"
-  },
-  {
-   "id": "dd9b0a29cf909583",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134013612",
-   "title": "关于合肥理工学院2026年新增学士学位授权专业审核结果的公示",
-   "url": "https://jwc.hfit.edu.cn/2026/1211/c347a4518/page.htm",
-   "date": "2026-12-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-15",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:48.274Z",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
    "unit": "教务"
   },
   {
@@ -307,7 +257,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:48.274Z",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
    "unit": "教务"
   },
   {
@@ -322,37 +272,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:48.274Z",
-   "unit": "教务"
-  },
-  {
-   "id": "89c56234e2176316",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134013612",
-   "title": "关于2026-2027学年第一学期第15周《大学化学》考试安排的通知",
-   "url": "https://jwc.hfit.edu.cn/2026/1130/c347a4427/page.htm",
-   "date": "2026-11-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:48.274Z",
-   "unit": "教务"
-  },
-  {
-   "id": "f85f9f2a368c2329",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134013612",
-   "title": "关于2026级新生登录学信网进行学籍自查的通知",
-   "url": "https://jwc.hfit.edu.cn/2026/1027/c347a4077/page.htm",
-   "date": "2026-10-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:48.274Z",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
    "unit": "教务"
   },
   {
@@ -367,7 +287,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "新能源工程学院"
   },
   {
@@ -382,7 +302,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "新能源工程学院"
   },
   {
@@ -397,7 +317,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "新能源工程学院"
   },
   {
@@ -412,7 +332,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "7f19a51acf47ecf1",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4134013612",
+   "title": "“大恒光电奖学金”推荐学生名单",
+   "url": "https://eie.hfit.edu.cn/2026/0909/c314a3888/page.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "电子信息工程学院"
   },
   {
@@ -427,23 +362,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "新能源工程学院"
-  },
-  {
-   "id": "7f19a51acf47ecf1",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子信息工程学院·通知公告",
-   "school": "4134013612",
-   "title": "“大恒光电奖学金”推荐学生名单",
-   "url": "https://eie.hfit.edu.cn/2026/0909/c314a3888/page.htm",
-   "date": "2026-09-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
-   "unit": "电子信息工程学院"
   },
   {
    "id": "059a10763917077c",
@@ -457,7 +377,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "电子信息工程学院"
   },
   {
@@ -472,7 +392,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "公共基础教学部"
   },
   {
@@ -487,7 +407,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "新能源工程学院"
   },
   {
@@ -502,7 +422,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "新能源工程学院"
   },
   {
@@ -517,7 +437,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "电子信息工程学院"
   },
   {
@@ -532,7 +452,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "新能源工程学院"
   },
   {
@@ -547,7 +467,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "新能源工程学院"
   },
   {
@@ -568,7 +488,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "电子信息工程学院"
   },
   {
@@ -589,7 +509,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "电子信息工程学院"
   },
   {
@@ -610,7 +530,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:39.084Z",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
    "unit": "电子信息工程学院"
   }
  ]

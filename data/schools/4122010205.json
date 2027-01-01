@@ -3,8 +3,8 @@
  "name": "长春师范大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2027-01-01T09:58:48.745Z",
- "total": 61,
+ "generatedAt": "2027-01-01T18:17:49.245Z",
+ "total": 59,
  "bySource": [
   {
    "sourceId": "math-tzgg",
@@ -14,12 +14,12 @@
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
-   "count": 14
+   "count": 13
   },
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
-   "count": 11
+   "count": 10
   },
   {
    "sourceId": "jwc-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "化学学院·通知公告"
    ],
-   "count": 14
+   "count": 13
   },
   {
    "id": "教育学院",
@@ -65,7 +65,7 @@
    "sources": [
     "文学院·通知公告"
    ],
-   "count": 11
+   "count": 10
   },
   {
    "id": "物理学院",
@@ -204,21 +204,6 @@
  },
  "items": [
   {
-   "id": "12d04a2512a8b37e",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4122010205",
-   "title": "2026-2027学年第一学期研究生预答辩通过名单公示",
-   "url": "https://shuxue.ccsfu.edu.cn/info/1621/29390.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-25T02:22:09.903Z",
-   "unit": "数学学院"
-  },
-  {
    "id": "8095a12f2dd31420",
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
@@ -230,7 +215,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-25T02:22:09.903Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "12d04a2512a8b37e",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4122010205",
+   "title": "2026-2027学年第一学期研究生预答辩通过名单公示",
+   "url": "https://shuxue.ccsfu.edu.cn/info/1621/29390.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "数学学院"
   },
   {
@@ -245,7 +245,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-17T06:23:03.672Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "化学学院"
   },
   {
@@ -266,7 +266,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-16T02:22:17.423Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "文学院"
   },
   {
@@ -287,7 +287,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-16T02:22:17.423Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "文学院"
   },
   {
@@ -302,7 +302,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "化学学院"
   },
   {
@@ -319,21 +319,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:21.518Z",
    "unit": "教务"
-  },
-  {
-   "id": "08a68f736ecb21c6",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4122010205",
-   "title": "化学学院2026-2027学年第一学期研究生学位论文中期考核结果的公示",
-   "url": "https://huaxue.ccsfu.edu.cn/info/1076/35091.htm",
-   "date": "2026-11-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
-   "unit": "化学学院"
   },
   {
    "id": "7fd1e7e8af56ae2d",
@@ -353,8 +338,23 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "物理学院"
+  },
+  {
+   "id": "08a68f736ecb21c6",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4122010205",
+   "title": "化学学院2026-2027学年第一学期研究生学位论文中期考核结果的公示",
+   "url": "https://huaxue.ccsfu.edu.cn/info/1076/35091.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
+   "unit": "化学学院"
   },
   {
    "id": "39ca6365c508bc3d",
@@ -368,23 +368,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "数学学院"
-  },
-  {
-   "id": "7798b99cdbdedf02",
-   "sourceId": "jiaoke-tzgg",
-   "sourceName": "教育学院·通知公告",
-   "school": "4122010205",
-   "title": "关于教育学院研究生学位论文中期考核结果的公示",
-   "url": "https://jiaoke.ccsfu.edu.cn/info/1087/16180.htm",
-   "date": "2026-11-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
-   "unit": "教育学院"
   },
   {
    "id": "ee241056c7a8cb4e",
@@ -408,8 +393,23 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "文学院"
+  },
+  {
+   "id": "7798b99cdbdedf02",
+   "sourceId": "jiaoke-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4122010205",
+   "title": "关于教育学院研究生学位论文中期考核结果的公示",
+   "url": "https://jiaoke.ccsfu.edu.cn/info/1087/16180.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
+   "unit": "教育学院"
   },
   {
    "id": "27b0f94ffe9cd7ac",
@@ -429,7 +429,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "物理学院"
   },
   {
@@ -444,7 +444,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "数学学院"
   },
   {
@@ -459,7 +459,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "科学教育学院、国际教师教育学院"
   },
   {
@@ -474,7 +474,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "物理学院"
   },
   {
@@ -489,7 +489,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "科学教育学院、国际教师教育学院"
   },
   {
@@ -504,24 +504,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "文学院"
-  },
-  {
-   "id": "a8332327c2bf285d",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4122010205",
-   "title": "长春师范大学2023级申请推免学生综合排名",
-   "url": "https://huaxue.ccsfu.edu.cn/info/1076/34671.htm",
-   "date": "2026-08-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
-   "unit": "化学学院",
-   "deadline": "2026-08-26"
   },
   {
    "id": "ac5f39407de1aed1",
@@ -535,8 +519,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "物理学院"
+  },
+  {
+   "id": "a8332327c2bf285d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4122010205",
+   "title": "长春师范大学2023级申请推免学生综合排名",
+   "url": "https://huaxue.ccsfu.edu.cn/info/1076/34671.htm",
+   "date": "2026-08-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
+   "unit": "化学学院"
   },
   {
    "id": "1dc5ff1c48bbfe6f",
@@ -550,7 +549,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "化学学院"
   },
   {
@@ -571,7 +570,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "物理学院"
   },
   {
@@ -586,7 +585,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "科学教育学院、国际教师教育学院"
   },
   {
@@ -601,23 +600,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "化学学院"
-  },
-  {
-   "id": "de214a043dd316f9",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4122010205",
-   "title": "文学院 2026 年上半年研究生硕士学位授予结果公示",
-   "url": "https://wenxue.ccsfu.edu.cn/info/1411/13271.htm",
-   "date": "2026-06-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
-   "unit": "文学院"
   },
   {
    "id": "f144ee6342a6a15f",
@@ -631,7 +615,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "de214a043dd316f9",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4122010205",
+   "title": "文学院 2026 年上半年研究生硕士学位授予结果公示",
+   "url": "https://wenxue.ccsfu.edu.cn/info/1411/13271.htm",
+   "date": "2026-06-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "文学院"
   },
   {
@@ -646,7 +645,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "文学院"
   },
   {
@@ -661,7 +660,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "化学学院"
   },
   {
@@ -676,7 +675,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "科学教育学院、国际教师教育学院"
   },
   {
@@ -691,23 +690,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "科学教育学院、国际教师教育学院"
-  },
-  {
-   "id": "49336c7f58120675",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4122010205",
-   "title": "数学学院2026年硕士研究生毕业论文答辩安排",
-   "url": "https://shuxue.ccsfu.edu.cn/info/1621/28570.htm",
-   "date": "2026-05-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
-   "unit": "数学学院"
   },
   {
    "id": "9d23857742c7d47a",
@@ -721,8 +705,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "文学院"
+  },
+  {
+   "id": "49336c7f58120675",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4122010205",
+   "title": "数学学院2026年硕士研究生毕业论文答辩安排",
+   "url": "https://shuxue.ccsfu.edu.cn/info/1621/28570.htm",
+   "date": "2026-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
+   "unit": "数学学院"
   },
   {
    "id": "bb4ac12ae60666d3",
@@ -736,7 +735,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "化学学院"
   },
   {
@@ -751,38 +750,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "科学教育学院、国际教师教育学院"
-  },
-  {
-   "id": "27863ec43d856798",
-   "sourceId": "education-tzgg",
-   "sourceName": "科学教育学院、国际教师教育学院·通知公告",
-   "school": "4122010205",
-   "title": "长春师范大学科学教育学院2026年硕士研究生拟录取名单公示（第一批调剂）",
-   "url": "https://shuangyu.ccsfu.edu.cn/info/1016/13720.htm",
-   "date": "2026-04-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
-   "unit": "科学教育学院、国际教师教育学院"
-  },
-  {
-   "id": "312a49b3a9e09168",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4122010205",
-   "title": "长春师范大学文学院 2026 年硕士研究生拟录取名单公示（第一批调剂）",
-   "url": "https://wenxue.ccsfu.edu.cn/info/1411/13251.htm",
-   "date": "2026-04-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
-   "unit": "文学院"
   },
   {
    "id": "93d84a4e97340470",
@@ -802,8 +771,38 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "物理学院"
+  },
+  {
+   "id": "312a49b3a9e09168",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4122010205",
+   "title": "长春师范大学文学院 2026 年硕士研究生拟录取名单公示（第一批调剂）",
+   "url": "https://wenxue.ccsfu.edu.cn/info/1411/13251.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "27863ec43d856798",
+   "sourceId": "education-tzgg",
+   "sourceName": "科学教育学院、国际教师教育学院·通知公告",
+   "school": "4122010205",
+   "title": "长春师范大学科学教育学院2026年硕士研究生拟录取名单公示（第一批调剂）",
+   "url": "https://shuangyu.ccsfu.edu.cn/info/1016/13720.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
+   "unit": "科学教育学院、国际教师教育学院"
   },
   {
    "id": "9d1da5a0b6a80b00",
@@ -817,7 +816,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "文学院"
   },
   {
@@ -832,7 +831,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "科学教育学院、国际教师教育学院"
   },
   {
@@ -847,7 +846,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "化学学院"
   },
   {
@@ -862,24 +861,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
-   "unit": "化学学院",
-   "deadline": "2026-03-27"
-  },
-  {
-   "id": "91ce213f9fca2b88",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4122010205",
-   "title": "2026 年上半年研究生申请学位资格审查结果公示",
-   "url": "https://wenxue.ccsfu.edu.cn/info/1411/13221.htm",
-   "date": "2026-03-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
-   "unit": "文学院"
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
+   "unit": "化学学院"
   },
   {
    "id": "efc381ffed70bdab",
@@ -899,7 +882,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "物理学院"
   },
   {
@@ -914,7 +897,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "化学学院"
   },
   {
@@ -929,7 +912,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "化学学院"
   },
   {
@@ -950,7 +933,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "物理学院"
   },
   {
@@ -965,23 +948,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
    "unit": "物理学院"
-  },
-  {
-   "id": "c3c4838607545d30",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4122010205",
-   "title": "长春师范大学化学学院硕士学位授予创新成果审核标准",
-   "url": "https://huaxue.ccsfu.edu.cn/info/1076/33291.htm",
-   "date": "2025-07-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:03:35.050Z",
-   "unit": "化学学院"
   },
   {
    "id": "cf8856f10e627a3e",
@@ -999,12 +967,42 @@
    "unit": "教育学院"
   },
   {
-   "id": "0c1b54320a415a1e",
+   "id": "4122010205:16076f8c2a23002c",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4122010205",
+   "title": "培养方案",
+   "url": "https://huaxue.ccsfu.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1021",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "fb2d341388d50731",
    "sourceId": "jiaoke-tzgg",
    "sourceName": "教育学院·通知公告",
    "school": "4122010205",
-   "title": "关于教育学院2025年申请硕士学位研究生预答辩结果的公示",
-   "url": "https://jiaoke.ccsfu.edu.cn/info/1087/14700.htm",
+   "title": "关于2026年上半年研究生学位论文答辩结果的公示",
+   "url": "https://jiaoke.ccsfu.edu.cn/info/1087/15000.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "89b2e9229005f2e3",
+   "sourceId": "jiaoke-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4122010205",
+   "title": "关于教育学院2026年研究生优秀学位论文评选结果的公示",
+   "url": "https://jiaoke.ccsfu.edu.cn/info/1087/14980.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -1029,12 +1027,27 @@
    "unit": "教育学院"
   },
   {
-   "id": "1a228f8a8fad68b9",
+   "id": "97fb3d889df98d52",
    "sourceId": "jiaoke-tzgg",
    "sourceName": "教育学院·通知公告",
    "school": "4122010205",
-   "title": "关于教育学院2025年研究生优秀学位论文评选结果的公示",
-   "url": "https://jiaoke.ccsfu.edu.cn/info/1087/14300.htm",
+   "title": "关于教育学院2025年申请硕士学位研究生开题报告结果的公示",
+   "url": "https://jiaoke.ccsfu.edu.cn/info/1087/14710.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "0c1b54320a415a1e",
+   "sourceId": "jiaoke-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4122010205",
+   "title": "关于教育学院2025年申请硕士学位研究生预答辩结果的公示",
+   "url": "https://jiaoke.ccsfu.edu.cn/info/1087/14700.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -1050,51 +1063,6 @@
    "school": "4122010205",
    "title": "长春师范大学研究生学位论文学术不端行为检测及处理办法",
    "url": "https://jiaoke.ccsfu.edu.cn/info/1087/14340.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T01:42:33.339Z",
-   "unit": "教育学院"
-  },
-  {
-   "id": "4122010205:16076f8c2a23002c",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4122010205",
-   "title": "培养方案",
-   "url": "https://huaxue.ccsfu.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1021",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T01:42:33.339Z",
-   "unit": "化学学院"
-  },
-  {
-   "id": "89b2e9229005f2e3",
-   "sourceId": "jiaoke-tzgg",
-   "sourceName": "教育学院·通知公告",
-   "school": "4122010205",
-   "title": "关于教育学院2026年研究生优秀学位论文评选结果的公示",
-   "url": "https://jiaoke.ccsfu.edu.cn/info/1087/14980.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T01:42:33.339Z",
-   "unit": "教育学院"
-  },
-  {
-   "id": "97fb3d889df98d52",
-   "sourceId": "jiaoke-tzgg",
-   "sourceName": "教育学院·通知公告",
-   "school": "4122010205",
-   "title": "关于教育学院2025年申请硕士学位研究生开题报告结果的公示",
-   "url": "https://jiaoke.ccsfu.edu.cn/info/1087/14710.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -1134,6 +1102,21 @@
    "unit": "教育学院"
   },
   {
+   "id": "1a228f8a8fad68b9",
+   "sourceId": "jiaoke-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4122010205",
+   "title": "关于教育学院2025年研究生优秀学位论文评选结果的公示",
+   "url": "https://jiaoke.ccsfu.edu.cn/info/1087/14300.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:42:33.339Z",
+   "unit": "教育学院"
+  },
+  {
    "id": "f937061d88b1619f",
    "sourceId": "jiaoke-tzgg",
    "sourceName": "教育学院·通知公告",
@@ -1155,21 +1138,6 @@
    "school": "4122010205",
    "title": "关于教育学院2025年研究生学位论文评阅结果的公示",
    "url": "https://jiaoke.ccsfu.edu.cn/info/1087/14270.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T01:42:33.339Z",
-   "unit": "教育学院"
-  },
-  {
-   "id": "fb2d341388d50731",
-   "sourceId": "jiaoke-tzgg",
-   "sourceName": "教育学院·通知公告",
-   "school": "4122010205",
-   "title": "关于2026年上半年研究生学位论文答辩结果的公示",
-   "url": "https://jiaoke.ccsfu.edu.cn/info/1087/15000.htm",
    "date": null,
    "tag": null,
    "category": null,

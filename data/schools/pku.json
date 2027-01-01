@@ -3,8 +3,8 @@
  "name": "北京大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2027-01-01T10:02:14.117Z",
- "total": 17,
+ "generatedAt": "2027-01-01T18:17:49.245Z",
+ "total": 16,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -19,7 +19,7 @@
   {
    "sourceId": "math-zygg",
    "sourceName": "数学科学学院·重要公告",
-   "count": 3
+   "count": 2
   },
   {
    "sourceId": "bio-tzgg",
@@ -50,7 +50,7 @@
    "sources": [
     "数学科学学院·重要公告"
    ],
-   "count": 3
+   "count": 2
   },
   {
    "id": "信息科学技术学院",
@@ -126,15 +126,15 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T13:45:43.761Z",
-   "lastSuccessAt": "2026-12-26T13:45:43.761Z",
+   "checkedAt": "2027-01-01T18:09:39.819Z",
+   "lastSuccessAt": "2027-01-01T18:09:39.819Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "eecs-tzgg": {
    "name": "信息科学技术学院·通知公告",
-   "checkedAt": "2026-12-26T13:45:42.311Z",
+   "checkedAt": "2027-01-01T18:09:38.413Z",
    "lastSuccessAt": "2026-12-13T23:35:15.551Z",
    "outcome": "network",
    "status": null,
@@ -142,7 +142,7 @@
   },
   "math-zygg": {
    "name": "数学科学学院·重要公告",
-   "checkedAt": "2026-12-26T13:45:42.311Z",
+   "checkedAt": "2027-01-01T18:09:38.413Z",
    "lastSuccessAt": "2026-12-14T04:20:35.089Z",
    "outcome": "network",
    "status": null,
@@ -150,7 +150,7 @@
   },
   "phy-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-26T13:45:42.311Z",
+   "checkedAt": "2027-01-01T18:09:38.413Z",
    "lastSuccessAt": "2026-12-13T23:35:15.551Z",
    "outcome": "network",
    "status": null,
@@ -158,15 +158,15 @@
   },
   "bio-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-26T13:45:42.311Z",
-   "lastSuccessAt": "2026-12-26T13:45:42.311Z",
+   "checkedAt": "2027-01-01T18:09:38.413Z",
+   "lastSuccessAt": "2027-01-01T18:09:38.413Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
   },
   "chinese-bxgg": {
    "name": "中国语言文学系·本系公告",
-   "checkedAt": "2026-12-26T13:45:42.311Z",
+   "checkedAt": "2027-01-01T18:09:38.413Z",
    "lastSuccessAt": "2026-12-13T23:35:15.551Z",
    "outcome": "network",
    "status": null,
@@ -174,7 +174,7 @@
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-26T13:45:42.311Z",
+   "checkedAt": "2027-01-01T18:09:38.413Z",
    "lastSuccessAt": "2026-12-13T23:35:15.551Z",
    "outcome": "network",
    "status": null,
@@ -209,7 +209,7 @@
    "category": "教务",
    "alsoIn": [],
    "deadline": "2026-11-25",
-   "tier": "digest",
+   "tier": "urgent",
    "firstSeenAt": "2026-11-19T09:17:53.962Z",
    "unit": "教务"
   },
@@ -425,22 +425,6 @@
    "deadline": "2026-04-16",
    "tier": "digest",
    "firstSeenAt": "2026-12-13T17:26:27.068Z",
-   "unit": "数学科学学院"
-  },
-  {
-   "id": "687c7a3afb3c04d8",
-   "sourceId": "math-zygg",
-   "sourceName": "数学科学学院·重要公告",
-   "school": "pku",
-   "title": "北京大学数学学院关于接收2026年推荐免试研究生的报名说明",
-   "url": "https://math.pku.edu.cn/zygg/1081math169641.htm",
-   "date": "2025-09-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-09-10",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:48.403Z",
    "unit": "数学科学学院"
   }
  ]

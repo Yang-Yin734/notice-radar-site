@@ -3,8 +3,8 @@
  "name": "武汉理工大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2027-01-01T10:02:22.581Z",
- "total": 44,
+ "generatedAt": "2027-01-01T18:17:49.245Z",
+ "total": 55,
  "bySource": [
   {
    "sourceId": "econ-tzgg",
@@ -29,11 +29,16 @@
   {
    "sourceId": "sem-tzgg",
    "sourceName": "武汉理工大学安全科学与应急管理学院·通知公告",
-   "count": 5
+   "count": 11
   },
   {
    "sourceId": "maths-tzgg",
    "sourceName": "武汉理工大学数学与统计学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "som-tzgg",
+   "sourceName": "武汉理工大学管理学院·通知公告",
    "count": 2
   }
  ],
@@ -45,6 +50,14 @@
     "武汉理工大学外国语学院·通知公告"
    ],
    "count": 18
+  },
+  {
+   "id": "武汉理工大学安全科学与应急管理学院",
+   "name": "武汉理工大学安全科学与应急管理学院",
+   "sources": [
+    "武汉理工大学安全科学与应急管理学院·通知公告"
+   ],
+   "count": 11
   },
   {
    "id": "武汉理工大学经济学院",
@@ -63,10 +76,10 @@
    "count": 8
   },
   {
-   "id": "武汉理工大学安全科学与应急管理学院",
-   "name": "武汉理工大学安全科学与应急管理学院",
+   "id": "武汉理工大学数学与统计学院",
+   "name": "武汉理工大学数学与统计学院",
    "sources": [
-    "武汉理工大学安全科学与应急管理学院·通知公告"
+    "武汉理工大学数学与统计学院·通知公告"
    ],
    "count": 5
   },
@@ -79,18 +92,12 @@
    "count": 2
   },
   {
-   "id": "武汉理工大学数学与统计学院",
-   "name": "武汉理工大学数学与统计学院",
-   "sources": [
-    "武汉理工大学数学与统计学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
    "id": "武汉理工大学管理学院",
    "name": "武汉理工大学管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "武汉理工大学管理学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -140,11 +147,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:50:06.211Z",
-   "lastSuccessAt": "2026-12-26T13:50:06.211Z",
+   "checkedAt": "2027-01-01T18:13:21.493Z",
+   "lastSuccessAt": "2027-01-01T18:13:21.493Z",
    "outcome": "ok",
    "status": 200,
    "items": 9
+  },
+  "sfl-tzgg": {
+   "name": "武汉理工大学外国语学院·通知公告",
+   "checkedAt": "2027-01-01T18:13:19.843Z",
+   "lastSuccessAt": "2027-01-01T18:13:19.843Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "som-tzgg": {
+   "name": "武汉理工大学管理学院·通知公告",
+   "checkedAt": "2027-01-01T18:13:19.843Z",
+   "lastSuccessAt": "2027-01-01T18:13:19.843Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "sem-tzgg": {
+   "name": "武汉理工大学安全科学与应急管理学院·通知公告",
+   "checkedAt": "2027-01-01T18:13:19.843Z",
+   "lastSuccessAt": "2027-01-01T18:13:19.843Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
+  },
+  "econ-tzgg": {
+   "name": "武汉理工大学经济学院·通知公告",
+   "checkedAt": "2027-01-01T18:13:19.843Z",
+   "lastSuccessAt": "2027-01-01T18:13:19.843Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 54
+  },
+  "ai-tzgg": {
+   "name": "武汉理工大学人工智能学院·通知公告",
+   "checkedAt": "2027-01-01T18:13:19.843Z",
+   "lastSuccessAt": "2027-01-01T18:13:19.843Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "maths-tzgg": {
+   "name": "武汉理工大学数学与统计学院·通知公告",
+   "checkedAt": "2027-01-01T18:13:19.843Z",
+   "lastSuccessAt": "2027-01-01T18:13:19.843Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
@@ -160,7 +215,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T12:34:16.647Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学经济学院"
   },
   {
@@ -175,7 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-19T16:31:45.106Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学经济学院"
   },
   {
@@ -183,14 +238,14 @@
    "sourceId": "sfl-tzgg",
    "sourceName": "武汉理工大学外国语学院·通知公告",
    "school": "wut",
-   "title": "托福考试武汉理工大学大学考点考生入校须知",
+   "title": "武汉理工大学考点TOEFL网考考试入校须知",
    "url": "http://sfl.whut.edu.cn/tzgg/202612/t20261216_1441951.shtml",
    "date": "2026-12-16",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-16T10:31:02.639Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -235,8 +290,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：2025-2026学年班主任考核结果汇总表.doc",
+     "url": "http://sfl.whut.edu.cn/tzgg/202611/P020261106543876654431.doc"
+    }
+   ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -251,7 +312,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -266,7 +327,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -281,7 +342,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -296,7 +357,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -311,7 +372,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -325,8 +386,14 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "武汉理工大学外国语学院2026年录取硕士研究生奖学金公示.pdf",
+     "url": "http://sfl.whut.edu.cn/tzgg/202610/P020261013319918654837.pdf"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -341,7 +408,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学经济学院"
   },
   {
@@ -356,7 +423,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学经济学院"
   },
   {
@@ -370,8 +437,18 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
+   "attachments": [
+    {
+     "name": "外国语学院2024级硕士研究生2025-2026学年学业奖学金汇总表.pdf",
+     "url": "http://sfl.whut.edu.cn/tzgg/202610/P020261010652167779229.pdf"
+    },
+    {
+     "name": "外国语学院2025级硕士研究生2025-2026学年学业奖学金汇总表.pdf",
+     "url": "http://sfl.whut.edu.cn/tzgg/202610/P020261010652167845912.pdf"
+    }
+   ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -386,23 +463,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
-  },
-  {
-   "id": "869804020640bde4",
-   "sourceId": "ai-tzgg",
-   "sourceName": "武汉理工大学人工智能学院·通知公告",
-   "school": "wut",
-   "title": "人工智能学院2026级人工智能（鲲鹏实验班）新生选拔结果公示按照学校“关于2026级新生英语水平测试及各类实验（试点）班选拔等事宜的通知”和《人工智能学院2026级人工智能（鲲鹏实验班）学生选拔方案》的相关安排，经本人申请，按照公平、公正、公开的原则，人工智能学院对入围学院复试的学生进行机试、面试。通过对笔试...",
-   "url": "https://ai.whut.edu.cn/bksjy/tzgg/202609/t20260924_1419490.shtml",
-   "date": "2026-09-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
-   "unit": "武汉理工大学人工智能学院"
   },
   {
    "id": "a3fdf4d58ea54b32",
@@ -416,8 +478,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学经济学院"
+  },
+  {
+   "id": "d0fbf40565bd7f2c",
+   "sourceId": "ai-tzgg",
+   "sourceName": "武汉理工大学人工智能学院·通知公告",
+   "school": "wut",
+   "title": "人工智能学院2026级人工智能（鲲鹏实验班）新生选拔结果公示按照学校“关于2026级新生英语水平测试及各类实验（试点）班选拔等事宜的通知”和《人工智能学院2026级人工智能（鲲鹏实验班）学生选拔方案》的相关安排，经本人申请，按照公平、公正、公开的原则，人工智能学院对入围学院复试的学生进行机试、面试。通过对笔试...",
+   "url": "https://ai.whut.edu.cn/bksjy/tzgg/202609/t20260924_1419490.shtml",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
+   "unit": "武汉理工大学人工智能学院"
   },
   {
    "id": "8bda62692810417e",
@@ -431,7 +508,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学安全科学与应急管理学院"
   },
   {
@@ -446,11 +523,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
-   "id": "a4f3fd1f979e2ac6",
+   "id": "c61d2a201d329b22",
    "sourceId": "ai-tzgg",
    "sourceName": "武汉理工大学人工智能学院·通知公告",
    "school": "wut",
@@ -461,11 +538,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学人工智能学院"
   },
   {
-   "id": "a5a0401731dc636e",
+   "id": "79963254a484a394",
    "sourceId": "ai-tzgg",
    "sourceName": "武汉理工大学人工智能学院·通知公告",
    "school": "wut",
@@ -476,7 +553,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学人工智能学院"
   },
   {
@@ -491,11 +568,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学经济学院"
   },
   {
-   "id": "dc2f80d769364792",
+   "id": "d8adc12cef2a7cad",
    "sourceId": "ai-tzgg",
    "sourceName": "武汉理工大学人工智能学院·通知公告",
    "school": "wut",
@@ -506,7 +583,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学人工智能学院"
   },
   {
@@ -521,8 +598,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
+  },
+  {
+   "id": "55b41d6d62ba7189",
+   "sourceId": "ai-tzgg",
+   "sourceName": "武汉理工大学人工智能学院·通知公告",
+   "school": "wut",
+   "title": "原计算机与人工智能学院2027年优秀应届本科毕业生免试攻读硕士研究生工作方案根据学校《关于开展推荐2027年优秀应届本科毕业生免试攻读硕士研究生工作的通知》精神，人工智能学院推荐2027年优秀应届本科毕业生免试攻读硕士研究生的工作于即日展开。经学院党政联席会审核通过，现将有关事宜通知如下： 一、组织领导 （一）推免工作...",
+   "url": "https://ai.whut.edu.cn/bksjy/tzgg/202609/t20260904_1415927.shtml",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
+   "unit": "武汉理工大学人工智能学院"
   },
   {
    "id": "002b289050cd684a",
@@ -536,23 +628,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学数学与统计学院"
-  },
-  {
-   "id": "ea2e0cdbbd242979",
-   "sourceId": "ai-tzgg",
-   "sourceName": "武汉理工大学人工智能学院·通知公告",
-   "school": "wut",
-   "title": "原计算机与人工智能学院2027年优秀应届本科毕业生免试攻读硕士研究生工作方案根据学校《关于开展推荐2027年优秀应届本科毕业生免试攻读硕士研究生工作的通知》精神，人工智能学院推荐2027年优秀应届本科毕业生免试攻读硕士研究生的工作于即日展开。经学院党政联席会审核通过，现将有关事宜通知如下： 一、组织领导 （一）推免工作...",
-   "url": "https://ai.whut.edu.cn/bksjy/tzgg/202609/t20260904_1415927.shtml",
-   "date": "2026-09-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
-   "unit": "武汉理工大学人工智能学院"
   },
   {
    "id": "49dc1a05d010f345",
@@ -566,11 +643,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学经济学院"
   },
   {
-   "id": "ac94e07937eca090",
+   "id": "ae20ab8bb8d8839e",
    "sourceId": "ai-tzgg",
    "sourceName": "武汉理工大学人工智能学院·通知公告",
    "school": "wut",
@@ -581,7 +658,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学人工智能学院"
   },
   {
@@ -596,7 +673,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学安全科学与应急管理学院"
   },
   {
@@ -611,7 +688,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学经济学院"
   },
   {
@@ -626,7 +703,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学经济学院"
   },
   {
@@ -641,11 +718,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
-   "id": "a88adc1c1885230c",
+   "id": "c2b3c524a2a379ac",
    "sourceId": "ai-tzgg",
    "sourceName": "武汉理工大学人工智能学院·通知公告",
    "school": "wut",
@@ -656,11 +733,11 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学人工智能学院"
   },
   {
-   "id": "0c9be172a266e739",
+   "id": "35239a17c8a80c6a",
    "sourceId": "ai-tzgg",
    "sourceName": "武汉理工大学人工智能学院·通知公告",
    "school": "wut",
@@ -671,7 +748,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学人工智能学院"
   },
   {
@@ -686,7 +763,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -701,7 +778,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -716,7 +793,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -731,7 +808,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -746,7 +823,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学外国语学院"
   },
   {
@@ -761,7 +838,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学安全科学与应急管理学院"
   },
   {
@@ -776,7 +853,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学安全科学与应急管理学院"
   },
   {
@@ -791,7 +868,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学数学与统计学院"
   },
   {
@@ -806,8 +883,173 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:12:39.025Z",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
    "unit": "武汉理工大学安全科学与应急管理学院"
+  },
+  {
+   "id": "715162858b1db26e",
+   "sourceId": "sem-tzgg",
+   "sourceName": "武汉理工大学安全科学与应急管理学院·通知公告",
+   "school": "wut",
+   "title": "【安全应急学院】青年教师企业实践锻炼申请公示2025-06-18",
+   "url": "http://sem.whut.edu.cn/rsrc/tzgg/202506/t20250627_615221.shtml",
+   "date": "2025-06-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
+   "unit": "武汉理工大学安全科学与应急管理学院"
+  },
+  {
+   "id": "607bc7be9584a90c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "武汉理工大学安全科学与应急管理学院·通知公告",
+   "school": "wut",
+   "title": "【安全应急学院】关于新聘人员试用期、中期考评及聘期考核结果的公示2025-04-17",
+   "url": "http://sem.whut.edu.cn/rsrc/tzgg/202506/t20250627_615219.shtml",
+   "date": "2025-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
+   "unit": "武汉理工大学安全科学与应急管理学院"
+  },
+  {
+   "id": "1fe0f7d280497c08",
+   "sourceId": "maths-tzgg",
+   "sourceName": "武汉理工大学数学与统计学院·通知公告",
+   "school": "wut",
+   "title": "【数统学院】第二十届全国大学生交通运输科技大赛参赛项目团队成员调整公示",
+   "url": "http://maths.whut.edu.cn/bkjy/tzgg/202504/t20250408_1324400.shtml",
+   "date": "2025-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
+   "unit": "武汉理工大学数学与统计学院"
+  },
+  {
+   "id": "a50bb0749469f642",
+   "sourceId": "maths-tzgg",
+   "sourceName": "武汉理工大学数学与统计学院·通知公告",
+   "school": "wut",
+   "title": "【数学与统计学院】关于增补B类推免名额人选的公示",
+   "url": "http://maths.whut.edu.cn/bkjy/tzgg/202409/t20240925_1283234.shtml",
+   "date": "2024-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
+   "unit": "武汉理工大学数学与统计学院"
+  },
+  {
+   "id": "4207750677f9f392",
+   "sourceId": "maths-tzgg",
+   "sourceName": "武汉理工大学数学与统计学院·通知公告",
+   "school": "wut",
+   "title": "【数学与统计学院】拟推荐2025年免试攻读硕士学位研究生公示名单",
+   "url": "http://maths.whut.edu.cn/bkjy/tzgg/202409/t20240919_1280404.shtml",
+   "date": "2024-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
+   "unit": "武汉理工大学数学与统计学院"
+  },
+  {
+   "id": "0c8c135a0087d593",
+   "sourceId": "sem-tzgg",
+   "sourceName": "武汉理工大学安全科学与应急管理学院·通知公告",
+   "school": "wut",
+   "title": "【安全应急学院】青年教师实践能力锻炼考核材料公示2024-09-13",
+   "url": "http://sem.whut.edu.cn/rsrc/tzgg/202411/t20241113_598531.shtml",
+   "date": "2024-09-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
+   "unit": "武汉理工大学安全科学与应急管理学院"
+  },
+  {
+   "id": "0c725b502dffbbec",
+   "sourceId": "sem-tzgg",
+   "sourceName": "武汉理工大学安全科学与应急管理学院·通知公告",
+   "school": "wut",
+   "title": "【安全应急学院】青年教师企业实践锻炼申请公示2024-09-02",
+   "url": "http://sem.whut.edu.cn/rsrc/tzgg/202411/t20241113_598529.shtml",
+   "date": "2024-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
+   "unit": "武汉理工大学安全科学与应急管理学院"
+  },
+  {
+   "id": "8a3af7710b110247",
+   "sourceId": "sem-tzgg",
+   "sourceName": "武汉理工大学安全科学与应急管理学院·通知公告",
+   "school": "wut",
+   "title": "【安全应急学院】青年教师企业实践锻炼申请公示2024-08-30",
+   "url": "http://sem.whut.edu.cn/rsrc/tzgg/202411/t20241113_598527.shtml",
+   "date": "2024-08-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
+   "unit": "武汉理工大学安全科学与应急管理学院"
+  },
+  {
+   "id": "1390faeddad4bcb0",
+   "sourceId": "sem-tzgg",
+   "sourceName": "武汉理工大学安全科学与应急管理学院·通知公告",
+   "school": "wut",
+   "title": "【安全应急学院】青年教师企业实践锻炼申请公示2024-07-09",
+   "url": "http://sem.whut.edu.cn/rsrc/tzgg/202411/t20241113_598538.shtml",
+   "date": "2024-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
+   "unit": "武汉理工大学安全科学与应急管理学院"
+  },
+  {
+   "id": "e54c74a821badf18",
+   "sourceId": "som-tzgg",
+   "sourceName": "武汉理工大学管理学院·通知公告",
+   "school": "wut",
+   "title": "【管理学院】青年教师实践能力锻炼考核材料公示",
+   "url": "http://som.whut.edu.cn/rsgz/tzgg/202212/t20221204_1291979.shtml",
+   "date": "2022-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
+   "unit": "武汉理工大学管理学院"
+  },
+  {
+   "id": "6a0c005b69e95ca5",
+   "sourceId": "som-tzgg",
+   "sourceName": "武汉理工大学管理学院·通知公告",
+   "school": "wut",
+   "title": "【管理学院】青年教师实践锻炼情况公示",
+   "url": "http://som.whut.edu.cn/rsgz/tzgg/202212/t20221204_1291978.shtml",
+   "date": "2022-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:13:19.881Z",
+   "unit": "武汉理工大学管理学院"
   }
  ]
 }
