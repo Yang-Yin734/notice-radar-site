@@ -3,13 +3,13 @@
  "name": "河南工程学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2027-01-01T18:17:49.245Z",
- "total": 5,
+ "generatedAt": "2027-01-01T18:40:13.391Z",
+ "total": 8,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 8
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
+   "count": 8
   }
  ],
  "sourceCatalog": [
@@ -42,6 +42,32 @@
  },
  "items": [
   {
+   "id": "bfe14ec8acc23162",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011517",
+   "title": "2026-12-312026-2027学年第二学期校内公选课选课通知",
+   "url": "http://jwc.haue.edu.cn/info/1005/4927.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "PDF 文件",
+     "url": "http://jwc.haue.edu.cn/__local/6/0E/D5/75687CB25BB21DFD748FEF4CDC2_CC0B3533_6892A.pdf"
+    },
+    {
+     "name": "26-27-2公选课选课清单12.30.xlsx",
+     "url": "http://jwc.haue.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1861965719&wbfileid=18634136"
+    }
+   ],
+   "actionUrl": "http://jwc.haue.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1861965719&wbfileid=18634136",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T02:28:07.147Z",
+   "unit": "教务"
+  },
+  {
    "id": "6fb659bf2eb2ba19",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -53,7 +79,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:03.404Z",
+   "firstSeenAt": "2026-12-25T10:25:12.181Z",
    "unit": "教务"
   },
   {
@@ -68,7 +94,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:03.404Z",
+   "firstSeenAt": "2026-12-21T08:25:54.258Z",
    "unit": "教务"
   },
   {
@@ -83,7 +109,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:03.404Z",
+   "firstSeenAt": "2026-12-18T02:26:11.048Z",
    "unit": "教务"
   },
   {
@@ -98,7 +124,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:03.404Z",
+   "firstSeenAt": "2026-12-15T05:06:49.533Z",
    "unit": "教务"
   },
   {
@@ -113,7 +139,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:03.404Z",
+   "firstSeenAt": "2026-12-15T05:06:49.533Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6ed136cdd3dd0475",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011517",
+   "title": "关于开展2026-2027学年第二学期校内公选课开课申报的通知",
+   "url": "http://jwc.haue.edu.cn/info/1005/4903.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:49.533Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e1389d5485297a80",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011517",
+   "title": "关于2026-2027学年第一学期网络公选课选课安排的通知",
+   "url": "http://jwc.haue.edu.cn/info/1005/4895.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:49.533Z",
    "unit": "教务"
   }
  ]

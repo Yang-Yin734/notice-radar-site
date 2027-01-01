@@ -3,29 +3,36 @@
  "name": "赣南师范大学",
  "province": "江西省",
  "city": "赣州市",
- "generatedAt": "2027-01-01T18:17:49.245Z",
- "total": 2,
+ "generatedAt": "2027-01-01T18:39:47.232Z",
+ "total": 8,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 2
+   "count": 3
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "count": 5
   }
  ],
  "units": [
+  {
+   "id": "化学与材料学院",
+   "name": "化学与材料学院",
+   "sources": [
+    "化学与材料学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 2
-  },
-  {
-   "id": "化学与材料学院",
-   "name": "化学与材料学院",
-   "sources": [],
-   "count": 0
+   "count": 3
   },
   {
    "id": "经济管理与法学学院",
@@ -102,6 +109,21 @@
  },
  "items": [
   {
+   "id": "6147ba56625eef4e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136010418",
+   "title": "关于公布2026级普通本科生一般类型转专业计划的通知 (2)",
+   "url": "https://jwc.gnnu.edu.cn/info/1038/6623.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T02:25:14.136Z",
+   "unit": "教务"
+  },
+  {
    "id": "ed07c34403ebba42",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -130,6 +152,106 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:04:17.010Z",
    "unit": "教务"
+  },
+  {
+   "id": "c8c45ecaa261ab30",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4136010418",
+   "title": "化学与材料学院2026年博士研究生招生结果公示",
+   "url": "https://chem.gnnu.edu.cn/info/1033/5541.htm",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "化学与材料学院2026年博士研究生招生结果公示(1).xlsx",
+     "url": "https://chem.gnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2028875840&wbfileid=DFB92DEDECB4D227C1DB0B690F3F42AF"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:31:06.966Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "a755995401a26305",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4136010418",
+   "title": "2026年赣南师范大学博士研究生材料评议结果公示",
+   "url": "https://chem.gnnu.edu.cn/info/1033/5511.htm",
+   "date": "2026-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年赣南师范大学博士研究生材料评议结果公示.xlsx",
+     "url": "https://chem.gnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2028875840&wbfileid=92B6DF6832E4D6B4F09E7539181A94F6"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:31:06.966Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "095272dd3f676901",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4136010418",
+   "title": "赣南师范大学2026年博士研究生招生第二次报名公告",
+   "url": "https://chem.gnnu.edu.cn/info/1033/5481.htm",
+   "date": "2026-04-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-08",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:31:06.966Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "fcc821b6b66de17e",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4136010418",
+   "title": "2025年化学化工学院博士研究生招生结果公示",
+   "url": "https://chem.gnnu.edu.cn/info/1033/4541.htm",
+   "date": "2025-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2025年化学化工学院博士研究生招生结果公示.xlsx",
+     "url": "https://chem.gnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2028875840&wbfileid=5934FE85C0F61731626D6F5336936B63"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:31:06.966Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "ba71cc8877c07005",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4136010418",
+   "title": "2025年赣南师范大学博士研究生材料评议结果公示",
+   "url": "https://chem.gnnu.edu.cn/info/1033/4431.htm",
+   "date": "2025-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2025年赣南师范大学博士研究生材料评议结果公示.xlsx",
+     "url": "https://chem.gnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2028875840&wbfileid=E9B5924D3EE7FAAF11D2CF3E8E49D1BF"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:31:06.966Z",
+   "unit": "化学与材料学院"
   }
  ]
 }

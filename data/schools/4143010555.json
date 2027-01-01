@@ -3,16 +3,39 @@
  "name": "南华大学",
  "province": "湖南省",
  "city": "衡阳市",
- "generatedAt": "2027-01-01T18:17:49.245Z",
- "total": 6,
+ "generatedAt": "2027-01-01T18:40:37.423Z",
+ "total": 23,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言文学学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "csxy-tzgg",
+   "sourceName": "船山学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 3
   }
  ],
  "units": [
+  {
+   "id": "语言文学学院",
+   "name": "语言文学学院",
+   "sources": [
+    "语言文学学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -24,8 +47,18 @@
   {
    "id": "船山学院",
    "name": "船山学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "船山学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "电气工程学院",
@@ -40,20 +73,8 @@
    "count": 0
   },
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "数理学院",
    "name": "数理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "语言文学学院",
-   "name": "语言文学学院",
    "sources": [],
    "count": 0
   }
@@ -114,6 +135,112 @@
  },
  "items": [
   {
+   "id": "e9bb11d1ca99c0bb",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言文学学院·通知公告",
+   "school": "4143010555",
+   "title": "语言文学学院2026年秋季学期期末申请转专业公示",
+   "url": "https://wgyxy.usc.edu.cn/info/1040/6838.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-28",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-25T02:26:26.163Z",
+   "unit": "语言文学学院"
+  },
+  {
+   "id": "5f079ef519ba2a19",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言文学学院·通知公告",
+   "school": "4143010555",
+   "title": "2026年语言文学学院高校教师系列职称推荐公示",
+   "url": "https://wgyxy.usc.edu.cn/info/1040/6739.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:00.575Z",
+   "unit": "语言文学学院"
+  },
+  {
+   "id": "f537048404e2b2c4",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言文学学院·通知公告",
+   "school": "4143010555",
+   "title": "语言文学学院学科差异化业绩认定标准（公示版）",
+   "url": "https://wgyxy.usc.edu.cn/info/1040/6738.htm",
+   "date": "2026-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:00.575Z",
+   "unit": "语言文学学院"
+  },
+  {
+   "id": "81afe16d7a6b0982",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言文学学院·通知公告",
+   "school": "4143010555",
+   "title": "2027年硕士推免生公示",
+   "url": "https://wgyxy.usc.edu.cn/info/1040/6727.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:00.575Z",
+   "unit": "语言文学学院"
+  },
+  {
+   "id": "bc8e0d2d983543b9",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言文学学院·通知公告",
+   "school": "4143010555",
+   "title": "2026年春季学期期末转专业公示",
+   "url": "https://wgyxy.usc.edu.cn/info/1040/6693.htm",
+   "date": "2026-06-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:00.575Z",
+   "unit": "语言文学学院"
+  },
+  {
+   "id": "9336b05690a93eff",
+   "sourceId": "csxy-tzgg",
+   "sourceName": "船山学院·通知公告",
+   "school": "4143010555",
+   "title": "关于南华大学船山学院2024年度大学生创新创业训练计划项目评审结果的公示",
+   "url": "https://csxy.usc.edu.cn/info/1012/5656.htm",
+   "date": "2026-06-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:18.326Z",
+   "unit": "船山学院"
+  },
+  {
+   "id": "a0a1d5afcb64959f",
+   "sourceId": "csxy-tzgg",
+   "sourceName": "船山学院·通知公告",
+   "school": "4143010555",
+   "title": "关于南华大学船山学院2025年度大学生创新创业训练计划项目评审结果的公示",
+   "url": "https://csxy.usc.edu.cn/info/1012/5779.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:18.326Z",
+   "unit": "船山学院"
+  },
+  {
    "id": "a68f615b703206fe",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -142,6 +269,81 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:38:08.404Z",
    "unit": "教务"
+  },
+  {
+   "id": "257cd6948520ad9a",
+   "sourceId": "csxy-tzgg",
+   "sourceName": "船山学院·通知公告",
+   "school": "4143010555",
+   "title": "南华大学船山学院2025年湖南省教学改革研究拟推荐项目与校级教学改革研究拟立项项目公示",
+   "url": "https://csxy.usc.edu.cn/info/1012/5761.htm",
+   "date": "2026-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T06:27:18.326Z",
+   "unit": "船山学院"
+  },
+  {
+   "id": "5138e17bc02d7500",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言文学学院·通知公告",
+   "school": "4143010555",
+   "title": "衡阳市市校企合作项目公示",
+   "url": "https://wgyxy.usc.edu.cn/info/1040/6592.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:00.575Z",
+   "unit": "语言文学学院"
+  },
+  {
+   "id": "97fb42295152efae",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4143010555",
+   "title": "2026年马克思主义学院调剂考生复试名单",
+   "url": "https://marx.usc.edu.cn/info/1117/5430.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:00.575Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "cc97c483238288ac",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言文学学院·通知公告",
+   "school": "4143010555",
+   "title": "推荐参评南华大学2026年优秀硕士学位论文的公示",
+   "url": "https://wgyxy.usc.edu.cn/info/1040/6584.htm",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:00.575Z",
+   "unit": "语言文学学院"
+  },
+  {
+   "id": "324a6f33d7846133",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4143010555",
+   "title": "2026年南华大学马克思主义学院一志愿考生复试名单",
+   "url": "https://marx.usc.edu.cn/info/1117/5419.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:00.575Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "2858781bf639dc0b",
@@ -174,6 +376,21 @@
    "unit": "教务"
   },
   {
+   "id": "7b682d2dece1e752",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言文学学院·通知公告",
+   "school": "4143010555",
+   "title": "2025年语言文学学院增补学术型研究生导师遴选名单公示",
+   "url": "https://wgyxy.usc.edu.cn/info/1040/6545.htm",
+   "date": "2026-01-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:00.575Z",
+   "unit": "语言文学学院"
+  },
+  {
    "id": "95e93b8d9c868e97",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -189,6 +406,51 @@
    "unit": "教务"
   },
   {
+   "id": "cbf4ce095c4eefe4",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言文学学院·通知公告",
+   "school": "4143010555",
+   "title": "2025秋季学期期末转专业公示",
+   "url": "https://wgyxy.usc.edu.cn/info/1040/6535.htm",
+   "date": "2025-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:00.575Z",
+   "unit": "语言文学学院"
+  },
+  {
+   "id": "8bf60b42f10485c0",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言文学学院·通知公告",
+   "school": "4143010555",
+   "title": "2026年博士、正高人才绩效考核结果公示",
+   "url": "https://wgyxy.usc.edu.cn/info/1040/6527.htm",
+   "date": "2025-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:00.575Z",
+   "unit": "语言文学学院"
+  },
+  {
+   "id": "e5533dd24afe19f4",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "语言文学学院·通知公告",
+   "school": "4143010555",
+   "title": "学院第十三届青年教师教学竞赛结果公示",
+   "url": "https://wgyxy.usc.edu.cn/info/1040/6503.htm",
+   "date": "2025-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:00.575Z",
+   "unit": "语言文学学院"
+  },
+  {
    "id": "3f3694275916d164",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -202,6 +464,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:38:08.404Z",
    "unit": "教务"
+  },
+  {
+   "id": "df581738179b69c4",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4143010555",
+   "title": "湖南省第十八届研究生创新论坛——“百年未有之大变局下的国家安全教育”分论坛获奖名单公示",
+   "url": "https://marx.usc.edu.cn/info/1117/5356.htm",
+   "date": "2025-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:00.575Z",
+   "unit": "马克思主义学院"
   }
  ]
 }

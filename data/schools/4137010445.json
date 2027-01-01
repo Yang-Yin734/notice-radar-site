@@ -3,13 +3,13 @@
  "name": "山东师范大学",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2027-01-01T18:17:49.245Z",
- "total": 12,
+ "generatedAt": "2027-01-01T18:39:55.500Z",
+ "total": 13,
  "bySource": [
   {
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
-   "count": 12
+   "count": 13
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "官网·通知公告"
    ],
-   "count": 12
+   "count": 13
   }
  ],
  "sourceCatalog": [
@@ -41,6 +41,21 @@
   }
  },
  "items": [
+  {
+   "id": "8646d422069c3648",
+   "sourceId": "tzgg",
+   "sourceName": "官网·通知公告",
+   "school": "4137010445",
+   "title": "关于选拔孔子学院中方院长的通知",
+   "url": "http://www.qlshx.sdnu.edu.cn/info/10435/246874.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T10:25:55.032Z",
+   "unit": "官网"
+  },
   {
    "id": "90c784ae798a0ac9",
    "sourceId": "tzgg",
@@ -69,7 +84,8 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-28T12:29:43.605Z",
-   "unit": "官网"
+   "unit": "官网",
+   "deadline": "2021-12-15"
   },
   {
    "id": "e58a1b94b1260e1d",
@@ -129,7 +145,8 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-28T12:29:43.605Z",
-   "unit": "官网"
+   "unit": "官网",
+   "deadline": "2026-10-08"
   },
   {
    "id": "ba37632c1698e6de",
