@@ -3,28 +3,28 @@
  "name": "铜陵学院",
  "province": "安徽省",
  "city": "铜陵市",
- "generatedAt": "2027-01-01T01:49:37.587Z",
- "total": 52,
+ "generatedAt": "2027-01-01T09:50:43.854Z",
+ "total": 47,
  "bySource": [
   {
    "sourceId": "data-tzgg",
    "sourceName": "大数据与统计学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
    "count": 12
   },
   {
    "sourceId": "accounting-tzgg",
    "sourceName": "会计学院·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "ai-tzgg",
-   "sourceName": "人工智能学院·通知公告",
-   "count": 13
-  },
-  {
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "count": 12
+   "count": 4
   },
   {
    "sourceId": "jwc-tzgg",
@@ -39,14 +39,6 @@
    "sources": [
     "人工智能学院·通知公告"
    ],
-   "count": 13
-  },
-  {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [
-    "材料科学与工程学院·通知公告"
-   ],
    "count": 12
   },
   {
@@ -55,7 +47,15 @@
    "sources": [
     "大数据与统计学院·通知公告"
    ],
-   "count": 12
+   "count": 11
+  },
+  {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [
+    "材料科学与工程学院·通知公告"
+   ],
+   "count": 10
   },
   {
    "id": "教务",
@@ -71,7 +71,7 @@
    "sources": [
     "会计学院·通知公告"
    ],
-   "count": 5
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -150,66 +150,6 @@
  },
  "items": [
   {
-   "id": "26a6eef938d89c04",
-   "sourceId": "data-tzgg",
-   "sourceName": "大数据与统计学院·通知公告",
-   "school": "4134010383",
-   "title": "干部考察公示",
-   "url": "https://stx.tlu.edu.cn/2026/1229/c4490a137518/page.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T10:24:54.996Z",
-   "unit": "大数据与统计学院"
-  },
-  {
-   "id": "aa694f28aabb2c62",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4134010383",
-   "title": "干部考察公示",
-   "url": "https://kjx.tlu.edu.cn/2026/1229/c666a137506/page.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:28:05.134Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "cb7f2711b63ccfcc",
-   "sourceId": "ai-tzgg",
-   "sourceName": "人工智能学院·通知公告",
-   "school": "4134010383",
-   "title": "干部考察公示",
-   "url": "https://ai.tlu.edu.cn/2026/1229/c761a137505/page.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:28:05.134Z",
-   "unit": "人工智能学院"
-  },
-  {
-   "id": "e0946054a9367247",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "4134010383",
-   "title": "干部考察公示",
-   "url": "https://mse.tlu.edu.cn/2026/1229/c4413a137504/page.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T04:23:41.652Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
    "id": "8600ae77dc988608",
    "sourceId": "data-tzgg",
    "sourceName": "大数据与统计学院·通知公告",
@@ -240,6 +180,21 @@
    "unit": "材料科学与工程学院"
   },
   {
+   "id": "f71f20c70c1fb6b1",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4134010383",
+   "title": "人工智能学院2026年教师和实验系列专业技术职务任职资格评审推荐公示",
+   "url": "https://ai.tlu.edu.cn/2026/1214/c761a136911/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
+   "unit": "人工智能学院"
+  },
+  {
    "id": "48baac1f4d15ccd2",
    "sourceId": "data-tzgg",
    "sourceName": "大数据与统计学院·通知公告",
@@ -253,22 +208,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:18.972Z",
    "unit": "大数据与统计学院"
-  },
-  {
-   "id": "f71f20c70c1fb6b1",
-   "sourceId": "ai-tzgg",
-   "sourceName": "人工智能学院·通知公告",
-   "school": "4134010383",
-   "title": "人工智能学院2026年教师和实验系列专业技术职务任职资格评审推荐公示",
-   "url": "https://ai.tlu.edu.cn/2026/1214/c761a136911/page.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
-   "unit": "人工智能学院",
-   "deadline": "2026-12-18"
   },
   {
    "id": "6bebd090af9f4bd1",
@@ -286,21 +225,6 @@
    "unit": "人工智能学院"
   },
   {
-   "id": "89eae561ad00131c",
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "school": "4134010383",
-   "title": "公示",
-   "url": "https://mse.tlu.edu.cn/2026/1210/c4413a136790/page.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:24:15.798Z",
-   "unit": "材料科学与工程学院"
-  },
-  {
    "id": "42afef7ca59aa5cb",
    "sourceId": "data-tzgg",
    "sourceName": "大数据与统计学院·通知公告",
@@ -312,7 +236,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
    "unit": "大数据与统计学院"
   },
   {
@@ -327,7 +251,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
    "unit": "会计学院"
   },
   {
@@ -342,7 +266,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
    "unit": "大数据与统计学院"
   },
   {
@@ -387,7 +311,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
+   "unit": "人工智能学院"
+  },
+  {
+   "id": "9060c1f55aafaafc",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4134010383",
+   "title": "巡察公告",
+   "url": "https://ai.tlu.edu.cn/2026/1125/c761a136078/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
    "unit": "人工智能学院"
   },
   {
@@ -406,13 +345,13 @@
    "unit": "大数据与统计学院"
   },
   {
-   "id": "9060c1f55aafaafc",
+   "id": "c68f80d6a004a97d",
    "sourceId": "ai-tzgg",
    "sourceName": "人工智能学院·通知公告",
    "school": "4134010383",
-   "title": "巡察公告",
-   "url": "https://ai.tlu.edu.cn/2026/1125/c761a136078/page.htm",
-   "date": "2026-11-25",
+   "title": "干部考察公示",
+   "url": "https://ai.tlu.edu.cn/2026/1123/c761a135954/page.htm",
+   "date": "2026-11-23",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -432,23 +371,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
    "unit": "会计学院"
-  },
-  {
-   "id": "c68f80d6a004a97d",
-   "sourceId": "ai-tzgg",
-   "sourceName": "人工智能学院·通知公告",
-   "school": "4134010383",
-   "title": "干部考察公示",
-   "url": "https://ai.tlu.edu.cn/2026/1123/c761a135954/page.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
-   "unit": "人工智能学院"
   },
   {
    "id": "00739bb5f810281c",
@@ -462,7 +386,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
    "unit": "大数据与统计学院"
   },
   {
@@ -477,9 +401,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:24:15.798Z",
-   "unit": "材料科学与工程学院",
-   "deadline": "2026-11-23"
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
+   "unit": "材料科学与工程学院"
   },
   {
    "id": "0648cfb21e009816",
@@ -493,7 +416,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
    "unit": "大数据与统计学院"
   },
   {
@@ -523,9 +446,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:24:15.798Z",
-   "unit": "材料科学与工程学院",
-   "deadline": "2026-12-30"
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
+   "unit": "材料科学与工程学院"
   },
   {
    "id": "f9851ffd92e89b6d",
@@ -588,6 +510,21 @@
    "unit": "教务"
   },
   {
+   "id": "d32d1566f998bf13",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010383",
+   "title": "关于举办铜陵学院2026年第十四届全国大学生数字媒体科技作品及创意竞赛校赛的通知",
+   "url": "http://webplus.tlu.edu.cn/_s44/2026/0930/c1859a133771/page.psp",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:17.820Z",
+   "unit": "教务"
+  },
+  {
    "id": "438bd82707830efd",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -609,21 +546,6 @@
    "school": "4134010383",
    "title": "关于举办2026年铜陵学院大学生市场调查与分析大赛的通知",
    "url": "http://webplus.tlu.edu.cn/_s44/2026/0930/c1859a133769/page.psp",
-   "date": "2026-09-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:17.820Z",
-   "unit": "教务"
-  },
-  {
-   "id": "d32d1566f998bf13",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4134010383",
-   "title": "关于举办铜陵学院2026年第十四届全国大学生数字媒体科技作品及创意竞赛校赛的通知",
-   "url": "http://webplus.tlu.edu.cn/_s44/2026/0930/c1859a133771/page.psp",
    "date": "2026-09-30",
    "tag": null,
    "category": null,
@@ -689,7 +611,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
    "unit": "会计学院"
   },
   {
@@ -794,7 +716,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
    "unit": "人工智能学院"
   },
   {
@@ -824,7 +746,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
    "unit": "大数据与统计学院"
   },
   {
@@ -869,9 +791,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T06:24:15.798Z",
-   "unit": "材料科学与工程学院",
-   "deadline": "2026-04-30"
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
+   "unit": "材料科学与工程学院"
   },
   {
    "id": "53c4b6aa20c9b9df",
@@ -885,7 +806,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
    "unit": "大数据与统计学院"
   },
   {
@@ -930,7 +851,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:34.885Z",
+   "firstSeenAt": "2026-12-28T11:32:18.972Z",
    "unit": "人工智能学院"
   }
  ]

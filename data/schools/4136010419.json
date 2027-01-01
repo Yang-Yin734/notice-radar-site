@@ -3,34 +3,16 @@
  "name": "井冈山大学",
  "province": "江西省",
  "city": "吉安市",
- "generatedAt": "2027-01-01T01:49:54.877Z",
- "total": 8,
+ "generatedAt": "2027-01-01T09:50:43.854Z",
+ "total": 2,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 2
   }
  ],
  "units": [
-  {
-   "id": "化学化工学院",
-   "name": "化学化工学院",
-   "sources": [
-    "化学化工学院·通知公告"
-   ],
-   "count": 4
-  },
   {
    "id": "教务",
    "name": "教务",
@@ -40,12 +22,16 @@
    "count": 2
   },
   {
+   "id": "化学化工学院",
+   "name": "化学化工学院",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
   },
   {
    "id": "人文学院",
@@ -115,7 +101,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:27.138Z",
+   "firstSeenAt": "2026-12-28T11:23:52.759Z",
    "unit": "教务"
   },
   {
@@ -130,98 +116,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:27.138Z",
+   "firstSeenAt": "2026-12-28T11:23:52.759Z",
    "unit": "教务"
-  },
-  {
-   "id": "777ae89adaeca486",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4136010419",
-   "title": "2027年全国硕士研究生招生考试《生物化学》科目考试大纲",
-   "url": "https://chem.jgsu.edu.cn/info/1073/32117.htm",
-   "date": "2026-09-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:29:25.742Z",
-   "unit": "化学化工学院"
-  },
-  {
-   "id": "4cfdc8746acfed27",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4136010419",
-   "title": "2027年全国硕士研究生招生考试《普通化学》科目考试大纲",
-   "url": "https://chem.jgsu.edu.cn/info/1073/32107.htm",
-   "date": "2026-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:29:25.742Z",
-   "unit": "化学化工学院"
-  },
-  {
-   "id": "7f2e610854dde6cf",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4136010419",
-   "title": "2027年全国硕士研究生招生考试《材料科学基础》科目考试大纲",
-   "url": "https://chem.jgsu.edu.cn/info/1073/32097.htm",
-   "date": "2026-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:29:25.742Z",
-   "unit": "化学化工学院"
-  },
-  {
-   "id": "1c460b652e760204",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4136010419",
-   "title": "马克思主义学院2027年硕士研究生招生考试《马克思主义基本原理》考试大纲",
-   "url": "https://mksxy.jgsu.edu.cn/info/1440/20667.htm",
-   "date": "2026-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:31.235Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "7d23899f3863939a",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4136010419",
-   "title": "马克思主义学院2027年硕士研究生招生考试《马克思主义中国化研究》考试大纲",
-   "url": "https://mksxy.jgsu.edu.cn/info/1440/20677.htm",
-   "date": "2026-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:31.235Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "ab3ee9d209b17413",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4136010419",
-   "title": "化学化工学院2026年研究生国家奖学金评审结果公示",
-   "url": "https://chem.jgsu.edu.cn/info/1073/32027.htm",
-   "date": "2026-09-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T06:29:25.742Z",
-   "unit": "化学化工学院"
   }
  ]
 }

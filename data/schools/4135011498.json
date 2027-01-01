@@ -3,18 +3,18 @@
  "name": "莆田学院",
  "province": "福建省",
  "city": "莆田市",
- "generatedAt": "2027-01-01T01:49:48.461Z",
- "total": 35,
+ "generatedAt": "2027-01-01T09:50:43.854Z",
+ "total": 32,
  "bySource": [
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 11
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 8
   },
   {
    "sourceId": "sem-tzgg",
@@ -29,14 +29,6 @@
  ],
  "units": [
   {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
    "id": "数学与金融学院",
    "name": "数学与金融学院",
    "sources": [
@@ -49,6 +41,14 @@
    "name": "管理学院",
    "sources": [
     "管理学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
    ],
    "count": 8
   },
@@ -123,39 +123,6 @@
  },
  "items": [
   {
-   "id": "6332086c0f871ca3",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135011498",
-   "title": ">关于开展2027年匈牙利互换奖学金 （学位生）项目留学候选人遴选工作的通知",
-   "url": "https://www.ptu.edu.cn/wgyxy/info/1060/42491.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "匈方网站应提交的对外联系材料及说明.docx",
-     "url": "https://www.ptu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1358922664&wbfileid=9899092084D74B4F9BF48B909FD67800"
-    },
-    {
-     "name": "中方信息平台应提交的申请材料及说明.doc",
-     "url": "https://www.ptu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1358922664&wbfileid=C0F1A04F214878CFB2CB94B16935B1E6"
-    },
-    {
-     "name": "匈牙利互换奖学金（学位生）项目指南.doc",
-     "url": "https://www.ptu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1358922664&wbfileid=2D21A6564032BA8C7C162D33356946B9"
-    },
-    {
-     "name": "xx学院匈牙利互换奖学金推荐人汇总表.xls",
-     "url": "https://www.ptu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1358922664&wbfileid=A5EBC18D9395691BD14260A41089ACF5"
-    }
-   ],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T12:25:04.680Z",
-   "unit": "外国语学院"
-  },
-  {
    "id": "e08d8f053dfef306",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -196,7 +163,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "外国语学院"
   },
   {
@@ -225,7 +192,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "外国语学院"
   },
   {
@@ -240,7 +207,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "外国语学院"
   },
   {
@@ -255,7 +222,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "外国语学院"
   },
   {
@@ -270,7 +237,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "外国语学院"
   },
   {
@@ -285,7 +252,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "管理学院"
   },
   {
@@ -300,7 +267,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "数学与金融学院"
   },
   {
@@ -315,7 +282,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "外国语学院"
   },
   {
@@ -330,7 +297,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "数学与金融学院"
   },
   {
@@ -345,7 +312,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "外国语学院"
   },
   {
@@ -360,23 +327,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "b23f292887ce9a1b",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与金融学院·通知公告",
-   "school": "4135011498",
-   "title": "莆田学院数学与金融学院数学专业2025级硕士研究生学位论文开题答辩公告（三）",
-   "url": "https://www.ptu.edu.cn/sxxy/info/2025/63816.htm",
-   "date": "2026-10-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
-   "unit": "数学与金融学院"
   },
   {
    "id": "f151aaf95e23419b",
@@ -390,7 +342,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
+   "unit": "数学与金融学院"
+  },
+  {
+   "id": "b23f292887ce9a1b",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与金融学院·通知公告",
+   "school": "4135011498",
+   "title": "莆田学院数学与金融学院数学专业2025级硕士研究生学位论文开题答辩公告（三）",
+   "url": "https://www.ptu.edu.cn/sxxy/info/2025/63816.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "数学与金融学院"
   },
   {
@@ -405,7 +372,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "数学与金融学院"
   },
   {
@@ -420,7 +387,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "管理学院"
   },
   {
@@ -435,7 +402,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "管理学院"
   },
   {
@@ -450,23 +417,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "管理学院"
-  },
-  {
-   "id": "115efdd213493f16",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135011498",
-   "title": ">莆田学院外国语学院学生会改革情况公示（2025-2026学年）",
-   "url": "https://www.ptu.edu.cn/wgyxy/info/1060/38881.htm",
-   "date": "2026-06-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
-   "unit": "外国语学院"
   },
   {
    "id": "cbe611adf63c6173",
@@ -495,7 +447,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "管理学院"
   },
   {
@@ -510,23 +462,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "管理学院"
-  },
-  {
-   "id": "aaebf3502c3b496c",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4135011498",
-   "title": ">莆田学院外国语学院 2026年硕士研究生招生第一志愿复试结果及拟录取名单公示",
-   "url": "https://www.ptu.edu.cn/wgyxy/info/1060/36060.htm",
-   "date": "2026-04-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
-   "unit": "外国语学院"
   },
   {
    "id": "3d06241cf167ac73",
@@ -540,7 +477,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "管理学院"
   },
   {
@@ -555,7 +492,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:05:09.756Z",
+   "firstSeenAt": "2026-12-29T05:13:10.347Z",
    "unit": "管理学院"
   },
   {
@@ -621,12 +558,12 @@
    "unit": "教务"
   },
   {
-   "id": "8986f2ebfc297f02",
+   "id": "b08efedec83c81fe",
    "sourceId": "math-tzgg",
    "sourceName": "数学与金融学院·通知公告",
    "school": "4135011498",
-   "title": "莆田学院数学与金融学院2025年硕士研究生招生第二批调剂复试名单公布",
-   "url": "https://www.ptu.edu.cn/sxxy/info/2025/49475.htm",
+   "title": "莆田学院数学与金融学院2025年硕士研究生招生第二批调剂复试结果及拟录取名单公示",
+   "url": "https://www.ptu.edu.cn/sxxy/info/2025/49495.htm",
    "date": "2025-04-12",
    "tag": null,
    "category": null,
@@ -636,12 +573,12 @@
    "unit": "数学与金融学院"
   },
   {
-   "id": "b08efedec83c81fe",
+   "id": "8986f2ebfc297f02",
    "sourceId": "math-tzgg",
    "sourceName": "数学与金融学院·通知公告",
    "school": "4135011498",
-   "title": "莆田学院数学与金融学院2025年硕士研究生招生第二批调剂复试结果及拟录取名单公示",
-   "url": "https://www.ptu.edu.cn/sxxy/info/2025/49495.htm",
+   "title": "莆田学院数学与金融学院2025年硕士研究生招生第二批调剂复试名单公布",
+   "url": "https://www.ptu.edu.cn/sxxy/info/2025/49475.htm",
    "date": "2025-04-12",
    "tag": null,
    "category": null,

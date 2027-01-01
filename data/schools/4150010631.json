@@ -3,13 +3,13 @@
  "name": "重庆医科大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2027-01-01T01:51:14.192Z",
- "total": 45,
+ "generatedAt": "2027-01-01T09:50:43.854Z",
+ "total": 37,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 4
   },
   {
    "sourceId": "med-tzgg",
@@ -25,11 +25,6 @@
    "sourceId": "ai-tzgg",
    "sourceName": "人工智能医学学院·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "life-tzgg",
-   "sourceName": "生物医学工程学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "foreign-tzgg",
@@ -68,20 +63,12 @@
    "count": 8
   },
   {
-   "id": "生物医学工程学院",
-   "name": "生物医学工程学院",
-   "sources": [
-    "生物医学工程学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
+   "count": 4
   },
   {
    "id": "人工智能医学学院",
@@ -98,6 +85,12 @@
     "马克思主义学院·通知公告"
    ],
    "count": 2
+  },
+  {
+   "id": "生物医学工程学院",
+   "name": "生物医学工程学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -204,21 +197,6 @@
  },
  "items": [
   {
-   "id": "98815f7d4a208d1e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4150010631",
-   "title": "关于印发《2026-2027学年度第一学期考试日程安排》及考试工作注意事项的通知",
-   "url": "https://jwc.cqmu.edu.cn/info/1007/4096.htm",
-   "date": "2026-12-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-25T10:26:55.094Z",
-   "unit": "教务"
-  },
-  {
    "id": "a32b1d4cd14565a6",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -275,7 +253,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "检验医学院"
   },
   {
@@ -290,7 +268,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-28T09:46:58.162Z",
    "unit": "检验医学院"
   },
   {
@@ -305,7 +283,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "检验医学院"
   },
   {
@@ -335,7 +313,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "检验医学院"
   },
   {
@@ -350,22 +328,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
-   "unit": "检验医学院"
-  },
-  {
-   "id": "2e8f11e615bdd866",
-   "sourceId": "med-tzgg",
-   "sourceName": "检验医学院·通知公告",
-   "school": "4150010631",
-   "title": "重庆医科大学检验医学院2026年研究生学位论文答辩信息公示（十八）",
-   "url": "https://jyx.cqmu.edu.cn/info/1134/3675.htm",
-   "date": "2026-10-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "检验医学院"
   },
   {
@@ -380,22 +343,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "公共卫生学院"
   },
   {
-   "id": "435b5c693d3e41a5",
+   "id": "2e8f11e615bdd866",
    "sourceId": "med-tzgg",
    "sourceName": "检验医学院·通知公告",
    "school": "4150010631",
-   "title": "重庆医科大学检验医学院关于接收2027年推免研究生的通知（第三批）",
-   "url": "https://jyx.cqmu.edu.cn/info/1134/3674.htm",
-   "date": "2026-10-08",
+   "title": "重庆医科大学检验医学院2026年研究生学位论文答辩信息公示（十八）",
+   "url": "https://jyx.cqmu.edu.cn/info/1134/3675.htm",
+   "date": "2026-10-09",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "检验医学院"
   },
   {
@@ -410,8 +373,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "公共卫生学院"
+  },
+  {
+   "id": "435b5c693d3e41a5",
+   "sourceId": "med-tzgg",
+   "sourceName": "检验医学院·通知公告",
+   "school": "4150010631",
+   "title": "重庆医科大学检验医学院关于接收2027年推免研究生的通知（第三批）",
+   "url": "https://jyx.cqmu.edu.cn/info/1134/3674.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
+   "unit": "检验医学院"
   },
   {
    "id": "78017e9109111ccd",
@@ -425,23 +403,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "检验医学院"
-  },
-  {
-   "id": "1aa4e49e606f24da",
-   "sourceId": "public-health-tzgg",
-   "sourceName": "公共卫生学院·通知公告",
-   "school": "4150010631",
-   "title": "公共卫生学院2027年推免生复试结果公示表(第二批）",
-   "url": "https://gwgl.cqmu.edu.cn/info/1235/8223.htm",
-   "date": "2026-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
-   "unit": "公共卫生学院"
   },
   {
    "id": "f789b3921f48c465",
@@ -469,7 +432,22 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
+   "unit": "公共卫生学院"
+  },
+  {
+   "id": "1aa4e49e606f24da",
+   "sourceId": "public-health-tzgg",
+   "sourceName": "公共卫生学院·通知公告",
+   "school": "4150010631",
+   "title": "公共卫生学院2027年推免生复试结果公示表(第二批）",
+   "url": "https://gwgl.cqmu.edu.cn/info/1235/8223.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "公共卫生学院"
   },
   {
@@ -484,7 +462,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "公共卫生学院"
   },
   {
@@ -501,23 +479,8 @@
    "deadline": "2026-09-28",
    "actionUrl": "https://vi.cqmu.edu.cn/",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "人工智能医学学院"
-  },
-  {
-   "id": "895f34744e8ddd2b",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物医学工程学院·通知公告",
-   "school": "4150010631",
-   "title": "重庆医科大学生物医学工程学院2027年推免生复试结果公示表(第一批）",
-   "url": "https://swyxgcxy.cqmu.edu.cn/info/1039/3234.htm",
-   "date": "2026-09-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
-   "unit": "生物医学工程学院"
   },
   {
    "id": "9b5abfc8585b02fb",
@@ -531,7 +494,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "人工智能医学学院"
   },
   {
@@ -560,22 +523,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
-   "unit": "公共卫生学院"
-  },
-  {
-   "id": "785d8ce6237d5e1d",
-   "sourceId": "public-health-tzgg",
-   "sourceName": "公共卫生学院·通知公告",
-   "school": "4150010631",
-   "title": "公共卫生学院2027年直博生复试结果公示表(第一批）",
-   "url": "https://gwgl.cqmu.edu.cn/info/1235/8209.htm",
-   "date": "2026-09-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "公共卫生学院"
   },
   {
@@ -590,23 +538,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "公共卫生学院"
   },
   {
-   "id": "815e3d1e7dfaa2e1",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物医学工程学院·通知公告",
+   "id": "785d8ce6237d5e1d",
+   "sourceId": "public-health-tzgg",
+   "sourceName": "公共卫生学院·通知公告",
    "school": "4150010631",
-   "title": "2027年生物医学工程学院推免生第一批进入复试（考核）考生名单",
-   "url": "https://swyxgcxy.cqmu.edu.cn/info/1039/3233.htm",
-   "date": "2026-09-22",
+   "title": "公共卫生学院2027年直博生复试结果公示表(第一批）",
+   "url": "https://gwgl.cqmu.edu.cn/info/1235/8209.htm",
+   "date": "2026-09-23",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
-   "unit": "生物医学工程学院"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
+   "unit": "公共卫生学院"
   },
   {
    "id": "e2f4a02bb83f9078",
@@ -620,7 +568,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "人工智能医学学院"
   },
   {
@@ -635,7 +583,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "公共卫生学院"
   },
   {
@@ -650,7 +598,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "公共卫生学院"
   },
   {
@@ -665,7 +613,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "公共卫生学院"
   },
   {
@@ -680,83 +628,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "公共卫生学院"
-  },
-  {
-   "id": "faf78966d888b910",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物医学工程学院·通知公告",
-   "school": "4150010631",
-   "title": "重庆医科大学生物医学工程学院2026年第二批次博士研究生“申请-考核”制考核结果公示表(一志愿）107200 生物医学工程",
-   "url": "https://swyxgcxy.cqmu.edu.cn/info/1039/3196.htm",
-   "date": "2026-06-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
-   "unit": "生物医学工程学院"
-  },
-  {
-   "id": "8dd1cb7262b58c4f",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物医学工程学院·通知公告",
-   "school": "4150010631",
-   "title": "重庆医科大学生物医学工程学院2026年第二批次博士研究生“申请-考核”制考生申请材料公示表",
-   "url": "https://swyxgcxy.cqmu.edu.cn/info/1039/3191.htm",
-   "date": "2026-05-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
-   "unit": "生物医学工程学院"
-  },
-  {
-   "id": "5892463bb08c3652",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物医学工程学院·通知公告",
-   "school": "4150010631",
-   "title": "2026年硕士研究生招生调剂考生复试候补考生递补拟录取名单公示（085411）",
-   "url": "https://swyxgcxy.cqmu.edu.cn/info/1039/3160.htm",
-   "date": "2026-04-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
-   "unit": "生物医学工程学院"
-  },
-  {
-   "id": "5280dcf861ad75c2",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物医学工程学院·通知公告",
-   "school": "4150010631",
-   "title": "重庆医科大学生物医学工程学院2026年硕士研究生调剂考生复试成绩公示（083100/085411/107200)",
-   "url": "https://swyxgcxy.cqmu.edu.cn/info/1039/3158.htm",
-   "date": "2026-04-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
-   "unit": "生物医学工程学院"
-  },
-  {
-   "id": "1add54361ca2d0c5",
-   "sourceId": "life-tzgg",
-   "sourceName": "生物医学工程学院·通知公告",
-   "school": "4150010631",
-   "title": "重庆医科大学生物医学工程学院2026年硕士研究生第一志愿校内调整复试成绩公示（085411/107200）",
-   "url": "https://swyxgcxy.cqmu.edu.cn/info/1039/3143.htm",
-   "date": "2026-04-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
-   "unit": "生物医学工程学院"
   },
   {
    "id": "a86013940fde9f6f",
@@ -770,7 +643,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "外国语学院"
   },
   {
@@ -785,7 +658,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "外国语学院"
   },
   {
@@ -800,7 +673,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:57.133Z",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "外国语学院"
   },
   {
@@ -834,21 +707,6 @@
    "unit": "外国语学院"
   },
   {
-   "id": "0a9789fbf78e829f",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4150010631",
-   "title": "重庆医科大学外国语学院2025年攻读硕士学位研究生一志愿复试名单",
-   "url": "https://foreign.cqmu.edu.cn/info/1144/3795.htm",
-   "date": "2025-03-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T12:28:08.679Z",
-   "unit": "外国语学院"
-  },
-  {
    "id": "378cdce33152641d",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -860,6 +718,21 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:28:08.679Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0a9789fbf78e829f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4150010631",
+   "title": "重庆医科大学外国语学院2025年攻读硕士学位研究生一志愿复试名单",
+   "url": "https://foreign.cqmu.edu.cn/info/1144/3795.htm",
+   "date": "2025-03-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
    "firstSeenAt": "2026-12-29T12:28:08.679Z",
    "unit": "外国语学院"
   },
