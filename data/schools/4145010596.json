@@ -3,29 +3,49 @@
  "name": "桂林理工大学",
  "province": "广西壮族自治区",
  "city": "桂林市",
- "generatedAt": "2027-01-01T01:47:30.672Z",
- "total": 2,
+ "generatedAt": "2027-01-01T01:51:06.313Z",
+ "total": 16,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 2
+   "count": 3
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与控制工程学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "亚太信息技术学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
+  {
+   "id": "机械与控制工程学院",
+   "name": "机械与控制工程学院",
+   "sources": [
+    "机械与控制工程学院·通知公告"
+   ],
+   "count": 12
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 2
+   "count": 3
   },
   {
-   "id": "机械与控制工程学院",
-   "name": "机械与控制工程学院",
-   "sources": [],
-   "count": 0
+   "id": "亚太信息技术学院",
+   "name": "亚太信息技术学院",
+   "sources": [
+    "亚太信息技术学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "商学院",
@@ -36,12 +56,6 @@
   {
    "id": "土木工程学院",
    "name": "土木工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "亚太信息技术学院",
-   "name": "亚太信息技术学院",
    "sources": [],
    "count": 0
   }
@@ -122,6 +136,27 @@
  },
  "items": [
   {
+   "id": "48d2489ed9544a3c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010596",
+   "title": "关于领取学位证书的通知（2026年第三批）",
+   "url": "https://jwc.glut.edu.cn/info/1839/10364.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年第三批领取名单.pdf",
+     "url": "https://jwc.glut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1497973990&wbfileid=16095572"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T10:29:12.541Z",
+   "unit": "教务"
+  },
+  {
    "id": "fd89ac9a5f19ac02",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -150,6 +185,201 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:24:23.402Z",
    "unit": "教务"
+  },
+  {
+   "id": "c61d944416edd015",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与控制工程学院·通知公告",
+   "school": "4145010596",
+   "title": "学院2026年11月评审高级职称审议推荐结果公示",
+   "url": "https://jkxy.glut.edu.cn/info/1145/7363.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "unit": "机械与控制工程学院"
+  },
+  {
+   "id": "ea799f755e128937",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与控制工程学院·通知公告",
+   "school": "4145010596",
+   "title": "学院2026年10月评审高级职称审议推荐结果公示",
+   "url": "https://jkxy.glut.edu.cn/info/1145/7329.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "unit": "机械与控制工程学院"
+  },
+  {
+   "id": "3905324aa37c12a6",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与控制工程学院·通知公告",
+   "school": "4145010596",
+   "title": "机械与控制工程学院2025-2026学年本专科生国家奖学金拟推荐名单公示",
+   "url": "https://jkxy.glut.edu.cn/info/1145/7300.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "unit": "机械与控制工程学院"
+  },
+  {
+   "id": "75305f8bc0563ab0",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与控制工程学院·通知公告",
+   "school": "4145010596",
+   "title": "机械与控制工程学院2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生递补公示",
+   "url": "https://jkxy.glut.edu.cn/info/1145/7291.htm",
+   "date": "2026-09-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "unit": "机械与控制工程学院"
+  },
+  {
+   "id": "588f732941a6705a",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与控制工程学院·通知公告",
+   "school": "4145010596",
+   "title": "机械与控制工程学院2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生遴选结果公示",
+   "url": "https://jkxy.glut.edu.cn/info/1145/7289.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "unit": "机械与控制工程学院"
+  },
+  {
+   "id": "886311e22348098d",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与控制工程学院·通知公告",
+   "school": "4145010596",
+   "title": "机械与控制工程学院2025-2026学年国家奖学金评定实施细则",
+   "url": "https://jkxy.glut.edu.cn/info/1145/7299.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "unit": "机械与控制工程学院"
+  },
+  {
+   "id": "7f6d66792766c00c",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与控制工程学院·通知公告",
+   "school": "4145010596",
+   "title": "桂林理工大学机械与控制工程学院2027年研究生推免名额分配方案公示",
+   "url": "https://jkxy.glut.edu.cn/info/1145/7284.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "unit": "机械与控制工程学院"
+  },
+  {
+   "id": "fc01587d4e7844f6",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与控制工程学院·通知公告",
+   "school": "4145010596",
+   "title": "学院2026年8月评审高级职称审议推荐结果公示",
+   "url": "https://jkxy.glut.edu.cn/info/1145/7283.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "unit": "机械与控制工程学院"
+  },
+  {
+   "id": "a487451132ab4ecb",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与控制工程学院·通知公告",
+   "school": "4145010596",
+   "title": "机控学院推荐优秀应届本科毕业生免试攻读硕士学位研究生工作实施细则",
+   "url": "https://jkxy.glut.edu.cn/info/1145/7229.htm",
+   "date": "2026-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "unit": "机械与控制工程学院"
+  },
+  {
+   "id": "baf3cf30f84d4c18",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与控制工程学院·通知公告",
+   "school": "4145010596",
+   "title": "关于举办第二十一届中国研究生电子设计竞赛桂林理工大学校内选拔赛的通知",
+   "url": "https://jkxy.glut.edu.cn/info/1145/7202.htm",
+   "date": "2026-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "unit": "机械与控制工程学院"
+  },
+  {
+   "id": "75cd404d51450cd2",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与控制工程学院·通知公告",
+   "school": "4145010596",
+   "title": "机械与控制工程学院2026年转专业公示",
+   "url": "https://jkxy.glut.edu.cn/info/1145/7185.htm",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "unit": "机械与控制工程学院"
+  },
+  {
+   "id": "8ab2b6c6c23b32b4",
+   "sourceId": "info-tzgg",
+   "sourceName": "亚太信息技术学院·通知公告",
+   "school": "4145010596",
+   "title": "学院2026年转专业结果公示",
+   "url": "https://gacit.glut.edu.cn/info/1018/1093.htm",
+   "date": "2026-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "unit": "亚太信息技术学院"
+  },
+  {
+   "id": "d1ca0b91f2b69326",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与控制工程学院·通知公告",
+   "school": "4145010596",
+   "title": "机械工程专业接收推荐免试攻读硕士研究生复试录取工作实施细则（学术型学位）",
+   "url": "https://jkxy.glut.edu.cn/info/1145/6863.htm",
+   "date": "2025-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:29.480Z",
+   "unit": "机械与控制工程学院"
   }
  ]
 }

@@ -3,16 +3,47 @@
  "name": "湖南汽车工程职业大学",
  "province": "湖南省",
  "city": "株洲市",
- "generatedAt": "2027-01-01T01:47:30.672Z",
- "total": 2,
+ "generatedAt": "2027-01-01T01:50:51.258Z",
+ "total": 15,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "车辆工程学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 9
   }
  ],
  "units": [
+  {
+   "id": "信息工程学院",
+   "name": "信息工程学院",
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "车辆工程学院",
+   "name": "车辆工程学院",
+   "sources": [
+    "车辆工程学院·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,26 +53,16 @@
    "count": 2
   },
   {
-   "id": "车辆工程学院",
-   "name": "车辆工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "经济管理学院",
    "name": "经济管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "商务贸易学院",
    "name": "商务贸易学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "信息工程学院",
-   "name": "信息工程学院",
    "sources": [],
    "count": 0
   }
@@ -122,6 +143,66 @@
  },
  "items": [
   {
+   "id": "1992a569e69bb353",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4143013937",
+   "title": "经济管理学院事业单位工作人员2026年度学时合格公示表",
+   "url": "https://jjgl.hnae.edu.cn/info/1013/12204.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T02:28:24.497Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "316ef5ce4687c40e",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "车辆工程学院·通知公告",
+   "school": "4143013937",
+   "title": "车辆工程学院2027年湖南省职业院校技能竞赛参赛团队名单的公示",
+   "url": "https://clgc.hnae.edu.cn/info/1022/21341.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:34:24.406Z",
+   "unit": "车辆工程学院"
+  },
+  {
+   "id": "21bd91da977021a4",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "车辆工程学院·通知公告",
+   "school": "4143013937",
+   "title": "《智能汽车安全与防护》教材编写人员公示表",
+   "url": "https://clgc.hnae.edu.cn/info/1022/21231.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:34:24.406Z",
+   "unit": "车辆工程学院"
+  },
+  {
+   "id": "8c53b4568f5a4d5f",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "车辆工程学院·通知公告",
+   "school": "4143013937",
+   "title": "《智能网联汽车概论（第2版）》教材编写人员公示表",
+   "url": "https://clgc.hnae.edu.cn/info/1022/21221.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:34:24.406Z",
+   "unit": "车辆工程学院"
+  },
+  {
    "id": "1230a9645c694590",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -133,8 +214,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:17.534Z",
+   "firstSeenAt": "2026-12-15T05:07:51.858Z",
    "unit": "教务"
+  },
+  {
+   "id": "a94b69d47954d296",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4143013937",
+   "title": "关于信息工程学院2025-2026学年本科班级学业导师考核结果的公示",
+   "url": "https://xxgc.hnae.edu.cn/info/1012/17532.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:54.041Z",
+   "unit": "信息工程学院"
   },
   {
    "id": "c033adf107ee1965",
@@ -148,8 +244,128 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:17.534Z",
+   "firstSeenAt": "2026-12-15T05:07:51.858Z",
    "unit": "教务"
+  },
+  {
+   "id": "e07f80470dbff45e",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4143013937",
+   "title": "信息工程学院 2025-2026 学年国家奖学金拟推荐名单公示",
+   "url": "https://xxgc.hnae.edu.cn/info/1012/17351.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:08:54.041Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "f31be4cc754a4ecb",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4143013937",
+   "title": "信息工程学院 2025—2026学年关于大学生综合素质测评排名公示",
+   "url": "https://xxgc.hnae.edu.cn/info/1012/17311.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:54.041Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "33d28c2cfd85f4d3",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4143013937",
+   "title": "信息工程学院2026年度高校教师系列职称申报师德考核公示表",
+   "url": "https://xxgc.hnae.edu.cn/info/1012/17371.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:54.041Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "806a6476b2c31c9c",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4143013937",
+   "title": "关于信息工程学院通过教育部评审的第三批本科专业项目组成员的公示",
+   "url": "https://xxgc.hnae.edu.cn/info/1012/17221.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:54.041Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "0c2523d125c8948d",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4143013937",
+   "title": "信息工程学院教师岗位分类申报公示",
+   "url": "https://xxgc.hnae.edu.cn/info/1012/17031.htm",
+   "date": "2026-06-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:54.041Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "7243f34c2c48a3b8",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4143013937",
+   "title": "信息工程学院（部）2025年度教研室主任及专业负责人考核结果公示",
+   "url": "https://xxgc.hnae.edu.cn/info/1012/16871.htm",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:54.041Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "9c4f357417462bdf",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4143013937",
+   "title": "信息工程学院2026年度教材出版公示",
+   "url": "https://xxgc.hnae.edu.cn/info/1012/16631.htm",
+   "date": "2026-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:54.041Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "6232af18d1cbc4cc",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4143013937",
+   "title": "信息工程学院2026年教学能力比赛成绩公示",
+   "url": "https://xxgc.hnae.edu.cn/info/1012/16621.htm",
+   "date": "2026-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:08:54.041Z",
+   "unit": "信息工程学院"
   }
  ]
 }

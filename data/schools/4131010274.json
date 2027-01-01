@@ -3,13 +3,33 @@
  "name": "上海海关学院",
  "province": "上海市",
  "city": "",
- "generatedAt": "2027-01-01T01:47:30.672Z",
- "total": 10,
+ "generatedAt": "2027-01-01T01:49:08.029Z",
+ "total": 22,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "海关与公共经济学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "海关与公共管理学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "gsgl-tzgg",
+   "sourceName": "工商管理与关务学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
@@ -24,26 +44,34 @@
   {
    "id": "工商管理与关务学院",
    "name": "工商管理与关务学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "海关与公共管理学院",
-   "name": "海关与公共管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "工商管理与关务学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "海关与公共经济学院",
    "name": "海关与公共经济学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "海关与公共经济学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "海关与公共管理学院",
+   "name": "海关与公共管理学院",
+   "sources": [
+    "海关与公共管理学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -122,19 +150,109 @@
  },
  "items": [
   {
-   "id": "bb1e3af6e3d3c3ee",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "fdde204916faa1db",
+   "sourceId": "econ-tzgg",
+   "sourceName": "海关与公共经济学院·通知公告",
    "school": "4131010274",
-   "title": "关于2025-2026学年第二学期学生选课工作的通知",
-   "url": "http://jwc.shcc.edu.cn/2026/0331/c2630a68568/page.htm",
-   "date": "2026-03-31",
+   "title": "海关与公共经济学院2023、2024级“创新创业拓展”学分认定公示",
+   "url": "https://ggjj.shcc.edu.cn/2026/1130/c1475a70859/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:26.606Z",
+   "unit": "海关与公共经济学院"
+  },
+  {
+   "id": "eb9263ec5380c738",
+   "sourceId": "econ-tzgg",
+   "sourceName": "海关与公共经济学院·通知公告",
+   "school": "4131010274",
+   "title": "海关与公共经济学院关于做好2027届本科毕业论文工作的通知",
+   "url": "https://ggjj.shcc.edu.cn/2026/0625/c1475a69557/page.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:26.606Z",
+   "unit": "海关与公共经济学院"
+  },
+  {
+   "id": "a7ad7067c038538a",
+   "sourceId": "econ-tzgg",
+   "sourceName": "海关与公共经济学院·通知公告",
+   "school": "4131010274",
+   "title": "海关与公共经济学院关于做好2026届本科毕业生毕业论文答辩工作的通知",
+   "url": "https://ggjj.shcc.edu.cn/2026/0427/c1475a69139/page.htm",
+   "date": "2026-04-27",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:29.568Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:04:26.606Z",
+   "unit": "海关与公共经济学院"
+  },
+  {
+   "id": "b2ed854aff0a57de",
+   "sourceId": "sem-tzgg",
+   "sourceName": "海关与公共管理学院·通知公告",
+   "school": "4131010274",
+   "title": "2026届MPA研究生学位论文预答辩顺利举行",
+   "url": "https://glx.shcc.edu.cn/2026/0408/c1567a68747/page.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:26.606Z",
+   "unit": "海关与公共管理学院"
+  },
+  {
+   "id": "c423e3ac8f25ee69",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4131010274",
+   "title": "教务处关于中国国际大学生创新大赛（2026）校级重点项目公示的通知",
+   "url": "https://mks.shcc.edu.cn/2026/0408/c1593a68788/page.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:26.606Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "cccd97e92bdbbe54",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4131010274",
+   "title": "教务处关于2025-2026学年第一学期本科期末考试补（缓）考安排的通知",
+   "url": "https://mks.shcc.edu.cn/2026/0408/c1593a68786/page.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:26.606Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "f0eba04b7624812c",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4131010274",
+   "title": "教务处关于2025年微专业录取名单公示的通知",
+   "url": "https://mks.shcc.edu.cn/2026/0408/c1593a68783/page.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:26.606Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "a10781dc90dbd76a",
@@ -148,8 +266,71 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:29.568Z",
+   "firstSeenAt": "2026-12-15T05:03:33.931Z",
    "unit": "教务"
+  },
+  {
+   "id": "bb1e3af6e3d3c3ee",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010274",
+   "title": "关于2025-2026学年第二学期学生选课工作的通知",
+   "url": "http://jwc.shcc.edu.cn/2026/0331/c2630a68568/page.htm",
+   "date": "2026-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:33.931Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3a144b31896561b6",
+   "sourceId": "gsgl-tzgg",
+   "sourceName": "工商管理与关务学院·通知公告",
+   "school": "4131010274",
+   "title": "上海海关学院2024年国际商务硕士专业学位授权点建设年度报告",
+   "url": "https://gsgl.shcc.edu.cn/2025/1204/c1610a67946/page.htm",
+   "date": "2025-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:26.606Z",
+   "unit": "工商管理与关务学院"
+  },
+  {
+   "id": "c4265ac4ddda7bbe",
+   "sourceId": "gsgl-tzgg",
+   "sourceName": "工商管理与关务学院·通知公告",
+   "school": "4131010274",
+   "title": "上海海关学院2023年国际商务硕士专业学位授权点建设年度报告",
+   "url": "https://gsgl.shcc.edu.cn/2025/1204/c1610a67947/page.htm",
+   "date": "2025-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:26.606Z",
+   "unit": "工商管理与关务学院"
+  },
+  {
+   "id": "daba7ee1032cda17",
+   "sourceId": "econ-tzgg",
+   "sourceName": "海关与公共经济学院·通知公告",
+   "school": "4131010274",
+   "title": "《上海海关学院本科教育教学审核评估自评报告》公示",
+   "url": "https://ggjj.shcc.edu.cn/2025/1010/c1475a67031/page.htm",
+   "date": "2025-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "马克思主义学院·通知公告",
+    "工商管理与关务学院·通知公告"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:26.606Z",
+   "unit": "海关与公共经济学院"
   },
   {
    "id": "0979b73e77b13528",
@@ -163,8 +344,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:29.568Z",
+   "firstSeenAt": "2026-12-15T05:03:33.931Z",
    "unit": "教务"
+  },
+  {
+   "id": "0292f2e154eb88c7",
+   "sourceId": "gsgl-tzgg",
+   "sourceName": "工商管理与关务学院·通知公告",
+   "school": "4131010274",
+   "title": "工商管理与关务学院毕业论文专项检查实施办法",
+   "url": "https://gsgl.shcc.edu.cn/2025/0801/c1610a65889/page.htm",
+   "date": "2025-08-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:26.606Z",
+   "unit": "工商管理与关务学院"
+  },
+  {
+   "id": "57fd8e25fe01fde9",
+   "sourceId": "gsgl-tzgg",
+   "sourceName": "工商管理与关务学院·通知公告",
+   "school": "4131010274",
+   "title": "工商管理与关务学院本科毕业论文管理条例",
+   "url": "https://gsgl.shcc.edu.cn/2025/0801/c1610a65887/page.htm",
+   "date": "2025-08-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:26.606Z",
+   "unit": "工商管理与关务学院"
   },
   {
    "id": "c9a1292883f04abe",
@@ -197,27 +408,12 @@
    "unit": "教务"
   },
   {
-   "id": "5c6bb69e477ccc5f",
+   "id": "373de7f19ad14348",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4131010274",
-   "title": "关于2023-2024学年第二学期学生选课工作的通知",
-   "url": "http://jwc.shcc.edu.cn/2025/0228/c2630a63487/page.htm",
-   "date": "2025-02-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:29.568Z",
-   "unit": "教务"
-  },
-  {
-   "id": "fbd166fa298cfa6e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4131010274",
-   "title": "教务处关于2023-2024学年第一学期本科生期中退课的通知",
-   "url": "http://jwc.shcc.edu.cn/2025/0228/c2630a63488/page.htm",
+   "title": "教务处关于2022-2023学年第二学期学生网上选课的通知",
+   "url": "http://jwc.shcc.edu.cn/2025/0228/c2630a63491/page.htm",
    "date": "2025-02-28",
    "tag": null,
    "category": null,
@@ -242,12 +438,27 @@
    "unit": "教务"
   },
   {
-   "id": "373de7f19ad14348",
+   "id": "5c6bb69e477ccc5f",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4131010274",
-   "title": "教务处关于2022-2023学年第二学期学生网上选课的通知",
-   "url": "http://jwc.shcc.edu.cn/2025/0228/c2630a63491/page.htm",
+   "title": "关于2023-2024学年第二学期学生选课工作的通知",
+   "url": "http://jwc.shcc.edu.cn/2025/0228/c2630a63487/page.htm",
+   "date": "2025-02-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:29.568Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fbd166fa298cfa6e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010274",
+   "title": "教务处关于2023-2024学年第一学期本科生期中退课的通知",
+   "url": "http://jwc.shcc.edu.cn/2025/0228/c2630a63488/page.htm",
    "date": "2025-02-28",
    "tag": null,
    "category": null,

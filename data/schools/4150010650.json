@@ -3,13 +3,13 @@
  "name": "四川外国语大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2027-01-01T01:47:30.672Z",
- "total": 7,
+ "generatedAt": "2027-01-01T01:51:15.066Z",
+ "total": 8,
  "bySource": [
   {
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
-   "count": 7
+   "count": 8
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "官网·通知公告"
    ],
-   "count": 7
+   "count": 8
   }
  ],
  "sourceCatalog": [
@@ -42,6 +42,32 @@
  },
  "items": [
   {
+   "id": "799d19b61001e0df",
+   "sourceId": "tzgg",
+   "sourceName": "官网·通知公告",
+   "school": "4150010650",
+   "title": "2027年全国大学生英语竞赛初赛报名通知",
+   "url": "https://www.sisu.edu.cn/tzgg/ef281b2815c14570afff113c46b07a53.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-15",
+   "attachments": [
+    {
+     "name": "附件2：2027年全国大学生英语竞赛参赛者报名流程.pdf",
+     "url": "https://www.sisu.edu.cn/docs/2026-12/1dd9ac6f7e7d4ca4a4c5dcee58bda890.pdf"
+    },
+    {
+     "name": "附件1：2027年全国大学生英语竞赛报名的通知(重庆）.pdf",
+     "url": "https://www.sisu.edu.cn/docs/2026-12/ba49955639c24ced89adf01f66a962fa.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T04:29:43.942Z",
+   "unit": "官网"
+  },
+  {
    "id": "1fe47869486e9a7b",
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
@@ -49,6 +75,21 @@
    "title": "四川外国语大学2027年研究生学科交叉人才培养实验班招生公告",
    "url": "https://www.sisu.edu.cn/tzgg/37b3dc5a18b046a395e8b87c4c740622.htm",
    "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T04:54:22.106Z",
+   "unit": "官网"
+  },
+  {
+   "id": "4492fd838f46c9b8",
+   "sourceId": "tzgg",
+   "sourceName": "官网·通知公告",
+   "school": "4150010650",
+   "title": "关于在校内公开选拔下诺夫哥罗德国立语言大学孔子学院中方院长的通知",
+   "url": "https://www.sisu.edu.cn/tzgg/ff81ccc3be3148e894abf430a9d873bc.htm",
+   "date": "2026-12-24",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -69,22 +110,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-29T04:54:22.106Z",
-   "unit": "官网"
-  },
-  {
-   "id": "4492fd838f46c9b8",
-   "sourceId": "tzgg",
-   "sourceName": "官网·通知公告",
-   "school": "4150010650",
-   "title": "关于在校内公开选拔下诺夫哥罗德国立语言大学孔子学院中方院长的通知",
-   "url": "https://www.sisu.edu.cn/tzgg/ff81ccc3be3148e894abf430a9d873bc.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T04:54:22.106Z",
-   "unit": "官网"
+   "unit": "官网",
+   "deadline": "2027-03-08"
   },
   {
    "id": "da6b52e36090a8c1",
@@ -114,7 +141,8 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-29T04:54:22.106Z",
-   "unit": "官网"
+   "unit": "官网",
+   "deadline": "2026-12-15"
   },
   {
    "id": "e5a07bc228d3fc3c",

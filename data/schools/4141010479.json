@@ -3,16 +3,42 @@
  "name": "安阳师范学院",
  "province": "河南省",
  "city": "安阳市",
- "generatedAt": "2027-01-01T01:47:30.672Z",
- "total": 3,
+ "generatedAt": "2027-01-01T01:50:17.639Z",
+ "total": 15,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 5
   }
  ],
  "units": [
+  {
+   "id": "化学化工学院",
+   "name": "化学化工学院",
+   "sources": [
+    "化学化工学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -24,18 +50,6 @@
   {
    "id": "法学院",
    "name": "法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "化学化工学院",
-   "name": "化学化工学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学与统计学院",
-   "name": "数学与统计学院",
    "sources": [],
    "count": 0
   }
@@ -113,7 +127,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:03.186Z",
+   "firstSeenAt": "2026-12-23T02:26:46.780Z",
    "unit": "教务"
   },
   {
@@ -128,8 +142,190 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:03.186Z",
+   "firstSeenAt": "2026-12-18T02:26:02.772Z",
    "unit": "教务"
+  },
+  {
+   "id": "2f9ca10a0a5cb07b",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4141010479",
+   "title": "化学化工学院 2026-2027学年学生转专业考核结果公示",
+   "url": "https://huaxue.aynu.edu.cn/info/1500/18743.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:30:48.181Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "64ea961ffbc80e2d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010479",
+   "title": "数学与统计学院 2026-2027学年学生转专业考核结果公示",
+   "url": "https://sxx.aynu.edu.cn/info/1299/8217.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:38.807Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "7f6a9255a3aeabb0",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4141010479",
+   "title": "化学化工学院2026-2027学年转专业面试安排通知",
+   "url": "https://huaxue.aynu.edu.cn/info/1500/18735.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:30:48.181Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "b443506f9ebb5128",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4141010479",
+   "title": "化学化工学院2026-2027学年转专业笔试安排通知",
+   "url": "https://huaxue.aynu.edu.cn/info/1500/18734.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:30:48.181Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "4e00161f424d7d17",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4141010479",
+   "title": "化学化工学院关于学生申请转专业工作的实施办法",
+   "url": "https://huaxue.aynu.edu.cn/info/1500/18711.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-05",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:30:48.181Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "faa900df0a4efd0b",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010479",
+   "title": "数学与统计学院2026年转专业工作实施细则",
+   "url": "https://sxx.aynu.edu.cn/info/1299/8186.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:38.807Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "8392dc30139ba35d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4141010479",
+   "title": "化学化工学院2026年秋季学生党员拟发展对象公示公告",
+   "url": "https://huaxue.aynu.edu.cn/info/1500/18688.htm",
+   "date": "2026-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:30:48.181Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "12138a41a3f20962",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4141010479",
+   "title": "化学化工学院2026年度安阳师范学院奖学金公示名单",
+   "url": "https://huaxue.aynu.edu.cn/info/1500/18659.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:30:48.181Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "31e814c4ff6002e0",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010479",
+   "title": "关于“正大杯”第17届全国大学生市场调查与分析大赛校内报名的通知",
+   "url": "https://sxx.aynu.edu.cn/info/1299/8112.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-28",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:38.807Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "969a49c58f584d14",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010479",
+   "title": "关于举办2026年度大学生数学竞赛暨第十八届全国大学生数学竞赛选拔赛的通知",
+   "url": "https://sxx.aynu.edu.cn/info/1299/8048.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:06:38.807Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "03968d97a3a5a899",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4141010479",
+   "title": "安阳师范学院 2026届教育（学科教学·化学）专业硕士学位论文答辩会",
+   "url": "https://huaxue.aynu.edu.cn/info/1500/18267.htm",
+   "date": "2026-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:30:48.181Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "3f4caa4fc1f56254",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010479",
+   "title": "数学与统计学院2024级学科教学（数学）专业硕士学位论文答辩公告（二）",
+   "url": "https://sxx.aynu.edu.cn/info/1299/7948.htm",
+   "date": "2026-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:06:38.807Z",
+   "unit": "数学与统计学院"
   },
   {
    "id": "c46a27ef45fcfe72",

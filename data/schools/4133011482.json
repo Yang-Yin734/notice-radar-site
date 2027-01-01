@@ -3,38 +3,38 @@
  "name": "浙江财经大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2027-01-01T01:47:30.672Z",
- "total": 109,
+ "generatedAt": "2027-01-01T01:49:26.904Z",
+ "total": 121,
  "bySource": [
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 20
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "count": 16
+   "count": 23
   },
   {
    "sourceId": "data-tzgg",
    "sourceName": "数据科学学院·通知公告",
-   "count": 14
+   "count": 15
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 20
   },
   {
    "sourceId": "finance-tzgg",
    "sourceName": "盈阳金融科技学院·通知公告",
-   "count": 10
+   "count": 12
   },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
-   "count": 11
+   "count": 12
   },
   {
    "sourceId": "accounting-tzgg",
    "sourceName": "会计学院·通知公告",
-   "count": 22
+   "count": 23
   },
   {
    "sourceId": "jwc-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "会计学院·通知公告"
    ],
-   "count": 22
+   "count": 23
   },
   {
    "id": "马克思主义学院",
@@ -57,7 +57,7 @@
    "sources": [
     "马克思主义学院·通知公告"
    ],
-   "count": 20
+   "count": 23
   },
   {
    "id": "法学院",
@@ -65,7 +65,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 16
+   "count": 20
   },
   {
    "id": "教务",
@@ -81,7 +81,7 @@
    "sources": [
     "数据科学学院·通知公告"
    ],
-   "count": 14
+   "count": 15
   },
   {
    "id": "外国语学院",
@@ -89,7 +89,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "盈阳金融科技学院",
@@ -97,7 +97,7 @@
    "sources": [
     "盈阳金融科技学院·通知公告"
    ],
-   "count": 10
+   "count": 12
   }
  ],
  "sourceCatalog": [
@@ -204,6 +204,36 @@
  },
  "items": [
   {
+   "id": "1847213196e98fcc",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133011482",
+   "title": "关于校第七届教师教学创新大赛增设原创性教材赛道比赛的通知",
+   "url": "https://i.zufe.edu.cn/portal/news/8aaa78a2a272946301a2c9daf2040794",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:24:30.242Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "ab0955c39dc66b19",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133011482",
+   "title": "马克思主义学院关于2026年绩效工资业绩岗聘任结果的公示",
+   "url": "https://marx.zufe.edu.cn/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1045&wbnewsid=7330",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T08:25:06.385Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "7622104fe1210c3c",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -217,21 +247,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:16.903Z",
    "unit": "马克思主义学院"
-  },
-  {
-   "id": "5818ed072ef0a54b",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4133011482",
-   "title": "2026-2027学年第1学期期末考试试卷印刷、试卷装订、监考安排通知",
-   "url": "https://law.zufe.edu.cn/info/1977/23745.htm",
-   "date": "2026-12-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
-   "unit": "法学院"
   },
   {
    "id": "92ca13d10e1e67af",
@@ -249,6 +264,21 @@
    "unit": "数据科学学院"
   },
   {
+   "id": "5818ed072ef0a54b",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4133011482",
+   "title": "2026-2027学年第1学期期末考试试卷印刷、试卷装订、监考安排通知",
+   "url": "https://law.zufe.edu.cn/info/1977/23745.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T04:23:47.892Z",
+   "unit": "法学院"
+  },
+  {
    "id": "67854c46165afb89",
    "sourceId": "finance-tzgg",
    "sourceName": "盈阳金融科技学院·通知公告",
@@ -260,7 +290,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-25T10:23:00.120Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -275,23 +305,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-25T08:23:02.834Z",
    "unit": "盈阳金融科技学院"
-  },
-  {
-   "id": "cf447dc7d912088f",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4133011482",
-   "title": "法学院2026年度研究生教学工作量公示",
-   "url": "https://law.zufe.edu.cn/info/1977/23737.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
-   "unit": "法学院"
   },
   {
    "id": "31898c197f5aa678",
@@ -306,6 +321,21 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "cf447dc7d912088f",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4133011482",
+   "title": "法学院2026年度研究生教学工作量公示",
+   "url": "https://law.zufe.edu.cn/info/1977/23737.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T10:24:35.901Z",
    "unit": "法学院"
   },
   {
@@ -324,6 +354,21 @@
    "unit": "数据科学学院"
   },
   {
+   "id": "f7b2aeca88128c18",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4133011482",
+   "title": "关于2026年度本科生教学工作量及教学改革、建设工作量公示的通知",
+   "url": "https://law.zufe.edu.cn/info/1977/23733.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T02:24:36.035Z",
+   "unit": "法学院"
+  },
+  {
    "id": "935494d1322b9e45",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -339,6 +384,21 @@
    "unit": "马克思主义学院"
   },
   {
+   "id": "4c15b9e1520db402",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4133011482",
+   "title": "2026年度法学院科研工作量公示",
+   "url": "https://law.zufe.edu.cn/info/1977/23731.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-22T02:24:22.937Z",
+   "unit": "法学院"
+  },
+  {
    "id": "45408f7d00cbe501",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -350,8 +410,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-18T08:23:08.579Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "3485708b193598e6",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4133011482",
+   "title": "外国语学院关于2026年中级专业技术职务评聘结果的公示",
+   "url": "https://wgy.zufe.edu.cn/2020nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1123&wbnewsid=20461",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T06:24:35.183Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ad0cd856750e1702",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4133011482",
+   "title": "会计学院关于拟推荐2025-2026学年“天健奖学金”候选人的公示",
+   "url": "https://zjacc.zufe.edu.cn/info/1334/18602.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T04:23:03.666Z",
+   "unit": "会计学院"
   },
   {
    "id": "65edc93797cb04d7",
@@ -440,7 +530,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "马克思主义学院"
   },
   {
@@ -470,7 +560,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -500,7 +590,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -515,7 +605,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "马克思主义学院"
   },
   {
@@ -545,7 +635,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -560,7 +650,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -575,7 +665,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -650,7 +740,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -725,7 +815,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -740,7 +830,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "盈阳金融科技学院"
   },
   {
@@ -774,6 +864,21 @@
    "unit": "数据科学学院"
   },
   {
+   "id": "6e0b4645edbf0110",
+   "sourceId": "finance-tzgg",
+   "sourceName": "盈阳金融科技学院·通知公告",
+   "school": "4133011482",
+   "title": "关于2026-2027学年盈阳金融科技学院资助对象认定名单的补充公示",
+   "url": "https://yyxy.zufe.edu.cn/info/1058/2268.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "unit": "盈阳金融科技学院"
+  },
+  {
    "id": "8bc00f721a391a76",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -804,6 +909,21 @@
    "unit": "法学院"
   },
   {
+   "id": "0ad5458bf2eecc1a",
+   "sourceId": "finance-tzgg",
+   "sourceName": "盈阳金融科技学院·通知公告",
+   "school": "4133011482",
+   "title": "盈阳金融科技学院关于2026年国家助学金初评结果的公示",
+   "url": "https://yyxy.zufe.edu.cn/info/1058/2267.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "unit": "盈阳金融科技学院"
+  },
+  {
    "id": "e6a7671f17da9cfb",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -830,7 +950,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "会计学院"
   },
   {
@@ -845,23 +965,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "会计学院"
-  },
-  {
-   "id": "2ec37d00be5bfe27",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4133011482",
-   "title": "2025-2026学年马克思主义学院荣誉称号初评结果公示",
-   "url": "https://marx.zufe.edu.cn/info/1045/7217.htm",
-   "date": "2026-10-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
-   "unit": "马克思主义学院"
   },
   {
    "id": "5e8efd871abaee98",
@@ -876,6 +981,21 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "2ec37d00be5bfe27",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133011482",
+   "title": "2025-2026学年马克思主义学院荣誉称号初评结果公示",
+   "url": "https://marx.zufe.edu.cn/info/1045/7217.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "马克思主义学院"
   },
   {
@@ -950,7 +1070,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "马克思主义学院"
   },
   {
@@ -965,7 +1085,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "马克思主义学院"
   },
   {
@@ -999,6 +1119,21 @@
    "unit": "法学院"
   },
   {
+   "id": "5d5d7f86f89e3d48",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4133011482",
+   "title": "关于马克思主义学院2026年研究生国家奖学金初评名单的公示",
+   "url": "https://marx.zufe.edu.cn/info/1045/7211.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "5c5f9715b1a510fc",
    "sourceId": "accounting-tzgg",
    "sourceName": "会计学院·通知公告",
@@ -1010,7 +1145,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "会计学院"
   },
   {
@@ -1100,7 +1235,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "外国语学院"
   },
   {
@@ -1117,6 +1252,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:16.903Z",
    "unit": "数据科学学院"
+  },
+  {
+   "id": "78e8387551f097b9",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4133011482",
+   "title": "关于做好2026年国家社会科学基金后期资助暨优秀博士学位论文出版、优秀学术著作再版项目申报工作的通知",
+   "url": "https://kyc.zufe.edu.cn/gbContent2020.jsp?urltype=news.NewsContentUrl&wbtreeid=1044&wbnewsid=9299",
+   "date": "2026-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "unit": "法学院"
   },
   {
    "id": "ea1a5a7024b04945",
@@ -1145,7 +1295,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "数据科学学院"
   },
   {
@@ -1160,7 +1310,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "数据科学学院"
   },
   {
@@ -1177,6 +1327,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:16.903Z",
    "unit": "数据科学学院"
+  },
+  {
+   "id": "5598ad34f7d2d718",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4133011482",
+   "title": "2025-2026第2学期期末考试试卷印刷、期末试卷装订通知",
+   "url": "https://law.zufe.edu.cn/info/1977/23298.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "unit": "法学院"
   },
   {
    "id": "beb75f2cfe999167",
@@ -1235,7 +1400,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "会计学院"
   },
   {
@@ -1310,8 +1475,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
-   "unit": "数据科学学院"
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "unit": "数据科学学院",
+   "deadline": "2026-03-30"
   },
   {
    "id": "348e96a240ed6acc",
@@ -1355,7 +1521,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "会计学院"
   },
   {
@@ -1370,7 +1536,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "外国语学院"
   },
   {
@@ -1385,7 +1551,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "外国语学院"
   },
   {
@@ -1401,7 +1567,8 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:13.586Z",
-   "unit": "教务"
+   "unit": "教务",
+   "deadline": "2025-11-18"
   },
   {
    "id": "daae661d99c0d405",
@@ -1430,7 +1597,33 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
+   "unit": "数据科学学院",
+   "deadline": "2025-11-06"
+  },
+  {
+   "id": "96eae0782f8a4bf9",
+   "sourceId": "data-tzgg",
+   "sourceName": "数据科学学院·通知公告",
+   "school": "4133011482",
+   "title": "关于开展数据科学学院2025年院聘教师绩效岗位聘任工作的通知",
+   "url": "https://ds.zufe.edu.cn/info/1091/14748.htm",
+   "date": "2025-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数据科学学院2025年院聘教师绩效岗位申请表.xlsx",
+     "url": "https://ds.zufe.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1445295585&wbfileid=17786158"
+    },
+    {
+     "name": "浙江财经大学数据科学学院院聘教师绩效岗位聘任实施办法（试行）.pdf",
+     "url": "https://ds.zufe.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1445295585&wbfileid=17786159"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T02:24:04.843Z",
    "unit": "数据科学学院"
   },
   {
@@ -1445,7 +1638,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "firstSeenAt": "2026-12-15T05:04:23.508Z",
    "unit": "会计学院"
   },
   {
@@ -1569,12 +1762,12 @@
    "unit": "会计学院"
   },
   {
-   "id": "92f89a80f802c563",
+   "id": "66a5388bfb41cae2",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133011482",
-   "title": "关于报送新一轮本科教育教学审核评估各工作组机构人员名单的通知",
-   "url": "https://jwc.zufe.edu.cn/info/1096/3292.htm",
+   "title": "关于暑期开展新一轮本科教育教学审核评估（学院工作组）自评自建工作的通知",
+   "url": "https://jwc.zufe.edu.cn/info/1096/3293.htm",
    "date": "2024-07-12",
    "tag": null,
    "category": null,
@@ -1584,12 +1777,12 @@
    "unit": "教务"
   },
   {
-   "id": "66a5388bfb41cae2",
+   "id": "92f89a80f802c563",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133011482",
-   "title": "关于暑期开展新一轮本科教育教学审核评估（学院工作组）自评自建工作的通知",
-   "url": "https://jwc.zufe.edu.cn/info/1096/3293.htm",
+   "title": "关于报送新一轮本科教育教学审核评估各工作组机构人员名单的通知",
+   "url": "https://jwc.zufe.edu.cn/info/1096/3292.htm",
    "date": "2024-07-12",
    "tag": null,
    "category": null,
@@ -1719,6 +1912,36 @@
    "unit": "会计学院"
   },
   {
+   "id": "663398058e39987b",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4133011482",
+   "title": "学生通知",
+   "url": "https://law.zufe.edu.cn/xwtz/xstz1.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "7129ddeefcbaa25e",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4133011482",
+   "title": "教师通知",
+   "url": "https://law.zufe.edu.cn/xwtz/jstz1.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:16.903Z",
+   "unit": "法学院"
+  },
+  {
    "id": "83c1eee59401df11",
    "sourceId": "accounting-tzgg",
    "sourceName": "会计学院·通知公告",
@@ -1749,36 +1972,6 @@
    "unit": "会计学院"
   },
   {
-   "id": "7129ddeefcbaa25e",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4133011482",
-   "title": "教师通知",
-   "url": "https://law.zufe.edu.cn/xwtz/jstz1.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "663398058e39987b",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4133011482",
-   "title": "学生通知",
-   "url": "https://law.zufe.edu.cn/xwtz/xstz1.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:16.903Z",
-   "unit": "法学院"
-  },
-  {
    "id": "4133011482:5c0aa7b7a96a608c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -1794,12 +1987,12 @@
    "unit": "教务"
   },
   {
-   "id": "af6cf991e5dafba5",
+   "id": "4d4374c5def64df6",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133011482",
-   "title": "教学安排",
-   "url": "https://jwc.zufe.edu.cn/jxap/xl.htm",
+   "title": "教学督导",
+   "url": "https://jwc.zufe.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1066",
    "date": null,
    "tag": null,
    "category": null,
@@ -1824,12 +2017,12 @@
    "unit": "教务"
   },
   {
-   "id": "4d4374c5def64df6",
+   "id": "af6cf991e5dafba5",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4133011482",
-   "title": "教学督导",
-   "url": "https://jwc.zufe.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1066",
+   "title": "教学安排",
+   "url": "https://jwc.zufe.edu.cn/jxap/xl.htm",
    "date": null,
    "tag": null,
    "category": null,

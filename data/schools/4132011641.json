@@ -3,29 +3,49 @@
  "name": "江苏海洋大学",
  "province": "江苏省",
  "city": "连云港市",
- "generatedAt": "2027-01-01T01:47:30.672Z",
- "total": 4,
+ "generatedAt": "2027-01-01T01:49:16.194Z",
+ "total": 17,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 4
+   "count": 5
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 11
   }
  ],
  "units": [
+  {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 5
   },
   {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [],
-   "count": 0
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "计算机工程学院",
@@ -36,12 +56,6 @@
   {
    "id": "土木与港海工程学院",
    "name": "土木与港海工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
    "sources": [],
    "count": 0
   }
@@ -122,6 +136,21 @@
  },
  "items": [
   {
+   "id": "60a7428ec9d22347",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132011641",
+   "title": "2027届困难毕业生就业求职补贴公示",
+   "url": "https://sfl.jou.edu.cn/info/1035/9013.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T04:23:46.417Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "7121c01cf0caeec0",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -133,8 +162,51 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:33.970Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-21T10:22:59.015Z",
+   "unit": "教务",
+   "deadline": "2026-12-23"
+  },
+  {
+   "id": "7d1f1074bc61304f",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4132011641",
+   "title": "机械工程学院2026届硕士研究生拟授予硕士学位人员名单公示",
+   "url": "https://jixie.jou.edu.cn/info/1053/9673.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "机械工程学院2026届硕士研究生拟授予硕士学位人员名单公示.pdf",
+     "url": "https://jixie.jou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1127511429&wbfileid=99B1B8D63377A4603A9D9CB784D31E09"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:26:32.299Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "910b8a5ecf3fd47e",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4132011641",
+   "title": "关于2026-2027-2学期本科教材选用的公示",
+   "url": "https://jixie.jou.edu.cn/info/1053/9613.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "江苏海洋大学机械工程学院2026-2027-2学期本科开设课程选用教材汇总表.xlsx",
+     "url": "https://jixie.jou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1127511429&wbfileid=2ACA248D103832A69E56613F21AE51F6"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:32.299Z",
+   "unit": "机械工程学院"
   },
   {
    "id": "53c1b89adc5f0e91",
@@ -148,7 +220,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:33.970Z",
+   "firstSeenAt": "2026-12-15T05:04:49.202Z",
    "unit": "教务"
   },
   {
@@ -163,7 +235,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:33.970Z",
+   "firstSeenAt": "2026-12-15T05:04:49.202Z",
    "unit": "教务"
   },
   {
@@ -178,8 +250,194 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:33.970Z",
+   "firstSeenAt": "2026-12-15T05:04:49.202Z",
    "unit": "教务"
+  },
+  {
+   "id": "6fabea5e55f31fd7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011641",
+   "title": "关于做好在校本科生学籍信息核查及教务管理系统学生基本信息维护工作的通知",
+   "url": "http://jwc.jou.edu.cn/info/1054/7408.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:49.202Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0bb46328d2b116ae",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4132011641",
+   "title": "机械工程学院往届本科毕业生拟补授学士学位名单公示",
+   "url": "https://jixie.jou.edu.cn/info/1053/8903.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:26:32.299Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "dfc7fe2ae9bb8940",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4132011641",
+   "title": "江苏海洋大学机械工程学院机械设计制造及其自动化专业中德2+2联合培养双学位项目学生综合成绩及拟录取名单公示",
+   "url": "https://jixie.jou.edu.cn/info/1053/8843.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:26:32.299Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "2a417aeb1cd5273b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4132011641",
+   "title": "机械工程学院2024、2025、2026届本科毕业生拟补授学士学位名单公示",
+   "url": "https://jixie.jou.edu.cn/info/1053/8783.htm",
+   "date": "2026-08-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:26:32.299Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "87038d9419b41bc8",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4132011641",
+   "title": "机械工程学院2024、2025届本科毕业生拟补授学士学位名单公示",
+   "url": "https://jixie.jou.edu.cn/info/1053/8613.htm",
+   "date": "2026-06-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "机械工程学院2024、2025届本科毕业生补授学位名单.pdf",
+     "url": "https://jixie.jou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1127511429&wbfileid=FA2C1E6034405054F4F23A69FFD1B8AD"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:26:32.299Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "f81af4730ec20b4b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4132011641",
+   "title": "机械工程学院2026届本科毕业生拟授予学士学位名单公示（第二批）",
+   "url": "https://jixie.jou.edu.cn/info/1053/8623.htm",
+   "date": "2026-06-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "机械工程学院2026届本科毕业生拟授予学士学位名单公示（第二批）.pdf",
+     "url": "https://jixie.jou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1127511429&wbfileid=602ACC07DF14B1E9F49C029B38D6EA6A"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:26:32.299Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "b06a1eb41c249717",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4132011641",
+   "title": "关于2026-2027-1学期本科教材选用的公示",
+   "url": "https://jixie.jou.edu.cn/info/1053/8583.htm",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "江苏海洋大学机械工程学院2026-2027-1学期开设课程选用教材汇总表.xlsx",
+     "url": "https://jixie.jou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1127511429&wbfileid=D6A73D146B4CD33B04012517BF2B2ADF"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:32.299Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "0580f9d2bee3f872",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4132011641",
+   "title": "机械工程学院2026届本科毕业生拟授予学士学位名单公示（第一批）",
+   "url": "https://jixie.jou.edu.cn/info/1053/8423.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "机械工程学院2026届本科毕业生拟授予学士学位名单公示（第一批）.pdf",
+     "url": "https://jixie.jou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1127511429&wbfileid=552D1EBB2F5D160931DB4B42E7CC2127"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:26:32.299Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "6392af4a796aefac",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4132011641",
+   "title": "江苏海洋大学机械工程学院2026年硕士研究生招生调剂志愿（第1批）复试成绩公示（机械工程0802）",
+   "url": "https://jixie.jou.edu.cn/info/1053/8023.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "江苏海洋大学机械工程学院2026年硕士研究生招生调剂志愿（第1批）复试成绩公示（农业工程与信息技术095136）.pdf",
+     "url": "https://jixie.jou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1127511429&wbfileid=0BA73176C86E516765BCE24FCEE2BFB7"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:32.299Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "d820c38374f99a46",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4132011641",
+   "title": "江苏海洋大学机械工程学院2026年硕士研究生招生调剂志愿（第1批）参加复试考生名单（农业工程与信息技术095136）",
+   "url": "https://jixie.jou.edu.cn/info/1053/7943.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "江苏海洋大学机械工程学院2026年硕士研究生招生调剂志愿（第1批）参加复试考生名单（农业工程与信息技术095136）.p",
+     "url": "https://jixie.jou.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1127511429&wbfileid=8FD7B1C7FB49EC2D0F1198CE593D91DF"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:26:32.299Z",
+   "unit": "机械工程学院"
   }
  ]
 }

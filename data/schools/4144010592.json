@@ -3,18 +3,18 @@
  "name": "广东财经大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2027-01-01T01:47:30.672Z",
- "total": 32,
+ "generatedAt": "2027-01-01T01:50:54.778Z",
+ "total": 40,
  "bySource": [
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 10
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 7
+   "count": 13
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 12
   },
   {
    "sourceId": "art-tzgg",
@@ -44,20 +44,20 @@
  ],
  "units": [
   {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 10
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 7
+   "count": 13
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 12
   },
   {
    "id": "艺术与设计学院",
@@ -204,6 +204,52 @@
  },
  "items": [
   {
+   "id": "5c5c4a951c9df98c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010592",
+   "title": "关于做好2028届推免生相关课程教学安排调整的通知",
+   "url": "https://jwc.gdufe.edu.cn/2026/1230/c4133a248036/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T10:28:57.768Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e55b2fd57e3887c9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010592",
+   "title": "关于做好2026-2027学年第一学期普教本科期末学校集中考试巡考工作的通知",
+   "url": "https://jwc.gdufe.edu.cn/2026/1228/c4133a247867/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T02:26:53.609Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6c9eca728adad328",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010592",
+   "title": "关于做好2027年全国大学生英语竞赛（NECCS）报名工作的通知",
+   "url": "https://jwc.gdufe.edu.cn/2026/1224/c4133a247753/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:27:21.192Z",
+   "unit": "教务"
+  },
+  {
    "id": "e1d17b65ac4a1aa7",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -222,8 +268,54 @@
    ],
    "actionUrl": "https://wy.gdufe.edu.cn/_redirect?siteId=41&columnId=1496&articleId=35969",
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-23T02:28:09.635Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "251cbd5b04dc50a2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010592",
+   "title": "关于做好2026-2027学年第一学期期末考试安排工作的通知",
+   "url": "https://jwc.gdufe.edu.cn/2026/1217/c4133a246971/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T08:27:02.181Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cf4f08d9161955db",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010592",
+   "title": "关于做好2027届普教本科预计毕业生学历、学位证书图像信息二次集中采集（补拍）工作的通知",
+   "url": "https://jwc.gdufe.edu.cn/2026/1216/c4133a246893/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T08:26:36.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "daffaa4809dcfbc1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010592",
+   "title": "关于做好2026-2027学年第二学期普教本科生选课工作的通知",
+   "url": "https://jwc.gdufe.edu.cn/2026/1216/c4133a246900/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-23",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T08:26:36.478Z",
+   "unit": "教务"
   },
   {
    "id": "13effafb12c30b50",
@@ -256,12 +348,12 @@
    "unit": "教务"
   },
   {
-   "id": "d6e291e3f95cb4f9",
+   "id": "6d1ed2c189689a56",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4144010592",
-   "title": "关于做好2027届普教本科预计毕业生学历、学位证书图像信息采集工作的通知",
-   "url": "https://jwc.gdufe.edu.cn/2026/1201/c4133a246163/page.htm",
+   "title": "关于2026-2027学年第一学期期末考试课程命题及教考分离的通知",
+   "url": "https://jwc.gdufe.edu.cn/2026/1201/c4133a246128/page.htm",
    "date": "2026-12-01",
    "tag": null,
    "category": null,
@@ -271,12 +363,12 @@
    "unit": "教务"
   },
   {
-   "id": "6d1ed2c189689a56",
+   "id": "d6e291e3f95cb4f9",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4144010592",
-   "title": "关于2026-2027学年第一学期期末考试课程命题及教考分离的通知",
-   "url": "https://jwc.gdufe.edu.cn/2026/1201/c4133a246128/page.htm",
+   "title": "关于做好2027届普教本科预计毕业生学历、学位证书图像信息采集工作的通知",
+   "url": "https://jwc.gdufe.edu.cn/2026/1201/c4133a246163/page.htm",
    "date": "2026-12-01",
    "tag": null,
    "category": null,
@@ -339,7 +431,7 @@
    ],
    "actionUrl": "https://wy.gdufe.edu.cn/_redirect?siteId=41&columnId=1496&articleId=35969",
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-23T02:28:09.635Z",
    "unit": "外国语学院"
   },
   {
@@ -354,7 +446,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "外国语学院"
   },
   {
@@ -370,7 +462,7 @@
    "alsoIn": [],
    "actionUrl": "https://wy.gdufe.edu.cn/_redirect?siteId=41&columnId=1496&articleId=35969",
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "外国语学院"
   },
   {
@@ -391,7 +483,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "外国语学院"
   },
   {
@@ -406,7 +498,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "外国语学院"
   },
   {
@@ -421,7 +513,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T06:28:05.170Z",
    "unit": "艺术与设计学院"
   },
   {
@@ -465,7 +557,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "统计与数据科学学院"
   },
   {
@@ -486,23 +578,8 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "统计与数据科学学院"
-  },
-  {
-   "id": "10cf334a458f1d35",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4144010592",
-   "title": "关于做好2026届本科毕业论文（设计）学术不端检测工作的通知",
-   "url": "https://law.gdufe.edu.cn/2026/0402/c8285a236888/page.htm",
-   "date": "2026-04-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
-   "unit": "法学院"
   },
   {
    "id": "0b41719765bf5e95",
@@ -516,7 +593,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "10cf334a458f1d35",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4144010592",
+   "title": "关于做好2026届本科毕业论文（设计）学术不端检测工作的通知",
+   "url": "https://law.gdufe.edu.cn/2026/0402/c8285a236888/page.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "法学院"
   },
   {
@@ -531,7 +623,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "统计与数据科学学院"
   },
   {
@@ -546,7 +638,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T06:28:05.170Z",
    "unit": "艺术与设计学院"
   },
   {
@@ -567,7 +659,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "统计与数据科学学院"
   },
   {
@@ -582,7 +674,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "外国语学院"
   },
   {
@@ -597,7 +689,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T06:28:05.170Z",
    "unit": "艺术与设计学院"
   },
   {
@@ -612,7 +704,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "外国语学院"
   },
   {
@@ -627,7 +719,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "外国语学院"
   },
   {
@@ -643,7 +735,7 @@
    "alsoIn": [],
    "deadline": "2025-09-21",
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T09:41:28.057Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "外国语学院"
   },
   {
@@ -658,8 +750,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T06:28:05.170Z",
    "unit": "艺术与设计学院"
+  },
+  {
+   "id": "ee0908eac698e321",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144010592",
+   "title": "外国语学院关于推荐2026届优秀本科毕业生免试攻读硕士研究生名单的公示",
+   "url": "https://wy.gdufe.edu.cn/2025/0908/c1759a225138/page.htm",
+   "date": "2025-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
+   "unit": "外国语学院"
   },
   {
    "id": "acc34c9acfcb5873",
@@ -673,8 +780,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T06:28:05.170Z",
    "unit": "艺术与设计学院"
+  },
+  {
+   "id": "bdde3d373ec63362",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144010592",
+   "title": "外国语学院推荐2026届优秀应届本科毕业生免试攻读硕士研究生工作实施细则",
+   "url": "https://wy.gdufe.edu.cn/2025/0906/c1759a224804/page.htm",
+   "date": "2025-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
+   "unit": "外国语学院"
   },
   {
    "id": "6c28fd26b8724891",
@@ -688,7 +810,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T12:19:49.378Z",
+   "firstSeenAt": "2026-12-15T05:09:03.468Z",
    "unit": "会计学院"
   },
   {
