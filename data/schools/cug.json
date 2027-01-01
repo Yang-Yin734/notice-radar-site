@@ -3,9 +3,14 @@
  "name": "中国地质大学（武汉）",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2027-01-01T01:52:05.110Z",
- "total": 47,
+ "generatedAt": "2027-01-01T08:42:01.218Z",
+ "total": 48,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机与智能学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 10
   },
   {
    "sourceId": "chem-tzgg",
@@ -52,7 +52,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "经济管理学院",
@@ -176,6 +176,32 @@
   }
  },
  "items": [
+  {
+   "id": "50a54777f7b8c673",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "cug",
+   "title": "关于启动2026-2027-2学期选课工作的通知",
+   "url": "https://bksy.cug.edu.cn/info/1463/29894.htm",
+   "date": "2027-01-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "中国地质大学（武汉）本科生选课手册.doc",
+     "url": "https://bksy.cug.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1845717811&wbfileid=161A1B40555713FB9A8DEFE61220BAE9"
+    },
+    {
+     "name": "手机登录教务系统指南 2.0.docx",
+     "url": "https://bksy.cug.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1845717811&wbfileid=41A423F7C41408C146DD5FAF95FC8C48"
+    }
+   ],
+   "actionUrl": "https://bksy.cug.edu.cn/tzgg/jxyxfwbgs1/xk.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-01T08:32:46.267Z",
+   "unit": "教务处"
+  },
   {
    "id": "3854fcee91cdba2d",
    "sourceId": "econ-tzgg",

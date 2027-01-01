@@ -1,11 +1,11 @@
 {
- "generatedAt": "2027-01-01T07:47:34.431Z",
- "total": 24681,
+ "generatedAt": "2027-01-01T08:42:28.564Z",
+ "total": 24683,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 7267
+   "count": 7268
   },
   {
    "sourceId": "tzgg",
@@ -903,6 +903,11 @@
    "count": 10
   },
   {
+   "sourceId": "silin-tzgg",
+   "sourceName": "第四临床医学院·通知公告",
+   "count": 9
+  },
+  {
    "sourceId": "ste-bkjy",
    "sourceName": "通信工程学院·本科教育通知",
    "count": 9
@@ -965,11 +970,6 @@
   {
    "sourceId": "automation-zxtz",
    "sourceName": "自动化学院·最新通知",
-   "count": 8
-  },
-  {
-   "sourceId": "silin-tzgg",
-   "sourceName": "第四临床医学院·通知公告",
    "count": 8
   },
   {
@@ -1739,6 +1739,45 @@
   }
  ],
  "items": [
+  {
+   "id": "50a54777f7b8c673",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "cug",
+   "title": "关于启动2026-2027-2学期选课工作的通知",
+   "url": "https://bksy.cug.edu.cn/info/1463/29894.htm",
+   "date": "2027-01-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "中国地质大学（武汉）本科生选课手册.doc",
+     "url": "https://bksy.cug.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1845717811&wbfileid=161A1B40555713FB9A8DEFE61220BAE9"
+    },
+    {
+     "name": "手机登录教务系统指南 2.0.docx",
+     "url": "https://bksy.cug.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1845717811&wbfileid=41A423F7C41408C146DD5FAF95FC8C48"
+    }
+   ],
+   "actionUrl": "https://bksy.cug.edu.cn/tzgg/jxyxfwbgs1/xk.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-01T08:32:46.267Z"
+  },
+  {
+   "id": "ee6d377ee72d5bd5",
+   "sourceId": "silin-tzgg",
+   "sourceName": "第四临床医学院·通知公告",
+   "school": "4132010312",
+   "title": "第四临床医学院 2027 年全日制博士研究生 “申请-考核”制拟录取结果公示",
+   "url": "https://silin.njmu.edu.cn/2027/0101/c11086a313262/page.htm",
+   "date": "2027-01-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T08:23:21.803Z"
+  },
   {
    "id": "e9d7adb77a06dcb1",
    "sourceId": "chemeng-tzgg",

@@ -3,9 +3,14 @@
  "name": "南京医科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2027-01-01T01:49:13.126Z",
- "total": 48,
+ "generatedAt": "2027-01-01T08:39:08.229Z",
+ "total": 49,
  "bySource": [
+  {
+   "sourceId": "silin-tzgg",
+   "sourceName": "第四临床医学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "med-tzgg",
    "sourceName": "基础医学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "erlin-tzgg",
    "sourceName": "第二临床医学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "silin-tzgg",
-   "sourceName": "第四临床医学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "marxism-tzgg",
@@ -65,7 +65,7 @@
    "sources": [
     "第四临床医学院·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "教务",
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "ee6d377ee72d5bd5",
+   "sourceId": "silin-tzgg",
+   "sourceName": "第四临床医学院·通知公告",
+   "school": "4132010312",
+   "title": "第四临床医学院 2027 年全日制博士研究生 “申请-考核”制拟录取结果公示",
+   "url": "https://silin.njmu.edu.cn/2027/0101/c11086a313262/page.htm",
+   "date": "2027-01-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T08:23:21.803Z",
+   "unit": "第四临床医学院"
+  },
   {
    "id": "e95e320612091019",
    "sourceId": "med-tzgg",
