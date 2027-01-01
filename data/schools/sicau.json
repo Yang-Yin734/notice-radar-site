@@ -3,9 +3,14 @@
  "name": "四川农业大学",
  "province": "四川省",
  "city": "雅安市",
- "generatedAt": "2027-01-01T01:52:23.347Z",
- "total": 62,
+ "generatedAt": "2027-01-01T02:42:17.168Z",
+ "total": 64,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 28
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "civil-tzgg",
    "sourceName": "土木工程学院·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 26
   }
  ],
  "units": [
@@ -39,7 +39,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 26
+   "count": 28
   },
   {
    "id": "环境学院",
@@ -149,6 +149,49 @@
   }
  },
  "items": [
+  {
+   "id": "98ea20f3fde1f20b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "sicau",
+   "title": "关于2026-2027-2学期学生选课的通知",
+   "url": "https://jiaowu.sicau.edu.cn/web/web/web/gwshenshow_x_2019.asp?bianhao=7170",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-01",
+   "attachments": [
+    {
+     "name": "附件1：专业方向课不开班.pdf",
+     "url": "https://jiaowu.sicau.edu.cn/jiaoshi/bangong/gongwen/fujian_down.asp?pid=8120945297807869885277148127209286562167"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-01T02:33:24.766Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "4d089558984e44dd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "sicau",
+   "title": "关于开展2028届本科毕业论文（设计）开题答辩工作的通知",
+   "url": "https://jiaowu.sicau.edu.cn/web/web/web/gwshenshow_x_2019.asp?bianhao=7167",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：本科毕业论文（设计）开题报告（模版）.doc",
+     "url": "https://jiaowu.sicau.edu.cn/jiaoshi/bangong/gongwen/fujian_down.asp?pid=9048815190490721977446788971913588526534"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-01T02:33:24.766Z",
+   "unit": "教务处"
+  },
   {
    "id": "ed0f8f80302fcfa8",
    "sourceId": "law-tzgg",
