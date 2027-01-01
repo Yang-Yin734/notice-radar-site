@@ -3,13 +3,23 @@
  "name": "太原师范学院",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2027-01-01T09:50:43.854Z",
- "total": 14,
+ "generatedAt": "2027-01-01T09:58:30.476Z",
+ "total": 18,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 14
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 3
   }
  ],
  "units": [
@@ -22,14 +32,24 @@
    "count": 14
   },
   {
-   "id": "地理科学学院",
-   "name": "地理科学学院",
-   "sources": [],
-   "count": 0
+   "id": "文学院",
+   "name": "文学院",
+   "sources": [
+    "文学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "计算机科学与技术学院",
    "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "地理科学学院",
+   "name": "地理科学学院",
    "sources": [],
    "count": 0
   },
@@ -42,12 +62,6 @@
   {
    "id": "经济与管理学院",
    "name": "经济与管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "文学院",
-   "name": "文学院",
    "sources": [],
    "count": 0
   }
@@ -142,6 +156,21 @@
  },
  "items": [
   {
+   "id": "ce66c24ca4a0f94b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4114010119",
+   "title": "聚力科研榜样领航 —计算机科学与技术学院2026年研究生国家奖学金宣讲会圆满举办",
+   "url": "https://jsjx.tynu.edu.cn/info/1070/6100.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:02:13.924Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
    "id": "d9f0f8c1233e637d",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -153,8 +182,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:10.847Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "unit": "教务",
+   "deadline": "2025-10-23"
   },
   {
    "id": "93874d3f3e6d56e5",
@@ -168,8 +198,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:10.847Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:02:08.513Z",
+   "unit": "教务",
+   "deadline": "2025-09-12"
   },
   {
    "id": "394bfa1fbbeb3f15",
@@ -183,7 +214,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:10.847Z",
+   "firstSeenAt": "2026-12-15T05:02:08.513Z",
    "unit": "教务"
   },
   {
@@ -198,8 +229,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:10.847Z",
+   "firstSeenAt": "2026-12-15T05:02:08.513Z",
    "unit": "教务"
+  },
+  {
+   "id": "d85ac2a94af8a7e9",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4114010119",
+   "title": "关于评选表彰太原师范学院2025届优秀研究生毕业生的通知",
+   "url": "https://wxy.tynu.edu.cn/info/1078/7197.htm",
+   "date": "2025-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:13.924Z",
+   "unit": "文学院"
   },
   {
    "id": "453266164b51efad",
@@ -215,6 +261,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:10.847Z",
    "unit": "教务"
+  },
+  {
+   "id": "2370429310c86e81",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4114010119",
+   "title": "关于评选2025届本科优秀毕业生的通知",
+   "url": "https://wxy.tynu.edu.cn/info/1078/7157.htm",
+   "date": "2025-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:13.924Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "cd04737060a53f14",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4114010119",
+   "title": "关于举办2025年度太原师范学院青年教师教学竞赛的通知",
+   "url": "https://wxy.tynu.edu.cn/info/1078/7177.htm",
+   "date": "2025-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:02:13.924Z",
+   "unit": "文学院"
   },
   {
    "id": "9a1ffc2ba3a03825",

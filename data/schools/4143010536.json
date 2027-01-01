@@ -3,13 +3,13 @@
  "name": "长沙理工大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2027-01-01T09:50:43.854Z",
- "total": 2,
+ "generatedAt": "2027-01-01T10:00:37.345Z",
+ "total": 4,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 2
+   "count": 4
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 2
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -42,6 +42,43 @@
  },
  "items": [
   {
+   "id": "73ca64a6dd9cc5d2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010536",
+   "title": "关于做好2026级在校本科生转专业工作的通知",
+   "url": "https://www.csust.edu.cn/jwc/info/1101/8543.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1.2026级各专业在校生人数汇总表.xls",
+     "url": "https://www.csust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1385677302&wbfileid=11830146"
+    },
+    {
+     "name": "附件2.2026级各专业接收转入计划表.doc",
+     "url": "https://www.csust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1385677302&wbfileid=11830144"
+    },
+    {
+     "name": "附件3.长沙理工大学学生转专业(类)申请表.docx",
+     "url": "https://www.csust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1385677302&wbfileid=11830145"
+    },
+    {
+     "name": "附件4.学院拟接收转入学生情况汇总表.xls",
+     "url": "https://www.csust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1385677302&wbfileid=11830148"
+    },
+    {
+     "name": "附件5.长沙理工大学本科生转学院通知单.doc",
+     "url": "https://www.csust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1385677302&wbfileid=11830147"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T02:28:40.086Z",
+   "unit": "教务"
+  },
+  {
    "id": "082e3f90d82dec47",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -53,7 +90,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:12.698Z",
+   "firstSeenAt": "2026-12-21T02:26:07.635Z",
    "unit": "教务"
   },
   {
@@ -68,7 +105,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:12.698Z",
+   "firstSeenAt": "2026-12-15T05:07:51.559Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c30c701f2055ecfe",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010536",
+   "title": "“2026第七届国际大学生工程力学竞赛（亚洲赛区）”长沙理工大学校内选拔赛结果公示",
+   "url": "https://www.csust.edu.cn/jwc/info/1101/8462.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:51.559Z",
    "unit": "教务"
   }
  ]
