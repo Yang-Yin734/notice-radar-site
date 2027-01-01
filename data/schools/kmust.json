@@ -3,18 +3,13 @@
  "name": "昆明理工大学",
  "province": "云南省",
  "city": "昆明市",
- "generatedAt": "2026-12-31T20:47:13.658Z",
- "total": 33,
+ "generatedAt": "2027-01-01T01:47:30.672Z",
+ "total": 25,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教务通知",
    "count": 12
-  },
-  {
-   "sourceId": "fflc-tzgg",
-   "sourceName": "外国语言文化学院·通知公告",
-   "count": 8
   },
   {
    "sourceId": "mef-tzgg",
@@ -45,14 +40,6 @@
    "count": 11
   },
   {
-   "id": "外国语言文化学院",
-   "name": "外国语言文化学院",
-   "sources": [
-    "外国语言文化学院·通知公告"
-   ],
-   "count": 8
-  },
-  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
    "sources": [
@@ -75,6 +62,12 @@
   {
    "id": "理学院",
    "name": "理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语言文化学院",
+   "name": "外国语言文化学院",
    "sources": [],
    "count": 0
   }
@@ -195,8 +188,7 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:36.676Z",
-   "unit": "教务处",
-   "deadline": "2027-03-28"
+   "unit": "教务处"
   },
   {
    "id": "6cbdaf27f63c03e6",
@@ -229,21 +221,6 @@
    "unit": "教务处"
   },
   {
-   "id": "ba38bf71828380e8",
-   "sourceId": "fflc-tzgg",
-   "sourceName": "外国语言文化学院·通知公告",
-   "school": "kmust",
-   "title": "2026年“外研社·国才杯”全国大学生外语能力大赛昆明理工大学选拔赛（综合能力、笔译、短视频、“四新”专项、演讲比赛）获奖结果公示",
-   "url": "http://fflc.kmust.edu.cn/info/1070/4591.htm",
-   "date": "2026-11-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:53.527Z",
-   "unit": "外国语言文化学院"
-  },
-  {
    "id": "a7f93c6fe995d105",
    "sourceId": "mef-tzgg",
    "sourceName": "管理与经济学院·通知公告",
@@ -255,68 +232,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:53.527Z",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
    "unit": "管理与经济学院"
-  },
-  {
-   "id": "7f1c254758fe384b",
-   "sourceId": "fflc-tzgg",
-   "sourceName": "外国语言文化学院·通知公告",
-   "school": "kmust",
-   "title": "2026“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛演讲赛项暨昆明理工大学第二十五届英语演讲比赛校级决赛获奖结果和晋级省赛结果公示",
-   "url": "http://fflc.kmust.edu.cn/info/1070/4570.htm",
-   "date": "2026-10-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:53.527Z",
-   "unit": "外国语言文化学院"
-  },
-  {
-   "id": "a6da9e523a5ec7dd",
-   "sourceId": "fflc-tzgg",
-   "sourceName": "外国语言文化学院·通知公告",
-   "school": "kmust",
-   "title": "2026年“外研社·国才杯”全国大学生外语能力大赛昆明理工大学选拔赛综合能力、笔译赛项晋级省赛的结果公示",
-   "url": "http://fflc.kmust.edu.cn/info/1070/4571.htm",
-   "date": "2026-10-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:53.527Z",
-   "unit": "外国语言文化学院"
-  },
-  {
-   "id": "25bcaaa6d0e018d1",
-   "sourceId": "fflc-tzgg",
-   "sourceName": "外国语言文化学院·通知公告",
-   "school": "kmust",
-   "title": "2026“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛定题演讲暨昆明理工大学第二十五届英语演讲比赛校级决赛晋级名单公示",
-   "url": "http://fflc.kmust.edu.cn/info/1070/4568.htm",
-   "date": "2026-10-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:53.527Z",
-   "unit": "外国语言文化学院"
-  },
-  {
-   "id": "9de038d747545d8d",
-   "sourceId": "fflc-tzgg",
-   "sourceName": "外国语言文化学院·通知公告",
-   "school": "kmust",
-   "title": "2026年“外研社·国才杯”全国大学生外语能力大赛昆明理工大学选拔赛（短视频、“四新”专项）晋级省赛的结果公示",
-   "url": "http://fflc.kmust.edu.cn/info/1070/4562.htm",
-   "date": "2026-09-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:53.527Z",
-   "unit": "外国语言文化学院"
   },
   {
    "id": "61742e36e2f7ea4a",
@@ -331,8 +248,7 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:36.676Z",
-   "unit": "教务处",
-   "deadline": "2026-09-14"
+   "unit": "教务处"
   },
   {
    "id": "ab28d4d79404b31d",
@@ -362,8 +278,7 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:36.676Z",
-   "unit": "教务处",
-   "deadline": "2026-09-20"
+   "unit": "教务处"
   },
   {
    "id": "ebf5606d682c7f42",
@@ -377,7 +292,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:53.527Z",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
    "unit": "管理与经济学院"
   },
   {
@@ -393,8 +308,7 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:36.676Z",
-   "unit": "教务处",
-   "deadline": "2026-05-24"
+   "unit": "教务处"
   },
   {
    "id": "cf366d8fad170131",
@@ -408,53 +322,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:53.527Z",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
    "unit": "管理与经济学院"
-  },
-  {
-   "id": "58ff1fd62a211f97",
-   "sourceId": "fflc-tzgg",
-   "sourceName": "外国语言文化学院·通知公告",
-   "school": "kmust",
-   "title": "昆明理工大学外国语言文学学位授权点建设年度报告(2025年)",
-   "url": "http://fflc.kmust.edu.cn/info/1070/4431.htm",
-   "date": "2025-12-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:53.527Z",
-   "unit": "外国语言文化学院"
-  },
-  {
-   "id": "d624aecd878584bb",
-   "sourceId": "fflc-tzgg",
-   "sourceName": "外国语言文化学院·通知公告",
-   "school": "kmust",
-   "title": "昆明理工大学关于2025年“外研社•国才杯”全国大学生外语能力大赛校赛获奖名单的通知",
-   "url": "http://fflc.kmust.edu.cn/info/1070/4392.htm",
-   "date": "2025-11-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:53.527Z",
-   "unit": "外国语言文化学院"
-  },
-  {
-   "id": "9bc2bf45666cfbcf",
-   "sourceId": "fflc-tzgg",
-   "sourceName": "外国语言文化学院·通知公告",
-   "school": "kmust",
-   "title": "关于举办翻译硕士专业学位（MTI）导师培训（云南昆明）的通知",
-   "url": "http://fflc.kmust.edu.cn/info/1070/4382.htm",
-   "date": "2025-10-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:53.527Z",
-   "unit": "外国语言文化学院"
   },
   {
    "id": "34f98b8fa6eb1b36",

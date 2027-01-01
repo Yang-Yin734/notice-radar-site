@@ -3,101 +3,59 @@
  "name": "郑州经贸学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-31T20:45:22.350Z",
- "total": 42,
+ "generatedAt": "2027-01-01T01:47:30.672Z",
+ "total": 4,
  "bySource": [
-  {
-   "sourceId": "cxcy-tzgg",
-   "sourceName": "创新创业学院·通知公告",
-   "count": 9
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "count": 11
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "工程管理学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "sxy-tzgg",
-   "sourceName": "商学院·通知公告",
-   "count": 3
-  },
-  {
-   "sourceId": "ai-tzgg",
-   "sourceName": "大数据与人工智能学院·通知公告",
-   "count": 6
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法律与传媒学院·通知公告",
-   "count": 6
+   "count": 4
   }
  ],
  "units": [
-  {
-   "id": "会计学院",
-   "name": "会计学院",
-   "sources": [
-    "会计学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
-   "id": "创新创业学院",
-   "name": "创新创业学院",
-   "sources": [
-    "创新创业学院·通知公告"
-   ],
-   "count": 9
-  },
-  {
-   "id": "大数据与人工智能学院",
-   "name": "大数据与人工智能学院",
-   "sources": [
-    "大数据与人工智能学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
-   "id": "法律与传媒学院",
-   "name": "法律与传媒学院",
-   "sources": [
-    "法律与传媒学院·通知公告"
-   ],
-   "count": 6
-  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
+   "count": 4
   },
   {
-   "id": "商学院",
-   "name": "商学院",
-   "sources": [
-    "商学院·通知公告"
-   ],
-   "count": 3
+   "id": "创新创业学院",
+   "name": "创新创业学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "大数据与人工智能学院",
+   "name": "大数据与人工智能学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "法律与传媒学院",
+   "name": "法律与传媒学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "工程管理学院",
    "name": "工程管理学院",
-   "sources": [
-    "工程管理学院·通知公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "会计学院",
+   "name": "会计学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -204,156 +162,6 @@
  },
  "items": [
   {
-   "id": "1e09a65c7cf572f6",
-   "sourceId": "cxcy-tzgg",
-   "sourceName": "创新创业学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2026年教职工年度考核结果的公示",
-   "url": "https://cxcy.zueb.edu.cn/info/1079/2579.htm",
-   "date": "2026-12-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T08:28:11.707Z",
-   "unit": "创新创业学院"
-  },
-  {
-   "id": "f8324c3279ef0b17",
-   "sourceId": "cxcy-tzgg",
-   "sourceName": "创新创业学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2026年度师德考核结果的公示",
-   "url": "https://cxcy.zueb.edu.cn/info/1079/2580.htm",
-   "date": "2026-12-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T08:28:11.707Z",
-   "unit": "创新创业学院"
-  },
-  {
-   "id": "e014476a485ea206",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4141013508",
-   "title": "关于2026-2027学年第一学期期末考试安排的通知",
-   "url": "https://jwc.zueb.edu.cn/info/1019/4328.htm",
-   "date": "2026-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-29T02:25:28.658Z",
-   "unit": "教务"
-  },
-  {
-   "id": "98e12884650f1ad1",
-   "sourceId": "cxcy-tzgg",
-   "sourceName": "创新创业学院·通知公告",
-   "school": "4141013508",
-   "title": "关于公布2026年“科云杯”全国大学生财会职业能力大赛河南赛区竞赛结果的通知",
-   "url": "https://cxcy.zueb.edu.cn/info/1079/2577.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-24T08:26:37.884Z",
-   "unit": "创新创业学院"
-  },
-  {
-   "id": "63a62d353277bbe2",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4141013508",
-   "title": "会计学院关于2026年度考核结果的公示",
-   "url": "https://kjxy.zueb.edu.cn/info/1048/3795.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T10:26:22.151Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "7dcca2e22d22ff47",
-   "sourceId": "sem-tzgg",
-   "sourceName": "工程管理学院·通知公告",
-   "school": "4141013508",
-   "title": "工程管理学院2026级转专业工作方案",
-   "url": "https://tmjz.zueb.edu.cn/info/1013/2864.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-16T08:25:31.672Z",
-   "unit": "工程管理学院"
-  },
-  {
-   "id": "2169823ed0c04bec",
-   "sourceId": "sxy-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4141013508",
-   "title": "商学院接收转专业考核方案",
-   "url": "https://sxy.zueb.edu.cn/info/1058/4115.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-16T04:26:01.349Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "4c10258545249176",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4141013508",
-   "title": "会计学院2026级转专业工作实施方案",
-   "url": "https://kjxy.zueb.edu.cn/info/1048/3758.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T02:25:26.644Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "973e2b3f1b8bbe45",
-   "sourceId": "ai-tzgg",
-   "sourceName": "大数据与人工智能学院·通知公告",
-   "school": "4141013508",
-   "title": "大数据与人工智能学院2026级学生转专业工作方案",
-   "url": "https://data.zueb.edu.cn/info/1044/2595.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-16T04:26:01.349Z",
-   "unit": "大数据与人工智能学院"
-  },
-  {
-   "id": "a92a80d24a26455c",
-   "sourceId": "cxcy-tzgg",
-   "sourceName": "创新创业学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2026年大学生创新创业训练计划国家级、省级项目中期检查结果的公示",
-   "url": "https://cxcy.zueb.edu.cn/info/1079/2569.htm",
-   "date": "2026-12-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "创新创业学院"
-  },
-  {
    "id": "89c5b5b3b57cc2bc",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -365,7 +173,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:47.400Z",
+   "firstSeenAt": "2026-12-28T11:24:04.612Z",
    "unit": "教务"
   },
   {
@@ -380,53 +188,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:47.400Z",
+   "firstSeenAt": "2026-12-28T11:24:04.612Z",
    "unit": "教务"
-  },
-  {
-   "id": "8c0edbe9b1ca4a06",
-   "sourceId": "law-tzgg",
-   "sourceName": "法律与传媒学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2026年度第三次校级教育教学改革研究与实践项目拟结项的公示",
-   "url": "https://cmxy.zueb.edu.cn/info/1120/3262.htm",
-   "date": "2026-11-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "法律与传媒学院"
-  },
-  {
-   "id": "adea3db427c0a2ca",
-   "sourceId": "cxcy-tzgg",
-   "sourceName": "创新创业学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2025-2026学年教师教学质量考核结果的公示",
-   "url": "https://cxcy.zueb.edu.cn/info/1079/2523.htm",
-   "date": "2026-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "创新创业学院"
-  },
-  {
-   "id": "327695f0bdf11dcc",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4141013508",
-   "title": "会计学院关于2025-2026学年教师教学质量考核等级的公示",
-   "url": "https://kjxy.zueb.edu.cn/info/1048/3617.htm",
-   "date": "2026-11-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "会计学院"
   },
   {
    "id": "5ca90388f2c17742",
@@ -440,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:07:47.400Z",
+   "firstSeenAt": "2026-12-28T11:24:04.612Z",
    "unit": "教务"
   },
   {
@@ -453,388 +216,10 @@
    "date": "2026-10-23",
    "tag": null,
    "category": null,
-   "alsoIn": [
-    "法律与传媒学院·通知公告"
-   ],
+   "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
+   "firstSeenAt": "2026-12-28T11:24:04.612Z",
    "unit": "教务"
-  },
-  {
-   "id": "cefe1fdbbe0e4d1c",
-   "sourceId": "cxcy-tzgg",
-   "sourceName": "创新创业学院·通知公告",
-   "school": "4141013508",
-   "title": "关于郑州经贸学院2025-2026学年创新创业奖拟获奖人员的公示",
-   "url": "https://cxcy.zueb.edu.cn/info/1079/2509.htm",
-   "date": "2026-10-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "创新创业学院"
-  },
-  {
-   "id": "7fc60a1323ddc709",
-   "sourceId": "ai-tzgg",
-   "sourceName": "大数据与人工智能学院·通知公告",
-   "school": "4141013508",
-   "title": "大数据与人工智能学院关于拟给予张浩洁等4位学生学籍处理意见的公示",
-   "url": "https://data.zueb.edu.cn/info/1044/2432.htm",
-   "date": "2026-10-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "大数据与人工智能学院"
-  },
-  {
-   "id": "7804ec31ee5456be",
-   "sourceId": "law-tzgg",
-   "sourceName": "法律与传媒学院·通知公告",
-   "school": "4141013508",
-   "title": "关于开展2026年秋季学期辅修学士学位及微专业报名工作的通知",
-   "url": "https://cmxy.zueb.edu.cn/info/1120/3135.htm",
-   "date": "2026-07-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-07-30",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "法律与传媒学院"
-  },
-  {
-   "id": "df9a9840476952b8",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2024级会计事务行业学院录取名单的公示",
-   "url": "https://kjxy.zueb.edu.cn/info/1048/3429.htm",
-   "date": "2026-06-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "a7c5305079b25676",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2025-2026学年第2学期于晓洁等同志聘期考核等级的公示",
-   "url": "https://kjxy.zueb.edu.cn/info/1048/3396.htm",
-   "date": "2026-06-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "085c60156a2071c2",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2026年度第二批校级教材/课程建设项目拟立项的公示",
-   "url": "https://kjxy.zueb.edu.cn/info/1048/3379.htm",
-   "date": "2026-05-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "198b620bcb4527b2",
-   "sourceId": "cxcy-tzgg",
-   "sourceName": "创新创业学院·通知公告",
-   "school": "4141013508",
-   "title": "关于郑州经贸学院2026年大学生创新创业训练计划项目校级立项的公示",
-   "url": "https://cxcy.zueb.edu.cn/info/1079/2366.htm",
-   "date": "2026-05-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "创新创业学院"
-  },
-  {
-   "id": "cbbcd67343a1dbb2",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2026年度校级各类教研建设项目拟结项的公示",
-   "url": "https://kjxy.zueb.edu.cn/info/1048/3358.htm",
-   "date": "2026-05-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "0884b0173a1496d7",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2026年河南省教育系统教学技能竞赛获奖及建议推荐省决赛名单的公示",
-   "url": "https://kjxy.zueb.edu.cn/info/1048/3364.htm",
-   "date": "2026-05-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "b919d6f914b77288",
-   "sourceId": "cxcy-tzgg",
-   "sourceName": "创新创业学院·通知公告",
-   "school": "4141013508",
-   "title": "关于郑州经贸学院2025年度大学生创新创业训练计划项目校级结项的公示",
-   "url": "https://cxcy.zueb.edu.cn/info/1079/2340.htm",
-   "date": "2026-05-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "创新创业学院"
-  },
-  {
-   "id": "d3037cac79f6f85b",
-   "sourceId": "cxcy-tzgg",
-   "sourceName": "创新创业学院·通知公告",
-   "school": "4141013508",
-   "title": "关于举办2026“数智中原”河南省大学生电子设计大赛暨2026年全国大学生电子设计竞赛模拟电子系统设计专题赛河南赛区选拔赛的通知",
-   "url": "https://cxcy.zueb.edu.cn/info/1079/2339.htm",
-   "date": "2026-05-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "创新创业学院"
-  },
-  {
-   "id": "689a9480dc919537",
-   "sourceId": "ai-tzgg",
-   "sourceName": "大数据与人工智能学院·通知公告",
-   "school": "4141013508",
-   "title": "大数据与人工智能学院关于拟给予刘家安等2位学生学籍处理意见的公示",
-   "url": "https://data.zueb.edu.cn/info/1044/2243.htm",
-   "date": "2026-04-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "大数据与人工智能学院"
-  },
-  {
-   "id": "ff176b2029bead72",
-   "sourceId": "law-tzgg",
-   "sourceName": "法律与传媒学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2025级转专业学生录取名单公示",
-   "url": "https://cmxy.zueb.edu.cn/info/1120/2847.htm",
-   "date": "2026-01-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "法律与传媒学院"
-  },
-  {
-   "id": "0842817ddc753bd7",
-   "sourceId": "law-tzgg",
-   "sourceName": "法律与传媒学院·通知公告",
-   "school": "4141013508",
-   "title": "郑州经贸学院关于开展2025-2026学年第二学期学生选课工作的通知",
-   "url": "https://cmxy.zueb.edu.cn/info/1120/2848.htm",
-   "date": "2026-01-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "法律与传媒学院"
-  },
-  {
-   "id": "2c824fed489bb5a3",
-   "sourceId": "law-tzgg",
-   "sourceName": "法律与传媒学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2026年度校级各类教研建设项目拟立项的公示",
-   "url": "https://cmxy.zueb.edu.cn/info/1120/2837.htm",
-   "date": "2025-12-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "法律与传媒学院"
-  },
-  {
-   "id": "9519481f1b738451",
-   "sourceId": "sem-tzgg",
-   "sourceName": "工程管理学院·通知公告",
-   "school": "4141013508",
-   "title": "工程管理学院2025级转专业工作方案",
-   "url": "https://tmjz.zueb.edu.cn/info/1013/2069.htm",
-   "date": "2025-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "工程管理学院"
-  },
-  {
-   "id": "9c97409a5d9db516",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4141013508",
-   "title": "会计学院转专业考核工作方案公示",
-   "url": "https://kjxy.zueb.edu.cn/info/1048/3147.htm",
-   "date": "2025-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "e73e773aa03bbef2",
-   "sourceId": "ai-tzgg",
-   "sourceName": "大数据与人工智能学院·通知公告",
-   "school": "4141013508",
-   "title": "大数据与人工智能学院2025级学生转专业工作方案",
-   "url": "https://data.zueb.edu.cn/info/1044/2107.htm",
-   "date": "2025-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "大数据与人工智能学院"
-  },
-  {
-   "id": "f819ab2bf9274037",
-   "sourceId": "sxy-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4141013508",
-   "title": "商学院接收转专业考核方案",
-   "url": "https://sxy.zueb.edu.cn/info/1058/3694.htm",
-   "date": "2025-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "f29cc899ae657758",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2025年度高校教师（实验人员）职称申报人员材料的公示",
-   "url": "https://kjxy.zueb.edu.cn/info/1048/3062.htm",
-   "date": "2025-11-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "11e779613f5fb447",
-   "sourceId": "sxy-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4141013508",
-   "title": "商学院关于拟给予学生学籍处理意见的通知",
-   "url": "https://sxy.zueb.edu.cn/info/1058/3644.htm",
-   "date": "2025-11-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "e42f830f1e3261a6",
-   "sourceId": "ai-tzgg",
-   "sourceName": "大数据与人工智能学院·通知公告",
-   "school": "4141013508",
-   "title": "大数据与人工智能学院关于拟给予赵一博等4位学生学籍处理意见的公示",
-   "url": "https://data.zueb.edu.cn/info/1044/2042.htm",
-   "date": "2025-11-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "大数据与人工智能学院"
-  },
-  {
-   "id": "bc94fa9aadcd3931",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4141013508",
-   "title": "关于2023级会计事务行业学院录取名单的公示",
-   "url": "https://kjxy.zueb.edu.cn/info/1048/3041.htm",
-   "date": "2025-10-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "253a369befabb851",
-   "sourceId": "law-tzgg",
-   "sourceName": "法律与传媒学院·通知公告",
-   "school": "4141013508",
-   "title": "法律事务专业（专科）人才培养方案",
-   "url": "https://cmxy.zueb.edu.cn/info/1120/2686.htm",
-   "date": "2025-08-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "法律与传媒学院"
-  },
-  {
-   "id": "43dedc89e4767d2b",
-   "sourceId": "ai-tzgg",
-   "sourceName": "大数据与人工智能学院·通知公告",
-   "school": "4141013508",
-   "title": "智能网联产业学院-产业班学生报名名单公示",
-   "url": "https://data.zueb.edu.cn/info/1044/1990.htm",
-   "date": "2025-07-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:06:48.820Z",
-   "unit": "大数据与人工智能学院"
   }
  ]
 }

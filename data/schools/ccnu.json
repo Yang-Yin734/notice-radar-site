@@ -3,18 +3,13 @@
  "name": "华中师范大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-31T20:47:01.510Z",
- "total": 57,
+ "generatedAt": "2027-01-01T01:47:30.672Z",
+ "total": 50,
  "bySource": [
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·通知公告",
-   "count": 19
-  },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
-   "count": 5
+   "count": 4
   },
   {
    "sourceId": "jwc-tzgg",
@@ -24,12 +19,17 @@
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
-   "count": 8
+   "count": 6
   },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学学院·通知公告",
-   "count": 5
+   "count": 2
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "count": 18
   },
   {
    "sourceId": "law-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "物理科学与技术学院·通知公告"
    ],
-   "count": 19
+   "count": 18
   },
   {
    "id": "法学院",
@@ -55,14 +55,6 @@
    "count": 12
   },
   {
-   "id": "化学学院",
-   "name": "化学学院",
-   "sources": [
-    "化学学院·通知公告"
-   ],
-   "count": 8
-  },
-  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
@@ -71,12 +63,20 @@
    "count": 8
   },
   {
+   "id": "化学学院",
+   "name": "化学学院",
+   "sources": [
+    "化学学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "计算机学院",
    "name": "计算机学院",
    "sources": [
     "计算机学院·通知公告"
    ],
-   "count": 5
+   "count": 4
   },
   {
    "id": "数学与统计学学院",
@@ -84,7 +84,7 @@
    "sources": [
     "数学与统计学学院·通知公告"
    ],
-   "count": 5
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -177,28 +177,6 @@
  },
  "items": [
   {
-   "id": "c9ace80a4ad6cb8b",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·通知公告",
-   "school": "ccnu",
-   "title": "物理科学与技术学院2027年博士研究生“申请-考核”制入围综合考核名单",
-   "url": "https://phy.ccnu.edu.cn/info/1921/66801.htm",
-   "date": "2026-12-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "物理科学与技术学院2027年博士研究生“申请-考核”制入围综合考核名单.pdf",
-     "url": "https://phy.ccnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2059031725&wbfileid=9B533641CE57584D4664BC863758E856"
-    }
-   ],
-   "actionUrl": "http://olab.ccnu.edu.cn/customer/index/index.html",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T10:32:09.202Z",
-   "unit": "物理科学与技术学院"
-  },
-  {
    "id": "d3ae907c20dbb7d7",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
@@ -216,7 +194,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T06:40:48.801Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "计算机学院"
   },
   {
@@ -237,7 +215,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T10:29:10.093Z",
+   "firstSeenAt": "2026-12-30T17:17:15.913Z",
    "unit": "教务处"
   },
   {
@@ -253,7 +231,7 @@
    "alsoIn": [],
    "actionUrl": "https://chem.ccnu.edu.cn/bkspy/xkzd.htm",
    "tier": "digest",
-   "firstSeenAt": "2026-12-25T10:29:19.346Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "化学学院"
   },
   {
@@ -268,29 +246,24 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T10:34:05.694Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "计算机学院"
   },
   {
-   "id": "6d47b90784ce0354",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·通知公告",
+   "id": "3ff17bc4cc60cc73",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学学院·通知公告",
    "school": "ccnu",
-   "title": "物理科学与技术学院2026年转专业拟录取名单公示",
-   "url": "https://phy.ccnu.edu.cn/info/1027/66521.htm",
+   "title": "数学与统计学学院2027年博士研究生“申请-考核”制入围综合考核名单",
+   "url": "https://maths.ccnu.edu.cn/info/1751/59361.htm",
    "date": "2026-12-24",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "attachments": [
-    {
-     "name": "2026年物理科学与技术学院转专业拟录取名单.xlsx",
-     "url": "https://phy.ccnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2059031725&wbfileid=F15BA57D411AF884C426DEA093C9F792"
-    }
-   ],
+   "deadline": "2026-12-25",
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T10:34:05.694Z",
-   "unit": "物理科学与技术学院"
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
+   "unit": "数学与统计学学院"
   },
   {
    "id": "8fed6a1e175d8b92",
@@ -310,24 +283,29 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T10:34:05.694Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "数学与统计学学院"
   },
   {
-   "id": "3ff17bc4cc60cc73",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学学院·通知公告",
+   "id": "6d47b90784ce0354",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
    "school": "ccnu",
-   "title": "数学与统计学学院2027年博士研究生“申请-考核”制入围综合考核名单",
-   "url": "https://maths.ccnu.edu.cn/info/1751/59361.htm",
+   "title": "物理科学与技术学院2026年转专业拟录取名单公示",
+   "url": "https://phy.ccnu.edu.cn/info/1027/66521.htm",
    "date": "2026-12-24",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-12-25",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-24T08:30:04.017Z",
-   "unit": "数学与统计学学院"
+   "attachments": [
+    {
+     "name": "2026年物理科学与技术学院转专业拟录取名单.xlsx",
+     "url": "https://phy.ccnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2059031725&wbfileid=F15BA57D411AF884C426DEA093C9F792"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
+   "unit": "物理科学与技术学院"
   },
   {
    "id": "8b15ec1a2662e6db",
@@ -341,7 +319,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-23T02:30:26.913Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "法学院"
   },
   {
@@ -356,7 +334,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-22T02:34:34.102Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "化学学院"
   },
   {
@@ -371,7 +349,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T12:29:52.573Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "计算机学院"
   },
   {
@@ -392,53 +370,8 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T12:29:52.573Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "物理科学与技术学院"
-  },
-  {
-   "id": "f1132dc67d49f26f",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学学院·通知公告",
-   "school": "ccnu",
-   "title": "数学与统计学学院2026年转专业面试安排及名单公示",
-   "url": "https://maths.ccnu.edu.cn/info/1751/59321.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-21T10:30:13.738Z",
-   "unit": "数学与统计学学院"
-  },
-  {
-   "id": "49687ee0e6e13cc4",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "ccnu",
-   "title": "法学院2026年本科生转专业考核安排 2026-12-18 查看详情",
-   "url": "https://law.ccnu.edu.cn/info/1145/11284.htm",
-   "date": "2026-12-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:30:45.871Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "ac0c001a6d4a3174",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学学院·通知公告",
-   "school": "ccnu",
-   "title": "关于数学与统计学学院2026年本科生转专业选拔考试的通知",
-   "url": "https://maths.ccnu.edu.cn/info/1751/59301.htm",
-   "date": "2026-12-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-18T10:30:45.871Z",
-   "unit": "数学与统计学学院"
   },
   {
    "id": "b8101da309be0209",
@@ -458,7 +391,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-18T10:30:45.871Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "计算机学院"
   },
   {
@@ -480,7 +413,7 @@
    ],
    "actionUrl": "http://olab.ccnu.edu.cn/customer/index/index.html",
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T10:30:45.871Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "物理科学与技术学院"
   },
   {
@@ -488,15 +421,30 @@
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
    "school": "ccnu",
-   "title": "化学学院2026年转专业笔试安排",
+   "title": "化学学院2026年转专业考核安排",
    "url": "https://chem.ccnu.edu.cn/info/1108/59081.htm",
    "date": "2026-12-18",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T08:29:47.606Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "化学学院"
+  },
+  {
+   "id": "49687ee0e6e13cc4",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "ccnu",
+   "title": "法学院2026年本科生转专业考核安排 2026-12-18 查看详情",
+   "url": "https://law.ccnu.edu.cn/info/1145/11284.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
+   "unit": "法学院"
   },
   {
    "id": "edc78eca021bf105",
@@ -525,38 +473,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "化学学院"
-  },
-  {
-   "id": "9d7fdd6487bd8718",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "school": "ccnu",
-   "title": "2027年计算机学院已接收博士报名材料学生名单",
-   "url": "https://cs.ccnu.edu.cn/info/1056/15296.htm",
-   "date": "2026-12-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
-   "unit": "计算机学院"
-  },
-  {
-   "id": "9ed2eebf947748a6",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学学院·通知公告",
-   "school": "ccnu",
-   "title": "2027年华中师范大学数学与统计学学院收到博士“申请-考核”制报名材料统计",
-   "url": "https://maths.ccnu.edu.cn/info/1751/58851.htm",
-   "date": "2026-12-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
-   "unit": "数学与统计学学院"
   },
   {
    "id": "91f5144ed80e063d",
@@ -665,12 +583,12 @@
    "unit": "物理科学与技术学院"
   },
   {
-   "id": "36140db4ce761cc2",
+   "id": "5c070ca1b7e43a07",
    "sourceId": "physics-tzgg",
    "sourceName": "物理科学与技术学院·通知公告",
    "school": "ccnu",
-   "title": "2026 博士学位论文答辩夏敏 (9557 11/30 14:00)",
-   "url": "https://phy.ccnu.edu.cn/info/1023/62721.htm",
+   "title": "2026 博士学位论文答辩陶俊琦 (9557 11/30 15:30)",
+   "url": "https://phy.ccnu.edu.cn/info/1023/62711.htm",
    "date": "2026-11-26",
    "tag": null,
    "category": null,
@@ -680,12 +598,12 @@
    "unit": "物理科学与技术学院"
   },
   {
-   "id": "5c070ca1b7e43a07",
+   "id": "36140db4ce761cc2",
    "sourceId": "physics-tzgg",
    "sourceName": "物理科学与技术学院·通知公告",
    "school": "ccnu",
-   "title": "2026 博士学位论文答辩陶俊琦 (9557 11/30 15:30)",
-   "url": "https://phy.ccnu.edu.cn/info/1023/62711.htm",
+   "title": "2026 博士学位论文答辩夏敏 (9557 11/30 14:00)",
+   "url": "https://phy.ccnu.edu.cn/info/1023/62721.htm",
    "date": "2026-11-26",
    "tag": null,
    "category": null,
@@ -721,22 +639,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
-   "unit": "化学学院"
-  },
-  {
-   "id": "0b05a979308fa86d",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "ccnu",
-   "title": "2026届华中师范大学化学学院硕士学位论文答辩会",
-   "url": "https://chem.ccnu.edu.cn/info/1108/58741.htm",
-   "date": "2026-11-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "化学学院"
   },
   {
@@ -751,23 +654,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "化学学院"
-  },
-  {
-   "id": "49584bf5759b9d5e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "ccnu",
-   "title": "关于2026-2027学年第一学期《大英听说》期末考试的通知",
-   "url": "https://jwc.ccnu.edu.cn/info/1102/29401.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:35:20.118Z",
-   "unit": "教务处"
   },
   {
    "id": "b97ea55d25291d6d",
@@ -786,19 +674,19 @@
    "unit": "教务处"
   },
   {
-   "id": "d69939853996c641",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
+   "id": "49584bf5759b9d5e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
    "school": "ccnu",
-   "title": "华中师范大学化学学院博士学位论文答辩会",
-   "url": "https://chem.ccnu.edu.cn/info/1108/58731.htm",
-   "date": "2026-11-17",
+   "title": "关于2026-2027学年第一学期《大英听说》期末考试的通知",
+   "url": "https://jwc.ccnu.edu.cn/info/1102/29401.htm",
+   "date": "2026-11-18",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
-   "unit": "化学学院"
+   "firstSeenAt": "2026-12-13T07:35:20.118Z",
+   "unit": "教务处"
   },
   {
    "id": "ef1d0df5fedeb68b",
@@ -846,21 +734,6 @@
    "unit": "物理科学与技术学院"
   },
   {
-   "id": "2e7c7d4cd17f42da",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "ccnu",
-   "title": "关于法学院2026年本科生国家奖学金、国家励志奖学金评选工作的通知 2026-09-22 查看详情",
-   "url": "https://law.ccnu.edu.cn/info/1145/11174.htm",
-   "date": "2026-09-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
-   "unit": "法学院"
-  },
-  {
    "id": "cbf9a5108c67af3f",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -872,7 +745,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "2e7c7d4cd17f42da",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "ccnu",
+   "title": "关于法学院2026年本科生国家奖学金、国家励志奖学金评选工作的通知 2026-09-22 查看详情",
+   "url": "https://law.ccnu.edu.cn/info/1145/11174.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "法学院"
   },
   {
@@ -887,7 +775,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "物理科学与技术学院"
   },
   {
@@ -902,7 +790,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "法学院"
   },
   {
@@ -917,22 +805,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "a4b1953fd2b87e23",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "ccnu",
-   "title": "法学院2027年接收优秀应届本科毕业生推荐免试攻读全日制硕士研究生复试名... 2026-09-13 查看详情",
-   "url": "https://law.ccnu.edu.cn/info/1145/11124.htm",
-   "date": "2026-09-13",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "法学院"
   },
   {
@@ -953,8 +826,23 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "a4b1953fd2b87e23",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "ccnu",
+   "title": "法学院2027年接收优秀应届本科毕业生推荐免试攻读全日制硕士研究生复试名... 2026-09-13 查看详情",
+   "url": "https://law.ccnu.edu.cn/info/1145/11124.htm",
+   "date": "2026-09-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
+   "unit": "法学院"
   },
   {
    "id": "8b13d5b6f1db3933",
@@ -968,7 +856,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "法学院"
   },
   {
@@ -983,9 +871,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
-   "unit": "法学院",
-   "deadline": "2026-09-11"
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
+   "unit": "法学院"
   },
   {
    "id": "2a92c8604360be1a",
@@ -1029,7 +916,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "法学院"
   },
   {
@@ -1074,7 +961,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "法学院"
   },
   {
@@ -1089,7 +976,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:36.707Z",
+   "firstSeenAt": "2026-12-30T17:17:14.124Z",
    "unit": "法学院"
   }
  ]
