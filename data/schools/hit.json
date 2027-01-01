@@ -3,9 +3,14 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2027-01-01T01:52:11.547Z",
- "total": 95,
+ "generatedAt": "2027-01-01T06:42:07.372Z",
+ "total": 96,
  "bySource": [
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化工与化学学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -30,11 +35,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算学部·通知公告",
    "count": 12
-  },
-  {
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化工与化学学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "sme-tzgg",
@@ -97,7 +97,7 @@
    "sources": [
     "化工与化学学院·通知公告"
    ],
-   "count": 5
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -203,6 +203,21 @@
   }
  },
  "items": [
+  {
+   "id": "e9d7adb77a06dcb1",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化工与化学学院·通知公告",
+   "school": "hit",
+   "title": "2026年哈尔滨工业大学电化学综合技能竞赛获奖名单公示",
+   "url": "https://chemeng.hit.edu.cn/2027/0101/c4283a410208/page.htm",
+   "date": "2027-01-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T06:34:19.012Z",
+   "unit": "化工与化学学院"
+  },
   {
    "id": "d15e7b76ebd90ad9",
    "sourceId": "jwc-tzgg",
