@@ -3,7 +3,7 @@
  "name": "白银矿冶职业技术学院",
  "province": "甘肃省",
  "city": "白银市",
- "generatedAt": "2027-01-02T07:16:51.756Z",
+ "generatedAt": "2027-01-02T14:36:41.912Z",
  "total": 8,
  "bySource": [
   {
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "tzgg": {
    "name": "官网·通知公告",
-   "checkedAt": "2026-12-28T12:29:59.877Z",
+   "checkedAt": "2027-01-02T14:36:11.603Z",
    "lastSuccessAt": "2026-12-28T12:29:59.877Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -49,6 +49,36 @@
    "title": "白银矿冶职业技术学院关于2026年度筑梦奖学金推荐结果公示",
    "url": "http://www.bymu.cn/2026/1215/c34a19579/page.htm",
    "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T12:29:59.879Z",
+   "unit": "官网"
+  },
+  {
+   "id": "f2e7eaa46dec19a4",
+   "sourceId": "tzgg",
+   "sourceName": "官网·通知公告",
+   "school": "4162014376",
+   "title": "白银矿冶职业技术学院关于2026-2027学年国家助学贷款奖补专项资金推荐结果的公示",
+   "url": "http://www.bymu.cn/2026/1019/c34a19377/page.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T12:29:59.879Z",
+   "unit": "官网"
+  },
+  {
+   "id": "036d8b97412c9974",
+   "sourceId": "tzgg",
+   "sourceName": "官网·通知公告",
+   "school": "4162014376",
+   "title": "白银矿冶职业技术学院关于2026-2027学年国家助学金推荐结果公示",
+   "url": "http://www.bymu.cn/2026/1019/c34a19376/page.htm",
+   "date": "2026-10-19",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -72,36 +102,6 @@
    "unit": "官网"
   },
   {
-   "id": "036d8b97412c9974",
-   "sourceId": "tzgg",
-   "sourceName": "官网·通知公告",
-   "school": "4162014376",
-   "title": "白银矿冶职业技术学院关于2026-2027学年国家助学金推荐结果公示",
-   "url": "http://www.bymu.cn/2026/1019/c34a19376/page.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T12:29:59.879Z",
-   "unit": "官网"
-  },
-  {
-   "id": "38591a9da97335c9",
-   "sourceId": "tzgg",
-   "sourceName": "官网·通知公告",
-   "school": "4162014376",
-   "title": "白银矿冶职业技术学院关于2025-2026年普通高校特困生补助受助名单公示",
-   "url": "http://www.bymu.cn/2026/1019/c34a19381/page.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T12:29:59.879Z",
-   "unit": "官网"
-  },
-  {
    "id": "972c2d6c42f5926f",
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
@@ -117,12 +117,12 @@
    "unit": "官网"
   },
   {
-   "id": "f2e7eaa46dec19a4",
+   "id": "38591a9da97335c9",
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
    "school": "4162014376",
-   "title": "白银矿冶职业技术学院关于2026-2027学年国家助学贷款奖补专项资金推荐结果的公示",
-   "url": "http://www.bymu.cn/2026/1019/c34a19377/page.htm",
+   "title": "白银矿冶职业技术学院关于2025-2026年普通高校特困生补助受助名单公示",
+   "url": "http://www.bymu.cn/2026/1019/c34a19381/page.htm",
    "date": "2026-10-19",
    "tag": null,
    "category": null,
@@ -159,8 +159,7 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-28T12:29:59.879Z",
-   "unit": "官网",
-   "deadline": "2026-12-18"
+   "unit": "官网"
   }
  ]
 }

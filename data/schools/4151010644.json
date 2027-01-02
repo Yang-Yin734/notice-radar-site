@@ -3,18 +3,18 @@
  "name": "四川文理学院",
  "province": "四川省",
  "city": "达州市",
- "generatedAt": "2027-01-02T07:16:22.501Z",
- "total": 57,
+ "generatedAt": "2027-01-02T14:36:41.912Z",
+ "total": 55,
  "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 12
-  },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 16
+   "count": 15
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 11
   },
   {
    "sourceId": "chemeng-tzgg",
@@ -29,18 +29,18 @@
  ],
  "units": [
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 16
-  },
-  {
    "id": "化学化工学院",
    "name": "化学化工学院",
    "sources": [
     "化学化工学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
    ],
    "count": 15
   },
@@ -58,7 +58,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 12
+   "count": 11
   }
  ],
  "sourceCatalog": [
@@ -90,54 +90,38 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:32:46.190Z",
+   "checkedAt": "2027-01-02T14:25:51.207Z",
    "lastSuccessAt": "2026-12-28T11:32:46.190Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 33
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:47.023Z",
+   "checkedAt": "2027-01-02T14:25:49.980Z",
    "lastSuccessAt": "2026-12-28T11:32:47.023Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 15
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "chemeng-tzgg": {
    "name": "化学化工学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:47.023Z",
-   "lastSuccessAt": "2026-12-28T11:32:47.023Z",
+   "checkedAt": "2027-01-02T14:25:49.980Z",
+   "lastSuccessAt": "2027-01-02T14:25:49.980Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
   },
   "law-tzgg": {
    "name": "政法学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:47.023Z",
+   "checkedAt": "2027-01-02T14:25:49.980Z",
    "lastSuccessAt": "2026-12-28T11:32:47.023Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 47
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
-  {
-   "id": "c650caeaab615c39",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4151010644",
-   "title": "四川文理学院2026年专业技术职务评审结果公示",
-   "url": "https://www.sasu.edu.cn/info/1027/22908.htm",
-   "date": "2026-12-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "actionUrl": "http://mail.sasu.edu.cn/",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T08:30:41.064Z",
-   "unit": "教务"
-  },
   {
    "id": "914fc751dadd1d00",
    "sourceId": "marxism-tzgg",
@@ -150,7 +134,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T06:28:11.328Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "马克思主义学院"
   },
   {
@@ -195,7 +179,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "马克思主义学院"
   },
   {
@@ -210,7 +194,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "马克思主义学院"
   },
   {
@@ -225,7 +209,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "马克思主义学院"
   },
   {
@@ -285,7 +269,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "马克思主义学院"
   },
   {
@@ -300,37 +284,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "2a94778801f12b4b",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4151010644",
-   "title": "马克思主义学院团总支关于2026年下半年团员发展对象推荐人选的公示2026-10-12",
-   "url": "https://mksxy.sasu.edu.cn/info/1050/1858.htm",
-   "date": "2026-10-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "749a0763012f9501",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4151010644",
-   "title": "马克思主义学院团总支关于2026年下半年入党积极分子推荐人选的公示2026-10-12",
-   "url": "https://mksxy.sasu.edu.cn/info/1050/1856.htm",
-   "date": "2026-10-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "马克思主义学院"
   },
   {
@@ -345,7 +299,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "749a0763012f9501",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4151010644",
+   "title": "马克思主义学院团总支关于2026年下半年入党积极分子推荐人选的公示2026-10-12",
+   "url": "https://mksxy.sasu.edu.cn/info/1050/1856.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "马克思主义学院"
   },
   {
@@ -360,22 +329,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "马克思主义学院"
   },
   {
-   "id": "981ece04735610e4",
+   "id": "2a94778801f12b4b",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "school": "4151010644",
-   "title": "马克思主义学院关于2026年国家励志奖学金、 国家助学金候选人员名单的公示2026-10-10",
-   "url": "https://mksxy.sasu.edu.cn/info/1050/1860.htm",
-   "date": "2026-10-10",
+   "title": "马克思主义学院团总支关于2026年下半年团员发展对象推荐人选的公示2026-10-12",
+   "url": "https://mksxy.sasu.edu.cn/info/1050/1858.htm",
+   "date": "2026-10-12",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "马克思主义学院"
   },
   {
@@ -390,7 +359,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "981ece04735610e4",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4151010644",
+   "title": "马克思主义学院关于2026年国家励志奖学金、 国家助学金候选人员名单的公示2026-10-10",
+   "url": "https://mksxy.sasu.edu.cn/info/1050/1860.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "马克思主义学院"
   },
   {
@@ -405,7 +389,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "马克思主义学院"
   },
   {
@@ -439,28 +423,27 @@
    "unit": "教务"
   },
   {
-   "id": "77bab0349a374af6",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4151010644",
-   "title": "关于开展2026年职称评审工作的通知",
-   "url": "https://www.sasu.edu.cn/info/1027/22537.htm",
-   "date": "2026-09-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:46.194Z",
-   "unit": "教务",
-   "deadline": "2026-10-31"
-  },
-  {
    "id": "ef07878a419c7994",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4151010644",
    "title": "关于杜承臻、魏大平2位同志申报晋升专业技术职务业绩成果公示",
    "url": "https://www.sasu.edu.cn/info/1027/22538.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:46.194Z",
+   "unit": "教务"
+  },
+  {
+   "id": "77bab0349a374af6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010644",
+   "title": "关于开展2026年职称评审工作的通知",
+   "url": "https://www.sasu.edu.cn/info/1027/22537.htm",
    "date": "2026-09-20",
    "tag": null,
    "category": null,
@@ -481,7 +464,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "马克思主义学院"
   },
   {
@@ -496,22 +479,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "646bf7a2fb9c86eb",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4151010644",
-   "title": "2025-2026学年度“三好学生、优秀学生干部、先进班集体”公示2026-09-11",
-   "url": "https://mksxy.sasu.edu.cn/info/1050/1864.htm",
-   "date": "2026-09-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "马克思主义学院"
   },
   {
@@ -526,7 +494,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "化学化工学院"
   },
   {
@@ -537,6 +505,21 @@
    "title": "关于举办2026年大学生金相技能大赛校内选拔赛的通知",
    "url": "https://hgxy.sasu.edu.cn/info/1009/6269.htm",
    "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "a2ec0594ccfac715",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4151010644",
+   "title": "能源化工数智化与低碳制造四川省教育厅高校重点实验室2026年度开放基金项目申报公告",
+   "url": "https://hgxy.sasu.edu.cn/info/1009/6274.htm",
+   "date": "2026-03-21",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -575,21 +558,6 @@
    "unit": "化学化工学院"
   },
   {
-   "id": "a2ec0594ccfac715",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "school": "4151010644",
-   "title": "能源化工数智化与低碳制造四川省教育厅高校重点实验室2026年度开放基金项目申报公告",
-   "url": "https://hgxy.sasu.edu.cn/info/1009/6274.htm",
-   "date": "2026-03-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:47.028Z",
-   "unit": "化学化工学院"
-  },
-  {
    "id": "4035f39038d90e7f",
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学化工学院·通知公告",
@@ -601,7 +569,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "化学化工学院"
   },
   {
@@ -616,7 +584,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "化学化工学院"
   },
   {
@@ -631,7 +599,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:07.890Z",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
    "unit": "化学化工学院"
   },
   {
@@ -740,36 +708,6 @@
    "unit": "化学化工学院"
   },
   {
-   "id": "0496c8a60437b815",
-   "sourceId": "law-tzgg",
-   "sourceName": "政法学院·通知公告",
-   "school": "4151010644",
-   "title": "关于举办政法学院、知识产权学院2026年大学生三笔字书写能力竞赛的通知",
-   "url": "https://zfxy.sasu.edu.cn/info/1008/6009.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:47.028Z",
-   "unit": "政法学院"
-  },
-  {
-   "id": "27355671474fdb34",
-   "sourceId": "law-tzgg",
-   "sourceName": "政法学院·通知公告",
-   "school": "4151010644",
-   "title": "关于开展达州市人口与发展研究中心 2026年度开放课题项目结题验收工作的通知",
-   "url": "https://zfxy.sasu.edu.cn/info/1008/6068.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:47.028Z",
-   "unit": "政法学院"
-  },
-  {
    "id": "4151010644:79a4726e6eeeca30",
    "sourceId": "law-tzgg",
    "sourceName": "政法学院·通知公告",
@@ -785,27 +723,12 @@
    "unit": "政法学院"
   },
   {
-   "id": "61c2f94156ea7d45",
+   "id": "d0cb4685650998c6",
    "sourceId": "law-tzgg",
    "sourceName": "政法学院·通知公告",
    "school": "4151010644",
-   "title": "四川文理学院国家战略腹地安全研究院成都租房比选公告",
-   "url": "https://zfxy.sasu.edu.cn/info/1008/6017.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:47.028Z",
-   "unit": "政法学院"
-  },
-  {
-   "id": "630ee41af3249b25",
-   "sourceId": "law-tzgg",
-   "sourceName": "政法学院·通知公告",
-   "school": "4151010644",
-   "title": "关于开展四川省全面依法治省理论研究基地（四川文理学院）2026年度开放课题结题验收工作的通知",
-   "url": "https://zfxy.sasu.edu.cn/info/1008/6054.htm",
+   "title": "教学动态",
+   "url": "https://zfxy.sasu.edu.cn/xkjs/kydt.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -845,6 +768,36 @@
    "unit": "政法学院"
   },
   {
+   "id": "27355671474fdb34",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "4151010644",
+   "title": "关于开展达州市人口与发展研究中心 2026年度开放课题项目结题验收工作的通知",
+   "url": "https://zfxy.sasu.edu.cn/info/1008/6068.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "630ee41af3249b25",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "4151010644",
+   "title": "关于开展四川省全面依法治省理论研究基地（四川文理学院）2026年度开放课题结题验收工作的通知",
+   "url": "https://zfxy.sasu.edu.cn/info/1008/6054.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
+   "unit": "政法学院"
+  },
+  {
    "id": "a66b8758a8cace76",
    "sourceId": "law-tzgg",
    "sourceName": "政法学院·通知公告",
@@ -860,12 +813,12 @@
    "unit": "政法学院"
   },
   {
-   "id": "a69ab04f38d2c436",
+   "id": "61c2f94156ea7d45",
    "sourceId": "law-tzgg",
    "sourceName": "政法学院·通知公告",
    "school": "4151010644",
-   "title": "达州市党内法规研究中心2026年度开放课题立项通知",
-   "url": "https://zfxy.sasu.edu.cn/info/1008/6005.htm",
+   "title": "四川文理学院国家战略腹地安全研究院成都租房比选公告",
+   "url": "https://zfxy.sasu.edu.cn/info/1008/6017.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -875,57 +828,12 @@
    "unit": "政法学院"
   },
   {
-   "id": "bee382ef3a5370f0",
+   "id": "0496c8a60437b815",
    "sourceId": "law-tzgg",
    "sourceName": "政法学院·通知公告",
    "school": "4151010644",
-   "title": "四川省全面依法治省理论研究基地（四川文理学院） 2026年度开放课题拟立项项目公示",
-   "url": "https://zfxy.sasu.edu.cn/info/1008/6003.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:47.028Z",
-   "unit": "政法学院"
-  },
-  {
-   "id": "c77c4442762ee2ab",
-   "sourceId": "law-tzgg",
-   "sourceName": "政法学院·通知公告",
-   "school": "4151010644",
-   "title": "达州市人口与发展研究中心2026年度开放课题拟立项项目公示",
-   "url": "https://zfxy.sasu.edu.cn/info/1008/6004.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:47.028Z",
-   "unit": "政法学院"
-  },
-  {
-   "id": "d0cb4685650998c6",
-   "sourceId": "law-tzgg",
-   "sourceName": "政法学院·通知公告",
-   "school": "4151010644",
-   "title": "教学动态",
-   "url": "https://zfxy.sasu.edu.cn/xkjs/kydt.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:47.028Z",
-   "unit": "政法学院"
-  },
-  {
-   "id": "d5d7902f6d1c1da0",
-   "sourceId": "law-tzgg",
-   "sourceName": "政法学院·通知公告",
-   "school": "4151010644",
-   "title": "达州市党内法规研究中心2025年度开放课题结项通知",
-   "url": "https://zfxy.sasu.edu.cn/info/1008/5963.htm",
+   "title": "关于举办政法学院、知识产权学院2026年大学生三笔字书写能力竞赛的通知",
+   "url": "https://zfxy.sasu.edu.cn/info/1008/6009.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -950,12 +858,72 @@
    "unit": "政法学院"
   },
   {
-   "id": "4151010644:5c0aa7b7a96a608c",
+   "id": "a69ab04f38d2c436",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "4151010644",
+   "title": "达州市党内法规研究中心2026年度开放课题立项通知",
+   "url": "https://zfxy.sasu.edu.cn/info/1008/6005.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "c77c4442762ee2ab",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "4151010644",
+   "title": "达州市人口与发展研究中心2026年度开放课题拟立项项目公示",
+   "url": "https://zfxy.sasu.edu.cn/info/1008/6004.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "bee382ef3a5370f0",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "4151010644",
+   "title": "四川省全面依法治省理论研究基地（四川文理学院） 2026年度开放课题拟立项项目公示",
+   "url": "https://zfxy.sasu.edu.cn/info/1008/6003.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "d5d7902f6d1c1da0",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "4151010644",
+   "title": "达州市党内法规研究中心2025年度开放课题结项通知",
+   "url": "https://zfxy.sasu.edu.cn/info/1008/5963.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.028Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "4151010644:cf58666a9d557cc5",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4151010644",
-   "title": "通知公告",
-   "url": "https://www.sasu.edu.cn/index/tzgg.htm",
+   "title": "教育教学",
+   "url": "https://www.sasu.edu.cn/bf/a2023/szdw.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -965,12 +933,12 @@
    "unit": "教务"
   },
   {
-   "id": "4151010644:cf58666a9d557cc5",
+   "id": "4151010644:5c0aa7b7a96a608c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4151010644",
-   "title": "教育教学",
-   "url": "https://www.sasu.edu.cn/bf/a2023/szdw.htm",
+   "title": "通知公告",
+   "url": "https://www.sasu.edu.cn/index/tzgg.htm",
    "date": null,
    "tag": null,
    "category": null,

@@ -3,13 +3,13 @@
  "name": "成都师范学院",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2027-01-02T07:16:29.261Z",
- "total": 9,
+ "generatedAt": "2027-01-02T14:36:41.912Z",
+ "total": 7,
  "bySource": [
   {
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
-   "count": 9
+   "count": 7
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "官网·通知公告"
    ],
-   "count": 9
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -33,29 +33,28 @@
  "sourceChecks": {
   "tzgg": {
    "name": "官网·通知公告",
-   "checkedAt": "2026-12-29T04:54:23.125Z",
+   "checkedAt": "2027-01-02T14:27:17.152Z",
    "lastSuccessAt": "2026-12-29T04:54:23.125Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 13
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
   {
-   "id": "39f9a7727f36d8d4",
+   "id": "cd8decb33ca5ff42",
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
    "school": "4151014389",
-   "title": "转发：四川省科学技术厅关于组织申报国家重点研发计划“创新生物药”重点专项2026年度项目的通知",
-   "url": "https://kjt.sc.gov.cn/kjt/gstz/2026/12/25/8b689506189843b395325245c9cf98c0.shtml",
+   "title": "转发：四川省科学技术厅关于组织申报国家重点研发计划“中医药关键技术装备”重点专项2026年度项目的通知",
+   "url": "https://kjt.sc.gov.cn/kjt/gstz/2026/12/25/ece235f9cb584451bf9c7b73a9c4c7b1.shtml",
    "date": "2026-12-25",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-29T04:54:23.126Z",
-   "unit": "官网",
-   "deadline": "2027-01-22"
+   "unit": "官网"
   },
   {
    "id": "ca6454da4e457386",
@@ -70,62 +69,30 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-29T04:54:23.126Z",
-   "unit": "官网",
-   "deadline": "2027-01-20"
+   "unit": "官网"
   },
   {
-   "id": "cd8decb33ca5ff42",
+   "id": "39f9a7727f36d8d4",
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
    "school": "4151014389",
-   "title": "转发：四川省科学技术厅关于组织申报国家重点研发计划“中医药关键技术装备”重点专项2026年度项目的通知",
-   "url": "https://kjt.sc.gov.cn/kjt/gstz/2026/12/25/ece235f9cb584451bf9c7b73a9c4c7b1.shtml",
+   "title": "转发：四川省科学技术厅关于组织申报国家重点研发计划“创新生物药”重点专项2026年度项目的通知",
+   "url": "https://kjt.sc.gov.cn/kjt/gstz/2026/12/25/8b689506189843b395325245c9cf98c0.shtml",
    "date": "2026-12-25",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-29T04:54:23.126Z",
-   "unit": "官网",
-   "deadline": "2027-01-15"
-  },
-  {
-   "id": "19b1e0208c5ab76c",
-   "sourceId": "tzgg",
-   "sourceName": "官网·通知公告",
-   "school": "4151014389",
-   "title": "学校举办“自律成师人，导员铸魂行”辅导员素质能力提升第二期专题讲座",
-   "url": "https://www.cdnu.edu.cn/info/1044/33580.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T12:32:05.887Z",
    "unit": "官网"
   },
   {
-   "id": "68b1368dcc6f9069",
+   "id": "7d7327b6ad2bc49a",
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
    "school": "4151014389",
-   "title": "讲好范豆一分钟自我介绍让面试官看见自律成师人——学校“同上一节就业课”系列活动之自律小课顺利举行",
-   "url": "https://www.cdnu.edu.cn/info/1044/33489.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T08:33:40.042Z",
-   "unit": "官网"
-  },
-  {
-   "id": "20f9fdfc3b71740f",
-   "sourceId": "tzgg",
-   "sourceName": "官网·通知公告",
-   "school": "4151014389",
-   "title": "转发：2026年四川省哲学社会科学规划“纪检监察学自主知识体系构建”专项课题申报通知",
-   "url": "https://www.scskl.cn/#/detail/2c9980829f3716db01a2881158860c96",
+   "title": "学校举行“我和我的老师”主题征文活动颁奖典礼",
+   "url": "https://www.cdnu.edu.cn/info/1044/33548.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -150,12 +117,12 @@
    "unit": "官网"
   },
   {
-   "id": "7d7327b6ad2bc49a",
+   "id": "ad49b3442f723db8",
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
    "school": "4151014389",
-   "title": "学校举行“我和我的老师”主题征文活动颁奖典礼",
-   "url": "https://www.cdnu.edu.cn/info/1044/33548.htm",
+   "title": "我校7项教学改革研究项目获批2026年四川省高等教育高质量发展专项立项",
+   "url": "https://www.cdnu.edu.cn/info/1044/33484.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -165,12 +132,12 @@
    "unit": "官网"
   },
   {
-   "id": "ad49b3442f723db8",
+   "id": "20f9fdfc3b71740f",
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
    "school": "4151014389",
-   "title": "我校7项教学改革研究项目获批2026年四川省高等教育高质量发展专项立项",
-   "url": "https://www.cdnu.edu.cn/info/1044/33484.htm",
+   "title": "转发：2026年四川省哲学社会科学规划“纪检监察学自主知识体系构建”专项课题申报通知",
+   "url": "https://www.scskl.cn/#/detail/2c9980829f3716db01a2881158860c96",
    "date": null,
    "tag": null,
    "category": null,
