@@ -3,13 +3,13 @@
  "name": "中北大学",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2027-01-02T07:11:33.299Z",
- "total": 2,
+ "generatedAt": "2027-01-02T07:17:19.239Z",
+ "total": 3,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 2
+   "count": 3
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 2
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -42,21 +42,6 @@
  },
  "items": [
   {
-   "id": "f7aa937ef784ba31",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "nuc",
-   "title": "2026年上半年申请认定高等学校教师资格人员教育教学能力测试工作的通知",
-   "url": "https://www.nuc.edu.cn/info/1014/48823.htm",
-   "date": "2026-03-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:09.751Z",
-   "unit": "教务"
-  },
-  {
    "id": "9439f139981b160c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -68,7 +53,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:09.751Z",
+   "firstSeenAt": "2026-12-15T05:12:05.763Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f7aa937ef784ba31",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "nuc",
+   "title": "2026年上半年申请认定高等学校教师资格人员教育教学能力测试工作的通知",
+   "url": "https://www.nuc.edu.cn/info/1014/48823.htm",
+   "date": "2026-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:05.763Z",
+   "unit": "教务",
+   "deadline": "2025-03-09"
+  },
+  {
+   "id": "71e8e3957fc010f3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "nuc",
+   "title": "关于2025-2026学年教学考察春季学期相关工作安排的通知",
+   "url": "https://www.nuc.edu.cn/info/1014/48663.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T12:30:16.754Z",
    "unit": "教务"
   }
  ]

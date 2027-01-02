@@ -3,13 +3,23 @@
  "name": "哈尔滨剑桥学院",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2027-01-02T07:11:33.299Z",
- "total": 14,
+ "generatedAt": "2027-01-02T07:14:05.290Z",
+ "total": 16,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 14
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "国际文化教育学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "transport-tzgg",
+   "sourceName": "汽车与机电工程学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -22,20 +32,24 @@
    "count": 14
   },
   {
-   "id": "工商管理学院",
-   "name": "工商管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "国际文化教育学院",
    "name": "国际文化教育学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "国际文化教育学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "汽车与机电工程学院",
    "name": "汽车与机电工程学院",
+   "sources": [
+    "汽车与机电工程学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "工商管理学院",
+   "name": "工商管理学院",
    "sources": [],
    "count": 0
   }
@@ -113,8 +127,24 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:27.975Z",
+   "firstSeenAt": "2026-12-15T05:04:00.341Z",
    "unit": "教务"
+  },
+  {
+   "id": "1075032bad08ded2",
+   "sourceId": "education-tzgg",
+   "sourceName": "国际文化教育学院·通知公告",
+   "school": "4123013303",
+   "title": "选课通知|全球治理课程帮你接轨国际组织、提升AI时代的核心胜任力",
+   "url": "https://mp.weixin.qq.com/s/pflFLuKw6YWn5kiO-QxhdA?color_scheme=light",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-01",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:26.074Z",
+   "unit": "国际文化教育学院"
   },
   {
    "id": "b726d56de7d6a98d",
@@ -128,7 +158,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:27.975Z",
+   "firstSeenAt": "2026-12-15T05:04:00.341Z",
    "unit": "教务"
   },
   {
@@ -143,7 +173,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:27.975Z",
+   "firstSeenAt": "2026-12-15T05:04:00.341Z",
    "unit": "教务"
   },
   {
@@ -158,7 +188,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:27.975Z",
+   "firstSeenAt": "2026-12-15T05:04:00.341Z",
    "unit": "教务"
   },
   {
@@ -173,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:27.975Z",
+   "firstSeenAt": "2026-12-15T05:04:00.341Z",
    "unit": "教务"
   },
   {
@@ -188,7 +218,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:27.975Z",
+   "firstSeenAt": "2026-12-15T05:04:00.341Z",
    "unit": "教务"
   },
   {
@@ -203,7 +233,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:27.975Z",
+   "firstSeenAt": "2026-12-15T05:04:00.341Z",
    "unit": "教务"
   },
   {
@@ -218,8 +248,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:27.975Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:04:00.341Z",
+   "unit": "教务",
+   "deadline": "2025-11-06"
   },
   {
    "id": "c295242f7cd4668f",
@@ -233,7 +264,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:27.975Z",
+   "firstSeenAt": "2026-12-15T05:04:00.341Z",
    "unit": "教务"
   },
   {
@@ -248,8 +279,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:27.975Z",
+   "firstSeenAt": "2026-12-15T05:04:00.341Z",
    "unit": "教务"
+  },
+  {
+   "id": "cfc142c527e2978f",
+   "sourceId": "transport-tzgg",
+   "sourceName": "汽车与机电工程学院·通知公告",
+   "school": "4123013303",
+   "title": "哈尔滨剑桥学院2026届生源信息公示说明",
+   "url": "https://www.hcc.edu.cn/2025/0825/c731a40078/page.htm",
+   "date": "2025-08-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:26.074Z",
+   "unit": "汽车与机电工程学院"
   },
   {
    "id": "8e717cceae7af9f3",

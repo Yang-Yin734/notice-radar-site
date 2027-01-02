@@ -3,16 +3,47 @@
  "name": "梧州学院",
  "province": "广西壮族自治区",
  "city": "梧州市",
- "generatedAt": "2027-01-02T07:11:33.299Z",
- "total": 7,
+ "generatedAt": "2027-01-02T07:16:09.317Z",
+ "total": 38,
  "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 17
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 7
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "宝石与艺术设计学院·通知公告",
+   "count": 9
   }
  ],
  "units": [
+  {
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 17
+  },
+  {
+   "id": "宝石与艺术设计学院",
+   "name": "宝石与艺术设计学院",
+   "sources": [
+    "宝石与艺术设计学院·通知公告"
+   ],
+   "count": 9
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,10 +53,12 @@
    "count": 7
   },
   {
-   "id": "宝石与艺术设计学院",
-   "name": "宝石与艺术设计学院",
-   "sources": [],
-   "count": 0
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "创新创业教育学院",
@@ -34,20 +67,8 @@
    "count": 0
   },
   {
-   "id": "管理学院",
-   "name": "管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
    "sources": [],
    "count": 0
   }
@@ -142,12 +163,101 @@
  },
  "items": [
   {
-   "id": "a8bf7541e7528bd0",
+   "id": "2c9f723d04e6fea5",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4145011354",
+   "title": "外国语学院2026-2027学年第1学期学生转专业名单（转入）公示",
+   "url": "https://wgyxy.gxuwz.edu.cn/info/1045/12381.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "外国语学院申请转专业名单（转入）.xlsx",
+     "url": "https://wgyxy.gxuwz.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1409059325&wbfileid=477A0D6ED1C6E31A60E0C53E2B2F4530"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T10:31:02.185Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "32a42ae4e9082898",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院2026-2027学年第1学期学生转专业名单（转入）公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/15063.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "管理学院申请转专业名单（转入）.xlsx",
+     "url": "https://glxy.gxuwz.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1805957446&wbfileid=0D53B8208DEA9E4AE32A2E3639BED31D"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T04:31:07.937Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "ccb0afd57775f668",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院2026-2027学年第1学期学生转专业名单（转出）公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/14983.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T02:27:53.134Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "e1714984e2de4fa9",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院2026-2027学年第2学期专业选修课网上选课的通知",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/14973.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-16",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T02:28:38.753Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "832ce7c4ce1b20ad",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4145011354",
+   "title": "关于进行2026—2027学年第2学期专业选修课网上选课的通知",
+   "url": "https://wgyxy.gxuwz.edu.cn/info/1045/12311.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-20",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "a489ca1b5d1fc0d1",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4145011354",
-   "title": "关于本科学生进行2026-2027学年第2学期大学体育课程网上选课的通知",
-   "url": "https://jwc.gxuwz.edu.cn/info/1887/7508.htm",
+   "title": "关于开展2026-2027学年第2学期公共选修课选课的通知",
+   "url": "https://jwc.gxuwz.edu.cn/info/1887/7498.htm",
    "date": "2026-12-09",
    "tag": null,
    "category": null,
@@ -157,12 +267,12 @@
    "unit": "教务"
   },
   {
-   "id": "a489ca1b5d1fc0d1",
+   "id": "a8bf7541e7528bd0",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4145011354",
-   "title": "关于开展2026-2027学年第2学期公共选修课选课的通知",
-   "url": "https://jwc.gxuwz.edu.cn/info/1887/7498.htm",
+   "title": "关于本科学生进行2026-2027学年第2学期大学体育课程网上选课的通知",
+   "url": "https://jwc.gxuwz.edu.cn/info/1887/7508.htm",
    "date": "2026-12-09",
    "tag": null,
    "category": null,
@@ -202,6 +312,21 @@
    "unit": "教务"
   },
   {
+   "id": "a96302be624b62d0",
+   "sourceId": "art-tzgg",
+   "sourceName": "宝石与艺术设计学院·通知公告",
+   "school": "4145011354",
+   "title": "宝石与艺术设计学院关于 2026-2027学年全日制普通本科学生转专业工作方案",
+   "url": "https://byxy.gxuwz.edu.cn/info/1085/8605.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "宝石与艺术设计学院"
+  },
+  {
    "id": "36822a2533215580",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -215,6 +340,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:24.506Z",
    "unit": "教务"
+  },
+  {
+   "id": "7c7da12baef14c11",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院2026—2027学年普通本专科学生转专业工作方案",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/2373.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
   },
   {
    "id": "d2126b830a2cad1e",
@@ -232,6 +372,21 @@
    "unit": "教务"
   },
   {
+   "id": "0ebb5eca02cebdd6",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4145011354",
+   "title": "梧州学院外国语学院26-27学年转专业工作方案",
+   "url": "https://wgyxy.gxuwz.edu.cn/info/1045/12141.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "1857e4a2dd196851",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -245,6 +400,358 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:24:24.506Z",
    "unit": "教务"
+  },
+  {
+   "id": "0d5bb6e0429ec2cf",
+   "sourceId": "art-tzgg",
+   "sourceName": "宝石与艺术设计学院·通知公告",
+   "school": "4145011354",
+   "title": "关于确定等高雅琪20名同志为共青团员人选的公示",
+   "url": "https://byxy.gxuwz.edu.cn/info/1085/8565.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "宝石与艺术设计学院"
+  },
+  {
+   "id": "581166da5f594e89",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院2026-2027学年第1学期学分认定公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/2173.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "5c5885f60e0e748b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4145011354",
+   "title": "外国语学院2026–2027学年第2学期学分认定公示",
+   "url": "https://wgyxy.gxuwz.edu.cn/info/1045/12101.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "bdf65fa3e0d40c1f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院关于2026届毕业生毕业资格审核结果的公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/2233.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-23",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "d0f8274f4aa9874d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院关于2026届毕业生学位资格审核结果的公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/1883.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "3e7d4c9fb0a366a7",
+   "sourceId": "art-tzgg",
+   "sourceName": "宝石与艺术设计学院·通知公告",
+   "school": "4145011354",
+   "title": "宝石与艺术设计学院关于2026年9月毕业生毕业资格审核结果的公示",
+   "url": "https://byxy.gxuwz.edu.cn/info/1085/8455.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "宝石与艺术设计学院"
+  },
+  {
+   "id": "c6a6dd4ce6b13411",
+   "sourceId": "art-tzgg",
+   "sourceName": "宝石与艺术设计学院·通知公告",
+   "school": "4145011354",
+   "title": "宝石与艺术设计学院2026年9月拟授予学士学位资格认定结果公示",
+   "url": "https://byxy.gxuwz.edu.cn/info/1085/8465.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "宝石与艺术设计学院"
+  },
+  {
+   "id": "5a07313d4f1ede6b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4145011354",
+   "title": "公示",
+   "url": "https://wgyxy.gxuwz.edu.cn/info/1045/11961.htm",
+   "date": "2026-08-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ffb22b0d73d8265c",
+   "sourceId": "art-tzgg",
+   "sourceName": "宝石与艺术设计学院·通知公告",
+   "school": "4145011354",
+   "title": "宝石与艺术设计学院2026年6月拟授予学士学位资格认定结果公示",
+   "url": "https://byxy.gxuwz.edu.cn/info/1085/8035.htm",
+   "date": "2026-05-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "宝石与艺术设计学院"
+  },
+  {
+   "id": "1c4668c7fe8f000b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院关于2026届毕业生学位资格审核结果的公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/2423.htm",
+   "date": "2026-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-31",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "5adc378aac417136",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院关于2026届毕业生毕业资格审核结果的公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/1963.htm",
+   "date": "2026-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-31",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "e6de4b0441f1eb6f",
+   "sourceId": "art-tzgg",
+   "sourceName": "宝石与艺术设计学院·通知公告",
+   "school": "4145011354",
+   "title": "宝石与艺术设计学院关于2026年6月毕业生毕业资格审核结果的公示",
+   "url": "https://byxy.gxuwz.edu.cn/info/1085/7945.htm",
+   "date": "2026-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-27",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "宝石与艺术设计学院"
+  },
+  {
+   "id": "31dfbeca1f244eff",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院关于给予曾凡菊等2名学生作退学处理的公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/1913.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "e58c94d1b32166a2",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院2025-2026学年第2学期学分认定公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/2113.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "74e6cb71164da3df",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院关于2025-2026学年第1学期学生转专业名单（转入）的公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/2303.htm",
+   "date": "2025-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "9bef395fca723ebc",
+   "sourceId": "art-tzgg",
+   "sourceName": "宝石与艺术设计学院·通知公告",
+   "school": "4145011354",
+   "title": "宝石与艺术设计学院关于2025-2026学年全日制普通本科学生转专业工作方案",
+   "url": "https://byxy.gxuwz.edu.cn/info/1085/5565.htm",
+   "date": "2025-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "宝石与艺术设计学院"
+  },
+  {
+   "id": "1fbef11ac8d668be",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院关于给予梁艺英等2名学生作退学处理的公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/2033.htm",
+   "date": "2025-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "68d62acf779a198c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院关于2025-2026学年第1学期学生转专业名单（转出）的公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/1753.htm",
+   "date": "2025-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "c9b320cd1dbc6a73",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院2025-2026学年第1学期转专业工作方案",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/1923.htm",
+   "date": "2025-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "17d75ff53066481e",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院2025-2026学年第1学期学分认定公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/2353.htm",
+   "date": "2025-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "15618876b72a7577",
+   "sourceId": "art-tzgg",
+   "sourceName": "宝石与艺术设计学院·通知公告",
+   "school": "4145011354",
+   "title": "关于给予阳诗佳、朱巧茵等两名学生退学处理的公示",
+   "url": "https://byxy.gxuwz.edu.cn/info/1085/5465.htm",
+   "date": "2025-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "宝石与艺术设计学院"
+  },
+  {
+   "id": "51bde39a15ed38e4",
+   "sourceId": "art-tzgg",
+   "sourceName": "宝石与艺术设计学院·通知公告",
+   "school": "4145011354",
+   "title": "宝石与艺术设计学院关于2025年下半年本科毕业生毕业资格审查结果的公示",
+   "url": "https://byxy.gxuwz.edu.cn/info/1085/4665.htm",
+   "date": "2025-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "宝石与艺术设计学院"
+  },
+  {
+   "id": "357e72c16a519de9",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4145011354",
+   "title": "管理学院关于2025年9月毕业生毕业资格审核结果的公示",
+   "url": "https://glxy.gxuwz.edu.cn/info/1055/1893.htm",
+   "date": "2025-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-09-26",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:09:22.251Z",
+   "unit": "管理学院"
   }
  ]
 }

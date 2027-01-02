@@ -3,16 +3,34 @@
  "name": "哈尔滨商业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2027-01-02T07:11:33.299Z",
- "total": 4,
+ "generatedAt": "2027-01-02T07:14:03.152Z",
+ "total": 11,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
+  {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [
+    "计算机学院·通知公告"
+   ],
+   "count": 4
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,20 +40,16 @@
    "count": 4
   },
   {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "管理学院",
    "name": "管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 3
   },
   {
-   "id": "计算机学院",
-   "name": "计算机学院",
+   "id": "法学院",
+   "name": "法学院",
    "sources": [],
    "count": 0
   },
@@ -133,7 +147,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:26.199Z",
+   "firstSeenAt": "2026-12-15T05:03:19.645Z",
    "unit": "教务"
   },
   {
@@ -148,8 +162,40 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:26.199Z",
+   "firstSeenAt": "2026-12-15T05:03:19.645Z",
    "unit": "教务"
+  },
+  {
+   "id": "62089ad7de81f178",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4123010240",
+   "title": "哈尔滨商业大学2027年硕士研究生入学考试指南",
+   "url": "https://glxy.hrbcu.edu.cn/info/1109/4671.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "计算机学院·通知公告"
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:12.530Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "d41776999da05815",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4123010240",
+   "title": "哈尔滨商业大学计算机与信息工程学院2027年接收推免生复试工作实施细则",
+   "url": "https://cs.hrbcu.edu.cn/info/1017/11471.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:24:19.581Z",
+   "unit": "计算机学院"
   },
   {
    "id": "b2cb05695c197e08",
@@ -163,8 +209,48 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:26.199Z",
+   "firstSeenAt": "2026-12-15T05:03:19.645Z",
    "unit": "教务"
+  },
+  {
+   "id": "3f9310324b45944f",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4123010240",
+   "title": "计算机与信息工程学院2027届推免研究生科研加分材料公示",
+   "url": "https://cs.hrbcu.edu.cn/info/1017/11421.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "保研加分项材料.zip",
+     "url": "https://cs.hrbcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2073047033&wbfileid=155668116714E73494D9D2EC42BDE979"
+    },
+    {
+     "name": "计算机与信息工程学院2027届推免生科研加分明细表.xls",
+     "url": "https://cs.hrbcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2073047033&wbfileid=D13E78486705CBDE7EDABDC66D6D39C4"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:24:19.581Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "2e30c27ed4ef6f35",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4123010240",
+   "title": "管理学院2027年（入学）推荐优秀应届本科毕业生免试攻读硕士研究生学术和竞赛加分项目公示",
+   "url": "https://glxy.hrbcu.edu.cn/info/1109/4651.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:12.530Z",
+   "unit": "管理学院"
   },
   {
    "id": "ba81039e0c4528a0",
@@ -178,8 +264,54 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:26.199Z",
+   "firstSeenAt": "2026-12-15T05:03:19.645Z",
    "unit": "教务"
+  },
+  {
+   "id": "fd6cfb16ed34aacb",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4123010240",
+   "title": "2026年工商管理学学科“公开招考”博士研究生拟录取名单公示",
+   "url": "https://glxy.hrbcu.edu.cn/info/1109/4251.htm",
+   "date": "2026-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:12.530Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "040f1ad9dca04959",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4123010240",
+   "title": "2026年3月全国计算机等级考试（哈商大考点）报名通知",
+   "url": "https://cs.hrbcu.edu.cn/info/1017/10521.htm",
+   "date": "2026-03-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-03-09",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:24:19.581Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "050f1a6f13f3a235",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4123010240",
+   "title": "哈尔滨商业大学2026年硕士研究生入学考试指南",
+   "url": "https://cs.hrbcu.edu.cn/info/1017/10541.htm",
+   "date": "2025-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:24:19.581Z",
+   "unit": "计算机学院"
   }
  ]
 }

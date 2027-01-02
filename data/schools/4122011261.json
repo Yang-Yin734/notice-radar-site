@@ -3,18 +3,23 @@
  "name": "吉林工商学院",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2027-01-02T07:11:33.299Z",
- "total": 81,
+ "generatedAt": "2027-01-02T07:13:57.039Z",
+ "total": 86,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 9
+   "count": 10
   },
   {
    "sourceId": "ai-tzgg",
    "sourceName": "大数据与人工智能学院·通知公告",
-   "count": 11
+   "count": 12
+  },
+  {
+   "sourceId": "journalism-tzgg",
+   "sourceName": "旅游文化传播学院·通知公告",
+   "count": 10
   },
   {
    "sourceId": "znzbzz-tzgg",
@@ -24,22 +29,17 @@
   {
    "sourceId": "accounting-tzgg",
    "sourceName": "会计与审计学院·通知公告",
-   "count": 11
+   "count": 12
   },
   {
    "sourceId": "jmxy-tzgg",
    "sourceName": "国际经贸学院·通知公告",
-   "count": 10
+   "count": 12
   },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "商学院·通知公告",
    "count": 20
-  },
-  {
-   "sourceId": "journalism-tzgg",
-   "sourceName": "旅游文化传播学院·通知公告",
-   "count": 10
   }
  ],
  "units": [
@@ -57,7 +57,15 @@
    "sources": [
     "大数据与人工智能学院·通知公告"
    ],
-   "count": 11
+   "count": 12
+  },
+  {
+   "id": "国际经贸学院",
+   "name": "国际经贸学院",
+   "sources": [
+    "国际经贸学院·通知公告"
+   ],
+   "count": 12
   },
   {
    "id": "会计与审计学院",
@@ -65,13 +73,13 @@
    "sources": [
     "会计与审计学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
-   "id": "国际经贸学院",
-   "name": "国际经贸学院",
+   "id": "教务",
+   "name": "教务",
    "sources": [
-    "国际经贸学院·通知公告"
+    "教务·通知公告"
    ],
    "count": 10
   },
@@ -90,14 +98,6 @@
     "智能装备制造学院·通知公告"
    ],
    "count": 10
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 9
   }
  ],
  "sourceCatalog": [
@@ -215,7 +215,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:30.464Z",
+   "firstSeenAt": "2026-12-30T04:22:35.987Z",
    "unit": "教务"
   },
   {
@@ -230,7 +230,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-28T08:22:07.283Z",
    "unit": "大数据与人工智能学院"
   },
   {
@@ -245,8 +245,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "firstSeenAt": "2026-12-28T06:21:49.985Z",
    "unit": "教务"
+  },
+  {
+   "id": "8e5bf60c9951d959",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "旅游文化传播学院·通知公告",
+   "school": "4122011261",
+   "title": "旅游文化传播学院2026-2027学年第一学期重修考试安排",
+   "url": "https://lyxy.jlbtc.edu.cn/info/1211/14051.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T08:23:32.101Z",
+   "unit": "旅游文化传播学院"
+  },
+  {
+   "id": "b3db96101d57ef33",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "旅游文化传播学院·通知公告",
+   "school": "4122011261",
+   "title": "旅游文化传播学院2026-2027学年第一学期期末考试安排",
+   "url": "https://lyxy.jlbtc.edu.cn/info/1211/14061.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T08:23:32.101Z",
+   "unit": "旅游文化传播学院"
   },
   {
    "id": "afb69b5beac6ce8d",
@@ -260,7 +290,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T01:42:59.146Z",
+   "firstSeenAt": "2026-12-23T02:23:01.727Z",
    "unit": "智能装备制造学院"
   },
   {
@@ -275,7 +305,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T01:42:59.146Z",
+   "firstSeenAt": "2026-12-23T02:23:01.727Z",
    "unit": "智能装备制造学院"
   },
   {
@@ -290,7 +320,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "大数据与人工智能学院"
   },
   {
@@ -305,7 +335,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "firstSeenAt": "2026-12-15T05:03:57.039Z",
    "unit": "教务"
   },
   {
@@ -320,7 +350,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "firstSeenAt": "2026-12-15T05:03:57.039Z",
    "unit": "教务"
   },
   {
@@ -335,7 +365,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "firstSeenAt": "2026-12-15T05:03:57.039Z",
    "unit": "教务"
   },
   {
@@ -350,7 +380,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "firstSeenAt": "2026-12-15T05:03:57.039Z",
    "unit": "教务"
   },
   {
@@ -365,7 +395,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "会计与审计学院"
   },
   {
@@ -380,7 +410,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "firstSeenAt": "2026-12-15T05:03:57.039Z",
    "unit": "教务"
   },
   {
@@ -395,7 +425,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-21T08:22:25.958Z",
    "unit": "国际经贸学院"
   },
   {
@@ -416,7 +446,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
   },
   {
@@ -431,7 +461,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-21T08:22:25.958Z",
    "unit": "国际经贸学院"
   },
   {
@@ -446,7 +476,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "firstSeenAt": "2026-12-15T05:03:57.039Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0a30c0e0133e69a9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122011261",
+   "title": "2026-2027学年第一学期期末考试通知",
+   "url": "https://jwc1.jlbtc.edu.cn/info/1970/13039.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:57.039Z",
    "unit": "教务"
   },
   {
@@ -461,7 +506,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "会计与审计学院"
   },
   {
@@ -476,7 +521,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "会计与审计学院"
   },
   {
@@ -491,23 +536,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "会计与审计学院"
-  },
-  {
-   "id": "ba0640617577bbc2",
-   "sourceId": "jmxy-tzgg",
-   "sourceName": "国际经贸学院·通知公告",
-   "school": "4122011261",
-   "title": "关于2026年国际经济与贸易专业（辅修）学士学位报名的通知",
-   "url": "https://jmxy.jlbtc.edu.cn/info/1096/12890.htm",
-   "date": "2026-09-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
-   "unit": "国际经贸学院"
   },
   {
    "id": "4698b8b92c505d96",
@@ -521,8 +551,24 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "国际经贸学院"
+  },
+  {
+   "id": "ba0640617577bbc2",
+   "sourceId": "jmxy-tzgg",
+   "sourceName": "国际经贸学院·通知公告",
+   "school": "4122011261",
+   "title": "关于2026年国际经济与贸易专业（辅修）学士学位报名的通知",
+   "url": "https://jmxy.jlbtc.edu.cn/info/1096/12890.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
+   "unit": "国际经贸学院",
+   "deadline": "2026-10-12"
   },
   {
    "id": "689e3bfe4fe8c190",
@@ -536,7 +582,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T08:22:19.394Z",
    "unit": "会计与审计学院"
   },
   {
@@ -561,8 +607,23 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
+  },
+  {
+   "id": "47f38a2956b525d3",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计与审计学院·通知公告",
+   "school": "4122011261",
+   "title": "关于确定李佳灿等47名同志为入党积极分子的公示",
+   "url": "https://kjxy.jlbtc.edu.cn/info/1402/32002.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
+   "unit": "会计与审计学院"
   },
   {
    "id": "8aaad6b186ff67d4",
@@ -590,23 +651,8 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
-  },
-  {
-   "id": "47f38a2956b525d3",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计与审计学院·通知公告",
-   "school": "4122011261",
-   "title": "关于确定李佳灿等47名同志为入党积极分子的公示",
-   "url": "https://kjxy.jlbtc.edu.cn/info/1402/32002.htm",
-   "date": "2026-09-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
-   "unit": "会计与审计学院"
   },
   {
    "id": "a50716896463b83a",
@@ -620,22 +666,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
-   "unit": "会计与审计学院"
-  },
-  {
-   "id": "960ca5867e9796ac",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计与审计学院·通知公告",
-   "school": "4122011261",
-   "title": "2026年国家奖学金拟推荐学生名单公示",
-   "url": "https://kjxy.jlbtc.edu.cn/info/1402/31972.htm",
-   "date": "2026-09-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "会计与审计学院"
   },
   {
@@ -650,8 +681,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "会计与审计学院"
+  },
+  {
+   "id": "960ca5867e9796ac",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计与审计学院·通知公告",
+   "school": "4122011261",
+   "title": "2026年国家奖学金拟推荐学生名单公示",
+   "url": "https://kjxy.jlbtc.edu.cn/info/1402/31972.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
+   "unit": "会计与审计学院"
+  },
+  {
+   "id": "297fe96ed0f21841",
+   "sourceId": "znzbzz-tzgg",
+   "sourceName": "智能装备制造学院·通知公告",
+   "school": "4122011261",
+   "title": "智能装备制造学院2026-2027-1学期补考安排",
+   "url": "https://znzbzz.jlbtc.edu.cn/info/1529/23703.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
+   "unit": "智能装备制造学院"
   },
   {
    "id": "6b68f193b73432ac",
@@ -665,7 +726,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "大数据与人工智能学院"
   },
   {
@@ -680,23 +741,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "大数据与人工智能学院"
   },
   {
-   "id": "297fe96ed0f21841",
-   "sourceId": "znzbzz-tzgg",
-   "sourceName": "智能装备制造学院·通知公告",
+   "id": "32daf695c7ecaddd",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "旅游文化传播学院·通知公告",
    "school": "4122011261",
-   "title": "智能装备制造学院2026-2027-1学期补考安排",
-   "url": "https://znzbzz.jlbtc.edu.cn/info/1529/23703.htm",
-   "date": "2026-09-09",
+   "title": "2026-2027学年第一学期补考通知",
+   "url": "https://lyxy.jlbtc.edu.cn/info/1211/13911.htm",
+   "date": "2026-09-08",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T01:42:59.146Z",
-   "unit": "智能装备制造学院"
+   "firstSeenAt": "2026-12-29T08:23:32.101Z",
+   "unit": "旅游文化传播学院"
+  },
+  {
+   "id": "51b74db7a3fd3407",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "旅游文化传播学院·通知公告",
+   "school": "4122011261",
+   "title": "旅游文化传播学院2026大学英语分级考试安排信息",
+   "url": "https://lyxy.jlbtc.edu.cn/info/1211/13901.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T08:23:32.101Z",
+   "unit": "旅游文化传播学院"
   },
   {
    "id": "783d9bbde6feaabf",
@@ -710,7 +786,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
   },
   {
@@ -725,7 +801,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T01:42:59.146Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "智能装备制造学院"
   },
   {
@@ -740,7 +816,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T01:42:59.146Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "智能装备制造学院"
   },
   {
@@ -755,7 +831,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "大数据与人工智能学院"
   },
   {
@@ -770,7 +846,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "大数据与人工智能学院"
   },
   {
@@ -785,7 +861,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "国际经贸学院"
   },
   {
@@ -806,7 +882,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T01:42:59.146Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "智能装备制造学院"
   },
   {
@@ -821,7 +897,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "国际经贸学院"
   },
   {
@@ -836,7 +912,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "会计与审计学院"
   },
   {
@@ -851,8 +927,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
+  },
+  {
+   "id": "932c941904a3c57e",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计与审计学院·通知公告",
+   "school": "4122011261",
+   "title": "关于拟将郑心滢等22名同志转为中共正式党员的公示",
+   "url": "https://kjxy.jlbtc.edu.cn/info/1402/24282.htm",
+   "date": "2026-06-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
+   "unit": "会计与审计学院"
   },
   {
    "id": "3c517342ba578bfa",
@@ -866,7 +957,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
   },
   {
@@ -881,7 +972,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
   },
   {
@@ -902,7 +993,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
   },
   {
@@ -917,7 +1008,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T01:42:59.146Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "智能装备制造学院"
   },
   {
@@ -932,7 +1023,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "firstSeenAt": "2026-12-15T05:03:57.039Z",
    "unit": "教务"
   },
   {
@@ -953,7 +1044,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
   },
   {
@@ -968,8 +1059,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "国际经贸学院"
+  },
+  {
+   "id": "2b474ad936dcbe54",
+   "sourceId": "ai-tzgg",
+   "sourceName": "大数据与人工智能学院·通知公告",
+   "school": "4122011261",
+   "title": "2025-2026学年第二学期重修的通知",
+   "url": "https://gxy2.jlbtc.edu.cn/info/1529/18182.htm",
+   "date": "2026-03-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
+   "unit": "大数据与人工智能学院"
   },
   {
    "id": "4bda94c4e2f55af7",
@@ -993,23 +1099,8 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
-  },
-  {
-   "id": "2b474ad936dcbe54",
-   "sourceId": "ai-tzgg",
-   "sourceName": "大数据与人工智能学院·通知公告",
-   "school": "4122011261",
-   "title": "2025-2026学年第二学期重修的通知",
-   "url": "https://gxy2.jlbtc.edu.cn/info/1529/18182.htm",
-   "date": "2026-03-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
-   "unit": "大数据与人工智能学院"
   },
   {
    "id": "4f07d37c2435ef29",
@@ -1023,7 +1114,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "国际经贸学院"
   },
   {
@@ -1038,7 +1129,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "国际经贸学院"
   },
   {
@@ -1059,7 +1150,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
   },
   {
@@ -1074,7 +1165,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "大数据与人工智能学院"
   },
   {
@@ -1089,22 +1180,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T01:42:59.146Z",
-   "unit": "智能装备制造学院"
-  },
-  {
-   "id": "f40231cc40ef2cfc",
-   "sourceId": "znzbzz-tzgg",
-   "sourceName": "智能装备制造学院·通知公告",
-   "school": "4122011261",
-   "title": "智能装备制造学院 2025-2026学年第一学期期末考试安排",
-   "url": "https://znzbzz.jlbtc.edu.cn/info/1529/18153.htm",
-   "date": "2025-12-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T01:42:59.146Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "智能装备制造学院"
   },
   {
@@ -1119,7 +1195,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T01:42:59.146Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
+   "unit": "智能装备制造学院"
+  },
+  {
+   "id": "f40231cc40ef2cfc",
+   "sourceId": "znzbzz-tzgg",
+   "sourceName": "智能装备制造学院·通知公告",
+   "school": "4122011261",
+   "title": "智能装备制造学院 2025-2026学年第一学期期末考试安排",
+   "url": "https://znzbzz.jlbtc.edu.cn/info/1529/18153.htm",
+   "date": "2025-12-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "智能装备制造学院"
   },
   {
@@ -1134,7 +1225,52 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
+   "unit": "国际经贸学院"
+  },
+  {
+   "id": "d777d68a825b9cfd",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "旅游文化传播学院·通知公告",
+   "school": "4122011261",
+   "title": "关于旅游文化传播学院2025年专业技术岗位分级推荐结果的公示",
+   "url": "https://lyxy.jlbtc.edu.cn/info/1211/10951.htm",
+   "date": "2025-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T08:23:32.101Z",
+   "unit": "旅游文化传播学院"
+  },
+  {
+   "id": "7ffc9f4002feaef4",
+   "sourceId": "jmxy-tzgg",
+   "sourceName": "国际经贸学院·通知公告",
+   "school": "4122011261",
+   "title": "关于经贸学院2025-2026学年国家助学金、2024-2025学年国家励志奖学金、 省政府奖学金获得者公示",
+   "url": "https://jmxy.jlbtc.edu.cn/info/1096/10940.htm",
+   "date": "2025-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
+   "unit": "国际经贸学院"
+  },
+  {
+   "id": "138c8a96aded448f",
+   "sourceId": "jmxy-tzgg",
+   "sourceName": "国际经贸学院·通知公告",
+   "school": "4122011261",
+   "title": "关于经贸学院2024-2025学年度国家奖学金的公示",
+   "url": "https://jmxy.jlbtc.edu.cn/info/1096/10730.htm",
+   "date": "2025-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "国际经贸学院"
   },
   {
@@ -1149,7 +1285,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "大数据与人工智能学院"
   },
   {
@@ -1174,7 +1310,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
   },
   {
@@ -1189,23 +1325,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "大数据与人工智能学院"
-  },
-  {
-   "id": "e26419643ec9c5a5",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4122011261",
-   "title": "关于发布“智能营销”微专业招生报名的通知",
-   "url": "https://gsgl.jlbtc.edu.cn/info/1101/30121.htm",
-   "date": "2025-09-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
-   "unit": "商学院"
   },
   {
    "id": "794ffccb778a6fbf",
@@ -1219,8 +1340,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
-   "unit": "商学院"
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
+   "unit": "商学院",
+   "deadline": "2025-12-15"
   },
   {
    "id": "90503aa5b1837d6c",
@@ -1234,7 +1356,54 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
+   "unit": "商学院",
+   "deadline": "2025-12-15"
+  },
+  {
+   "id": "e26419643ec9c5a5",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4122011261",
+   "title": "关于发布“智能营销”微专业招生报名的通知",
+   "url": "https://gsgl.jlbtc.edu.cn/info/1101/30121.htm",
+   "date": "2025-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
+   "unit": "商学院",
+   "deadline": "2025-12-15"
+  },
+  {
+   "id": "426ea9f2d1e68290",
+   "sourceId": "ai-tzgg",
+   "sourceName": "大数据与人工智能学院·通知公告",
+   "school": "4122011261",
+   "title": "2025级新生大学英语分级考试安排",
+   "url": "https://gxy2.jlbtc.edu.cn/info/1529/16472.htm",
+   "date": "2025-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
+   "unit": "大数据与人工智能学院"
+  },
+  {
+   "id": "5132e3465002fc3a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4122011261",
+   "title": "商学院 2025级四年制本科大学英语分级考试安排信息",
+   "url": "https://gsgl.jlbtc.edu.cn/info/1101/30541.htm",
+   "date": "2025-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
   },
   {
@@ -1249,37 +1418,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "商学院"
   },
   {
-   "id": "5132e3465002fc3a",
-   "sourceId": "sem-tzgg",
-   "sourceName": "商学院·通知公告",
-   "school": "4122011261",
-   "title": "商学院 2025级四年制本科大学英语分级考试安排信息",
-   "url": "https://gsgl.jlbtc.edu.cn/info/1101/30541.htm",
-   "date": "2025-09-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
-   "unit": "商学院"
-  },
-  {
-   "id": "426ea9f2d1e68290",
+   "id": "f9ef3487e6b760e1",
    "sourceId": "ai-tzgg",
    "sourceName": "大数据与人工智能学院·通知公告",
    "school": "4122011261",
-   "title": "2025级新生大学英语分级考试安排",
-   "url": "https://gxy2.jlbtc.edu.cn/info/1529/16472.htm",
+   "title": "2025信息与智能科学导论、Python程序设计基础上机补考",
+   "url": "https://gxy2.jlbtc.edu.cn/info/1529/16442.htm",
    "date": "2025-09-01",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "firstSeenAt": "2026-12-15T05:03:00.465Z",
    "unit": "大数据与人工智能学院"
   },
   {
@@ -1328,87 +1482,12 @@
    "unit": "商学院"
   },
   {
-   "id": "5102cff6ea61ab21",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计与审计学院·通知公告",
-   "school": "4122011261",
-   "title": "公示专区",
-   "url": "https://kjxy.jlbtc.edu.cn/kcjs/gszq.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
-   "unit": "会计与审计学院"
-  },
-  {
-   "id": "b3db96101d57ef33",
+   "id": "05b6fbb66437f666",
    "sourceId": "journalism-tzgg",
    "sourceName": "旅游文化传播学院·通知公告",
    "school": "4122011261",
-   "title": "旅游文化传播学院2026-2027学年第一学期期末考试安排",
-   "url": "https://lyxy.jlbtc.edu.cn/info/1211/14061.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
-   "unit": "旅游文化传播学院"
-  },
-  {
-   "id": "8e5bf60c9951d959",
-   "sourceId": "journalism-tzgg",
-   "sourceName": "旅游文化传播学院·通知公告",
-   "school": "4122011261",
-   "title": "旅游文化传播学院2026-2027学年第一学期重修考试安排",
-   "url": "https://lyxy.jlbtc.edu.cn/info/1211/14051.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
-   "unit": "旅游文化传播学院"
-  },
-  {
-   "id": "32daf695c7ecaddd",
-   "sourceId": "journalism-tzgg",
-   "sourceName": "旅游文化传播学院·通知公告",
-   "school": "4122011261",
-   "title": "2026-2027学年第一学期补考通知",
-   "url": "https://lyxy.jlbtc.edu.cn/info/1211/13911.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
-   "unit": "旅游文化传播学院"
-  },
-  {
-   "id": "51b74db7a3fd3407",
-   "sourceId": "journalism-tzgg",
-   "sourceName": "旅游文化传播学院·通知公告",
-   "school": "4122011261",
-   "title": "旅游文化传播学院2026大学英语分级考试安排信息",
-   "url": "https://lyxy.jlbtc.edu.cn/info/1211/13901.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
-   "unit": "旅游文化传播学院"
-  },
-  {
-   "id": "d777d68a825b9cfd",
-   "sourceId": "journalism-tzgg",
-   "sourceName": "旅游文化传播学院·通知公告",
-   "school": "4122011261",
-   "title": "关于旅游文化传播学院2025年专业技术岗位分级推荐结果的公示",
-   "url": "https://lyxy.jlbtc.edu.cn/info/1211/10951.htm",
+   "title": "关于举办第十九届全国高校商业精英挑战赛文旅与会展创新创业实践竞赛的通知",
+   "url": "https://lyxy.jlbtc.edu.cn/info/1211/9451.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -1433,17 +1512,32 @@
    "unit": "旅游文化传播学院"
   },
   {
-   "id": "05b6fbb66437f666",
-   "sourceId": "journalism-tzgg",
-   "sourceName": "旅游文化传播学院·通知公告",
+   "id": "5102cff6ea61ab21",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计与审计学院·通知公告",
    "school": "4122011261",
-   "title": "关于举办第十九届全国高校商业精英挑战赛文旅与会展创新创业实践竞赛的通知",
-   "url": "https://lyxy.jlbtc.edu.cn/info/1211/9451.htm",
+   "title": "公示专区",
+   "url": "https://kjxy.jlbtc.edu.cn/kcjs/gszq.htm",
    "date": null,
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:03:26.559Z",
+   "unit": "会计与审计学院"
+  },
+  {
+   "id": "8940fdc7f901eb80",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "旅游文化传播学院·通知公告",
+   "school": "4122011261",
+   "title": "旅游烹饪学院 2023-2024学年第二学期补考通知",
+   "url": "https://lyxy.jlbtc.edu.cn/info/1211/2491.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
    "firstSeenAt": "2026-12-30T23:03:26.559Z",
    "unit": "旅游文化传播学院"
   },
@@ -1469,21 +1563,6 @@
    "school": "4122011261",
    "title": "旅游烹饪学院2023-2024学年下学期重修考试通知",
    "url": "https://lyxy.jlbtc.edu.cn/info/1211/2471.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T23:03:26.559Z",
-   "unit": "旅游文化传播学院"
-  },
-  {
-   "id": "8940fdc7f901eb80",
-   "sourceId": "journalism-tzgg",
-   "sourceName": "旅游文化传播学院·通知公告",
-   "school": "4122011261",
-   "title": "旅游烹饪学院 2023-2024学年第二学期补考通知",
-   "url": "https://lyxy.jlbtc.edu.cn/info/1211/2491.htm",
    "date": null,
    "tag": null,
    "category": null,

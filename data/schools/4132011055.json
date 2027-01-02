@@ -3,18 +3,18 @@
  "name": "常州工学院",
  "province": "江苏省",
  "city": "常州市",
- "generatedAt": "2027-01-02T07:11:33.299Z",
- "total": 9,
+ "generatedAt": "2027-01-02T07:14:14.867Z",
+ "total": 17,
  "bySource": [
   {
    "sourceId": "aero-tzgg",
    "sourceName": "航空与飞行学院·通知公告",
-   "count": 2
+   "count": 3
   },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 1
+   "count": 6
   },
   {
    "sourceId": "foreign-tzgg",
@@ -29,22 +29,30 @@
   {
    "sourceId": "info-tzgg",
    "sourceName": "电气信息工程学院·通知公告",
-   "count": 2
+   "count": 3
   },
   {
    "sourceId": "art-tzgg",
    "sourceName": "艺术与设计学院·通知公告",
-   "count": 1
+   "count": 2
   }
  ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "电气信息工程学院",
    "name": "电气信息工程学院",
    "sources": [
     "电气信息工程学院·通知公告"
    ],
-   "count": 2
+   "count": 3
   },
   {
    "id": "航空与飞行学院",
@@ -52,7 +60,7 @@
    "sources": [
     "航空与飞行学院·通知公告"
    ],
-   "count": 2
+   "count": 3
   },
   {
    "id": "外国语学院",
@@ -63,26 +71,18 @@
    "count": 2
   },
   {
-   "id": "化工与材料学院",
-   "name": "化工与材料学院",
-   "sources": [
-    "化工与材料学院·通知公告"
-   ],
-   "count": 1
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 1
-  },
-  {
    "id": "艺术与设计学院",
    "name": "艺术与设计学院",
    "sources": [
     "艺术与设计学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "化工与材料学院",
+   "name": "化工与材料学院",
+   "sources": [
+    "化工与材料学院·通知公告"
    ],
    "count": 1
   },
@@ -208,7 +208,99 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T03:43:04.304Z",
+   "firstSeenAt": "2026-12-25T04:22:35.411Z",
+   "unit": "航空与飞行学院"
+  },
+  {
+   "id": "ef8c653782997ec0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011055",
+   "title": "关于2026年新增学士学位授权专业审核结果的公示",
+   "url": "https://www.czu.cn/2026/1223/c6a181922/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T10:23:31.641Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1be955b3811c119d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011055",
+   "title": "关于做好2027年上半年全国计算机等级考试报名工作的通知",
+   "url": "https://www.czu.cn/2026/1223/c6a181891/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-23T02:23:57.325Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d69211b681704041",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011055",
+   "title": "关于2026年专业学位硕士研究生指导教师、行业（企业）指导教师增列结果的公示",
+   "url": "https://www.czu.cn/2026/1222/c6a181871/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T10:23:04.952Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8b6761ea7bab4235",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011055",
+   "title": "关于做好《学位授予点建设年度报告（2026年）》编制工作的通知",
+   "url": "https://www.czu.cn/2026/1218/c6a181558/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-18T02:23:18.355Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4f2fd972af6c57ca",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011055",
+   "title": "2027年春季上海外语口译证书考试报名通知",
+   "url": "https://www.czu.cn/2026/1215/c6a181350/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-20",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:03:56.061Z",
+   "unit": "教务"
+  },
+  {
+   "id": "96a23390526fc07d",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空与飞行学院·通知公告",
+   "school": "4132011055",
+   "title": "航空与飞行学院 2026-2027学年第二学期开课选用教材公示",
+   "url": "https://hfxy.czu.cn/2026/1211/c9644a181174/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:04:45.782Z",
    "unit": "航空与飞行学院"
   },
   {
@@ -238,7 +330,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T03:43:04.304Z",
+   "firstSeenAt": "2026-12-15T05:04:45.782Z",
    "unit": "航空与飞行学院"
   },
   {
@@ -253,7 +345,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T03:43:04.304Z",
+   "firstSeenAt": "2026-12-15T05:04:45.782Z",
    "unit": "外国语学院"
   },
   {
@@ -268,7 +360,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T03:43:04.304Z",
+   "firstSeenAt": "2026-12-15T05:04:45.782Z",
    "unit": "化工与材料学院"
   },
   {
@@ -283,7 +375,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T03:43:04.304Z",
+   "firstSeenAt": "2026-12-15T05:04:45.782Z",
    "unit": "电气信息工程学院"
   },
   {
@@ -298,7 +390,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T03:43:04.304Z",
+   "firstSeenAt": "2026-12-15T05:04:45.782Z",
    "unit": "电气信息工程学院"
   },
   {
@@ -313,7 +405,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T03:43:04.304Z",
+   "firstSeenAt": "2026-12-15T05:04:45.782Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "cb5ccbad18644e98",
+   "sourceId": "info-tzgg",
+   "sourceName": "电气信息工程学院·通知公告",
+   "school": "4132011055",
+   "title": "关于调整电气信息工程学院学士学位评定分委员会的通知",
+   "url": "https://dqxy.czu.cn/2026/0616/c6200a175391/page.htm",
+   "date": "2026-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:04:45.782Z",
+   "unit": "电气信息工程学院"
+  },
+  {
+   "id": "551b7b418b6185fb",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4132011055",
+   "title": "艺术与设计学院本科生转专业选拔考核实施方案",
+   "url": "https://ysxy.czu.cn/2025/1031/c10051a166570/page.htm",
+   "date": "2025-10-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T06:23:34.631Z",
    "unit": "艺术与设计学院"
   },
   {
