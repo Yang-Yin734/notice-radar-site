@@ -3,7 +3,7 @@
  "name": "沈阳航空航天大学",
  "province": "辽宁省",
  "city": "沈阳市",
- "generatedAt": "2027-01-01T18:38:40.556Z",
+ "generatedAt": "2027-01-02T00:13:44.691Z",
  "total": 63,
  "bySource": [
   {
@@ -147,59 +147,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2027-01-01T01:43:03.466Z",
-   "lastSuccessAt": "2027-01-01T01:43:03.466Z",
+   "checkedAt": "2027-01-02T00:13:30.290Z",
+   "lastSuccessAt": "2027-01-02T00:13:30.290Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "chem-tzgg": {
    "name": "自动化学院·通知公告",
-   "checkedAt": "2027-01-01T01:43:01.399Z",
-   "lastSuccessAt": "2027-01-01T01:43:01.399Z",
+   "checkedAt": "2027-01-02T00:13:28.713Z",
+   "lastSuccessAt": "2027-01-02T00:13:28.713Z",
    "outcome": "ok",
    "status": 200,
    "items": 39
   },
   "aero-tzgg": {
    "name": "民用航空学院·通知公告",
-   "checkedAt": "2027-01-01T01:43:01.399Z",
+   "checkedAt": "2027-01-02T00:13:28.713Z",
    "lastSuccessAt": "2027-01-01T01:43:01.399Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 23
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "fdj-tzgg": {
    "name": "航空发动机学院·通知公告",
-   "checkedAt": "2027-01-01T01:43:01.399Z",
-   "lastSuccessAt": "2027-01-01T01:43:01.399Z",
+   "checkedAt": "2027-01-02T00:13:28.713Z",
+   "lastSuccessAt": "2027-01-02T00:13:28.713Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2027-01-01T01:43:01.399Z",
-   "lastSuccessAt": "2027-01-01T01:43:01.399Z",
+   "checkedAt": "2027-01-02T00:13:28.713Z",
+   "lastSuccessAt": "2027-01-02T00:13:28.713Z",
    "outcome": "ok",
    "status": 200,
    "items": 22
   },
   "ee-tzgg": {
    "name": "电子信息工程学院·通知公告",
-   "checkedAt": "2027-01-01T01:43:01.399Z",
+   "checkedAt": "2027-01-02T00:13:28.713Z",
    "lastSuccessAt": "2027-01-01T01:43:01.399Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 24
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "fae-tzgg": {
    "name": "航空宇航学院·通知公告",
-   "checkedAt": "2027-01-01T01:43:01.399Z",
+   "checkedAt": "2027-01-02T00:13:28.713Z",
    "lastSuccessAt": "2027-01-01T01:43:01.399Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 22
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -279,21 +279,6 @@
    "unit": "航空宇航学院"
   },
   {
-   "id": "a1860adcf6da3ff3",
-   "sourceId": "fdj-tzgg",
-   "sourceName": "航空发动机学院·通知公告",
-   "school": "4121010143",
-   "title": "沈阳航空航天大学2027年全国硕士研究生招生考试自命题初试科目考试大纲〔820-工程热力学〕",
-   "url": "https://fdj.sau.edu.cn/info/1085/1322.htm",
-   "date": "2026-09-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:31:56.352Z",
-   "unit": "航空发动机学院"
-  },
-  {
    "id": "b0faf73989a45baf",
    "sourceId": "chem-tzgg",
    "sourceName": "自动化学院·通知公告",
@@ -322,6 +307,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:31:56.352Z",
    "unit": "自动化学院"
+  },
+  {
+   "id": "a1860adcf6da3ff3",
+   "sourceId": "fdj-tzgg",
+   "sourceName": "航空发动机学院·通知公告",
+   "school": "4121010143",
+   "title": "沈阳航空航天大学2027年全国硕士研究生招生考试自命题初试科目考试大纲〔820-工程热力学〕",
+   "url": "https://fdj.sau.edu.cn/info/1085/1322.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:31:56.352Z",
+   "unit": "航空发动机学院"
   },
   {
    "id": "2500f2ff8ffefa16",
@@ -414,21 +414,6 @@
    "unit": "教务"
   },
   {
-   "id": "b2d66841412638e6",
-   "sourceId": "fae-tzgg",
-   "sourceName": "航空宇航学院·通知公告",
-   "school": "4121010143",
-   "title": "航空宇航学院学院2027年推荐优秀应届本科毕业生免试攻读研究生招生录取综合考核实施细则",
-   "url": "https://fae.sau.edu.cn/info/1036/1662.htm",
-   "date": "2026-09-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:31:56.352Z",
-   "unit": "航空宇航学院"
-  },
-  {
    "id": "e59a5d3ca9cedd6b",
    "sourceId": "fdj-tzgg",
    "sourceName": "航空发动机学院·通知公告",
@@ -457,6 +442,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:31:56.352Z",
    "unit": "电子信息工程学院"
+  },
+  {
+   "id": "b2d66841412638e6",
+   "sourceId": "fae-tzgg",
+   "sourceName": "航空宇航学院·通知公告",
+   "school": "4121010143",
+   "title": "航空宇航学院学院2027年推荐优秀应届本科毕业生免试攻读研究生招生录取综合考核实施细则",
+   "url": "https://fae.sau.edu.cn/info/1036/1662.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.352Z",
+   "unit": "航空宇航学院"
   },
   {
    "id": "d9872351530a9b7c",
@@ -609,43 +609,12 @@
    "unit": "自动化学院"
   },
   {
-   "id": "342b824a75681964",
-   "sourceId": "chem-tzgg",
-   "sourceName": "自动化学院·通知公告",
-   "school": "4121010143",
-   "title": "关于公布2025年度高校基本科研项目拟立项的通知",
-   "url": "https://accc.sau.edu.cn/info/1043/1205.htm",
-   "date": "2025-07-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:31:56.352Z",
-   "unit": "自动化学院"
-  },
-  {
    "id": "83197b354e3f82e2",
    "sourceId": "chem-tzgg",
    "sourceName": "自动化学院·通知公告",
    "school": "4121010143",
    "title": "关于征集2025年度以我校为第一完成单位拟申报专利奖优秀专利项目的通知",
    "url": "https://accc.sau.edu.cn/info/1043/1207.htm",
-   "date": "2025-07-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:31:56.352Z",
-   "unit": "自动化学院",
-   "deadline": "2024-12-31"
-  },
-  {
-   "id": "8c831ebf326cb9da",
-   "sourceId": "chem-tzgg",
-   "sourceName": "自动化学院·通知公告",
-   "school": "4121010143",
-   "title": "关于2025年全省决策咨询和新型智库委托研究课题校内评审结果公示的通知",
-   "url": "https://accc.sau.edu.cn/info/1043/1203.htm",
    "date": "2025-07-15",
    "tag": null,
    "category": null,
@@ -667,8 +636,37 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:31:56.352Z",
-   "unit": "自动化学院",
-   "deadline": "2025-06-29"
+   "unit": "自动化学院"
+  },
+  {
+   "id": "342b824a75681964",
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "4121010143",
+   "title": "关于公布2025年度高校基本科研项目拟立项的通知",
+   "url": "https://accc.sau.edu.cn/info/1043/1205.htm",
+   "date": "2025-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.352Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "8c831ebf326cb9da",
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "4121010143",
+   "title": "关于2025年全省决策咨询和新型智库委托研究课题校内评审结果公示的通知",
+   "url": "https://accc.sau.edu.cn/info/1043/1203.htm",
+   "date": "2025-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.352Z",
+   "unit": "自动化学院"
   },
   {
    "id": "254ae56d99792245",
@@ -941,21 +939,6 @@
    "unit": "民用航空学院"
   },
   {
-   "id": "0db4f27270f584ad",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4121010143",
-   "title": "通知公告",
-   "url": "https://wgyxy.sau.edu.cn/index/tzgg.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:31:56.352Z",
-   "unit": "外国语学院"
-  },
-  {
    "id": "2d0680b67937cb40",
    "sourceId": "aero-tzgg",
    "sourceName": "民用航空学院·通知公告",
@@ -969,36 +952,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:31:56.352Z",
    "unit": "民用航空学院"
-  },
-  {
-   "id": "34c1a86b4e1b9945",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子信息工程学院·通知公告",
-   "school": "4121010143",
-   "title": "通知公告",
-   "url": "https://dzx.sau.edu.cn/index/tzgg.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:31:56.352Z",
-   "unit": "电子信息工程学院"
-  },
-  {
-   "id": "35f8ea27269b05a3",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子信息工程学院·通知公告",
-   "school": "4121010143",
-   "title": "竞赛通知|2026年沈阳航空航天大学全国大学生智能车竞赛校赛暨省赛选拔赛",
-   "url": "https://mp.weixin.qq.com/s/Z2Cgy8ZhJ9el87d91AitEA",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:31:56.352Z",
-   "unit": "电子信息工程学院"
   },
   {
    "id": "4015f09a4a4d057f",
@@ -1016,66 +969,6 @@
    "unit": "民用航空学院"
   },
   {
-   "id": "64d38602c463d135",
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子信息工程学院·通知公告",
-   "school": "4121010143",
-   "title": "关于举办2025年沈阳航空航天大学电子设计大赛暨辽宁省“TI杯”大学生电子设计竞赛校内选拔赛的通知",
-   "url": "https://mp.weixin.qq.com/s/PAoqXmDyATIXdQTmrjdpAw",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:31:56.352Z",
-   "unit": "电子信息工程学院"
-  },
-  {
-   "id": "7feafc75e0bfcb6e",
-   "sourceId": "fae-tzgg",
-   "sourceName": "航空宇航学院·通知公告",
-   "school": "4121010143",
-   "title": "竞赛通知｜第八届辽宁省研究生飞行器设计创新竞赛",
-   "url": "https://mp.weixin.qq.com/s/NgqwWczrAn-rbcL1jw0YdA",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:31:56.352Z",
-   "unit": "航空宇航学院"
-  },
-  {
-   "id": "adecc8bd6db41c33",
-   "sourceId": "fae-tzgg",
-   "sourceName": "航空宇航学院·通知公告",
-   "school": "4121010143",
-   "title": "科技竞赛 | 2025沈阳航空航天大学“创新杯”未来飞行器设计大赛成功举办",
-   "url": "https://mp.weixin.qq.com/s/YCRC-eyiPfICeVRLAZZZHQ",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:31:56.352Z",
-   "unit": "航空宇航学院"
-  },
-  {
-   "id": "b023e80ee3d7a240",
-   "sourceId": "fae-tzgg",
-   "sourceName": "航空宇航学院·通知公告",
-   "school": "4121010143",
-   "title": "通知公告",
-   "url": "https://fae.sau.edu.cn/xwdt/tzgg.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:31:56.352Z",
-   "unit": "航空宇航学院"
-  },
-  {
    "id": "b295f9461ff5b325",
    "sourceId": "aero-tzgg",
    "sourceName": "民用航空学院·通知公告",
@@ -1089,21 +982,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:31:56.352Z",
    "unit": "民用航空学院"
-  },
-  {
-   "id": "b75140ac2412669e",
-   "sourceId": "fae-tzgg",
-   "sourceName": "航空宇航学院·通知公告",
-   "school": "4121010143",
-   "title": "招募 | 2025年“推普助力乡村振兴”全国大学生暑期社会实践志愿服务活动",
-   "url": "https://mp.weixin.qq.com/s/tTBsoarWb3NdpCj0Iru2SQ",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:31:56.352Z",
-   "unit": "航空宇航学院"
   },
   {
    "id": "c96e7f47b4dc08ec",
@@ -1136,6 +1014,36 @@
    "unit": "外国语学院"
   },
   {
+   "id": "0db4f27270f584ad",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010143",
+   "title": "通知公告",
+   "url": "https://wgyxy.sau.edu.cn/index/tzgg.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.352Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "34c1a86b4e1b9945",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4121010143",
+   "title": "通知公告",
+   "url": "https://dzx.sau.edu.cn/index/tzgg.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.352Z",
+   "unit": "电子信息工程学院"
+  },
+  {
    "id": "efcb94eeae197852",
    "sourceId": "ee-tzgg",
    "sourceName": "电子信息工程学院·通知公告",
@@ -1149,6 +1057,96 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:31:56.352Z",
    "unit": "电子信息工程学院"
+  },
+  {
+   "id": "35f8ea27269b05a3",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4121010143",
+   "title": "竞赛通知|2026年沈阳航空航天大学全国大学生智能车竞赛校赛暨省赛选拔赛",
+   "url": "https://mp.weixin.qq.com/s/Z2Cgy8ZhJ9el87d91AitEA",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.352Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "64d38602c463d135",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4121010143",
+   "title": "关于举办2025年沈阳航空航天大学电子设计大赛暨辽宁省“TI杯”大学生电子设计竞赛校内选拔赛的通知",
+   "url": "https://mp.weixin.qq.com/s/PAoqXmDyATIXdQTmrjdpAw",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.352Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "b023e80ee3d7a240",
+   "sourceId": "fae-tzgg",
+   "sourceName": "航空宇航学院·通知公告",
+   "school": "4121010143",
+   "title": "通知公告",
+   "url": "https://fae.sau.edu.cn/xwdt/tzgg.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.352Z",
+   "unit": "航空宇航学院"
+  },
+  {
+   "id": "adecc8bd6db41c33",
+   "sourceId": "fae-tzgg",
+   "sourceName": "航空宇航学院·通知公告",
+   "school": "4121010143",
+   "title": "科技竞赛 | 2025沈阳航空航天大学“创新杯”未来飞行器设计大赛成功举办",
+   "url": "https://mp.weixin.qq.com/s/YCRC-eyiPfICeVRLAZZZHQ",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.352Z",
+   "unit": "航空宇航学院"
+  },
+  {
+   "id": "b75140ac2412669e",
+   "sourceId": "fae-tzgg",
+   "sourceName": "航空宇航学院·通知公告",
+   "school": "4121010143",
+   "title": "招募 | 2025年“推普助力乡村振兴”全国大学生暑期社会实践志愿服务活动",
+   "url": "https://mp.weixin.qq.com/s/tTBsoarWb3NdpCj0Iru2SQ",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.352Z",
+   "unit": "航空宇航学院"
+  },
+  {
+   "id": "7feafc75e0bfcb6e",
+   "sourceId": "fae-tzgg",
+   "sourceName": "航空宇航学院·通知公告",
+   "school": "4121010143",
+   "title": "竞赛通知｜第八届辽宁省研究生飞行器设计创新竞赛",
+   "url": "https://mp.weixin.qq.com/s/NgqwWczrAn-rbcL1jw0YdA",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.352Z",
+   "unit": "航空宇航学院"
   }
  ]
 }

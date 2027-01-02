@@ -3,44 +3,16 @@
  "name": "河西学院",
  "province": "甘肃省",
  "city": "张掖市",
- "generatedAt": "2027-01-01T18:41:40.006Z",
- "total": 18,
+ "generatedAt": "2027-01-02T00:13:44.691Z",
+ "total": 5,
  "bySource": [
-  {
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "count": 2
-  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "education-tzgg",
-   "sourceName": "教师教育学院·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气与智造工程学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "新能源与化工学院·通知公告",
-   "count": 4
   }
  ],
  "units": [
-  {
-   "id": "教师教育学院",
-   "name": "教师教育学院",
-   "sources": [
-    "教师教育学院·通知公告"
-   ],
-   "count": 5
-  },
   {
    "id": "教务",
    "name": "教务",
@@ -50,28 +22,16 @@
    "count": 5
   },
   {
-   "id": "新能源与化工学院",
-   "name": "新能源与化工学院",
-   "sources": [
-    "新能源与化工学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
    "id": "电气与智造工程学院",
    "name": "电气与智造工程学院",
-   "sources": [
-    "电气与智造工程学院·通知公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
   },
   {
-   "id": "艺术学院",
-   "name": "艺术学院",
-   "sources": [
-    "艺术学院·通知公告"
-   ],
-   "count": 2
+   "id": "教师教育学院",
+   "name": "教师教育学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "历史文化与旅游学院",
@@ -82,6 +42,18 @@
   {
    "id": "文学院",
    "name": "文学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "新能源与化工学院",
+   "name": "新能源与化工学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "艺术学院",
+   "name": "艺术学院",
    "sources": [],
    "count": 0
   }
@@ -142,21 +114,6 @@
  },
  "items": [
   {
-   "id": "fd3695973f23571e",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4162010740",
-   "title": "“七彩丹霞·全链赋能”临泽县公共就业创业服务能力提升示范项目文创产品创意研发大赛获奖学生名单公示",
-   "url": "https://msx.hxu.edu.cn/info/1181/6764.htm",
-   "date": "2026-11-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:52.714Z",
-   "unit": "艺术学院"
-  },
-  {
    "id": "632797d4e00348f4",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -168,7 +125,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:19.812Z",
+   "firstSeenAt": "2026-12-28T11:24:46.233Z",
    "unit": "教务"
   },
   {
@@ -183,7 +140,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:19.812Z",
+   "firstSeenAt": "2026-12-28T11:24:46.233Z",
    "unit": "教务"
   },
   {
@@ -198,7 +155,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:19.812Z",
+   "firstSeenAt": "2026-12-28T11:24:46.233Z",
    "unit": "教务"
   },
   {
@@ -213,7 +170,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:19.812Z",
+   "firstSeenAt": "2026-12-28T11:24:46.233Z",
    "unit": "教务"
   },
   {
@@ -228,188 +185,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:19.812Z",
+   "firstSeenAt": "2026-12-28T11:24:46.233Z",
    "unit": "教务"
-  },
-  {
-   "id": "994b48a264eade4a",
-   "sourceId": "art-tzgg",
-   "sourceName": "艺术学院·通知公告",
-   "school": "4162010740",
-   "title": "河西学院“天一智创杯”文创产品设计大赛获奖名单结果公示",
-   "url": "https://msx.hxu.edu.cn/info/1181/2784.htm",
-   "date": "2026-06-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:52.714Z",
-   "unit": "艺术学院"
-  },
-  {
-   "id": "ea0a0a7ec39a6125",
-   "sourceId": "education-tzgg",
-   "sourceName": "教师教育学院·通知公告",
-   "school": "4162010740",
-   "title": "公示",
-   "url": "https://jsjy.hxu.edu.cn/info/1189/5655.htm",
-   "date": "2026-05-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:52.714Z",
-   "unit": "教师教育学院"
-  },
-  {
-   "id": "148411877ecc6327",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气与智造工程学院·通知公告",
-   "school": "4162010740",
-   "title": "关于拟推荐第十五届“挑战杯”甘肃省大学生创业计划竞赛作品名单公示",
-   "url": "https://zyjs.hxu.edu.cn/info/1047/15962.htm",
-   "date": "2026-05-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:52.714Z",
-   "unit": "电气与智造工程学院"
-  },
-  {
-   "id": "25f003dd0e7a175e",
-   "sourceId": "education-tzgg",
-   "sourceName": "教师教育学院·通知公告",
-   "school": "4162010740",
-   "title": "公示",
-   "url": "https://jsjy.hxu.edu.cn/info/1189/4625.htm",
-   "date": "2026-03-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:52.714Z",
-   "unit": "教师教育学院"
-  },
-  {
-   "id": "dc0eac018c00069c",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "新能源与化工学院·通知公告",
-   "school": "4162010740",
-   "title": "2026届校级优秀毕业生评选及省级优秀毕业生候选人结果公示2026-03-05",
-   "url": "https://hxhgxy.hxu.edu.cn/info/1280/6459.htm",
-   "date": "2026-03-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:52.714Z",
-   "unit": "新能源与化工学院"
-  },
-  {
-   "id": "efaed3100a61bda9",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "新能源与化工学院·通知公告",
-   "school": "4162010740",
-   "title": "2025年度“省三好学生候选人”结果公示2026-03-05",
-   "url": "https://hxhgxy.hxu.edu.cn/info/1280/6449.htm",
-   "date": "2026-03-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:52.714Z",
-   "unit": "新能源与化工学院"
-  },
-  {
-   "id": "3d3d79eff132a247",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "新能源与化工学院·通知公告",
-   "school": "4162010740",
-   "title": "2025年度全省高校研究生三好学生候选人名单公示2026-03-04",
-   "url": "https://hxhgxy.hxu.edu.cn/info/1280/6469.htm",
-   "date": "2026-03-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:52.714Z",
-   "unit": "新能源与化工学院"
-  },
-  {
-   "id": "90e6003db5a4d09c",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "新能源与化工学院·通知公告",
-   "school": "4162010740",
-   "title": "2026 届校级、省级优秀毕业研究生结果公示2026-03-04",
-   "url": "https://hxhgxy.hxu.edu.cn/info/1280/6479.htm",
-   "date": "2026-03-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:52.714Z",
-   "unit": "新能源与化工学院"
-  },
-  {
-   "id": "cdd5836d397d2804",
-   "sourceId": "education-tzgg",
-   "sourceName": "教师教育学院·通知公告",
-   "school": "4162010740",
-   "title": "公示",
-   "url": "https://jsjy.hxu.edu.cn/info/1189/4565.htm",
-   "date": "2026-03-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:52.714Z",
-   "unit": "教师教育学院"
-  },
-  {
-   "id": "7fc33179d07942a4",
-   "sourceId": "education-tzgg",
-   "sourceName": "教师教育学院·通知公告",
-   "school": "4162010740",
-   "title": "公示",
-   "url": "https://jsjy.hxu.edu.cn/info/1189/4535.htm",
-   "date": "2026-03-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:52.714Z",
-   "unit": "教师教育学院"
-  },
-  {
-   "id": "cc7308f69df73f55",
-   "sourceId": "education-tzgg",
-   "sourceName": "教师教育学院·通知公告",
-   "school": "4162010740",
-   "title": "公示",
-   "url": "https://jsjy.hxu.edu.cn/info/1189/4525.htm",
-   "date": "2026-03-01",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:52.714Z",
-   "unit": "教师教育学院"
-  },
-  {
-   "id": "6724ae5afb27002d",
-   "sourceId": "electrical-tzgg",
-   "sourceName": "电气与智造工程学院·通知公告",
-   "school": "4162010740",
-   "title": "河西学院物理与机电工程学院能源动力硕士专业学位2026年招生简章",
-   "url": "https://zyjs.hxu.edu.cn/info/1047/15642.htm",
-   "date": "2025-10-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:52.714Z",
-   "unit": "电气与智造工程学院"
   }
  ]
 }

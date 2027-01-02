@@ -3,7 +3,7 @@
  "name": "北方工业大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2027-01-01T18:38:08.063Z",
+ "generatedAt": "2027-01-02T00:13:44.691Z",
  "total": 20,
  "bySource": [
   {
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2027-01-01T18:14:58.825Z",
-   "lastSuccessAt": "2026-12-31T20:09:53.617Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-02T00:01:49.129Z",
+   "lastSuccessAt": "2027-01-02T00:01:49.129Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 37
   }
  },
  "items": [
@@ -162,21 +162,6 @@
    "unit": "教务处"
   },
   {
-   "id": "f15ed251988fbe19",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "4111010009",
-   "title": "关于2024春军事理论课线上学习的通知",
-   "url": "https://open.work.weixin.qq.com/wwopen/mpnews?mixuin=cl6GEQAABwDrRxU8AAAUAA&mfid=WW0314-Km2i2QAABwCiDNiXP2Qq8gHS85f83&idx=0&sn=f8a9534bc0f0142b0393d8bb39291df7",
-   "date": "2024-03-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:58:21.662Z",
-   "unit": "教务处"
-  },
-  {
    "id": "f3c7ec6311f5c929",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -192,12 +177,27 @@
    "unit": "教务处"
   },
   {
-   "id": "1596e9ae2904c16f",
+   "id": "f15ed251988fbe19",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "4111010009",
-   "title": "转专业须知",
-   "url": "https://jwc.ncut.edu.cn/bkbszn/zzyxz.htm",
+   "title": "关于2024春军事理论课线上学习的通知",
+   "url": "https://open.work.weixin.qq.com/wwopen/mpnews?mixuin=cl6GEQAABwDrRxU8AAAUAA&mfid=WW0314-Km2i2QAABwCiDNiXP2Qq8gHS85f83&idx=0&sn=f8a9534bc0f0142b0393d8bb39291df7",
+   "date": "2024-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:58:21.662Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "62cee5be664a70db",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "4111010009",
+   "title": "教学运行中心",
+   "url": "https://jwc.ncut.edu.cn/jgsz/jxyxzx.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -207,12 +207,42 @@
    "unit": "教务处"
   },
   {
-   "id": "4111010009:5c0aa7b7a96a608c",
+   "id": "e1016893ce91c301",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "4111010009",
-   "title": "通知公告",
-   "url": "https://jwc.ncut.edu.cn/tzgg.htm",
+   "title": "实践教学中心",
+   "url": "https://jwc.ncut.edu.cn/jgsz/sjjxzx.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:58:21.662Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "a37e2cc3cb816fd4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "4111010009",
+   "title": "考试中心",
+   "url": "https://jwc.ncut.edu.cn/jgsz/kszx.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:58:21.662Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "98a97d7e935b72ba",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "4111010009",
+   "title": "教学运行",
+   "url": "https://jwc.ncut.edu.cn/gzzd/jxyx.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -267,12 +297,12 @@
    "unit": "教务处"
   },
   {
-   "id": "62cee5be664a70db",
+   "id": "1596e9ae2904c16f",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "4111010009",
-   "title": "教学运行中心",
-   "url": "https://jwc.ncut.edu.cn/jgsz/jxyxzx.htm",
+   "title": "转专业须知",
+   "url": "https://jwc.ncut.edu.cn/bkbszn/zzyxz.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -297,42 +327,12 @@
    "unit": "教务处"
   },
   {
-   "id": "98a97d7e935b72ba",
+   "id": "4111010009:5c0aa7b7a96a608c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "school": "4111010009",
-   "title": "教学运行",
-   "url": "https://jwc.ncut.edu.cn/gzzd/jxyx.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:58:21.662Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "a37e2cc3cb816fd4",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "4111010009",
-   "title": "考试中心",
-   "url": "https://jwc.ncut.edu.cn/jgsz/kszx.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:58:21.662Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "e1016893ce91c301",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "4111010009",
-   "title": "实践教学中心",
-   "url": "https://jwc.ncut.edu.cn/jgsz/sjjxzx.htm",
+   "title": "通知公告",
+   "url": "https://jwc.ncut.edu.cn/tzgg.htm",
    "date": null,
    "tag": null,
    "category": null,

@@ -3,13 +3,13 @@
  "name": "北京建筑大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2027-01-01T18:38:08.708Z",
- "total": 35,
+ "generatedAt": "2027-01-02T00:13:44.691Z",
+ "total": 48,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 3
   },
   {
    "sourceId": "civil-tzgg",
@@ -24,12 +24,12 @@
   {
    "sourceId": "me-tzgg",
    "sourceName": "机电与车辆工程学院·通知公告",
-   "count": 2
+   "count": 12
   },
   {
    "sourceId": "literature-tzgg",
    "sourceName": "人文与社会科学学院·通知公告",
-   "count": 2
+   "count": 7
   }
  ],
  "units": [
@@ -42,6 +42,14 @@
    "count": 14
   },
   {
+   "id": "机电与车辆工程学院",
+   "name": "机电与车辆工程学院",
+   "sources": [
+    "机电与车辆工程学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "智能科学与技术学院",
    "name": "智能科学与技术学院",
    "sources": [
@@ -50,28 +58,20 @@
    "count": 12
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 5
-  },
-  {
-   "id": "机电与车辆工程学院",
-   "name": "机电与车辆工程学院",
-   "sources": [
-    "机电与车辆工程学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
    "id": "人文与社会科学学院",
    "name": "人文与社会科学学院",
    "sources": [
     "人文与社会科学学院·通知公告"
    ],
-   "count": 2
+   "count": 7
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -109,43 +109,43 @@
  "sourceChecks": {
   "ee-tzgg": {
    "name": "智能科学与技术学院·通知公告",
-   "checkedAt": "2027-01-01T18:15:13.390Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-02T00:02:09.756Z",
+   "lastSuccessAt": "2027-01-02T00:02:09.756Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 24
   },
   "civil-tzgg": {
    "name": "建筑与城市规划学院·通知公告",
-   "checkedAt": "2027-01-01T18:15:13.390Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-02T00:02:09.756Z",
+   "lastSuccessAt": "2027-01-02T00:02:09.756Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
   },
   "literature-tzgg": {
    "name": "人文与社会科学学院·通知公告",
-   "checkedAt": "2027-01-01T18:15:13.390Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-02T00:02:09.756Z",
+   "lastSuccessAt": "2027-01-02T00:02:09.756Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "me-tzgg": {
    "name": "机电与车辆工程学院·通知公告",
-   "checkedAt": "2027-01-01T18:15:13.390Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-02T00:02:09.756Z",
+   "lastSuccessAt": "2027-01-02T00:02:09.756Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 45
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2027-01-01T18:15:14.168Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-02T00:02:12.069Z",
+   "lastSuccessAt": "2027-01-02T00:02:12.069Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
@@ -161,7 +161,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T10:20:07.765Z",
+   "firstSeenAt": "2026-12-28T11:14:14.104Z",
    "unit": "教务"
   },
   {
@@ -176,37 +176,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-17T04:20:08.395Z",
-   "unit": "教务"
-  },
-  {
-   "id": "7df31ecf15930618",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4111010016",
-   "title": "关于2026年校级教材建设项目拟立项的公示",
-   "url": "https://jwc.bucea.edu.cn/tzgg/e6640fc039c1433cb463a2d498e47769.htm",
-   "date": "2026-12-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:15.043Z",
-   "unit": "教务"
-  },
-  {
-   "id": "49cef443a0483ec5",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4111010016",
-   "title": "关于做好2027届本科生毕业设计（论文）选题与开题工作的通知",
-   "url": "https://jwc.bucea.edu.cn/tzgg/c1cecfc25e8244ba800976541029f158.htm",
-   "date": "2026-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:15.043Z",
+   "firstSeenAt": "2026-12-28T11:14:14.104Z",
    "unit": "教务"
   },
   {
@@ -221,7 +191,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:15.043Z",
+   "firstSeenAt": "2026-12-28T11:14:14.104Z",
    "unit": "教务"
   },
   {
@@ -236,7 +206,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
   },
   {
@@ -251,7 +221,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
   },
   {
@@ -266,7 +236,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "智能科学与技术学院"
   },
   {
@@ -281,7 +251,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
   },
   {
@@ -296,7 +266,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "机电与车辆工程学院"
   },
   {
@@ -311,7 +281,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "机电与车辆工程学院"
   },
   {
@@ -326,7 +296,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
   },
   {
@@ -341,7 +311,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "智能科学与技术学院"
   },
   {
@@ -356,7 +326,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
   },
   {
@@ -371,7 +341,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
   },
   {
@@ -386,7 +356,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
   },
   {
@@ -401,7 +371,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
   },
   {
@@ -416,7 +386,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
   },
   {
@@ -431,7 +401,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "智能科学与技术学院"
   },
   {
@@ -446,22 +416,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
-   "unit": "智能科学与技术学院"
-  },
-  {
-   "id": "36a75bea9332e15c",
-   "sourceId": "ee-tzgg",
-   "sourceName": "智能科学与技术学院·通知公告",
-   "school": "4111010016",
-   "title": "北京建筑大学智科学院2026年博士研究生招生复试名单（普通类第二批）",
-   "url": "https://dxxy.bucea.edu.cn/sylm/tzgg/d1c53f6716994241b057240e863b4037.htm",
-   "date": "2026-05-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "智能科学与技术学院"
   },
   {
@@ -476,7 +431,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "智能科学与技术学院"
+  },
+  {
+   "id": "36a75bea9332e15c",
+   "sourceId": "ee-tzgg",
+   "sourceName": "智能科学与技术学院·通知公告",
+   "school": "4111010016",
+   "title": "北京建筑大学智科学院2026年博士研究生招生复试名单（普通类第二批）",
+   "url": "https://dxxy.bucea.edu.cn/sylm/tzgg/d1c53f6716994241b057240e863b4037.htm",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "智能科学与技术学院"
   },
   {
@@ -491,7 +461,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "智能科学与技术学院"
   },
   {
@@ -506,7 +476,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "智能科学与技术学院"
   },
   {
@@ -521,7 +491,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "智能科学与技术学院"
   },
   {
@@ -536,7 +506,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "智能科学与技术学院"
   },
   {
@@ -551,7 +521,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "智能科学与技术学院"
   },
   {
@@ -566,7 +536,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "智能科学与技术学院"
   },
   {
@@ -581,7 +551,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
   },
   {
@@ -596,7 +566,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
   },
   {
@@ -611,7 +581,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
   },
   {
@@ -626,7 +596,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "人文与社会科学学院"
   },
   {
@@ -641,7 +611,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "人文与社会科学学院"
   },
   {
@@ -656,7 +626,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
   },
   {
@@ -671,8 +641,233 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:01:16.385Z",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
    "unit": "建筑与城市规划学院"
+  },
+  {
+   "id": "75fc490ceea4ea24",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电与车辆工程学院·通知公告",
+   "school": "4111010016",
+   "title": "关于开展2025届优秀研究生毕业生评选工作的通知",
+   "url": "https://jdxy.bucea.edu.cn/tzgg/64e989dbf64c4caf8f5dbc6cb3f5c436.htm",
+   "date": "2025-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "机电与车辆工程学院"
+  },
+  {
+   "id": "71a399e022855d91",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文与社会科学学院·通知公告",
+   "school": "4111010016",
+   "title": "北京建筑大学人文与社会科学学院2025年硕士研究生拟录取名单",
+   "url": "https://rwxy.bucea.edu.cn/tzgg1/ab168c86edc64c24aca27157209ce21c.htm",
+   "date": "2025-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "人文与社会科学学院"
+  },
+  {
+   "id": "3fd2c63289fac9d7",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文与社会科学学院·通知公告",
+   "school": "4111010016",
+   "title": "北京建筑大学人文与社会科学学院2025年硕士研究生调剂复试名单",
+   "url": "https://rwxy.bucea.edu.cn/tzgg1/8cdf51707ecf440bb06475ae26545298.htm",
+   "date": "2025-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "人文与社会科学学院"
+  },
+  {
+   "id": "10998d6c977e9f48",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文与社会科学学院·通知公告",
+   "school": "4111010016",
+   "title": "人文与社会科学学院2025年硕士研究生招生考试调剂考生复试录取工作方案",
+   "url": "https://rwxy.bucea.edu.cn/tzgg1/bc8d7a10a7964de39f2fba2869e5e212.htm",
+   "date": "2025-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "人文与社会科学学院"
+  },
+  {
+   "id": "864859517ba95bbb",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文与社会科学学院·通知公告",
+   "school": "4111010016",
+   "title": "北京建筑大学人文与社会科学学院2025年硕士研究生拟录取名单（一志愿）",
+   "url": "https://rwxy.bucea.edu.cn/tzgg1/276e809039ec4e9da487f41eaffc7941.htm",
+   "date": "2025-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "人文与社会科学学院"
+  },
+  {
+   "id": "0d674058a09fd9cb",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文与社会科学学院·通知公告",
+   "school": "4111010016",
+   "title": "人文与社会科学学院2025年硕士研究生招生考试一志愿考生复试录取工作方案",
+   "url": "https://rwxy.bucea.edu.cn/tzgg1/f817bd8889624fbf94b4c30095b2b512.htm",
+   "date": "2025-03-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "人文与社会科学学院"
+  },
+  {
+   "id": "ba79b52cfa659520",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电与车辆工程学院·通知公告",
+   "school": "4111010016",
+   "title": "关于开展2023-2024学年研究生奖学金评选的通知",
+   "url": "https://jdxy.bucea.edu.cn/tzgg/cfa5639a0c1c439faa189011f40d28d4.htm",
+   "date": "2024-08-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "机电与车辆工程学院"
+  },
+  {
+   "id": "8272505076a2fd9b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电与车辆工程学院·通知公告",
+   "school": "4111010016",
+   "title": "机电与车辆工程学院关于开展2024届优秀研究生毕业生评选工作的通知",
+   "url": "https://jdxy.bucea.edu.cn/tzgg/0363e3fae37248c8bbc50846f703ea73.htm",
+   "date": "2024-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "机电与车辆工程学院"
+  },
+  {
+   "id": "2eaa1c7214fc4417",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电与车辆工程学院·通知公告",
+   "school": "4111010016",
+   "title": "关于开展2022-2023学年研究生奖学金评选的通知",
+   "url": "https://jdxy.bucea.edu.cn/tzgg/f5b68174577d479295a401d21605d877.htm",
+   "date": "2023-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "机电与车辆工程学院"
+  },
+  {
+   "id": "edfa0cb59ba457a5",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电与车辆工程学院·通知公告",
+   "school": "4111010016",
+   "title": "关于开展2021-2022学年研究生奖学金评选的通知",
+   "url": "https://jdxy.bucea.edu.cn/tzgg/2b58c0fcb1d64f4b99ad51341990d095.htm",
+   "date": "2022-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "机电与车辆工程学院"
+  },
+  {
+   "id": "498ae8f695c1ba47",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电与车辆工程学院·通知公告",
+   "school": "4111010016",
+   "title": "关于“春蕾计划—梦想未来”北京行动公益项目认定名单的公示",
+   "url": "https://jdxy.bucea.edu.cn/tzgg/36efdbb8cd7a48a29e8ec260d7b859ec.htm",
+   "date": "2022-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "机电与车辆工程学院"
+  },
+  {
+   "id": "6a91c91788d7f5ce",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电与车辆工程学院·通知公告",
+   "school": "4111010016",
+   "title": "关于2020-2021学年度北京建筑大学三好学生候选人评选结果的公示",
+   "url": "https://jdxy.bucea.edu.cn/tzgg/9d633be4d3444577b813c2a2adc7a975.htm",
+   "date": "2021-10-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "机电与车辆工程学院"
+  },
+  {
+   "id": "c814980a34b9577b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电与车辆工程学院·通知公告",
+   "school": "4111010016",
+   "title": "关于2019-2020学年度北京建筑大学三好学生候选人评选结果的公示",
+   "url": "https://jdxy.bucea.edu.cn/tzgg/b22f1c618b864e3ab2052963d5f6713c.htm",
+   "date": "2020-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "机电与车辆工程学院"
+  },
+  {
+   "id": "b7b882a8af0db2f1",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电与车辆工程学院·通知公告",
+   "school": "4111010016",
+   "title": "机电与车辆工程学院2016级机电大类学生选专业结果公示",
+   "url": "https://jdxy.bucea.edu.cn/tzgg/138791.htm",
+   "date": "2020-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "机电与车辆工程学院"
+  },
+  {
+   "id": "2c0527af0d548906",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电与车辆工程学院·通知公告",
+   "school": "4111010016",
+   "title": "《城市轨道交通车辆服役性能保障北京市重点实验室》2015年引导性课题与开放课题公示",
+   "url": "https://jdxy.bucea.edu.cn/tzgg/138795.htm",
+   "date": "2020-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:02:09.803Z",
+   "unit": "机电与车辆工程学院"
   }
  ]
 }

@@ -3,13 +3,13 @@
  "name": "广东石油化工学院",
  "province": "广东省",
  "city": "茂名市",
- "generatedAt": "2027-01-01T18:40:49.391Z",
- "total": 60,
+ "generatedAt": "2027-01-02T00:13:44.691Z",
+ "total": 49,
  "bySource": [
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学工程学院·通知公告",
-   "count": 14
+   "count": 9
   },
   {
    "sourceId": "jwc-tzgg",
@@ -19,7 +19,7 @@
   {
    "sourceId": "www-tzgg",
    "sourceName": "化学学院·通知公告",
-   "count": 13
+   "count": 7
   },
   {
    "sourceId": "cs-tzgg",
@@ -37,12 +37,20 @@
    "count": 23
   },
   {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [
+    "计算机学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "化学工程学院",
    "name": "化学工程学院",
    "sources": [
     "化学工程学院·通知公告"
    ],
-   "count": 14
+   "count": 9
   },
   {
    "id": "化学学院",
@@ -50,15 +58,7 @@
    "sources": [
     "化学学院·通知公告"
    ],
-   "count": 13
-  },
-  {
-   "id": "计算机学院",
-   "name": "计算机学院",
-   "sources": [
-    "计算机学院·通知公告"
-   ],
-   "count": 10
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -140,7 +140,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T02:26:48.246Z",
+   "firstSeenAt": "2026-12-29T12:20:44.004Z",
    "unit": "化学工程学院"
   },
   {
@@ -155,7 +155,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T08:26:28.314Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
+   "unit": "化学工程学院"
+  },
+  {
+   "id": "f6a3300f64499499",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "school": "4144011656",
+   "title": "关于申请解约的学生名单公示（2026年12月25日更新）",
+   "url": "https://gdupt.edu.cn/hxgc/info/1084/5011.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "化学工程学院"
   },
   {
@@ -174,34 +189,33 @@
    "unit": "教务"
   },
   {
-   "id": "f6a3300f64499499",
+   "id": "b5b2bdd811572c8f",
    "sourceId": "chem-tzgg",
    "sourceName": "化学工程学院·通知公告",
    "school": "4144011656",
-   "title": "关于申请解约的学生名单公示（2026年12月25日更新）",
-   "url": "https://gdupt.edu.cn/hxgc/info/1084/5011.htm",
-   "date": "2026-12-23",
+   "title": "关于同意王慧等14名教师申报职称的公示",
+   "url": "https://gdupt.edu.cn/hxgc/info/1084/4993.htm",
+   "date": "2026-12-17",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-23T08:28:31.209Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "化学工程学院"
   },
   {
-   "id": "c47793bf7f07e360",
+   "id": "ab4ed47f3c741e7a",
    "sourceId": "www-tzgg",
    "sourceName": "化学学院·通知公告",
    "school": "4144011656",
-   "title": "化学学院关于2025年度职称评审（认定）申报材料评前公示",
-   "url": "https://www.gdupt.edu.cn/hxxy/info/1083/4119.htm",
-   "date": "2026-12-18",
+   "title": "关于“2026年埃克森美孚助学项目”获奖学生名单公示",
+   "url": "https://www.gdupt.edu.cn/hxxy/info/1083/4118.htm",
+   "date": "2026-12-17",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "deadline": "2026-12-20",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-18T10:28:03.271Z",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "化学学院"
   },
   {
@@ -220,37 +234,6 @@
    "unit": "教务"
   },
   {
-   "id": "b5b2bdd811572c8f",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学工程学院·通知公告",
-   "school": "4144011656",
-   "title": "关于同意王慧等14名教师申报职称的公示",
-   "url": "https://gdupt.edu.cn/hxgc/info/1084/4993.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-17T10:29:03.842Z",
-   "unit": "化学工程学院",
-   "deadline": "2026-12-19"
-  },
-  {
-   "id": "ab4ed47f3c741e7a",
-   "sourceId": "www-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4144011656",
-   "title": "关于“2026年埃克森美孚助学项目”获奖学生名单公示",
-   "url": "https://www.gdupt.edu.cn/hxxy/info/1083/4118.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T02:26:33.557Z",
-   "unit": "化学学院"
-  },
-  {
    "id": "c269390de0750581",
    "sourceId": "www-tzgg",
    "sourceName": "化学学院·通知公告",
@@ -262,8 +245,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-16T08:26:34.639Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "化学学院"
+  },
+  {
+   "id": "94aca3282ae24c58",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "school": "4144011656",
+   "title": "化学工程学院2026年12月家庭经济困难学生学院动态认定拟获助学生名单公示",
+   "url": "https://gdupt.edu.cn/hxgc/info/1084/4992.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
+   "unit": "化学工程学院"
   },
   {
    "id": "f2a2e9fc4782f764",
@@ -281,21 +279,6 @@
    "unit": "教务"
   },
   {
-   "id": "94aca3282ae24c58",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学工程学院·通知公告",
-   "school": "4144011656",
-   "title": "化学工程学院2026年12月家庭经济困难学生学院动态认定拟获助学生名单公示",
-   "url": "https://gdupt.edu.cn/hxgc/info/1084/4992.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-16T08:26:34.639Z",
-   "unit": "化学工程学院"
-  },
-  {
    "id": "d03d670d52ee8819",
    "sourceId": "www-tzgg",
    "sourceName": "化学学院·通知公告",
@@ -307,7 +290,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "化学学院"
   },
   {
@@ -322,7 +305,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "化学工程学院"
   },
   {
@@ -356,21 +339,6 @@
    "unit": "教务"
   },
   {
-   "id": "aadc3d1590b6bb28",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学工程学院·通知公告",
-   "school": "4144011656",
-   "title": "关于申请解约的学生名单公示（2026年12月10日更新）",
-   "url": "https://gdupt.edu.cn/hxgc/info/1084/4980.htm",
-   "date": "2026-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
-   "unit": "化学工程学院"
-  },
-  {
    "id": "1d13c55859b8e282",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -383,8 +351,7 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:41.593Z",
-   "unit": "教务",
-   "deadline": "2026-12-18"
+   "unit": "教务"
   },
   {
    "id": "de19f6ddb34cd5f4",
@@ -428,7 +395,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "化学工程学院"
   },
   {
@@ -443,7 +410,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "化学工程学院"
   },
   {
@@ -458,7 +425,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "化学工程学院"
   },
   {
@@ -468,30 +435,13 @@
    "school": "4144011656",
    "title": "广东石油化工学院材料与化工学位点2025级研究生毕业论文开题答辩安排表",
    "url": "https://www.gdupt.edu.cn/hxxy/info/1083/4077.htm",
-   "date": "2026-11-20",
-   "tag": null,
-   "category": null,
-   "alsoIn": [
-    "化学工程学院·通知公告"
-   ],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
-   "unit": "化学学院"
-  },
-  {
-   "id": "5f407c4b9d5623c7",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学工程学院·通知公告",
-   "school": "4144011656",
-   "title": "化学工程学院2026年度第二批广东石油化工学院校级科研基金项目立项公示",
-   "url": "https://gdupt.edu.cn/hxgc/info/1084/4961.htm",
-   "date": "2026-11-20",
+   "date": "2026-11-18",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
-   "unit": "化学工程学院"
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
+   "unit": "化学学院"
   },
   {
    "id": "c19c0dfa745901cd",
@@ -505,23 +455,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "计算机学院"
-  },
-  {
-   "id": "8f5e34a4be99f1f5",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学工程学院·通知公告",
-   "school": "4144011656",
-   "title": "化工学程学院设备验收公示——气体分离膜",
-   "url": "https://gdupt.edu.cn/hxgc/info/1084/4957.htm",
-   "date": "2026-11-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T08:27:27.720Z",
-   "unit": "化学工程学院"
   },
   {
    "id": "625dca51c943a98c",
@@ -535,7 +470,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "计算机学院"
   },
   {
@@ -550,7 +485,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "化学学院"
   },
   {
@@ -565,7 +500,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "计算机学院"
   },
   {
@@ -580,7 +515,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "化学学院"
   },
   {
@@ -595,7 +530,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "计算机学院"
   },
   {
@@ -610,83 +545,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "计算机学院"
-  },
-  {
-   "id": "a49d200a738d74a0",
-   "sourceId": "www-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4144011656",
-   "title": "化学学院2025-2026学年先进班集体和三好学生院级第一轮公示",
-   "url": "https://www.gdupt.edu.cn/hxxy/info/1083/4063.htm",
-   "date": "2026-11-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
-   "unit": "化学学院"
-  },
-  {
-   "id": "3271e4f6a31e411d",
-   "sourceId": "www-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4144011656",
-   "title": "关于化学学院2025-2026学年优秀学生干部拟推荐名单公示",
-   "url": "https://www.gdupt.edu.cn/hxxy/info/1083/4058.htm",
-   "date": "2026-10-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
-   "unit": "化学学院"
-  },
-  {
-   "id": "69e5153f5b6c0a58",
-   "sourceId": "www-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4144011656",
-   "title": "化学学院 2026 年下半年发展新团员拟公示名单（第二批）",
-   "url": "https://www.gdupt.edu.cn/hxxy/info/1083/4057.htm",
-   "date": "2026-10-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
-   "unit": "化学学院"
-  },
-  {
-   "id": "07e6ca5eec740f8a",
-   "sourceId": "www-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4144011656",
-   "title": "化学学院2025-2026年度国家励志奖学金拟获奖学生名单公示",
-   "url": "https://www.gdupt.edu.cn/hxxy/info/1083/4048.htm",
-   "date": "2026-10-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
-   "unit": "化学学院"
-  },
-  {
-   "id": "cc2a8cd3b5381288",
-   "sourceId": "www-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4144011656",
-   "title": "化学学院2026年秋季学期服兵役学生国家资助初审名单公示",
-   "url": "https://www.gdupt.edu.cn/hxxy/info/1083/4049.htm",
-   "date": "2026-10-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
-   "unit": "化学学院"
   },
   {
    "id": "4b9d28088f6728f0",
@@ -779,31 +639,6 @@
    "unit": "教务"
   },
   {
-   "id": "c87adf7be20b42e4",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学工程学院·通知公告",
-   "school": "4144011656",
-   "title": "材料与化工学位点研究生国家奖学金评审实施细则及研究生学业奖学金评审实施细则",
-   "url": "https://gdupt.edu.cn/hxgc/info/1084/4884.htm",
-   "date": "2026-09-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "广东石油化工学院材料与化工学位点研究生国家奖学金评审细则2026.09.04.doc",
-     "url": "https://gdupt.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1918347961&wbfileid=14811814"
-    },
-    {
-     "name": "广东石油化工学院材料与化工学位点研究生学业奖学金评审细则-2026.09.04.doc",
-     "url": "https://gdupt.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1918347961&wbfileid=14811815"
-    }
-   ],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-31T04:29:33.636Z",
-   "unit": "化学工程学院"
-  },
-  {
    "id": "89f30045b7f3bea1",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -832,27 +667,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:41.593Z",
    "unit": "教务"
-  },
-  {
-   "id": "c26d69c9aa2a21d0",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学工程学院·通知公告",
-   "school": "4144011656",
-   "title": "关于举办第五届广东石油化工学院化工安全与环保大赛的通知",
-   "url": "https://gdupt.edu.cn/hxgc/info/1084/4873.htm",
-   "date": "2026-08-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "attachments": [
-    {
-     "name": "附件：第五届广东石油化工学院化工安全与环保大赛选题申报表.docx",
-     "url": "https://gdupt.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1918347961&wbfileid=14810906"
-    }
-   ],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T04:29:33.636Z",
-   "unit": "化学工程学院"
   },
   {
    "id": "d838980e1f408ce5",
@@ -956,7 +770,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "计算机学院"
   },
   {
@@ -971,7 +785,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "计算机学院"
   },
   {
@@ -986,7 +800,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:08:29.448Z",
+   "firstSeenAt": "2026-12-28T11:32:42.922Z",
    "unit": "计算机学院"
   },
   {

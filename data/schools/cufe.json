@@ -3,18 +3,18 @@
  "name": "中央财经大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2027-01-01T18:41:56.572Z",
- "total": 63,
+ "generatedAt": "2027-01-02T00:13:44.691Z",
+ "total": 58,
  "bySource": [
   {
    "sourceId": "spft-tzgg",
    "sourceName": "财政税务学院·通知公告",
-   "count": 6
+   "count": 4
   },
   {
    "sourceId": "sind-tzgg",
    "sourceName": "创新发展学院·通知公告",
-   "count": 15
+   "count": 13
   },
   {
    "sourceId": "sg-tzgg",
@@ -29,7 +29,7 @@
   {
    "sourceId": "bjc-tzgg",
    "sourceName": "北京学院·通知公告",
-   "count": 10
+   "count": 9
   },
   {
    "sourceId": "sf-tzgg",
@@ -39,14 +39,6 @@
  ],
  "units": [
   {
-   "id": "创新发展学院",
-   "name": "创新发展学院",
-   "sources": [
-    "创新发展学院·通知公告"
-   ],
-   "count": 15
-  },
-  {
    "id": "金融学院",
    "name": "金融学院",
    "sources": [
@@ -55,12 +47,12 @@
    "count": 15
   },
   {
-   "id": "北京学院",
-   "name": "北京学院",
+   "id": "创新发展学院",
+   "name": "创新发展学院",
    "sources": [
-    "北京学院·通知公告"
+    "创新发展学院·通知公告"
    ],
-   "count": 10
+   "count": 13
   },
   {
    "id": "教务处",
@@ -69,6 +61,14 @@
     "教务处·通知公告"
    ],
    "count": 10
+  },
+  {
+   "id": "北京学院",
+   "name": "北京学院",
+   "sources": [
+    "北京学院·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "政府管理学院",
@@ -84,7 +84,7 @@
    "sources": [
     "财政税务学院·通知公告"
    ],
-   "count": 6
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -188,7 +188,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T02:29:10.314Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "财政税务学院"
   },
   {
@@ -209,7 +209,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T14:31:47.303Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "创新发展学院"
   },
   {
@@ -224,7 +224,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "政府管理学院"
   },
   {
@@ -239,7 +239,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "政府管理学院"
   },
   {
@@ -262,7 +262,7 @@
    ],
    "actionUrl": "http://ie.cufe.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1536933196&wbfileid=8212119C6EE4E3BBFE2D191A87A5F5E1",
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:27.808Z",
+   "firstSeenAt": "2026-12-30T17:18:10.963Z",
    "unit": "教务处"
   },
   {
@@ -307,7 +307,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "北京学院"
   },
   {
@@ -337,7 +337,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "北京学院"
   },
   {
@@ -352,7 +352,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "创新发展学院"
   },
   {
@@ -402,21 +402,6 @@
    "unit": "教务处"
   },
   {
-   "id": "7c863327e8f4a675",
-   "sourceId": "spft-tzgg",
-   "sourceName": "财政税务学院·通知公告",
-   "school": "cufe",
-   "title": "财政税务学院2026-2027学年第1学期博士生申请学位科研成果审查合格情况公示",
-   "url": "http://spft.cufe.edu.cn/info/1021/7499.htm",
-   "date": "2026-11-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
-   "unit": "财政税务学院"
-  },
-  {
    "id": "9f5cf81a4314a154",
    "sourceId": "sind-tzgg",
    "sourceName": "创新发展学院·通知公告",
@@ -428,8 +413,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "创新发展学院"
+  },
+  {
+   "id": "7c863327e8f4a675",
+   "sourceId": "spft-tzgg",
+   "sourceName": "财政税务学院·通知公告",
+   "school": "cufe",
+   "title": "财政税务学院2026-2027学年第1学期博士生申请学位科研成果审查合格情况公示",
+   "url": "http://spft.cufe.edu.cn/info/1021/7499.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "财政税务学院"
   },
   {
    "id": "608212572a684f25",
@@ -458,7 +458,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "创新发展学院"
   },
   {
@@ -473,9 +473,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
-   "unit": "财政税务学院",
-   "deadline": "2026-11-12"
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "财政税务学院"
   },
   {
    "id": "86628952678263c6",
@@ -489,7 +488,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "创新发展学院"
   },
   {
@@ -504,7 +503,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "创新发展学院"
   },
   {
@@ -519,7 +518,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "财政税务学院"
   },
   {
@@ -540,7 +539,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "创新发展学院"
   },
   {
@@ -561,53 +560,8 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "创新发展学院"
-  },
-  {
-   "id": "92c075d4e2becd30",
-   "sourceId": "spft-tzgg",
-   "sourceName": "财政税务学院·通知公告",
-   "school": "cufe",
-   "title": "关于财政税务学院2026年研究生国家奖学金评审结果的公示",
-   "url": "http://spft.cufe.edu.cn/info/1021/7325.htm",
-   "date": "2026-10-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
-   "unit": "财政税务学院"
-  },
-  {
-   "id": "f0eba64c84b0f9d8",
-   "sourceId": "spft-tzgg",
-   "sourceName": "财政税务学院·通知公告",
-   "school": "cufe",
-   "title": "关于财政税务学院2026年二年级及以上研究生学业奖学金拟获奖学生的公示",
-   "url": "http://spft.cufe.edu.cn/info/1021/7326.htm",
-   "date": "2026-10-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
-   "unit": "财政税务学院"
-  },
-  {
-   "id": "9711eb4a894f0582",
-   "sourceId": "bjc-tzgg",
-   "sourceName": "北京学院·通知公告",
-   "school": "cufe",
-   "title": "关于评选2025-2026学年中央财经大学“双培计划”奖学金的通知",
-   "url": "https://bjc.cufe.edu.cn/info/1022/3133.htm",
-   "date": "2026-10-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:30:25.415Z",
-   "unit": "北京学院"
   },
   {
    "id": "1ae9430492dac23c",
@@ -621,8 +575,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "创新发展学院"
+  },
+  {
+   "id": "9711eb4a894f0582",
+   "sourceId": "bjc-tzgg",
+   "sourceName": "北京学院·通知公告",
+   "school": "cufe",
+   "title": "关于评选2025-2026学年中央财经大学“双培计划”奖学金的通知",
+   "url": "https://bjc.cufe.edu.cn/info/1022/3133.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "北京学院"
   },
   {
    "id": "23b7a8573e275626",
@@ -642,7 +611,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "创新发展学院"
   },
   {
@@ -657,7 +626,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "创新发展学院"
   },
   {
@@ -672,7 +641,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "创新发展学院"
   },
   {
@@ -687,7 +656,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "政府管理学院"
   },
   {
@@ -733,37 +702,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
-   "unit": "创新发展学院"
-  },
-  {
-   "id": "a979db28a232ca0b",
-   "sourceId": "sind-tzgg",
-   "sourceName": "创新发展学院·通知公告",
-   "school": "cufe",
-   "title": "创新发展学院接受2027年推免生资格评定通过考生名单",
-   "url": "http://sind.cufe.edu.cn/info/1052/4696.htm",
-   "date": "2026-09-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
-   "unit": "创新发展学院"
-  },
-  {
-   "id": "5f02824c9e1dd8aa",
-   "sourceId": "sind-tzgg",
-   "sourceName": "创新发展学院·通知公告",
-   "school": "cufe",
-   "title": "中央财经大学创新发展学院接收2027年推免生实施方案",
-   "url": "http://sind.cufe.edu.cn/info/1052/4691.htm",
-   "date": "2026-09-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "创新发展学院"
   },
   {
@@ -778,7 +717,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "政府管理学院"
   },
   {
@@ -793,7 +732,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "政府管理学院"
   },
   {
@@ -808,7 +747,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "政府管理学院"
   },
   {
@@ -823,7 +762,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "北京学院"
   },
   {
@@ -838,7 +777,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "北京学院"
   },
   {
@@ -853,7 +792,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "北京学院"
   },
   {
@@ -868,7 +807,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "北京学院"
   },
   {
@@ -883,23 +822,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:11:10.501Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "政府管理学院"
-  },
-  {
-   "id": "06b9e8e1c3645c4b",
-   "sourceId": "bjc-tzgg",
-   "sourceName": "北京学院·通知公告",
-   "school": "cufe",
-   "title": "关于发布《中央财经大学“双培计划”奖学金管理办法（修订）》等办法的通知",
-   "url": "https://bjc.cufe.edu.cn/info/1022/3043.htm",
-   "date": "2025-10-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:30:25.415Z",
-   "unit": "北京学院"
   },
   {
    "id": "93e8ff34963c2e72",
@@ -913,188 +837,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "北京学院"
   },
   {
-   "id": "f3d32212a4a36cf1",
+   "id": "06b9e8e1c3645c4b",
    "sourceId": "bjc-tzgg",
    "sourceName": "北京学院·通知公告",
    "school": "cufe",
-   "title": "关于2025届少数民族预科学生本科专业分流结果的公示",
-   "url": "https://bjc.cufe.edu.cn/info/1022/3032.htm",
-   "date": "2025-07-04",
+   "title": "关于发布《中央财经大学“双培计划”奖学金管理办法（修订）》等办法的通知",
+   "url": "https://bjc.cufe.edu.cn/info/1022/3043.htm",
+   "date": "2025-10-16",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T10:30:25.415Z",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
    "unit": "北京学院"
-  },
-  {
-   "id": "23d4f798e7c61c28",
-   "sourceId": "sf-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "cufe",
-   "title": "关于金融学院2026年度“十佳大学生”评选结果的公示",
-   "url": "http://sf.cufe.edu.cn/info/1104/16117.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:18:08.225Z",
-   "unit": "金融学院"
-  },
-  {
-   "id": "2e5d1da85459d04c",
-   "sourceId": "sf-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "cufe",
-   "title": "金融学院2026年北京市高等学校教学名师激励项目遴选拟推荐结果公示",
-   "url": "http://sf.cufe.edu.cn/info/1104/16276.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:18:08.225Z",
-   "unit": "金融学院"
-  },
-  {
-   "id": "314d980fc72a3e44",
-   "sourceId": "sf-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "cufe",
-   "title": "金融学院2026-2027学年第1学期博士生申请学位科研成果审查合格情况公示-20261111",
-   "url": "http://sf.cufe.edu.cn/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1104&wbnewsid=16218",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:18:08.225Z",
-   "unit": "金融学院"
-  },
-  {
-   "id": "4bdfb95b39146036",
-   "sourceId": "sf-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "cufe",
-   "title": "金融学院2027年金融专业学位硕士研究生招生简章",
-   "url": "http://sf.cufe.edu.cn/info/1104/16109.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:18:08.225Z",
-   "unit": "金融学院"
-  },
-  {
-   "id": "56b535ee6b6de442",
-   "sourceId": "sf-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "cufe",
-   "title": "中央财经大学金融学院2027年金融专业学位硕士研究生招生",
-   "url": "http://sf.cufe.edu.cn/info/1104/16122.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:18:08.225Z",
-   "unit": "金融学院"
-  },
-  {
-   "id": "5e5f3b7ed25e8f10",
-   "sourceId": "sf-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "cufe",
-   "title": "金融学院2027年申请考核制博士招生考试复试阶段专业课（3030专业综合）笔试参考书目",
-   "url": "http://sf.cufe.edu.cn/info/1104/16253.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:18:08.225Z",
-   "unit": "金融学院"
-  },
-  {
-   "id": "7430b81dc2d85d39",
-   "sourceId": "sf-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "cufe",
-   "title": "金融学院2026年专业技术职务评审推荐结果公示",
-   "url": "http://sf.cufe.edu.cn/info/1104/16286.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:18:08.225Z",
-   "unit": "金融学院"
-  },
-  {
-   "id": "7a225cb5616172a9",
-   "sourceId": "sf-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "cufe",
-   "title": "金融学院2026年研究生国家奖学金评审工作安排",
-   "url": "http://sf.cufe.edu.cn/info/1104/16114.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:18:08.225Z",
-   "unit": "金融学院"
-  },
-  {
-   "id": "7e44445ce391d95e",
-   "sourceId": "sf-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "cufe",
-   "title": "金融学院2026年秋季学期博士生学位论文答辩公告（第2批）",
-   "url": "http://sf.cufe.edu.cn/info/1104/16220.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:18:08.225Z",
-   "unit": "金融学院"
-  },
-  {
-   "id": "7f056384c2cf173e",
-   "sourceId": "sf-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "cufe",
-   "title": "金融学院2026年二年级及以上研究生学业奖学金评审工作安排",
-   "url": "http://sf.cufe.edu.cn/info/1104/16115.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:18:08.225Z",
-   "unit": "金融学院"
-  },
-  {
-   "id": "8b65b185a2d1561f",
-   "sourceId": "sf-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "cufe",
-   "title": "金融学院2026年度校级“优秀团员”拟推荐名单公示",
-   "url": "http://sf.cufe.edu.cn/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1104&wbnewsid=16281",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:18:08.225Z",
-   "unit": "金融学院"
   },
   {
    "id": "93299d14d6d21310",
@@ -1103,21 +862,6 @@
    "school": "cufe",
    "title": "金融学院2027年（第一批次）博士研究生招生开始报名！",
    "url": "http://sf.cufe.edu.cn/info/1104/16261.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:18:08.225Z",
-   "unit": "金融学院"
-  },
-  {
-   "id": "e46da6af87ba5ad9",
-   "sourceId": "sf-tzgg",
-   "sourceName": "金融学院·通知公告",
-   "school": "cufe",
-   "title": "研究生导师组组建信息公示表",
-   "url": "http://sf.cufe.edu.cn/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1104&wbnewsid=11470",
    "date": null,
    "tag": null,
    "category": null,
@@ -1142,12 +886,192 @@
    "unit": "金融学院"
   },
   {
+   "id": "8b65b185a2d1561f",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "金融学院2026年度校级“优秀团员”拟推荐名单公示",
+   "url": "http://sf.cufe.edu.cn/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1104&wbnewsid=16281",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "金融学院"
+  },
+  {
+   "id": "2e5d1da85459d04c",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "金融学院2026年北京市高等学校教学名师激励项目遴选拟推荐结果公示",
+   "url": "http://sf.cufe.edu.cn/info/1104/16276.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "金融学院"
+  },
+  {
+   "id": "7430b81dc2d85d39",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "金融学院2026年专业技术职务评审推荐结果公示",
+   "url": "http://sf.cufe.edu.cn/info/1104/16286.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "金融学院"
+  },
+  {
    "id": "fd0545629519f910",
    "sourceId": "sf-tzgg",
    "sourceName": "金融学院·通知公告",
    "school": "cufe",
    "title": "金融学院2026-2027（1）博士研究生学位论文开题答辩公告",
    "url": "http://sf.cufe.edu.cn/info/1104/16260.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "金融学院"
+  },
+  {
+   "id": "5e5f3b7ed25e8f10",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "金融学院2027年申请考核制博士招生考试复试阶段专业课（3030专业综合）笔试参考书目",
+   "url": "http://sf.cufe.edu.cn/info/1104/16253.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "金融学院"
+  },
+  {
+   "id": "e46da6af87ba5ad9",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "研究生导师组组建信息公示表",
+   "url": "http://sf.cufe.edu.cn/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1104&wbnewsid=11470",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "金融学院"
+  },
+  {
+   "id": "7e44445ce391d95e",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "金融学院2026年秋季学期博士生学位论文答辩公告（第2批）",
+   "url": "http://sf.cufe.edu.cn/info/1104/16220.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "金融学院"
+  },
+  {
+   "id": "314d980fc72a3e44",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "金融学院2026-2027学年第1学期博士生申请学位科研成果审查合格情况公示-20261111",
+   "url": "http://sf.cufe.edu.cn/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1104&wbnewsid=16218",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "金融学院"
+  },
+  {
+   "id": "56b535ee6b6de442",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "中央财经大学金融学院2027年金融专业学位硕士研究生招生",
+   "url": "http://sf.cufe.edu.cn/info/1104/16122.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "金融学院"
+  },
+  {
+   "id": "23d4f798e7c61c28",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "关于金融学院2026年度“十佳大学生”评选结果的公示",
+   "url": "http://sf.cufe.edu.cn/info/1104/16117.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "金融学院"
+  },
+  {
+   "id": "7f056384c2cf173e",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "金融学院2026年二年级及以上研究生学业奖学金评审工作安排",
+   "url": "http://sf.cufe.edu.cn/info/1104/16115.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "金融学院"
+  },
+  {
+   "id": "7a225cb5616172a9",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "金融学院2026年研究生国家奖学金评审工作安排",
+   "url": "http://sf.cufe.edu.cn/info/1104/16114.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:08.225Z",
+   "unit": "金融学院"
+  },
+  {
+   "id": "4bdfb95b39146036",
+   "sourceId": "sf-tzgg",
+   "sourceName": "金融学院·通知公告",
+   "school": "cufe",
+   "title": "金融学院2027年金融专业学位硕士研究生招生简章",
+   "url": "http://sf.cufe.edu.cn/info/1104/16109.htm",
    "date": null,
    "tag": null,
    "category": null,

@@ -3,13 +3,13 @@
  "name": "重庆工商大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2027-01-01T18:41:07.626Z",
- "total": 51,
+ "generatedAt": "2027-01-02T00:13:44.691Z",
+ "total": 41,
  "bySource": [
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
-   "count": 3
+   "count": 2
   },
   {
    "sourceId": "jwc-tzgg",
@@ -20,11 +20,6 @@
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
    "count": 16
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与社会学学院·通知公告",
-   "count": 9
   },
   {
    "sourceId": "econ-tzgg",
@@ -68,26 +63,18 @@
    "count": 10
   },
   {
-   "id": "法学与社会学学院",
-   "name": "法学与社会学学院",
+   "id": "公共管理学院",
+   "name": "公共管理学院",
    "sources": [
-    "法学与社会学学院·通知公告"
+    "公共管理学院·通知公告"
    ],
-   "count": 9
+   "count": 2
   },
   {
    "id": "外国语学院",
    "name": "外国语学院",
    "sources": [
     "外国语学院·通知公告"
-   ],
-   "count": 3
-  },
-  {
-   "id": "公共管理学院",
-   "name": "公共管理学院",
-   "sources": [
-    "公共管理学院·通知公告"
    ],
    "count": 2
   },
@@ -98,6 +85,12 @@
     "教务·通知公告"
    ],
    "count": 1
+  },
+  {
+   "id": "法学与社会学学院",
+   "name": "法学与社会学学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -215,9 +208,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-24T02:27:45.143Z",
-   "unit": "外国语学院",
-   "deadline": "2027-03-10"
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
+   "unit": "外国语学院"
   },
   {
    "id": "65623137f57281d0",
@@ -235,21 +227,6 @@
    "unit": "教务"
   },
   {
-   "id": "34713f55c63c8cc7",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "4150011799",
-   "title": "机械工程学院机械杯辩论赛获奖名单公示",
-   "url": "https://impe2014.ctbu.edu.cn/info/1145/12152.htm",
-   "date": "2026-12-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
-   "unit": "机械工程学院"
-  },
-  {
    "id": "b507570f4f2fcea3",
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
@@ -261,7 +238,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "34713f55c63c8cc7",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4150011799",
+   "title": "机械工程学院机械杯辩论赛获奖名单公示",
+   "url": "https://impe2014.ctbu.edu.cn/info/1145/12152.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "机械工程学院"
   },
   {
@@ -276,38 +268,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "机械工程学院"
-  },
-  {
-   "id": "c3d150a780a14b88",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与社会学学院·通知公告",
-   "school": "4150011799",
-   "title": "重庆工商大学法学与社会学学院2025—2026学年东卫奖（助）学金评定名单",
-   "url": "https://fx2014.ctbu.edu.cn/info/1004/14867.htm",
-   "date": "2026-11-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T16:28:40.181Z",
-   "unit": "法学与社会学学院"
-  },
-  {
-   "id": "01b7aac9b160d3ed",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与社会学学院·通知公告",
-   "school": "4150011799",
-   "title": "法学与社会学学院2027届优秀本科毕业生（第一批）公示",
-   "url": "https://fx2014.ctbu.edu.cn/info/1004/14835.htm",
-   "date": "2026-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T16:28:40.181Z",
-   "unit": "法学与社会学学院"
   },
   {
    "id": "e05e95904aed8e0a",
@@ -327,23 +289,8 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "机械工程学院"
-  },
-  {
-   "id": "ef994b51559d4b29",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4150011799",
-   "title": "关于第十九届重庆市高校研究生英语教学技能大赛重庆工商大学选拨赛结果及获奖名单的公示",
-   "url": "https://foreign2014.ctbu.edu.cn/info/1002/11118.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
-   "unit": "外国语学院"
   },
   {
    "id": "e8ea1c6bd9aa6676",
@@ -357,7 +304,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "机械工程学院"
   },
   {
@@ -372,22 +319,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
-   "unit": "机械工程学院"
-  },
-  {
-   "id": "27416f18caf5f35f",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "4150011799",
-   "title": "机械工程学院2025年硕士研究生导师年度考核结果公示",
-   "url": "https://impe2014.ctbu.edu.cn/info/1048/12119.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "机械工程学院"
   },
   {
@@ -402,7 +334,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "27416f18caf5f35f",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4150011799",
+   "title": "机械工程学院2025年硕士研究生导师年度考核结果公示",
+   "url": "https://impe2014.ctbu.edu.cn/info/1048/12119.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "机械工程学院"
   },
   {
@@ -417,23 +364,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "机械工程学院"
-  },
-  {
-   "id": "708dfa08f5e3d0ee",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与社会学学院·通知公告",
-   "school": "4150011799",
-   "title": "关于法学与社会学学院2026-2027学年“励志之星” 评选推荐名单公示",
-   "url": "https://fx2014.ctbu.edu.cn/info/1004/14816.htm",
-   "date": "2026-11-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T16:28:40.181Z",
-   "unit": "法学与社会学学院"
   },
   {
    "id": "54deee5c83b30f06",
@@ -447,23 +379,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "外国语学院"
-  },
-  {
-   "id": "70602498fc5475e4",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与社会学学院·通知公告",
-   "school": "4150011799",
-   "title": "关于法学与社会学学院2026级“女子升大计划”项目受助学生推荐名单的公示",
-   "url": "https://fx2014.ctbu.edu.cn/info/1004/14786.htm",
-   "date": "2026-11-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T16:28:40.181Z",
-   "unit": "法学与社会学学院"
   },
   {
    "id": "774459c7439d461f",
@@ -477,7 +394,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "机械工程学院"
   },
   {
@@ -492,38 +409,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "机械工程学院"
-  },
-  {
-   "id": "2882469373d88b49",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与社会学学院·通知公告",
-   "school": "4150011799",
-   "title": "关于法学与社会学学院2025-2026学年国家励志奖学金、2026-2027学年国家助学金评选结果公示",
-   "url": "https://fx2014.ctbu.edu.cn/info/1004/14758.htm",
-   "date": "2026-10-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T16:28:40.181Z",
-   "unit": "法学与社会学学院"
-  },
-  {
-   "id": "b9dbfc86bec51220",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与社会学学院·通知公告",
-   "school": "4150011799",
-   "title": "2025—2026学年度推荐的校级优秀学生、先进集体汇总名单",
-   "url": "https://fx2014.ctbu.edu.cn/info/1004/14754.htm",
-   "date": "2026-10-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T16:28:40.181Z",
-   "unit": "法学与社会学学院"
   },
   {
    "id": "eb0d40b2bdf45f14",
@@ -543,7 +430,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "机械工程学院"
   },
   {
@@ -558,7 +445,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "经济学院"
   },
   {
@@ -573,23 +460,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "国际商学院"
-  },
-  {
-   "id": "06afa1bca04ea6e9",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与社会学学院·通知公告",
-   "school": "4150011799",
-   "title": "关于2026-2027学年度年法学与社会学学院本科家庭经济困难学生公示",
-   "url": "https://fx2014.ctbu.edu.cn/info/1004/14752.htm",
-   "date": "2026-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T16:28:40.181Z",
-   "unit": "法学与社会学学院"
   },
   {
    "id": "0a693737aeb46320",
@@ -603,38 +475,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "国际商学院"
-  },
-  {
-   "id": "f6d43489769c8cec",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与社会学学院·通知公告",
-   "school": "4150011799",
-   "title": "关于2025-2026学年本科学生奖学金的公示",
-   "url": "https://fx2014.ctbu.edu.cn/info/1004/14743.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T10:27:52.310Z",
-   "unit": "法学与社会学学院"
-  },
-  {
-   "id": "531016992cf5d1ae",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学与社会学学院·通知公告",
-   "school": "4150011799",
-   "title": "关于2026年法学与社会学学院本科学生国家奖学金获奖名单公示",
-   "url": "https://fx2014.ctbu.edu.cn/info/1004/14748.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T16:28:40.181Z",
-   "unit": "法学与社会学学院"
   },
   {
    "id": "938c10cc049e5b23",
@@ -648,7 +490,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "经济学院"
   },
   {
@@ -663,7 +505,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "机械工程学院"
   },
   {
@@ -678,7 +520,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "经济学院"
   },
   {
@@ -693,7 +535,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "机械工程学院"
   },
   {
@@ -708,23 +550,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "经济学院"
-  },
-  {
-   "id": "b7e8804dd005913e",
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "4150011799",
-   "title": "推荐校级和市级2026届优秀本科毕业论文（设计）公示",
-   "url": "https://impe2014.ctbu.edu.cn/info/1048/11785.htm",
-   "date": "2026-05-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
-   "unit": "机械工程学院"
   },
   {
    "id": "c836fbfe90bff74a",
@@ -738,7 +565,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "b7e8804dd005913e",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4150011799",
+   "title": "推荐校级和市级2026届优秀本科毕业论文（设计）公示",
+   "url": "https://impe2014.ctbu.edu.cn/info/1048/11785.htm",
+   "date": "2026-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "机械工程学院"
   },
   {
@@ -753,7 +595,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "国际商学院"
   },
   {
@@ -768,7 +610,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "经济学院"
   },
   {
@@ -783,7 +625,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "经济学院"
   },
   {
@@ -798,7 +640,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "国际商学院"
   },
   {
@@ -813,7 +655,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "公共管理学院"
   },
   {
@@ -828,7 +670,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "公共管理学院"
   },
   {
@@ -843,7 +685,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "经济学院"
   },
   {
@@ -858,7 +700,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "经济学院"
   },
   {
@@ -873,7 +715,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "经济学院"
   },
   {
@@ -888,7 +730,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "经济学院"
   },
   {
@@ -903,7 +745,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "国际商学院"
   },
   {
@@ -918,7 +760,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "国际商学院"
   },
   {
@@ -933,7 +775,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "国际商学院"
   },
   {
@@ -948,7 +790,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "国际商学院"
   },
   {
@@ -963,7 +805,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "国际商学院"
   },
   {
@@ -978,7 +820,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:10:08.284Z",
+   "firstSeenAt": "2026-12-29T12:28:58.889Z",
    "unit": "国际商学院"
   }
  ]
