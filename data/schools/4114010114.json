@@ -3,13 +3,13 @@
  "name": "山西医科大学",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2027-01-02T00:13:44.691Z",
- "total": 6,
+ "generatedAt": "2027-01-02T00:38:31.551Z",
+ "total": 7,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 6
+   "count": 7
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 6
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -42,6 +42,22 @@
  },
  "items": [
   {
+   "id": "8d860bdf2776ab81",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010114",
+   "title": "关于2026年山西省高等学校本科教学改革创新项目申报推荐结果的公示",
+   "url": "https://www.sxmu.edu.cn/jwc/info/1003/4166.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-31",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T16:21:25.297Z",
+   "unit": "教务"
+  },
+  {
    "id": "642adcee1b63acc1",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -53,7 +69,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:10.221Z",
+   "firstSeenAt": "2026-12-15T05:02:07.030Z",
    "unit": "教务"
   },
   {
@@ -68,7 +84,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:23:10.221Z",
+   "firstSeenAt": "2026-12-15T05:02:07.030Z",
    "unit": "教务"
   },
   {
@@ -83,7 +99,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:10.221Z",
+   "firstSeenAt": "2026-12-15T05:02:07.030Z",
    "unit": "教务"
   },
   {
@@ -98,8 +114,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:10.221Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:02:07.030Z",
+   "unit": "教务",
+   "deadline": "2026-09-16"
   },
   {
    "id": "ca772cbd13eaae85",
@@ -113,8 +130,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:10.221Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:02:07.030Z",
+   "unit": "教务",
+   "deadline": "2026-07-13"
   },
   {
    "id": "1543123cb8483805",
@@ -128,7 +146,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:10.221Z",
+   "firstSeenAt": "2026-12-15T05:02:07.030Z",
    "unit": "教务"
   }
  ]

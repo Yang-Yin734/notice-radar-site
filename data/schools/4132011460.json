@@ -3,23 +3,36 @@
  "name": "南京晓庄学院",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2027-01-02T00:13:44.691Z",
- "total": 4,
+ "generatedAt": "2027-01-02T00:39:10.812Z",
+ "total": 12,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 4
+   "count": 5
+  },
+  {
+   "sourceId": "food-tzgg",
+   "sourceName": "食品科学学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
+  {
+   "id": "食品科学学院",
+   "name": "食品科学学院",
+   "sources": [
+    "食品科学学院·通知公告"
+   ],
+   "count": 7
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "电子工程学院",
@@ -30,12 +43,6 @@
   {
    "id": "商学院",
    "name": "商学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "食品科学学院",
-   "name": "食品科学学院",
    "sources": [],
    "count": 0
   },
@@ -162,6 +169,21 @@
  },
  "items": [
   {
+   "id": "37b5d7a269eba6cf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011460",
+   "title": "关于做好2026-2027-1学期期末考试补（缓）考工作的通知",
+   "url": "https://jwc.njxzc.edu.cn/4b/58/c9179a150360/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T02:23:36.678Z",
+   "unit": "教务"
+  },
+  {
    "id": "840575856efd6f6a",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -220,6 +242,175 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:33.737Z",
    "unit": "教务"
+  },
+  {
+   "id": "723107de583a4489",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品科学学院·通知公告",
+   "school": "4132011460",
+   "title": "关于开展2026年下半年学科竞赛获奖申报工作的通知",
+   "url": "https://jwc.njxzc.edu.cn/44/c8/c9179a148680/page.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1南京晓庄学院学科竞赛分类目录（2026）.pdf",
+     "url": "https://jwc.njxzc.edu.cn/_upload/article/files/0a/b3/0987a2284ecba4de059692c3b024/6555f7a2-e95e-42b8-afcf-f3a3854ff9db.pdf"
+    },
+    {
+     "name": "附件2学生学科竞赛获奖奖励申报操作手册.docx",
+     "url": "https://jwc.njxzc.edu.cn/_upload/article/files/0a/b3/0987a2284ecba4de059692c3b024/3cf0bf53-092c-469e-846c-add7d8c05a0f.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T06:27:08.364Z",
+   "unit": "食品科学学院"
+  },
+  {
+   "id": "35e17ca9183cb80e",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品科学学院·通知公告",
+   "school": "4132011460",
+   "title": "关于做好2025-2026学年第二学期课程重修工作的通知",
+   "url": "https://jwc.njxzc.edu.cn/25/0c/c9179a140556/page.htm",
+   "date": "2026-01-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1 2025-2026-2学期XX学院组班重修课程汇总表.xlsx",
+     "url": "https://jwc.njxzc.edu.cn/_upload/article/files/87/f3/c754fe6443f1a6cb4044c88715c5/3c6504e3-e1b4-4a21-8eb1-e5bc6ab99ed7.xlsx"
+    },
+    {
+     "name": "附件2 免听选课办理操作流程.zip",
+     "url": "https://jwc.njxzc.edu.cn/_upload/article/files/87/f3/c754fe6443f1a6cb4044c88715c5/f30a087d-28c0-40ed-b846-06aa0846c0c2.zip"
+    },
+    {
+     "name": "附件3 公共课程重修选课说明及要求(25-26-2学期).zip",
+     "url": "https://jwc.njxzc.edu.cn/_upload/article/files/87/f3/c754fe6443f1a6cb4044c88715c5/27e2aaea-9feb-4744-8d0d-ee4d8f7307bd.zip"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:27:08.364Z",
+   "unit": "食品科学学院"
+  },
+  {
+   "id": "e4bacf51c413d691",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品科学学院·通知公告",
+   "school": "4132011460",
+   "title": "关于做好2025-2026-1学期期末考试补（缓）考工作的通知",
+   "url": "https://jwc.njxzc.edu.cn/24/f1/c9179a140529/page.htm",
+   "date": "2026-01-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:27:08.364Z",
+   "unit": "食品科学学院"
+  },
+  {
+   "id": "ba8891c5c135452c",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品科学学院·通知公告",
+   "school": "4132011460",
+   "title": "关于2025年下半年大学英语四、六级考试相关注意事项的通知",
+   "url": "https://jwc.njxzc.edu.cn/21/f3/c9179a139763/page.htm",
+   "date": "2025-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件 全国大学英语四、六级考试考生须知（考生守则）.pdf",
+     "url": "https://jwc.njxzc.edu.cn/_upload/article/files/bf/5a/ef7d219343379f9984795f61ca84/7f744b27-0409-47c3-8d56-ae57eff965a4.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:27:08.364Z",
+   "unit": "食品科学学院"
+  },
+  {
+   "id": "5bdf758a1c9eff47",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品科学学院·通知公告",
+   "school": "4132011460",
+   "title": "关于2025年11月全国大学英语四、六级口语考试注意事项的通知",
+   "url": "https://jwc.njxzc.edu.cn/1e/d7/c9179a138967/page.htm",
+   "date": "2025-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件 2025年11月全国大学英语四、六级口语模拟测试安排.xlsx",
+     "url": "https://jwc.njxzc.edu.cn/_upload/article/files/5c/33/37f92a7d4f1db1e6356cd5d0c89c/48c25672-5e6b-40b6-809f-38c28890b6a3.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:27:08.364Z",
+   "unit": "食品科学学院"
+  },
+  {
+   "id": "6a9cc294b88f526e",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品科学学院·通知公告",
+   "school": "4132011460",
+   "title": "关于做好2025-2026学年第一学期期末考试工作的通知",
+   "url": "https://jwc.njxzc.edu.cn/1e/cb/c9179a138955/page.htm",
+   "date": "2025-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "晓院教〔2024〕7号 关于印发《南京晓庄学院本科生课程考核管理办法》的通知.pdf",
+     "url": "https://jwc.njxzc.edu.cn/_upload/article/files/2c/49/a1a27a384c50abe35dc64a527336/80ef7e24-8181-4581-a3a0-f9fda45598ab.pdf"
+    },
+    {
+     "name": "晓院教〔2024〕8号 关于印发《南京晓庄学院考试工作管理规定》的通知.pdf",
+     "url": "https://jwc.njxzc.edu.cn/_upload/article/files/2c/49/a1a27a384c50abe35dc64a527336/c742e565-c5e8-4a5d-961b-4d4af97dbb44.pdf"
+    },
+    {
+     "name": "晓院教〔2025〕4号 南京晓庄学院教考分离工作实施办法.pdf",
+     "url": "https://jwc.njxzc.edu.cn/_upload/article/files/2c/49/a1a27a384c50abe35dc64a527336/7fe92dd1-51f5-41b0-bf50-9ea1459580c7.pdf"
+    },
+    {
+     "name": "晓院发 [2025] 22号 关于印发《南京晓庄学院教学事故认定与处理办法》的通知.pdf",
+     "url": "https://jwc.njxzc.edu.cn/_upload/article/files/2c/49/a1a27a384c50abe35dc64a527336/1ff3b79f-4351-4a23-b22a-30aff940803a.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:27:08.364Z",
+   "unit": "食品科学学院"
+  },
+  {
+   "id": "22779ee69900525d",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品科学学院·通知公告",
+   "school": "4132011460",
+   "title": "关于做好2025-2026学年第一学期课程重修工作的通知",
+   "url": "https://jwc.njxzc.edu.cn/16/65/c9179a136805/page.htm",
+   "date": "2025-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1 免听选课办理操作流程.zip",
+     "url": "https://jwc.njxzc.edu.cn/_upload/article/files/85/ae/6e2680c3418f905d65819f370441/637633ef-97f3-4041-95ed-1be903ded5a9.zip"
+    },
+    {
+     "name": "附件2 公共课程重修选课说明及要求(25-26-1学期).zip",
+     "url": "https://jwc.njxzc.edu.cn/_upload/article/files/85/ae/6e2680c3418f905d65819f370441/4a80ce39-b038-4648-a75c-00dbde17e152.zip"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T06:27:08.364Z",
+   "unit": "食品科学学院"
   }
  ]
 }

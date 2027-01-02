@@ -3,13 +3,18 @@
  "name": "内蒙古大学",
  "province": "内蒙古自治区",
  "city": "呼和浩特市",
- "generatedAt": "2027-01-02T00:13:44.691Z",
- "total": 15,
+ "generatedAt": "2027-01-02T00:42:14.491Z",
+ "total": 22,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "内蒙古大学法学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 6
+   "count": 9
   },
   {
    "sourceId": "see-tzgg",
@@ -17,9 +22,9 @@
    "count": 3
   },
   {
-   "sourceId": "law-tzgg",
-   "sourceName": "内蒙古大学法学院·通知公告",
-   "count": 3
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 2
   },
   {
    "sourceId": "chem-tzgg",
@@ -44,7 +49,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 6
+   "count": 9
   },
   {
    "id": "内蒙古大学法学院",
@@ -52,7 +57,7 @@
    "sources": [
     "内蒙古大学法学院·通知公告"
    ],
-   "count": 3
+   "count": 5
   },
   {
    "id": "生态与环境学院",
@@ -61,6 +66,14 @@
     "生态与环境学院·通知公告"
    ],
    "count": 3
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "内蒙古大学化学化工学院",
@@ -85,12 +98,6 @@
     "体育学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -197,6 +204,51 @@
  },
  "items": [
   {
+   "id": "08245579c5e7b914",
+   "sourceId": "law-tzgg",
+   "sourceName": "内蒙古大学法学院·通知公告",
+   "school": "nmgdx",
+   "title": "内蒙古大学法学院2027年本科生转专业考试参考书目",
+   "url": "https://law.imu.edu.cn/info/1036/3492.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T10:33:34.290Z",
+   "unit": "内蒙古大学法学院"
+  },
+  {
+   "id": "c27d5b8bb99c8db0",
+   "sourceId": "law-tzgg",
+   "sourceName": "内蒙古大学法学院·通知公告",
+   "school": "nmgdx",
+   "title": "内蒙古大学法学院2027年本科生转专业实施细则",
+   "url": "https://law.imu.edu.cn/info/1036/3491.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T10:33:34.290Z",
+   "unit": "内蒙古大学法学院"
+  },
+  {
+   "id": "45492c0ffca93408",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nmgdx",
+   "title": "内蒙古大学教务处关于公布2027年本科生转专业计划的通知",
+   "url": "https://uaa.imu.edu.cn/info/1031/2897.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:34:23.217Z",
+   "unit": "教务处"
+  },
+  {
    "id": "b431bb5ad029a903",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -208,7 +260,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:27:21.167Z",
+   "firstSeenAt": "2026-12-29T04:30:30.510Z",
    "unit": "教务处"
   },
   {
@@ -223,8 +275,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "firstSeenAt": "2026-12-23T04:30:06.965Z",
    "unit": "生态与环境学院"
+  },
+  {
+   "id": "da79a31b0f7b3027",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nmgdx",
+   "title": "关于对2024级第二批本科生赴北京大学交流学习名单的公示",
+   "url": "https://uaa.imu.edu.cn/info/1031/2892.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T10:30:20.106Z",
+   "unit": "教务处"
   },
   {
    "id": "c9db309a4df4e937",
@@ -283,8 +350,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "firstSeenAt": "2026-12-15T05:12:23.387Z",
    "unit": "内蒙古大学法学院"
+  },
+  {
+   "id": "f6db998a88a6235a",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "nmgdx",
+   "title": "马克思主义学院2027年接收推荐免试攻读硕士学位研究生复试细则",
+   "url": "https://marxism.imu.edu.cn/info/1127/2553.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:23.387Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "e7085ebb17c885ee",
@@ -298,7 +380,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "firstSeenAt": "2026-12-15T05:12:23.387Z",
    "unit": "内蒙古大学法学院"
   },
   {
@@ -344,7 +426,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "firstSeenAt": "2026-12-15T05:12:23.387Z",
    "unit": "内蒙古大学化学化工学院"
   },
   {
@@ -381,23 +463,23 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "firstSeenAt": "2026-12-15T05:12:23.387Z",
    "unit": "内蒙古大学法学院"
   },
   {
-   "id": "99a27ad6b60517a8",
-   "sourceId": "see-tzgg",
-   "sourceName": "生态与环境学院·通知公告",
+   "id": "66599e0a3386d706",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
    "school": "nmgdx",
-   "title": "《生态与环境基础》考试大纲",
-   "url": "https://see.imu.edu.cn/info/1042/2319.htm",
-   "date": "2026-01-13",
+   "title": "关于2026年春季学期微专业报名的通知",
+   "url": "https://uaa.imu.edu.cn/info/1031/2536.htm",
+   "date": "2026-01-27",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:27:18.358Z",
-   "unit": "生态与环境学院"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-18T10:31:29.565Z",
+   "unit": "教务处"
   },
   {
    "id": "2300b7d98f64a8c1",
@@ -411,8 +493,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "firstSeenAt": "2026-12-15T05:12:23.387Z",
    "unit": "生态与环境学院"
+  },
+  {
+   "id": "99a27ad6b60517a8",
+   "sourceId": "see-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "nmgdx",
+   "title": "《生态与环境基础》考试大纲",
+   "url": "https://see.imu.edu.cn/info/1042/2319.htm",
+   "date": "2026-01-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:12:23.387Z",
+   "unit": "生态与环境学院"
+  },
+  {
+   "id": "fab6be16ad3ba2f8",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "nmgdx",
+   "title": "内蒙古大学马克思主义学院2026年本科生转专业工作实施细则",
+   "url": "https://marxism.imu.edu.cn/info/1127/2414.htm",
+   "date": "2026-01-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:23.387Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "7043953eb59075b7",

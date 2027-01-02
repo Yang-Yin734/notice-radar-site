@@ -3,8 +3,8 @@
  "name": "北京工业大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2027-01-02T00:13:44.691Z",
- "total": 32,
+ "generatedAt": "2027-01-02T00:41:57.991Z",
+ "total": 34,
  "bySource": [
   {
    "sourceId": "marx-tzgg",
@@ -12,9 +12,14 @@
    "count": 1
   },
   {
+   "sourceId": "jjyglxy-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 8
+  },
+  {
    "sourceId": "jxny-tzgg",
    "sourceName": "机械工程学院·通知公告",
-   "count": 6
+   "count": 7
   },
   {
    "sourceId": "cie-tzgg",
@@ -25,11 +30,6 @@
    "sourceId": "cs-tzgg",
    "sourceName": "计算机学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "jjyglxy-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "count": 7
   },
   {
    "sourceId": "fhss-tzgg",
@@ -57,7 +57,7 @@
    "sources": [
     "经济与管理学院·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "机械工程学院",
@@ -65,7 +65,7 @@
    "sources": [
     "机械工程学院·通知公告"
    ],
-   "count": 6
+   "count": 7
   },
   {
    "id": "社会学院",
@@ -215,8 +215,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-21T04:29:10.288Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "21b077b34c0f2d1d",
+   "sourceId": "jjyglxy-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "bjut",
+   "title": "经济与管理学院2026-2027学年第二学期本科教材选用审查情况公示",
+   "url": "https://jjyglxy.bjut.edu.cn/info/1223/5434.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-16T04:29:55.797Z",
+   "unit": "经济与管理学院"
   },
   {
    "id": "7661d3e762d5d54a",
@@ -230,7 +245,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-16T02:30:50.476Z",
    "unit": "机械工程学院"
   },
   {
@@ -251,8 +266,23 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "创新创业学院"
+  },
+  {
+   "id": "f2516cd6f1ab4cec",
+   "sourceId": "jxny-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "bjut",
+   "title": "机械工程学院2026-2027学年第2学期本科教材和在线开放课程选用审查情况公示",
+   "url": "https://jxny.bjut.edu.cn/info/1049/3348.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
+   "unit": "机械工程学院"
   },
   {
    "id": "377175874f94682c",
@@ -266,7 +296,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "6ebee167d7ee23a8",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "bjut",
+   "title": "【计算机|科技竞赛】计算机学子在“华为杯”第51届 ICPC 国际大学生程序设计竞赛中荣获金奖",
+   "url": "https://cs.bjut.edu.cn/info/1074/4486.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "计算机学院"
   },
   {
@@ -291,23 +336,8 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "创新创业学院"
-  },
-  {
-   "id": "6ebee167d7ee23a8",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机学院·通知公告",
-   "school": "bjut",
-   "title": "【计算机|科技竞赛】计算机学子在“华为杯”第51届 ICPC 国际大学生程序设计竞赛中荣获金奖",
-   "url": "https://cs.bjut.edu.cn/info/1074/4486.htm",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
-   "unit": "计算机学院"
   },
   {
    "id": "a595d18b438358c0",
@@ -322,7 +352,7 @@
    "alsoIn": [],
    "deadline": "2026-11-27",
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "创新创业学院"
   },
   {
@@ -336,9 +366,10 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
-   "unit": "经济与管理学院"
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
+   "unit": "经济与管理学院",
+   "deadline": "2026-12-16"
   },
   {
    "id": "1ff7a64aaa1d877b",
@@ -352,7 +383,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "机械工程学院"
   },
   {
@@ -367,7 +398,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
+   "unit": "经济与管理学院",
+   "deadline": "2026-11-20"
+  },
+  {
+   "id": "4d3270318e210eb6",
+   "sourceId": "jjyglxy-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "bjut",
+   "title": "北京工业大学本科教材编写人员公示",
+   "url": "https://jjyglxy.bjut.edu.cn/info/1223/4898.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "经济与管理学院"
   },
   {
@@ -382,38 +429,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "经济与管理学院"
-  },
-  {
-   "id": "4d3270318e210eb6",
-   "sourceId": "jjyglxy-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "school": "bjut",
-   "title": "北京工业大学本科教材编写人员公示",
-   "url": "https://jjyglxy.bjut.edu.cn/info/1223/4898.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
-   "unit": "经济与管理学院"
-  },
-  {
-   "id": "ad8b451235a9fbac",
-   "sourceId": "jxny-tzgg",
-   "sourceName": "机械工程学院·通知公告",
-   "school": "bjut",
-   "title": "机械工程学院2025年校级教育教学项目结题情况公示",
-   "url": "https://jxny.bjut.edu.cn/info/1049/3312.htm",
-   "date": "2026-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
-   "unit": "机械工程学院"
   },
   {
    "id": "7f796c4bca1eab6c",
@@ -427,7 +444,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "ad8b451235a9fbac",
+   "sourceId": "jxny-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "bjut",
+   "title": "机械工程学院2025年校级教育教学项目结题情况公示",
+   "url": "https://jxny.bjut.edu.cn/info/1049/3312.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "机械工程学院"
   },
   {
@@ -442,7 +474,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "社会学院"
   },
   {
@@ -457,7 +489,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "经济与管理学院"
   },
   {
@@ -473,7 +505,7 @@
    "alsoIn": [],
    "deadline": "2026-10-11",
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "创新创业学院"
   },
   {
@@ -488,7 +520,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "机械工程学院"
   },
   {
@@ -503,7 +535,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "创新创业学院"
   },
   {
@@ -518,23 +550,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "机械工程学院"
-  },
-  {
-   "id": "8e4403eb23d26e5f",
-   "sourceId": "jjyglxy-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "school": "bjut",
-   "title": "【报奖公示】-合作申报2026年中国水资源战略研究会科学技术奖项目公示（嵇灵）",
-   "url": "https://jjyglxy.bjut.edu.cn/info/1223/4847.htm",
-   "date": "2026-09-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
-   "unit": "经济与管理学院"
   },
   {
    "id": "400483daa25898d0",
@@ -548,7 +565,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "8e4403eb23d26e5f",
+   "sourceId": "jjyglxy-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "bjut",
+   "title": "【报奖公示】-合作申报2026年中国水资源战略研究会科学技术奖项目公示（嵇灵）",
+   "url": "https://jjyglxy.bjut.edu.cn/info/1223/4847.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "经济与管理学院"
   },
   {
@@ -577,7 +609,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "创新创业学院"
   },
   {
@@ -592,8 +624,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
-   "unit": "创新创业学院"
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
+   "unit": "创新创业学院",
+   "deadline": "2026-05-14"
   },
   {
    "id": "f8c0b064e5530551",
@@ -607,8 +640,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
-   "unit": "创新创业学院"
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
+   "unit": "创新创业学院",
+   "deadline": "2026-05-11"
   },
   {
    "id": "11efe44f1ce0deb8",
@@ -623,7 +657,7 @@
    "alsoIn": [],
    "deadline": "2026-06-09",
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "社会学院"
   },
   {
@@ -639,7 +673,7 @@
    "alsoIn": [],
    "actionUrl": "https://fhss.bjut.edu.cn/info/1014/3772.htm",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "社会学院"
   },
   {
@@ -655,7 +689,7 @@
    "alsoIn": [],
    "deadline": "2026-05-10",
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "社会学院"
   },
   {
@@ -670,7 +704,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "firstSeenAt": "2026-12-15T05:11:32.795Z",
    "unit": "社会学院"
   },
   {

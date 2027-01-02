@@ -3,13 +3,13 @@
  "name": "江苏师范大学",
  "province": "江苏省",
  "city": "徐州市",
- "generatedAt": "2027-01-02T00:13:44.691Z",
- "total": 8,
+ "generatedAt": "2027-01-02T00:39:08.697Z",
+ "total": 9,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 8
+   "count": 9
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 8
+   "count": 9
   }
  ],
  "sourceCatalog": [
@@ -41,6 +41,23 @@
   }
  },
  "items": [
+  {
+   "id": "682138b56e9eeea8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010320",
+   "title": "关于2027年上半年中小学教师资格考试笔试报名的通知",
+   "url": "http://jwc.jsnu.edu.cn/82/95/c10414a426645/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-13",
+   "actionUrl": "https://www.jseea.cn/webfile/index/index_zkxx/2026-12-29/7543479357767946240.html",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T10:23:22.579Z",
+   "unit": "教务"
+  },
   {
    "id": "31228aae765fdf0d",
    "sourceId": "jwc-tzgg",
@@ -72,19 +89,20 @@
    "unit": "教务"
   },
   {
-   "id": "d8f4da5579f67223",
+   "id": "922e51cfd791617e",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4132010320",
-   "title": "学科竞赛 | 关于组织2027年全国大学生英语竞赛（NECCS）报名的通知",
-   "url": "http://jwc.jsnu.edu.cn/80/fd/c10414a426237/page.htm",
+   "title": "2026-2027学年第二学期本科生选课安排",
+   "url": "http://jwc.jsnu.edu.cn/80/fa/c10414a426234/page.htm",
    "date": "2026-12-23",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
+   "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:33.204Z",
-   "unit": "教务"
+   "unit": "教务",
+   "deadline": "2026-12-29"
   },
   {
    "id": "a0d573d2e49b823c",
@@ -99,22 +117,24 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:33.204Z",
-   "unit": "教务"
+   "unit": "教务",
+   "deadline": "2027-03-28"
   },
   {
-   "id": "922e51cfd791617e",
+   "id": "d8f4da5579f67223",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4132010320",
-   "title": "2026-2027学年第二学期本科生选课安排",
-   "url": "http://jwc.jsnu.edu.cn/80/fa/c10414a426234/page.htm",
+   "title": "学科竞赛 | 关于组织2027年全国大学生英语竞赛（NECCS）报名的通知",
+   "url": "http://jwc.jsnu.edu.cn/80/fd/c10414a426237/page.htm",
    "date": "2026-12-23",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
+   "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:33.204Z",
-   "unit": "教务"
+   "unit": "教务",
+   "deadline": "2026-12-24"
   },
   {
    "id": "7c442b284c0aef07",

@@ -3,9 +3,14 @@
  "name": "中国药科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2027-01-02T00:13:44.691Z",
- "total": 44,
+ "generatedAt": "2027-01-02T00:41:59.778Z",
+ "total": 48,
  "bySource": [
+  {
+   "sourceId": "zyxy-tzgg",
+   "sourceName": "中药学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "mhc-tzgg",
    "sourceName": "孟目的学院·通知公告",
@@ -14,17 +19,12 @@
   {
    "sourceId": "gxy-tzgg",
    "sourceName": "工学院·通知公告",
-   "count": 5
+   "count": 7
   },
   {
    "sourceId": "wywy-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 7
-  },
-  {
-   "sourceId": "zyxy-tzgg",
-   "sourceName": "中药学院·通知公告",
-   "count": 3
   },
   {
    "sourceId": "swywxy-tzgg",
@@ -55,6 +55,14 @@
    "count": 10
   },
   {
+   "id": "工学院",
+   "name": "工学院",
+   "sources": [
+    "工学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "生物药物学院",
    "name": "生物药物学院",
    "sources": [
@@ -71,20 +79,12 @@
    "count": 7
   },
   {
-   "id": "工学院",
-   "name": "工学院",
-   "sources": [
-    "工学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "中药学院",
    "name": "中药学院",
    "sources": [
     "中药学院·通知公告"
    ],
-   "count": 3
+   "count": 5
   },
   {
    "id": "教务处",
@@ -197,6 +197,21 @@
  },
  "items": [
   {
+   "id": "f6ffb7dd588e3ce0",
+   "sourceId": "zyxy-tzgg",
+   "sourceName": "中药学院·通知公告",
+   "school": "cpu",
+   "title": "考察公示",
+   "url": "http://zyxy.cpu.edu.cn/d0/df/c9040a250079/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T08:33:15.385Z",
+   "unit": "中药学院"
+  },
+  {
    "id": "c115c5a8d227bd27",
    "sourceId": "mhc-tzgg",
    "sourceName": "孟目的学院·通知公告",
@@ -208,7 +223,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:17:40.547Z",
+   "firstSeenAt": "2026-12-30T06:32:13.189Z",
+   "unit": "孟目的学院"
+  },
+  {
+   "id": "83787dda1d4c8776",
+   "sourceId": "mhc-tzgg",
+   "sourceName": "孟目的学院·通知公告",
+   "school": "cpu",
+   "title": "讲座报名|循迹先生兴药路，薪火药剂谱新篇——刘国杰先生事迹宣讲:从学科奠基到一流专业建设成效",
+   "url": "http://mhc.cpu.edu.cn/cf/f5/c10114a249845/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-25T12:29:13.627Z",
    "unit": "孟目的学院"
   },
   {
@@ -223,38 +253,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-25T04:29:25.410Z",
    "unit": "工学院"
-  },
-  {
-   "id": "83787dda1d4c8776",
-   "sourceId": "mhc-tzgg",
-   "sourceName": "孟目的学院·通知公告",
-   "school": "cpu",
-   "title": "讲座报名|循迹先生兴药路，薪火药剂谱新篇——刘国杰先生事迹宣讲:从学科奠基到一流专业建设成效",
-   "url": "http://mhc.cpu.edu.cn/cf/f5/c10114a249845/page.htm",
-   "date": "2026-12-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
-   "unit": "孟目的学院"
-  },
-  {
-   "id": "e02f8e482b093546",
-   "sourceId": "wywy-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "cpu",
-   "title": "外国语学院召开英语专业2027版培养方案修订第二轮专家论证会",
-   "url": "http://wywy.cpu.edu.cn/cf/c9/c6015a249801/page.htm",
-   "date": "2026-12-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
-   "unit": "外国语学院"
   },
   {
    "id": "5b6ca6e8bfa76c8b",
@@ -270,6 +270,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:09.861Z",
    "unit": "中药学院"
+  },
+  {
+   "id": "e02f8e482b093546",
+   "sourceId": "wywy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "cpu",
+   "title": "外国语学院召开英语专业2027版培养方案修订第二轮专家论证会",
+   "url": "http://wywy.cpu.edu.cn/cf/c9/c6015a249801/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-24T08:30:07.247Z",
+   "unit": "外国语学院"
   },
   {
    "id": "61d6cef8e365e1db",
@@ -317,6 +332,21 @@
    "unit": "外国语学院"
   },
   {
+   "id": "58df2e0decc7dfa9",
+   "sourceId": "zyxy-tzgg",
+   "sourceName": "中药学院·通知公告",
+   "school": "cpu",
+   "title": "我校举办第三届“天江药业杯”中医药经典知识竞赛",
+   "url": "https://mp.weixin.qq.com/s/zeqWR9Cqg8iWiTFa89WozQ",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T04:29:39.262Z",
+   "unit": "中药学院"
+  },
+  {
    "id": "cb36b1e5ebfe93af",
    "sourceId": "mhc-tzgg",
    "sourceName": "孟目的学院·通知公告",
@@ -327,9 +357,10 @@
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
-   "unit": "孟目的学院"
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
+   "unit": "孟目的学院",
+   "deadline": "2026-12-17"
   },
   {
    "id": "fbd39a199a4ba985",
@@ -343,7 +374,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "工学院"
   },
   {
@@ -388,7 +419,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "孟目的学院"
   },
   {
@@ -403,7 +434,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "孟目的学院"
   },
   {
@@ -418,7 +449,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "孟目的学院"
   },
   {
@@ -433,37 +464,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
-   "unit": "工学院"
-  },
-  {
-   "id": "754a48ad2a63c23b",
-   "sourceId": "gxy-tzgg",
-   "sourceName": "工学院·通知公告",
-   "school": "cpu",
-   "title": "关于工学院教师校外兼职的公示",
-   "url": "http://gxy.cpu.edu.cn/c5/95/c12276a247189/page.htm",
-   "date": "2026-11-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
-   "unit": "工学院"
-  },
-  {
-   "id": "2ccf4d8f11c27f63",
-   "sourceId": "gxy-tzgg",
-   "sourceName": "工学院·通知公告",
-   "school": "cpu",
-   "title": "工学院2026年“青年豪森优秀研究生导师（团队）”推荐人选公示",
-   "url": "http://gxy.cpu.edu.cn/c5/7e/c12276a247166/page.htm",
-   "date": "2026-11-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "工学院"
   },
   {
@@ -482,6 +483,36 @@
    "unit": "生物药物学院"
   },
   {
+   "id": "2ccf4d8f11c27f63",
+   "sourceId": "gxy-tzgg",
+   "sourceName": "工学院·通知公告",
+   "school": "cpu",
+   "title": "工学院2026年“青年豪森优秀研究生导师（团队）”推荐人选公示",
+   "url": "http://gxy.cpu.edu.cn/c5/7e/c12276a247166/page.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
+   "unit": "工学院"
+  },
+  {
+   "id": "754a48ad2a63c23b",
+   "sourceId": "gxy-tzgg",
+   "sourceName": "工学院·通知公告",
+   "school": "cpu",
+   "title": "关于工学院教师校外兼职的公示",
+   "url": "http://gxy.cpu.edu.cn/c5/95/c12276a247189/page.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
+   "unit": "工学院"
+  },
+  {
    "id": "03b1cacf200156d6",
    "sourceId": "wywy-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -493,7 +524,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "外国语学院"
   },
   {
@@ -508,7 +539,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "孟目的学院"
   },
   {
@@ -523,23 +554,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "理学院"
   },
   {
-   "id": "537b5aabba4cc95a",
-   "sourceId": "lxy-tzgg",
-   "sourceName": "理学院·通知公告",
+   "id": "e84dd2ee2f61a83a",
+   "sourceId": "gxy-tzgg",
+   "sourceName": "工学院·通知公告",
    "school": "cpu",
-   "title": "化学学院学生社区教师兼职辅导员拟聘用人员公示",
-   "url": "http://lxy.cpu.edu.cn/c0/96/c56a245910/page.htm",
-   "date": "2026-10-19",
+   "title": "工学院2026-2027学年学生社区教师兼职辅导员公示",
+   "url": "http://gxy.cpu.edu.cn/c1/3f/c12276a246079/page.htm",
+   "date": "2026-10-20",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
-   "unit": "理学院"
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
+   "unit": "工学院"
   },
   {
    "id": "34b7dc7c900364df",
@@ -557,18 +588,18 @@
    "unit": "生物药物学院"
   },
   {
-   "id": "139f6d391e6b2fe8",
+   "id": "537b5aabba4cc95a",
    "sourceId": "lxy-tzgg",
    "sourceName": "理学院·通知公告",
    "school": "cpu",
-   "title": "人工智能学院系（部）主任、副主任拟任人选公示",
-   "url": "http://lxy.cpu.edu.cn/bc/9d/c56a244893/page.htm",
-   "date": "2026-10-13",
+   "title": "化学学院学生社区教师兼职辅导员拟聘用人员公示",
+   "url": "http://lxy.cpu.edu.cn/c0/96/c56a245910/page.htm",
+   "date": "2026-10-19",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "理学院"
   },
   {
@@ -587,6 +618,21 @@
    "unit": "外国语学院"
   },
   {
+   "id": "139f6d391e6b2fe8",
+   "sourceId": "lxy-tzgg",
+   "sourceName": "理学院·通知公告",
+   "school": "cpu",
+   "title": "人工智能学院系（部）主任、副主任拟任人选公示",
+   "url": "http://lxy.cpu.edu.cn/bc/9d/c56a244893/page.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
+   "unit": "理学院"
+  },
+  {
    "id": "5df99f2515929b24",
    "sourceId": "lxy-tzgg",
    "sourceName": "理学院·通知公告",
@@ -598,7 +644,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "理学院"
   },
   {
@@ -613,7 +659,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "理学院"
   },
   {
@@ -628,7 +674,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "理学院"
   },
   {
@@ -643,7 +689,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "孟目的学院"
   },
   {
@@ -658,7 +704,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "孟目的学院"
   },
   {
@@ -673,7 +719,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "理学院"
   },
   {
@@ -688,23 +734,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "理学院"
   },
   {
-   "id": "d48f5e3f9942857d",
-   "sourceId": "lxy-tzgg",
-   "sourceName": "理学院·通知公告",
+   "id": "e789164e87405c34",
+   "sourceId": "gxy-tzgg",
+   "sourceName": "工学院·通知公告",
    "school": "cpu",
-   "title": "人工智能学院2027级推免硕士生第二批预报名活动方案",
-   "url": "http://lxy.cpu.edu.cn/b9/58/c56a244056/page.htm",
-   "date": "2026-09-11",
+   "title": "关于工学院教师校外兼职的公示",
+   "url": "http://gxy.cpu.edu.cn/b9/e0/c12276a244192/page.htm",
+   "date": "2026-09-16",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
-   "unit": "理学院"
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
+   "unit": "工学院"
   },
   {
    "id": "85c1787800283d74",
@@ -718,8 +764,25 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
-   "unit": "理学院"
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
+   "unit": "理学院",
+   "deadline": "2026-09-15"
+  },
+  {
+   "id": "d48f5e3f9942857d",
+   "sourceId": "lxy-tzgg",
+   "sourceName": "理学院·通知公告",
+   "school": "cpu",
+   "title": "人工智能学院2027级推免硕士生第二批预报名活动方案",
+   "url": "http://lxy.cpu.edu.cn/b9/58/c56a244056/page.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
+   "unit": "理学院",
+   "deadline": "2026-09-15"
   },
   {
    "id": "a86e3450811d6e9f",
@@ -733,7 +796,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "理学院"
   },
   {
@@ -748,7 +811,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "理学院"
   },
   {
@@ -778,7 +841,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "firstSeenAt": "2026-12-15T05:11:44.716Z",
    "unit": "孟目的学院"
   },
   {
@@ -827,21 +890,6 @@
    "unit": "生物药物学院"
   },
   {
-   "id": "f74b60aba92b77aa",
-   "sourceId": "swywxy-tzgg",
-   "sourceName": "生物药物学院·通知公告",
-   "school": "cpu",
-   "title": "生物药物学院2026年研究生学位论文开题结果公示",
-   "url": "http://swywxy.cpu.edu.cn/bc/3f/c9879a244799/page.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:32:09.861Z",
-   "unit": "生物药物学院"
-  },
-  {
    "id": "ed4140375f97fbf3",
    "sourceId": "swywxy-tzgg",
    "sourceName": "生物药物学院·通知公告",
@@ -853,6 +901,21 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:09.861Z",
+   "unit": "生物药物学院"
+  },
+  {
+   "id": "f74b60aba92b77aa",
+   "sourceId": "swywxy-tzgg",
+   "sourceName": "生物药物学院·通知公告",
+   "school": "cpu",
+   "title": "生物药物学院2026年研究生学位论文开题结果公示",
+   "url": "http://swywxy.cpu.edu.cn/bc/3f/c9879a244799/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:32:09.861Z",
    "unit": "生物药物学院"
   }
