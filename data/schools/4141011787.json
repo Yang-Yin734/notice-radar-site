@@ -3,13 +3,13 @@
  "name": "濮阳职业技术学院",
  "province": "河南省",
  "city": "濮阳市",
- "generatedAt": "2027-01-02T14:36:41.912Z",
- "total": 8,
+ "generatedAt": "2027-01-02T14:45:17.838Z",
+ "total": 10,
  "bySource": [
   {
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
-   "count": 8
+   "count": 10
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "官网·通知公告"
    ],
-   "count": 8
+   "count": 10
   }
  ],
  "sourceCatalog": [
@@ -41,6 +41,37 @@
   }
  },
  "items": [
+  {
+   "id": "0164575f346b4df8",
+   "sourceId": "tzgg",
+   "sourceName": "官网·通知公告",
+   "school": "4141011787",
+   "title": "濮阳职业技术学院 2027 年元旦放假通知",
+   "url": "https://www.pyvtc.cn/info/1033/10220.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T04:27:20.396Z",
+   "unit": "官网"
+  },
+  {
+   "id": "494da0cb3c919384",
+   "sourceId": "tzgg",
+   "sourceName": "官网·通知公告",
+   "school": "4141011787",
+   "title": "关于2027年3月份（第79次）全国计算机等级考试报名的通知",
+   "url": "https://www.pyvtc.cn/info/1033/10215.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-28",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T02:26:51.252Z",
+   "unit": "官网"
+  },
   {
    "id": "e8475cf015261e1d",
    "sourceId": "tzgg",
@@ -129,7 +160,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T12:29:46.332Z",
-   "unit": "官网"
+   "unit": "官网",
+   "deadline": "2026-09-20"
   },
   {
    "id": "28ba66f0abd55501",

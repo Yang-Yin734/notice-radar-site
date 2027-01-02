@@ -3,23 +3,23 @@
  "name": "天津工业大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2027-01-02T14:36:41.912Z",
- "total": 46,
+ "generatedAt": "2027-01-02T14:43:16.372Z",
+ "total": 47,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 8
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "count": 11
+   "count": 9
   },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 7
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "count": 11
   },
   {
    "sourceId": "electrical-tzgg",
@@ -55,7 +55,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 8
+   "count": 9
   },
   {
    "id": "法学院",
@@ -161,22 +161,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:22:59.979Z",
-   "unit": "教务"
-  },
-  {
-   "id": "be3bcf83176410b9",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4112010058",
-   "title": "致我校全国大学英语四六级考试监考教师的一封信",
-   "url": "https://jwc.tiangong.edu.cn/2026/1207/c1328a120084/page.htm",
-   "date": "2026-12-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:22:59.979Z",
+   "firstSeenAt": "2026-12-15T05:01:28.434Z",
    "unit": "教务"
   },
   {
@@ -191,7 +176,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:22:59.979Z",
+   "firstSeenAt": "2026-12-15T05:01:28.434Z",
+   "unit": "教务"
+  },
+  {
+   "id": "be3bcf83176410b9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010058",
+   "title": "致我校全国大学英语四六级考试监考教师的一封信",
+   "url": "https://jwc.tiangong.edu.cn/2026/1207/c1328a120084/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:28.434Z",
    "unit": "教务"
   },
   {
@@ -206,7 +206,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:22:59.979Z",
+   "firstSeenAt": "2026-12-15T05:01:28.434Z",
    "unit": "教务"
   },
   {
@@ -221,7 +221,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:22:59.979Z",
+   "firstSeenAt": "2026-12-15T05:01:28.434Z",
    "unit": "教务"
   },
   {
@@ -236,7 +236,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:22:59.979Z",
+   "firstSeenAt": "2026-12-15T05:01:28.434Z",
    "unit": "教务"
   },
   {
@@ -251,8 +251,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:22:59.979Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:01:28.434Z",
+   "unit": "教务",
+   "deadline": "2026-10-25"
   },
   {
    "id": "22714d317fc4b696",
@@ -266,23 +267,25 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:22:59.979Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-15T05:01:28.434Z",
+   "unit": "教务",
+   "deadline": "2026-10-31"
   },
   {
-   "id": "b27ae7b7952bddcf",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
+   "id": "77ed5d7c6bb01d8b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "school": "4112010058",
-   "title": "天津工业大学化学学院 2027 年推荐优秀应届本科毕业生免试攻读硕士学位研究生招生录取工作实施细则",
-   "url": "https://chem.tiangong.edu.cn/2026/0920/c6710a117684/page.htm",
-   "date": "2026-09-20",
+   "title": "关于2026年华北五省（市、自治区）大学生机器人大赛天津赛区竞赛校内报名通知",
+   "url": "https://jwc.tiangong.edu.cn/2026/0928/c1328a117927/page.htm",
+   "date": "2026-09-28",
    "tag": null,
    "category": null,
    "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
-   "unit": "化学学院"
+   "deadline": "2026-10-12",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:28.434Z",
+   "unit": "教务"
   },
   {
    "id": "8108726a26748af6",
@@ -296,8 +299,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "法学院"
+  },
+  {
+   "id": "b27ae7b7952bddcf",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4112010058",
+   "title": "天津工业大学化学学院 2027 年推荐优秀应届本科毕业生免试攻读硕士学位研究生招生录取工作实施细则",
+   "url": "https://chem.tiangong.edu.cn/2026/0920/c6710a117684/page.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
+   "unit": "化学学院"
   },
   {
    "id": "e365c1d51502e4e5",
@@ -311,7 +329,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "电气工程学院"
   },
   {
@@ -326,7 +344,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "电气工程学院"
   },
   {
@@ -341,7 +359,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "电气工程学院"
   },
   {
@@ -356,7 +374,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "电气工程学院"
   },
   {
@@ -371,7 +389,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "计算机科学与技术学院"
   },
   {
@@ -386,7 +404,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "计算机科学与技术学院"
   },
   {
@@ -401,7 +419,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "电气工程学院"
   },
   {
@@ -416,7 +434,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "电气工程学院"
   },
   {
@@ -431,7 +449,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "法学院"
   },
   {
@@ -446,7 +464,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "化学学院"
   },
   {
@@ -461,7 +479,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "法学院"
   },
   {
@@ -476,7 +494,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "化学学院"
   },
   {
@@ -491,7 +509,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "化学学院"
   },
   {
@@ -506,7 +524,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "法学院"
   },
   {
@@ -521,7 +539,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "化学学院"
   },
   {
@@ -536,23 +554,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "法学院"
-  },
-  {
-   "id": "f72081143481a5bb",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学学院·通知公告",
-   "school": "4112010058",
-   "title": "化学学院2026年研究生入学考试材料与化工（085600）专业一志愿拟录取名单公示",
-   "url": "https://chem.tiangong.edu.cn/2026/0402/c6710a113819/page.htm",
-   "date": "2026-04-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
-   "unit": "化学学院"
   },
   {
    "id": "ef84f6cca6fc5f93",
@@ -566,7 +569,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "f72081143481a5bb",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4112010058",
+   "title": "化学学院2026年研究生入学考试材料与化工（085600）专业一志愿拟录取名单公示",
+   "url": "https://chem.tiangong.edu.cn/2026/0402/c6710a113819/page.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "化学学院"
   },
   {
@@ -581,7 +599,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "法学院"
   },
   {
@@ -596,8 +614,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "firstSeenAt": "2026-12-15T05:01:37.471Z",
    "unit": "法学院"
+  },
+  {
+   "id": "30ef0b1734e15b40",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "动画专业2024级本科专业人才培养方案 - 二维动画方向",
+   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104250/page.htm",
+   "date": "2025-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
   },
   {
    "id": "759a143ff00ade24",
@@ -606,51 +639,6 @@
    "school": "4112010058",
    "title": "物联网工程2024级本科专业人才培养方案",
    "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104255/page.htm",
-   "date": "2025-04-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T20:29:14.257Z",
-   "unit": "计算机科学与技术学院"
-  },
-  {
-   "id": "dee65be9d801e042",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机科学与技术学院·通知公告",
-   "school": "4112010058",
-   "title": "数据科学与大数据2024级本科专业人才培养方案",
-   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104254/page.htm",
-   "date": "2025-04-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T20:29:14.257Z",
-   "unit": "计算机科学与技术学院"
-  },
-  {
-   "id": "ba8d6f83b3a2aa22",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机科学与技术学院·通知公告",
-   "school": "4112010058",
-   "title": "计算机科学与技术专业2024级本科专业人才培养方案",
-   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104253/page.htm",
-   "date": "2025-04-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T20:29:14.257Z",
-   "unit": "计算机科学与技术学院"
-  },
-  {
-   "id": "b842da5fdcc5d30a",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机科学与技术学院·通知公告",
-   "school": "4112010058",
-   "title": "动画专业2024级本科专业人才培养方案 - 虚拟交互方向",
-   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104252/page.htm",
    "date": "2025-04-27",
    "tag": null,
    "category": null,
@@ -675,12 +663,42 @@
    "unit": "计算机科学与技术学院"
   },
   {
-   "id": "30ef0b1734e15b40",
+   "id": "b842da5fdcc5d30a",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与技术学院·通知公告",
    "school": "4112010058",
-   "title": "动画专业2024级本科专业人才培养方案 - 二维动画方向",
-   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104250/page.htm",
+   "title": "动画专业2024级本科专业人才培养方案 - 虚拟交互方向",
+   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104252/page.htm",
+   "date": "2025-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "ba8d6f83b3a2aa22",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "计算机科学与技术专业2024级本科专业人才培养方案",
+   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104253/page.htm",
+   "date": "2025-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "dee65be9d801e042",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "数据科学与大数据2024级本科专业人才培养方案",
+   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104254/page.htm",
    "date": "2025-04-27",
    "tag": null,
    "category": null,
@@ -697,21 +715,6 @@
    "title": "动画专业2024级本科专业人才培养方案 - 定格动画与影视后期方向",
    "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104248/page.htm",
    "date": "2025-04-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-29T20:29:14.257Z",
-   "unit": "计算机科学与技术学院"
-  },
-  {
-   "id": "eb20c950a2c4256f",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机科学与技术学院·通知公告",
-   "school": "4112010058",
-   "title": "计算机科学与技术专业2023级本科专业人才培养方案",
-   "url": "https://cs.tiangong.edu.cn/2024/0407/c1921a93276/page.htm",
-   "date": "2024-04-07",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -765,6 +768,21 @@
    "unit": "计算机科学与技术学院"
   },
   {
+   "id": "eb20c950a2c4256f",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "计算机科学与技术专业2023级本科专业人才培养方案",
+   "url": "https://cs.tiangong.edu.cn/2024/0407/c1921a93276/page.htm",
+   "date": "2024-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
    "id": "f7d70ac310abe33b",
    "sourceId": "cs-tzgg",
    "sourceName": "计算机科学与技术学院·通知公告",
@@ -780,12 +798,12 @@
    "unit": "计算机科学与技术学院"
   },
   {
-   "id": "bda1b645f2437b12",
+   "id": "22102040f38bfb88",
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
    "school": "4112010058",
-   "title": "第十一届天津市大学生化学竞赛 | 理论知识个人赛获奖名单公示（天津工业大学）",
-   "url": "https://mp.weixin.qq.com/s/XD_tZn6erM1lt5Dr58ALPw",
+   "title": "第十一届天津市大学生化学竞赛 | 理论知识个人赛报名海报",
+   "url": "https://mp.weixin.qq.com/s/pgECDfE1DGUnfLvIRRSYSg",
    "date": null,
    "tag": null,
    "category": null,
@@ -810,12 +828,12 @@
    "unit": "化学学院"
   },
   {
-   "id": "22102040f38bfb88",
+   "id": "bda1b645f2437b12",
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
    "school": "4112010058",
-   "title": "第十一届天津市大学生化学竞赛 | 理论知识个人赛报名海报",
-   "url": "https://mp.weixin.qq.com/s/pgECDfE1DGUnfLvIRRSYSg",
+   "title": "第十一届天津市大学生化学竞赛 | 理论知识个人赛获奖名单公示（天津工业大学）",
+   "url": "https://mp.weixin.qq.com/s/XD_tZn6erM1lt5Dr58ALPw",
    "date": null,
    "tag": null,
    "category": null,

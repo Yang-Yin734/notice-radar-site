@@ -3,8 +3,8 @@
  "name": "北京印刷学院",
  "province": "北京市",
  "city": "",
- "generatedAt": "2027-01-02T14:36:41.912Z",
- "total": 9,
+ "generatedAt": "2027-01-02T14:43:09.709Z",
+ "total": 15,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -15,6 +15,16 @@
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "chuban-tzgg",
+   "sourceName": "出版学院·通知公告",
+   "count": 3
   },
   {
    "sourceId": "art-tzgg",
@@ -40,24 +50,28 @@
    "count": 4
   },
   {
+   "id": "出版学院",
+   "name": "出版学院",
+   "sources": [
+    "出版学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "设计艺术学院",
    "name": "设计艺术学院",
    "sources": [
     "设计艺术学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "出版学院",
-   "name": "出版学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -166,7 +180,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2027-01-02T00:02:02.141Z",
+   "firstSeenAt": "2026-12-29T02:20:09.677Z",
    "unit": "教务"
   },
   {
@@ -212,7 +226,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2027-01-02T00:01:59.479Z",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z",
    "unit": "信息工程学院"
   },
   {
@@ -231,6 +245,67 @@
    "unit": "教务"
   },
   {
+   "id": "a46e207eb0061bf3",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4111010015",
+   "title": "关于开展2026届硕士毕业生培养质量评价的通知",
+   "url": "https://shekebu.bigc.edu.cn/skbtz/981a9e5d8b5147c79aef9435d687d508.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T04:20:07.649Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "a637e2097b98ba6f",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4111010015",
+   "title": "关于2026年上半年全国大学英语四、六级考试使用智能安检门的通知",
+   "url": "https://shekebu.bigc.edu.cn/skbtz/6719c2fc28b946f09408e20d04017ed6.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T04:20:07.649Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "ca2b4269fd1553ef",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4111010015",
+   "title": "关于2026年夏季拟申请学位硕士研究生填报《学位信息备案表》的通知",
+   "url": "https://shekebu.bigc.edu.cn/skbtz/e71fa08848694a949b01a3ba46649e19.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-06-15",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T04:20:07.649Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "d8aa03ef3448a8ff",
+   "sourceId": "chuban-tzgg",
+   "sourceName": "出版学院·通知公告",
+   "school": "4111010015",
+   "title": "出版学院 2023级硕士研究生毕业（学位）论文答辩工作安排（第二批次）",
+   "url": "https://chuban.bigc.edu.cn/tzgg/65f4e7c7c3e34388abfed8f7ce05e5a3.htm",
+   "date": "2026-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z",
+   "unit": "出版学院"
+  },
+  {
    "id": "948481d079175b1e",
    "sourceId": "info-tzgg",
    "sourceName": "信息工程学院·通知公告",
@@ -242,8 +317,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2027-01-02T00:01:59.479Z",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z",
    "unit": "信息工程学院"
+  },
+  {
+   "id": "f82953e91c284f04",
+   "sourceId": "chuban-tzgg",
+   "sourceName": "出版学院·通知公告",
+   "school": "4111010015",
+   "title": "出版学院 2023级硕士研究生毕业（学位）论文答辩工作安排(第一批次)",
+   "url": "https://chuban.bigc.edu.cn/tzgg/ab2ccd427bf54a2091bbd2ed4704b236.htm",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z",
+   "unit": "出版学院"
   },
   {
    "id": "4bd8aee014b90115",
@@ -257,8 +347,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2027-01-02T00:01:59.479Z",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z",
    "unit": "设计艺术学院"
+  },
+  {
+   "id": "f2320f04081f341f",
+   "sourceId": "chuban-tzgg",
+   "sourceName": "出版学院·通知公告",
+   "school": "4111010015",
+   "title": "关于2026年拟参加出版专博综合考核考生名单的公示",
+   "url": "https://chuban.bigc.edu.cn/tzgg/4877a3f134f848dcbd31d267752c1db5.htm",
+   "date": "2026-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z",
+   "unit": "出版学院"
   },
   {
    "id": "65495ab0278a0595",
@@ -272,7 +377,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2027-01-02T00:01:59.479Z",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z",
    "unit": "信息工程学院"
   },
   {
@@ -287,7 +392,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2027-01-02T00:01:59.479Z",
+   "firstSeenAt": "2026-12-29T00:20:08.800Z",
    "unit": "信息工程学院"
   }
  ]

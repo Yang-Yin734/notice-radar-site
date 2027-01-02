@@ -3,33 +3,33 @@
  "name": "长江大学",
  "province": "湖北省",
  "city": "荆州市",
- "generatedAt": "2027-01-02T14:36:41.912Z",
- "total": 62,
+ "generatedAt": "2027-01-02T14:45:25.228Z",
+ "total": 75,
  "bySource": [
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 12
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与光电工程学院·通知公告",
-   "count": 14
-  },
-  {
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "count": 10
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与环境工程学院·通知公告",
-   "count": 14
+   "count": 15
   },
   {
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院·通知公告",
-   "count": 5
+   "count": 7
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "count": 15
+  },
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "count": 19
   },
   {
    "sourceId": "jwc-tzgg",
@@ -49,15 +49,7 @@
    "sources": [
     "化学与环境工程学院·通知公告"
    ],
-   "count": 14
-  },
-  {
-   "id": "物理与光电工程学院",
-   "name": "物理与光电工程学院",
-   "sources": [
-    "物理与光电工程学院·通知公告"
-   ],
-   "count": 14
+   "count": 19
   },
   {
    "id": "法学院",
@@ -65,7 +57,15 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 12
+   "count": 15
+  },
+  {
+   "id": "物理与光电工程学院",
+   "name": "物理与光电工程学院",
+   "sources": [
+    "物理与光电工程学院·通知公告"
+   ],
+   "count": 15
   },
   {
    "id": "资源与环境学院",
@@ -73,7 +73,15 @@
    "sources": [
     "资源与环境学院·通知公告"
    ],
-   "count": 10
+   "count": 12
+  },
+  {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "信息与数学学院",
@@ -82,14 +90,6 @@
     "信息与数学学院·通知公告"
    ],
    "count": 6
-  },
-  {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [
-    "机械工程学院·通知公告"
-   ],
-   "count": 5
   },
   {
    "id": "教务",
@@ -204,6 +204,21 @@
  },
  "items": [
   {
+   "id": "d771750224b07d62",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010489",
+   "title": "关于2025-2026学年研究生先进集体、先进个人评选结果公示",
+   "url": "https://fxx.yangtzeu.edu.cn/info/1013/4850.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T12:27:32.459Z",
+   "unit": "法学院"
+  },
+  {
    "id": "4044983727c21b0b",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -215,8 +230,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "firstSeenAt": "2026-12-29T10:27:24.564Z",
    "unit": "法学院"
+  },
+  {
+   "id": "8b2962c921c8b003",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4142010489",
+   "title": "【公示】机械工程学院第五期教育部供需对接就业育人项目拟立项公示（一）",
+   "url": "https://jxgc.yangtzeu.edu.cn/info/1155/5373.htm",
+   "date": "2026-12-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-23T04:26:14.248Z",
+   "unit": "机械工程学院"
   },
   {
    "id": "10e6cb7b513be222",
@@ -230,7 +260,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-23T04:26:14.248Z",
    "unit": "法学院"
   },
   {
@@ -245,23 +275,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "firstSeenAt": "2026-12-17T10:28:14.818Z",
    "unit": "物理与光电工程学院"
-  },
-  {
-   "id": "b4a909957a390aa5",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4142010489",
-   "title": "法学院2026年单项奖学金评选通知",
-   "url": "https://fxx.yangtzeu.edu.cn/info/1013/4817.htm",
-   "date": "2026-12-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
-   "unit": "法学院"
   },
   {
    "id": "6d38817810c26aa4",
@@ -275,23 +290,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-16T10:26:11.252Z",
    "unit": "资源与环境学院"
   },
   {
-   "id": "31dc0475bd232992",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
+   "id": "b4a909957a390aa5",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
    "school": "4142010489",
-   "title": "资源与环境学院2026年研究生学业奖学金增补名单公示（第三批）",
-   "url": "https://dqhx.yangtzeu.edu.cn/info/1072/5148.htm",
+   "title": "法学院2026年单项奖学金评选通知",
+   "url": "https://fxx.yangtzeu.edu.cn/info/1013/4817.htm",
    "date": "2026-12-16",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
-   "unit": "资源与环境学院"
+   "firstSeenAt": "2026-12-16T10:26:11.252Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "b9e39a44c0c0b8c3",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4142010489",
+   "title": "物理与光电工程学院2026年研究生学业奖学金拟推荐名单公示(第二批)",
+   "url": "https://psat.yangtzeu.edu.cn/info/1042/4416.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T10:26:11.252Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "58605abbb4442c5a",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "school": "4142010489",
+   "title": "化工学院关于2026年硕士研究生学业奖学金增补名额拟获奖人员的公示",
+   "url": "https://chem.yangtzeu.edu.cn/info/1045/5306.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-16T08:25:47.755Z",
+   "unit": "化学与环境工程学院"
   },
   {
    "id": "d10ea0771a5d076a",
@@ -305,7 +350,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-16T02:26:10.968Z",
    "unit": "化学与环境工程学院"
   },
   {
@@ -320,8 +365,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T10:26:24.237Z",
    "unit": "法学院"
+  },
+  {
+   "id": "31dc0475bd232992",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4142010489",
+   "title": "资源与环境学院2026年研究生学业奖学金增补名单公示（第三批）",
+   "url": "https://dqhx.yangtzeu.edu.cn/info/1072/5148.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T08:26:26.766Z",
+   "unit": "资源与环境学院"
+  },
+  {
+   "id": "2d41f65c9c3fa7bd",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "school": "4142010489",
+   "title": "关于共青团长江大学第三次代表大会代表候选人预备人选的公示",
+   "url": "https://chem.yangtzeu.edu.cn/info/1045/5301.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "化学与环境工程学院"
+  },
+  {
+   "id": "71fea53b11af81f0",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "school": "4142010489",
+   "title": "化学与环境工程学院 2026 年研究生学业奖学金拟推荐名单公示(递补)",
+   "url": "https://chem.yangtzeu.edu.cn/info/1045/5302.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "化学与环境工程学院"
   },
   {
    "id": "229a8ef2bd93c689",
@@ -335,8 +425,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T10:26:24.237Z",
    "unit": "资源与环境学院"
+  },
+  {
+   "id": "b3a4443258719fff",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "school": "4142010489",
+   "title": "化工学院2026年研究生学业奖学金拟推荐名单公示",
+   "url": "https://chem.yangtzeu.edu.cn/info/1045/5292.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "化学与环境工程学院"
   },
   {
    "id": "c5285f3eeb0d4f54",
@@ -350,7 +455,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "机械工程学院"
   },
   {
@@ -365,38 +470,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-25T08:26:03.713Z",
    "unit": "化学与环境工程学院"
-  },
-  {
-   "id": "49c86b312ecb95aa",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与光电工程学院·通知公告",
-   "school": "4142010489",
-   "title": "物理与光电工程学院2028届毕业生“本硕贯通培养拔尖创新人才计划”选拔工作方案",
-   "url": "https://psat.yangtzeu.edu.cn/info/1042/4400.htm",
-   "date": "2026-12-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
-   "unit": "物理与光电工程学院"
-  },
-  {
-   "id": "decc2a52c0204b91",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4142010489",
-   "title": "法学院2028届毕业生“本硕贯通培养拔尖创新人才计划”选拔工作方案",
-   "url": "https://fxx.yangtzeu.edu.cn/info/1013/4756.htm",
-   "date": "2026-12-04",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
-   "unit": "法学院"
   },
   {
    "id": "3fd9fda1b2580baf",
@@ -410,23 +485,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "资源与环境学院"
   },
   {
-   "id": "d669b0db765e2206",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
+   "id": "49c86b312ecb95aa",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
    "school": "4142010489",
-   "title": "资源与环境学院2028届毕业生“本硕博贯通培养拔尖创新人才计划”选拔工作方案",
-   "url": "https://dqhx.yangtzeu.edu.cn/info/1072/5118.htm",
+   "title": "物理与光电工程学院2028届毕业生“本硕贯通培养拔尖创新人才计划”选拔工作方案",
+   "url": "https://psat.yangtzeu.edu.cn/info/1042/4400.htm",
    "date": "2026-12-04",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
-   "unit": "资源与环境学院"
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "物理与光电工程学院"
   },
   {
    "id": "cb9ff96e4d52a7fa",
@@ -440,8 +515,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "化学与环境工程学院"
+  },
+  {
+   "id": "d669b0db765e2206",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4142010489",
+   "title": "资源与环境学院2028届毕业生“本硕博贯通培养拔尖创新人才计划”选拔工作方案",
+   "url": "https://dqhx.yangtzeu.edu.cn/info/1072/5118.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "资源与环境学院"
+  },
+  {
+   "id": "decc2a52c0204b91",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010489",
+   "title": "法学院2028届毕业生“本硕贯通培养拔尖创新人才计划”选拔工作方案",
+   "url": "https://fxx.yangtzeu.edu.cn/info/1013/4756.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "法学院"
   },
   {
    "id": "db0d914dab500a50",
@@ -455,7 +560,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "物理与光电工程学院"
   },
   {
@@ -471,7 +576,7 @@
    "alsoIn": [],
    "deadline": "2026-11-30",
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "化学与环境工程学院"
   },
   {
@@ -487,7 +592,7 @@
    "alsoIn": [],
    "deadline": "2027-02-01",
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "法学院"
   },
   {
@@ -502,22 +607,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "f264935b1a73dff2",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4142010489",
-   "title": "2026年长江大学“能源之光研究生奖学金”公示",
-   "url": "https://dqhx.yangtzeu.edu.cn/info/1072/5109.htm",
-   "date": "2026-11-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "资源与环境学院"
   },
   {
@@ -532,8 +622,53 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "化学与环境工程学院"
+  },
+  {
+   "id": "f264935b1a73dff2",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4142010489",
+   "title": "2026年长江大学“能源之光研究生奖学金”公示",
+   "url": "https://dqhx.yangtzeu.edu.cn/info/1072/5109.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "资源与环境学院"
+  },
+  {
+   "id": "4671e1df4d3cb6a8",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "school": "4142010489",
+   "title": "化学与环境工程学院关于2026年职称评聘学院推荐结果的公示",
+   "url": "https://chem.yangtzeu.edu.cn/info/1045/5248.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "化学与环境工程学院"
+  },
+  {
+   "id": "f36ab2196d49aae4",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4142010489",
+   "title": "2026年资源与环境学院职称评审结果公示",
+   "url": "https://dqhx.yangtzeu.edu.cn/info/1072/5066.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "资源与环境学院"
   },
   {
    "id": "f5ee96a6786385c4",
@@ -549,53 +684,8 @@
    "deadline": "2026-11-27",
    "actionUrl": "https://psat.yangtzeu.edu.cn/index/xxxt.htm",
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "物理与光电工程学院"
-  },
-  {
-   "id": "f36ab2196d49aae4",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4142010489",
-   "title": "2026年资源与环境学院职称评审结果公示",
-   "url": "https://dqhx.yangtzeu.edu.cn/info/1072/5066.htm",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
-   "unit": "资源与环境学院"
-  },
-  {
-   "id": "4671e1df4d3cb6a8",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与环境工程学院·通知公告",
-   "school": "4142010489",
-   "title": "化学与环境工程学院关于2026年职称评聘学院推荐结果的公示",
-   "url": "https://chem.yangtzeu.edu.cn/info/1045/5248.htm",
-   "date": "2026-11-24",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
-   "unit": "化学与环境工程学院"
-  },
-  {
-   "id": "8063f69ceffd4d2d",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "4142010489",
-   "title": "法学院关于2026年职称评审结果的公示",
-   "url": "https://fxx.yangtzeu.edu.cn/info/1013/4719.htm",
-   "date": "2026-11-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
-   "unit": "法学院"
   },
   {
    "id": "418b017a51879fc1",
@@ -609,8 +699,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "资源与环境学院"
+  },
+  {
+   "id": "8063f69ceffd4d2d",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010489",
+   "title": "法学院关于2026年职称评审结果的公示",
+   "url": "https://fxx.yangtzeu.edu.cn/info/1013/4719.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "法学院"
   },
   {
    "id": "25ff56e4a90df163",
@@ -625,7 +730,7 @@
    "alsoIn": [],
    "actionUrl": "https://psat.yangtzeu.edu.cn/index/xxxt.htm",
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "物理与光电工程学院"
   },
   {
@@ -640,23 +745,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "机械工程学院"
-  },
-  {
-   "id": "2227865586655805",
-   "sourceId": "env-tzgg",
-   "sourceName": "资源与环境学院·通知公告",
-   "school": "4142010489",
-   "title": "资源与环境学院2027届本科毕业生实践成果替代毕业论文（设计）资格审查结果公示",
-   "url": "https://dqhx.yangtzeu.edu.cn/info/1072/5048.htm",
-   "date": "2026-11-18",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
-   "unit": "资源与环境学院"
   },
   {
    "id": "1fe7bc9b05267834",
@@ -670,8 +760,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "化学与环境工程学院"
+  },
+  {
+   "id": "2227865586655805",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4142010489",
+   "title": "资源与环境学院2027届本科毕业生实践成果替代毕业论文（设计）资格审查结果公示",
+   "url": "https://dqhx.yangtzeu.edu.cn/info/1072/5048.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "资源与环境学院"
   },
   {
    "id": "198ccf59dd3715fa",
@@ -686,7 +791,7 @@
    "alsoIn": [],
    "deadline": "2026-11-06",
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "化学与环境工程学院"
   },
   {
@@ -701,7 +806,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "机械工程学院"
   },
   {
@@ -716,8 +821,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "机械工程学院"
+  },
+  {
+   "id": "526ceea1cdec75ad",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4142010489",
+   "title": "关于预备党员刘乙阔等6名同志拟转正的公示",
+   "url": "https://dqhx.yangtzeu.edu.cn/info/1072/5134.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "资源与环境学院"
   },
   {
    "id": "51547efb80aa8d48",
@@ -731,7 +851,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "化学与环境工程学院"
   },
   {
@@ -746,8 +866,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "法学院"
+  },
+  {
+   "id": "eb66a826a5d1188e",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境学院·通知公告",
+   "school": "4142010489",
+   "title": "关于预备党员曾晨雪同志拟转正的公示",
+   "url": "https://dqhx.yangtzeu.edu.cn/info/1072/5133.htm",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "资源与环境学院"
   },
   {
    "id": "ae3d121be7a33ddc",
@@ -761,7 +896,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "机械工程学院"
   },
   {
@@ -776,7 +911,37 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "化学与环境工程学院"
+  },
+  {
+   "id": "2c0e1f7b978960e2",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4142010489",
+   "title": "【公示】机械工程学院2026年研究生国家奖学金评审拟推荐人员公示",
+   "url": "https://jxgc.yangtzeu.edu.cn/info/1155/4996.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "0ad60512b3901b51",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境工程学院·通知公告",
+   "school": "4142010489",
+   "title": "化工学院关于开展2025-2026学年本科生国家奖学金初评的通知",
+   "url": "https://chem.yangtzeu.edu.cn/info/1045/5059.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-22T08:27:34.813Z",
    "unit": "化学与环境工程学院"
   },
   {
@@ -791,7 +956,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "法学院"
   },
   {
@@ -806,7 +971,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "物理与光电工程学院"
   },
   {
@@ -821,7 +986,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "法学院"
   },
   {
@@ -836,7 +1001,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "法学院"
   },
   {
@@ -852,7 +1017,7 @@
    "alsoIn": [],
    "deadline": "2026-10-10",
    "tier": "digest",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "法学院"
   },
   {
@@ -867,23 +1032,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:13.392Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "化学与环境工程学院"
-  },
-  {
-   "id": "50b06e6cf44a3a4d",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与光电工程学院·通知公告",
-   "school": "4142010489",
-   "title": "物理与光电工程学院2025级本科生秋季学期转专业拟接收名单公示",
-   "url": "https://psat.yangtzeu.edu.cn/info/1042/4172.htm",
-   "date": "2026-09-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
-   "unit": "物理与光电工程学院"
   },
   {
    "id": "16076f8c2a23002c",
@@ -901,6 +1051,51 @@
    "unit": "化学与环境工程学院"
   },
   {
+   "id": "50b06e6cf44a3a4d",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4142010489",
+   "title": "物理与光电工程学院2025级本科生秋季学期转专业拟接收名单公示",
+   "url": "https://psat.yangtzeu.edu.cn/info/1042/4172.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "b70094c3ceed4216",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010489",
+   "title": "法学院2025级本科生秋季学期转专业拟接收名单公示",
+   "url": "https://fxx.yangtzeu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1013&wbnewsid=4496",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "540be6076c8e3f99",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010489",
+   "title": "法学院关于增加拟接收转专业人数的公告",
+   "url": "https://fxx.yangtzeu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1013&wbnewsid=4494",
+   "date": "2026-09-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "法学院"
+  },
+  {
    "id": "d4cafce46c65db16",
    "sourceId": "physics-tzgg",
    "sourceName": "物理与光电工程学院·通知公告",
@@ -912,7 +1107,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "物理与光电工程学院"
   },
   {
@@ -927,22 +1122,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
-   "unit": "物理与光电工程学院"
-  },
-  {
-   "id": "620cb05ea42ebe0e",
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理与光电工程学院·通知公告",
-   "school": "4142010489",
-   "title": "物理与光电工程学院推荐2027届优秀本科毕业生免试攻读硕士学位研究生名额分配方案",
-   "url": "https://psat.yangtzeu.edu.cn/newinfo.jsp?urltype=news.NewsContentUrl&wbtreeid=1042&wbnewsid=4166",
-   "date": "2026-09-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "物理与光电工程学院"
   },
   {
@@ -957,7 +1137,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "620cb05ea42ebe0e",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "4142010489",
+   "title": "物理与光电工程学院推荐2027届优秀本科毕业生免试攻读硕士学位研究生名额分配方案",
+   "url": "https://psat.yangtzeu.edu.cn/newinfo.jsp?urltype=news.NewsContentUrl&wbtreeid=1042&wbnewsid=4166",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "物理与光电工程学院"
   },
   {
@@ -972,7 +1167,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "物理与光电工程学院"
   },
   {
@@ -987,7 +1182,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "物理与光电工程学院"
   },
   {
@@ -1002,7 +1197,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "firstSeenAt": "2026-12-15T05:07:40.082Z",
    "unit": "物理与光电工程学院"
   },
   {
@@ -1017,7 +1212,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-26T06:30:16.382Z",
+   "firstSeenAt": "2026-12-15T05:06:50.802Z",
    "unit": "教务"
   },
   {
@@ -1049,6 +1244,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:30:13.392Z",
    "unit": "化学与环境工程学院"
+  },
+  {
+   "id": "56f346cef2301e95",
+   "sourceId": "math-tzgg",
+   "sourceName": "信息与数学学院·通知公告",
+   "school": "4142010489",
+   "title": "信息与数学学院2026年第十九批“大学生创新创业训练计划”项目申报评审结果公示",
+   "url": "https://shuxue.yangtzeu.edu.cn/info/1064/4289.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "unit": "信息与数学学院"
+  },
+  {
+   "id": "72c93f04b09bedad",
+   "sourceId": "math-tzgg",
+   "sourceName": "信息与数学学院·通知公告",
+   "school": "4142010489",
+   "title": "0701数学学术学位授权点建设年度报告（2025年度）",
+   "url": "https://shuxue.yangtzeu.edu.cn/nr.jsp?urltype=news.NewsContentUrl&wbtreeid=1064&wbnewsid=4248",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:19:46.757Z",
+   "unit": "信息与数学学院"
   },
   {
    "id": "7d52ac0e53a46128",
@@ -1092,36 +1317,6 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
-   "unit": "信息与数学学院"
-  },
-  {
-   "id": "56f346cef2301e95",
-   "sourceId": "math-tzgg",
-   "sourceName": "信息与数学学院·通知公告",
-   "school": "4142010489",
-   "title": "信息与数学学院2026年第十九批“大学生创新创业训练计划”项目申报评审结果公示",
-   "url": "https://shuxue.yangtzeu.edu.cn/info/1064/4289.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T09:19:46.757Z",
-   "unit": "信息与数学学院"
-  },
-  {
-   "id": "72c93f04b09bedad",
-   "sourceId": "math-tzgg",
-   "sourceName": "信息与数学学院·通知公告",
-   "school": "4142010489",
-   "title": "0701数学学术学位授权点建设年度报告（2025年度）",
-   "url": "https://shuxue.yangtzeu.edu.cn/nr.jsp?urltype=news.NewsContentUrl&wbtreeid=1064&wbnewsid=4248",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
    "firstSeenAt": "2026-12-30T09:19:46.757Z",
    "unit": "信息与数学学院"
   },

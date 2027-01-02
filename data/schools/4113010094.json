@@ -3,9 +3,14 @@
  "name": "河北师范大学",
  "province": "河北省",
  "city": "石家庄市",
- "generatedAt": "2027-01-02T14:36:41.912Z",
- "total": 47,
+ "generatedAt": "2027-01-02T14:43:23.668Z",
+ "total": 51,
  "bySource": [
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -19,12 +24,7 @@
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
-   "count": 13
-  },
-  {
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学学院·通知公告",
-   "count": 10
+   "count": 15
   },
   {
    "sourceId": "cs-tzgg",
@@ -44,7 +44,7 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 13
+   "count": 15
   },
   {
    "id": "生命科学学院",
@@ -52,7 +52,7 @@
    "sources": [
     "生命科学学院·通知公告"
    ],
-   "count": 10
+   "count": 12
   },
   {
    "id": "计算机与网络空间安全学院、计算机教学部",
@@ -177,6 +177,36 @@
  },
  "items": [
   {
+   "id": "f4ef3b6079fd4f8c",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4113010094",
+   "title": "关于李东明教授赴美国、墨西哥出访回国公示",
+   "url": "https://cls.hebtu.edu.cn/a/2027/01/02/031CADA1EDE84B2682EFE2ACA7ABB390.html",
+   "date": "2027-01-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:20:58.203Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "34400225fec25da3",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4113010094",
+   "title": "常彦忠率团赴泰国出访回国公示",
+   "url": "https://cls.hebtu.edu.cn/a/2027/01/02/31BB1523FEC34848A8BF01789265BF5D.html",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:20:58.203Z",
+   "unit": "生命科学学院"
+  },
+  {
    "id": "857318fa3e18f6b1",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -203,7 +233,7 @@
    ],
    "actionUrl": "https://jwc.hebtu.edu.cn/dynamic/download.jsp?id=9a1589ee415647ca9ee004eaa12f948b",
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:43.649Z",
+   "firstSeenAt": "2026-12-31T08:21:16.737Z",
    "unit": "教务"
   },
   {
@@ -218,7 +248,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-24T06:20:51.272Z",
    "unit": "教师教育学院"
   },
   {
@@ -233,7 +263,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:43.649Z",
+   "firstSeenAt": "2026-12-21T04:20:44.397Z",
    "unit": "教务"
   },
   {
@@ -248,7 +278,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-21T02:20:46.917Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "a31ee244dcc01e18",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010094",
+   "title": "关于王慧等赴英国斯特灵大学参加翻译（中外合作办学）项目学习交流的公示",
+   "url": "https://wyxy.hebtu.edu.cn/a/2026/12/17/0AF6CA509A5D484E909FD28FD3BF15AB.html",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T04:20:45.458Z",
    "unit": "外国语学院"
   },
   {
@@ -263,23 +308,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:43.649Z",
+   "firstSeenAt": "2026-12-17T02:20:50.358Z",
    "unit": "教务"
-  },
-  {
-   "id": "a31ee244dcc01e18",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4113010094",
-   "title": "关于王慧等赴英国斯特灵大学参加翻译（中外合作办学）项目学习交流的公示",
-   "url": "https://wyxy.hebtu.edu.cn/a/2026/12/17/0AF6CA509A5D484E909FD28FD3BF15AB.html",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
-   "unit": "外国语学院"
   },
   {
    "id": "a838bf16f728822b",
@@ -323,7 +353,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "生命科学学院"
   },
   {
@@ -368,7 +398,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "生命科学学院"
   },
   {
@@ -383,7 +413,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "生命科学学院"
   },
   {
@@ -398,7 +428,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "生命科学学院"
   },
   {
@@ -413,7 +443,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T10:20:54.107Z",
    "unit": "计算机与网络空间安全学院、计算机教学部"
   },
   {
@@ -428,7 +458,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "生命科学学院"
   },
   {
@@ -443,7 +473,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T10:20:54.107Z",
    "unit": "计算机与网络空间安全学院、计算机教学部"
   },
   {
@@ -458,23 +488,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T10:20:54.107Z",
    "unit": "计算机与网络空间安全学院、计算机教学部"
-  },
-  {
-   "id": "fb0a9ca494668b0d",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4113010094",
-   "title": "外国语学院2027年接收推免生复试及拟录取工作实施办法",
-   "url": "https://wyxy.hebtu.edu.cn/a/2026/09/27/F228995B426C4A40B5076645A3844921.html",
-   "date": "2026-09-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
-   "unit": "外国语学院"
   },
   {
    "id": "d057f9d199952268",
@@ -488,8 +503,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "物理学院"
+  },
+  {
+   "id": "fb0a9ca494668b0d",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010094",
+   "title": "外国语学院2027年接收推免生复试及拟录取工作实施办法",
+   "url": "https://wyxy.hebtu.edu.cn/a/2026/09/27/F228995B426C4A40B5076645A3844921.html",
+   "date": "2026-09-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
+   "unit": "外国语学院"
   },
   {
    "id": "06f374eb4e3ba1be",
@@ -503,7 +533,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "生命科学学院"
   },
   {
@@ -518,7 +548,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "生命科学学院"
   },
   {
@@ -533,7 +563,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "生命科学学院"
   },
   {
@@ -548,7 +578,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "生命科学学院"
   },
   {
@@ -563,7 +593,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "生命科学学院"
   },
   {
@@ -578,7 +608,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "物理学院"
   },
   {
@@ -593,7 +623,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "外国语学院"
   },
   {
@@ -608,23 +638,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "物理学院"
-  },
-  {
-   "id": "f689b412df2d34b3",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4113010094",
-   "title": "关于李正栓因公赴韩国交流返回的公示",
-   "url": "https://wyxy.hebtu.edu.cn/a/2026/07/31/CCF450F8B6AA4595B2D2418668459B25.html",
-   "date": "2026-07-31",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
-   "unit": "外国语学院"
   },
   {
    "id": "e5e0c1e7e093b297",
@@ -638,7 +653,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "f689b412df2d34b3",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010094",
+   "title": "关于李正栓因公赴韩国交流返回的公示",
+   "url": "https://wyxy.hebtu.edu.cn/a/2026/07/31/CCF450F8B6AA4595B2D2418668459B25.html",
+   "date": "2026-07-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "外国语学院"
   },
   {
@@ -653,7 +683,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "外国语学院"
   },
   {
@@ -668,7 +698,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "外国语学院"
   },
   {
@@ -683,7 +713,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "外国语学院"
   },
   {
@@ -698,7 +728,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "外国语学院"
   },
   {
@@ -713,7 +743,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "物理学院"
   },
   {
@@ -728,8 +758,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
-   "unit": "物理学院"
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
+   "unit": "物理学院",
+   "deadline": "2026-06-02"
   },
   {
    "id": "3d4f6d2085b5ef78",
@@ -743,7 +774,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T10:20:54.107Z",
    "unit": "计算机与网络空间安全学院、计算机教学部"
   },
   {
@@ -758,22 +789,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
-   "unit": "计算机与网络空间安全学院、计算机教学部"
-  },
-  {
-   "id": "a7d1e5c1f3a7c3eb",
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与网络空间安全学院、计算机教学部·通知公告",
-   "school": "4113010094",
-   "title": "192026-05 2026届专业学位硕士论文答辩会（第六组） 一、答辩委员会组成主席：陈恩红，教授，中国科学技术大学委员：王静红，教授，河北师范大学孙宝印，高级工程师，石家庄弗斯特机电设备有限公司王威，教授，河北师范大学师胜利，副教授，河北师范大学赵琛，副教授，河北师范大学秘书：刘晨光，讲师，河北师范大学二、本组学位申请人信息1.商亮（指导教师：王静红）论文题目：融合状态空间模型与注意力机制的视频理解算法研究2.李鹏超（指导教师：王静红）论文",
-   "url": "https://it.hebtu.edu.cn/a/2026/05/19/4B453B91B63247AFB3FF33FC47CCCC20.html",
-   "date": "2026-05-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T10:20:54.107Z",
    "unit": "计算机与网络空间安全学院、计算机教学部"
   },
   {
@@ -788,8 +804,38 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T10:20:54.107Z",
    "unit": "计算机与网络空间安全学院、计算机教学部"
+  },
+  {
+   "id": "a7d1e5c1f3a7c3eb",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与网络空间安全学院、计算机教学部·通知公告",
+   "school": "4113010094",
+   "title": "192026-05 2026届专业学位硕士论文答辩会（第六组） 一、答辩委员会组成主席：陈恩红，教授，中国科学技术大学委员：王静红，教授，河北师范大学孙宝印，高级工程师，石家庄弗斯特机电设备有限公司王威，教授，河北师范大学师胜利，副教授，河北师范大学赵琛，副教授，河北师范大学秘书：刘晨光，讲师，河北师范大学二、本组学位申请人信息1.商亮（指导教师：王静红）论文题目：融合状态空间模型与注意力机制的视频理解算法研究2.李鹏超（指导教师：王静红）论文",
+   "url": "https://it.hebtu.edu.cn/a/2026/05/19/4B453B91B63247AFB3FF33FC47CCCC20.html",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T10:20:54.107Z",
+   "unit": "计算机与网络空间安全学院、计算机教学部"
+  },
+  {
+   "id": "2c36998dc7df34f4",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010094",
+   "title": "关于刘锦晖赴韩国参加国际会议的公示",
+   "url": "https://wyxy.hebtu.edu.cn/a/2026/07/03/8713EFB8DCE642F6A7EED898308B374D.html",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
+   "unit": "外国语学院"
   },
   {
    "id": "2c6565d2d315be35",
@@ -803,7 +849,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "外国语学院"
   },
   {
@@ -818,7 +864,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "外国语学院"
   },
   {
@@ -833,8 +879,23 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T10:20:54.107Z",
    "unit": "计算机与网络空间安全学院、计算机教学部"
+  },
+  {
+   "id": "020ecfaac8e17519",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010094",
+   "title": "关于李燕赴香港参加学术会议的公示",
+   "url": "https://wyxy.hebtu.edu.cn/a/2026/05/11/B837D3CCDB0343648C7B916AD1A6EC16.html",
+   "date": "2026-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
+   "unit": "外国语学院"
   },
   {
    "id": "8d8cfd78f48a99cc",
@@ -848,7 +909,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "物理学院"
   },
   {
@@ -863,8 +924,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
-   "unit": "物理学院"
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
+   "unit": "物理学院",
+   "deadline": "2027-05-01"
   },
   {
    "id": "57b8e5e4b39a128a",
@@ -878,7 +940,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-31T20:15:42.091Z",
+   "firstSeenAt": "2026-12-15T05:01:48.342Z",
    "unit": "物理学院"
   },
   {

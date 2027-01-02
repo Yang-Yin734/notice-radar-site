@@ -3,13 +3,13 @@
  "name": "内江职业技术学院",
  "province": "四川省",
  "city": "内江市",
- "generatedAt": "2027-01-02T14:36:41.912Z",
- "total": 6,
+ "generatedAt": "2027-01-02T14:46:20.930Z",
+ "total": 8,
  "bySource": [
   {
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
-   "count": 6
+   "count": 8
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "官网·通知公告"
    ],
-   "count": 6
+   "count": 8
   }
  ],
  "sourceCatalog": [
@@ -42,6 +42,42 @@
  },
  "items": [
   {
+   "id": "995459e9b5b05fcf",
+   "sourceId": "tzgg",
+   "sourceName": "官网·通知公告",
+   "school": "4151012640",
+   "title": "内江职业技术学院外墙及玻璃维修项目结果更正公告（第一次）",
+   "url": "https://www.njvtc.edu.cn/info/1013/21667.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T04:30:22.897Z",
+   "unit": "官网"
+  },
+  {
+   "id": "ed57512b55561767",
+   "sourceId": "tzgg",
+   "sourceName": "官网·通知公告",
+   "school": "4151012640",
+   "title": "内江职业技术学院2026年本专科生筑梦奖学金和中银天府启航奖学金推荐名单公示",
+   "url": "https://www.njvtc.edu.cn/info/1013/21666.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件 内江职业技术学院2026年本专科生筑梦奖学金和中银天府启航奖学金推荐名单.xlsx",
+     "url": "https://www.njvtc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1275597674&wbfileid=4468556"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T02:30:11.131Z",
+   "unit": "官网"
+  },
+  {
    "id": "64c927daab4a13b7",
    "sourceId": "tzgg",
    "sourceName": "官网·通知公告",
@@ -54,7 +90,8 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T12:29:55.026Z",
-   "unit": "官网"
+   "unit": "官网",
+   "deadline": "2026-12-30"
   },
   {
    "id": "044191830b7758bd",

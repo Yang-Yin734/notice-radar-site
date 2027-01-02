@@ -3,13 +3,13 @@
  "name": "海南师范大学",
  "province": "海南省",
  "city": "海口市",
- "generatedAt": "2027-01-02T14:36:41.912Z",
- "total": 53,
+ "generatedAt": "2027-01-02T14:47:06.801Z",
+ "total": 55,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 10
+   "count": 12
   },
   {
    "sourceId": "physics-tzgg",
@@ -47,20 +47,20 @@
    "count": 18
   },
   {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "生命科学学院",
    "name": "生命科学学院",
    "sources": [
     "生命科学学院·通知公告"
    ],
    "count": 11
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 10
   },
   {
    "id": "外国语学院",
@@ -188,7 +188,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:26.681Z",
+   "firstSeenAt": "2026-12-23T08:31:13.622Z",
    "unit": "教务处"
   },
   {
@@ -203,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:26.681Z",
+   "firstSeenAt": "2026-12-22T10:30:21.184Z",
    "unit": "教务处"
   },
   {
@@ -218,22 +218,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:26.681Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "d0233fe4835757e6",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hainanu",
-   "title": "教务智能体命名及LOGO设计征集活动网络投票获奖结果公示",
-   "url": "https://jwc.hainnu.edu.cn/2026/1211/c1930a172884/page.htm",
-   "date": "2026-12-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:26.681Z",
+   "firstSeenAt": "2026-12-17T08:29:50.338Z",
    "unit": "教务处"
   },
   {
@@ -248,7 +233,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:26.681Z",
+   "firstSeenAt": "2026-12-15T05:11:04.665Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "d0233fe4835757e6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hainanu",
+   "title": "教务智能体命名及LOGO设计征集活动网络投票获奖结果公示",
+   "url": "https://jwc.hainnu.edu.cn/2026/1211/c1930a172884/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:04.665Z",
    "unit": "教务处"
   },
   {
@@ -263,7 +263,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:26.681Z",
+   "firstSeenAt": "2026-12-15T05:11:04.665Z",
    "unit": "教务处"
   },
   {
@@ -278,7 +278,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "物理与电子工程学院"
   },
   {
@@ -293,23 +293,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:26.681Z",
+   "firstSeenAt": "2026-12-15T05:11:04.665Z",
    "unit": "教务处"
-  },
-  {
-   "id": "392d2727545c5338",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学学院·通知公告",
-   "school": "hainanu",
-   "title": "高性能集群存储容量扩容技术服务购置公示",
-   "url": "https://smxy.hainnu.edu.cn/2026/1203/c3165a172622/page.htm",
-   "date": "2026-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
-   "unit": "生命科学学院"
   },
   {
    "id": "1a7f8f463dc8a2ed",
@@ -323,7 +308,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "392d2727545c5338",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "高性能集群存储容量扩容技术服务购置公示",
+   "url": "https://smxy.hainnu.edu.cn/2026/1203/c3165a172622/page.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "生命科学学院"
   },
   {
@@ -338,23 +338,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-28T11:24:26.681Z",
+   "firstSeenAt": "2026-12-15T05:11:04.665Z",
    "unit": "教务处"
-  },
-  {
-   "id": "ac950b7549768ab5",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学学院·通知公告",
-   "school": "hainanu",
-   "title": "办公家具等购置公示",
-   "url": "https://smxy.hainnu.edu.cn/2026/1202/c3165a172580/page.htm",
-   "date": "2026-12-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
-   "unit": "生命科学学院"
   },
   {
    "id": "5a688d6ee7676fcb",
@@ -368,7 +353,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "ac950b7549768ab5",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "办公家具等购置公示",
+   "url": "https://smxy.hainnu.edu.cn/2026/1202/c3165a172580/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "生命科学学院"
   },
   {
@@ -383,7 +383,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -398,7 +398,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "物理与电子工程学院"
   },
   {
@@ -413,23 +413,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:26.681Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "cb70ed22c78079f1",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "hainanu",
-   "title": "关于吴惠婉老师购买书柜的公示",
-   "url": "https://zfxy.hainnu.edu.cn/2026/1126/c2244a172284/page.htm",
-   "date": "2026-11-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
-   "unit": "法学院"
+   "firstSeenAt": "2026-12-15T05:11:04.665Z",
+   "unit": "教务处",
+   "deadline": "2026-12-01"
   },
   {
    "id": "a6fd2bfb8ae8663b",
@@ -443,7 +429,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "cb70ed22c78079f1",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于吴惠婉老师购买书柜的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/1126/c2244a172284/page.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -458,7 +459,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:24:26.681Z",
+   "firstSeenAt": "2026-12-15T05:11:04.665Z",
    "unit": "教务处"
   },
   {
@@ -473,7 +474,22 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "835e7a4c27d48900",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "设备购置公示（监控设备、喷灌设备等）",
+   "url": "https://smxy.hainnu.edu.cn/2026/1124/c3165a172167/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "生命科学学院"
   },
   {
@@ -488,22 +504,52 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
-   "id": "835e7a4c27d48900",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学学院·通知公告",
+   "id": "c5bb8db4e0a25bb4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
    "school": "hainanu",
-   "title": "设备购置公示（监控设备、喷灌设备等）",
-   "url": "https://smxy.hainnu.edu.cn/2026/1124/c3165a172167/page.htm",
-   "date": "2026-11-24",
+   "title": "关于2026年微专业建设项目立项名单公示",
+   "url": "https://jwc.hainnu.edu.cn/2026/1123/c1930a172106/page.htm",
+   "date": "2026-11-23",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:11:04.665Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "ae2ca4a4d0e4f6ae",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hainanu",
+   "title": "关于首届大学生AI校园能力大赛决赛结果的公示",
+   "url": "https://jwc.hainnu.edu.cn/2026/1120/c1930a172009/page.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:11:04.665Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "d01288c641c921c6",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "设备购置公示（金属浴等）",
+   "url": "https://smxy.hainnu.edu.cn/2026/1119/c3165a171959/page.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "生命科学学院"
   },
   {
@@ -518,23 +564,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
-  },
-  {
-   "id": "d01288c641c921c6",
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学学院·通知公告",
-   "school": "hainanu",
-   "title": "设备购置公示（金属浴等）",
-   "url": "https://smxy.hainnu.edu.cn/2026/1119/c3165a171959/page.htm",
-   "date": "2026-11-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
-   "unit": "生命科学学院"
   },
   {
    "id": "d4d8a5427460d532",
@@ -548,7 +579,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "地理与环境科学学院"
   },
   {
@@ -563,7 +594,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "地理与环境科学学院"
   },
   {
@@ -578,7 +609,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -593,7 +624,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -614,7 +645,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -635,7 +666,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -650,7 +681,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -665,7 +696,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -680,7 +711,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "生命科学学院"
   },
   {
@@ -695,7 +726,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -710,7 +741,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -725,7 +756,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "生命科学学院"
   },
   {
@@ -740,7 +771,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -755,7 +786,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "生命科学学院"
   },
   {
@@ -770,7 +801,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "生命科学学院"
   },
   {
@@ -785,7 +816,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -800,7 +831,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -815,7 +846,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -830,7 +861,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "法学院"
   },
   {
@@ -845,7 +876,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
    "unit": "外国语学院"
   },
   {
@@ -860,8 +891,9 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T17:21:29.727Z",
-   "unit": "外国语学院"
+   "firstSeenAt": "2026-12-15T05:12:10.475Z",
+   "unit": "外国语学院",
+   "deadline": "2026-01-27"
   },
   {
    "id": "f638281b438aded8",

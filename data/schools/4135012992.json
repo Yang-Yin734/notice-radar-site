@@ -3,9 +3,14 @@
  "name": "闽南科技学院",
  "province": "福建省",
  "city": "泉州市",
- "generatedAt": "2027-01-02T14:36:41.912Z",
- "total": 19,
+ "generatedAt": "2027-01-02T14:44:46.046Z",
+ "total": 24,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "生命科学与化学学院·通知公告",
@@ -17,9 +22,9 @@
    "count": 4
   },
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 3
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "count": 2
   },
   {
    "sourceId": "art-tzgg",
@@ -35,6 +40,14 @@
     "生命科学与化学学院·通知公告"
    ],
    "count": 8
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "土木工程学院",
@@ -53,18 +66,12 @@
    "count": 4
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 3
-  },
-  {
    "id": "创新创业学院",
    "name": "创新创业学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "创新创业学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "光电信息学院",
@@ -183,6 +190,39 @@
  },
  "items": [
   {
+   "id": "0552bb71ce4d05d8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135012992",
+   "title": "关于核对2027届预计毕业生第一轮预审核未通过名单的通知",
+   "url": "https://jwb.mku.edu.cn/info/1047/19269.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-21T02:24:25.231Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8dd9d43522296b5f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135012992",
+   "title": "关于2027年3月全国计算机等级考试报名的通知",
+   "url": "https://jwb.mku.edu.cn/info/1047/19189.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "光电信息学院·通知公告"
+   ],
+   "deadline": "2027-03-28",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-17T10:26:10.099Z",
+   "unit": "教务"
+  },
+  {
    "id": "7d7efa413e26a3d7",
    "sourceId": "chem-tzgg",
    "sourceName": "生命科学与化学学院·通知公告",
@@ -204,8 +244,8 @@
      "url": "https://lg.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1421587011&wbfileid=3EFA3C8EF7423E8E99FE8F7A354764BD"
     }
    ],
-   "tier": "digest",
-   "firstSeenAt": "2027-01-02T07:05:04.225Z",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
    "unit": "生命科学与化学学院"
   },
   {
@@ -226,7 +266,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2027-01-02T07:05:04.225Z",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
    "unit": "土木工程学院"
   },
   {
@@ -242,6 +282,21 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-14T03:34:09.099Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b1e922797edeb955",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135012992",
+   "title": "校领导带队开展2027届毕业实习期中检查",
+   "url": "https://www.mku.edu.cn/info/1016/29417.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-17T10:26:10.099Z",
    "unit": "教务"
   },
   {
@@ -270,7 +325,8 @@
    "tag": null,
    "category": null,
    "alsoIn": [
-    "艺术设计学院·通知公告"
+    "艺术设计学院·通知公告",
+    "光电信息学院·通知公告"
    ],
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:34:09.099Z",
@@ -289,8 +345,23 @@
    "alsoIn": [],
    "deadline": "2026-10-24",
    "tier": "urgent",
-   "firstSeenAt": "2027-01-02T07:05:04.225Z",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
    "unit": "生命科学与化学学院"
+  },
+  {
+   "id": "a2ebd4c85825716d",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4135012992",
+   "title": "关于举办第十八届“挑战杯”福建省大学生课外学术科技作品竞赛校级选拔赛的通知",
+   "url": "https://mp.weixin.qq.com/s/8Rr0trz9In-Er_19PNEwog",
+   "date": "2026-10-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
+   "unit": "创新创业学院"
   },
   {
    "id": "92b56ec2ea483cb9",
@@ -302,9 +373,38 @@
    "date": "2026-10-11",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "计算机信息学院·通知公告"
+   ],
    "tier": "digest",
-   "firstSeenAt": "2027-01-02T07:05:04.225Z",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
+   "unit": "生命科学与化学学院",
+   "deadline": "2026-03-09"
+  },
+  {
+   "id": "ac1e6766cd0e9678",
+   "sourceId": "chem-tzgg",
+   "sourceName": "生命科学与化学学院·通知公告",
+   "school": "4135012992",
+   "title": "关于做好2026-2027学年在校生学籍学年电子注册工作的通知",
+   "url": "https://jwb.mku.edu.cn/info/1047/16479.htm",
+   "date": "2026-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-24",
+   "attachments": [
+    {
+     "name": "附件1：2026-2027学年在校生学籍学年电子注册备案表.xlsx",
+     "url": "https://jwb.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1421586888&wbfileid=4A19A547628644C64B27CC0AEE7512A0"
+    },
+    {
+     "name": "附件2：2026-2027学年暂缓注册学生名单汇总表.xls",
+     "url": "https://jwb.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1421586888&wbfileid=4C9373B7475343FC00E5B120FEC85E3C"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
    "unit": "生命科学与化学学院"
   },
   {
@@ -333,33 +433,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2027-01-02T07:05:04.225Z",
-   "unit": "生命科学与化学学院"
-  },
-  {
-   "id": "ac1e6766cd0e9678",
-   "sourceId": "chem-tzgg",
-   "sourceName": "生命科学与化学学院·通知公告",
-   "school": "4135012992",
-   "title": "关于做好2026-2027学年在校生学籍学年电子注册工作的通知",
-   "url": "https://jwb.mku.edu.cn/info/1047/16479.htm",
-   "date": "2026-09-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-09-24",
-   "attachments": [
-    {
-     "name": "附件1：2026-2027学年在校生学籍学年电子注册备案表.xlsx",
-     "url": "https://jwb.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1421586888&wbfileid=4A19A547628644C64B27CC0AEE7512A0"
-    },
-    {
-     "name": "附件2：2026-2027学年暂缓注册学生名单汇总表.xls",
-     "url": "https://jwb.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1421586888&wbfileid=4C9373B7475343FC00E5B120FEC85E3C"
-    }
-   ],
-   "tier": "urgent",
-   "firstSeenAt": "2027-01-02T07:05:04.225Z",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
    "unit": "生命科学与化学学院"
   },
   {
@@ -386,7 +460,7 @@
    ],
    "actionUrl": "https://jwb.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1421586888&wbfileid=36E0691391225C8D8B62CBD5924F857F",
    "tier": "urgent",
-   "firstSeenAt": "2027-01-02T07:05:04.225Z",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
    "unit": "生命科学与化学学院"
   },
   {
@@ -413,7 +487,7 @@
    ],
    "actionUrl": "https://jwb.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1421586888&wbfileid=8A6BBB9E20EA6B51B8961DB03E762E54",
    "tier": "urgent",
-   "firstSeenAt": "2027-01-02T07:05:04.225Z",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
    "unit": "生命科学与化学学院"
   },
   {
@@ -436,8 +510,24 @@
    ],
    "actionUrl": "https://jwb.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1421586888&wbfileid=8BC0C1F9F746D1A4405805F6CA5CD3E8",
    "tier": "urgent",
-   "firstSeenAt": "2027-01-02T07:05:04.225Z",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
    "unit": "生命科学与化学学院"
+  },
+  {
+   "id": "ac25c1a5cf1135d2",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4135012992",
+   "title": "2026年大中专毕业生创业省市级资助项目申报评审工作开始啦！",
+   "url": "https://mp.weixin.qq.com/s/Tw-ns4E0B-0QvY_JbA7lzA",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
+   "unit": "创新创业学院"
   },
   {
    "id": "0482ee86fb8074b4",
@@ -457,7 +547,34 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2027-01-02T07:05:04.225Z",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "d659ac15921e8df0",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4135012992",
+   "title": "关于做好2025年下半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://tmgc.mku.edu.cn/info/1012/3192.htm",
+   "date": "2025-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-09-09",
+   "attachments": [
+    {
+     "name": "附件2：闽南科技学院学生参加学科专业竞赛活动加分备案表.doc",
+     "url": "https://tmgc.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1656482764&wbfileid=EDD80DB6CA8C7A76830EBB46F3ADFF15"
+    },
+    {
+     "name": "附件1：全国大学英语四、六级报名照片标准.docx",
+     "url": "https://tmgc.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1656482764&wbfileid=F15C00891088DB9778E3F2F0DC0373FA"
+    }
+   ],
+   "actionUrl": "https://tmgc.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1656482764&wbfileid=F15C00891088DB9778E3F2F0DC0373FA",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
    "unit": "土木工程学院"
   },
   {
@@ -496,43 +613,16 @@
    ],
    "actionUrl": "https://tmgc.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1656482764&wbfileid=A1CF6FBF53F8D30C140C1BDBB878289D",
    "tier": "digest",
-   "firstSeenAt": "2027-01-02T07:05:04.225Z",
+   "firstSeenAt": "2026-12-15T05:05:16.806Z",
    "unit": "土木工程学院"
   },
   {
-   "id": "d659ac15921e8df0",
-   "sourceId": "civil-tzgg",
-   "sourceName": "土木工程学院·通知公告",
-   "school": "4135012992",
-   "title": "关于做好2025年下半年全国大学英语四、六级考试报名工作的通知",
-   "url": "https://tmgc.mku.edu.cn/info/1012/3192.htm",
-   "date": "2025-09-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-09-09",
-   "attachments": [
-    {
-     "name": "附件2：闽南科技学院学生参加学科专业竞赛活动加分备案表.doc",
-     "url": "https://tmgc.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1656482764&wbfileid=EDD80DB6CA8C7A76830EBB46F3ADFF15"
-    },
-    {
-     "name": "附件1：全国大学英语四、六级报名照片标准.docx",
-     "url": "https://tmgc.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1656482764&wbfileid=F15C00891088DB9778E3F2F0DC0373FA"
-    }
-   ],
-   "actionUrl": "https://tmgc.mku.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1656482764&wbfileid=F15C00891088DB9778E3F2F0DC0373FA",
-   "tier": "urgent",
-   "firstSeenAt": "2027-01-02T07:05:04.225Z",
-   "unit": "土木工程学院"
-  },
-  {
-   "id": "b51dea44b1267010",
+   "id": "58b68839cf29305d",
    "sourceId": "art-tzgg",
    "sourceName": "艺术设计学院·通知公告",
    "school": "4135012992",
-   "title": "关于2026—2027学年转专业工作的通知",
-   "url": "https://rwys.mku.edu.cn/info/1011/6982.htm",
+   "title": "关于公布2026年闽南科技学院课程思政教学比赛获奖名单的通知",
+   "url": "https://jwb.mku.edu.cn/info/1046/17619.htm",
    "date": null,
    "tag": null,
    "category": null,
@@ -557,12 +647,12 @@
    "unit": "艺术设计学院"
   },
   {
-   "id": "58b68839cf29305d",
+   "id": "b51dea44b1267010",
    "sourceId": "art-tzgg",
    "sourceName": "艺术设计学院·通知公告",
    "school": "4135012992",
-   "title": "关于公布2026年闽南科技学院课程思政教学比赛获奖名单的通知",
-   "url": "https://jwb.mku.edu.cn/info/1046/17619.htm",
+   "title": "关于2026—2027学年转专业工作的通知",
+   "url": "https://rwys.mku.edu.cn/info/1011/6982.htm",
    "date": null,
    "tag": null,
    "category": null,
