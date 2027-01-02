@@ -3,7 +3,7 @@
  "name": "萍乡学院",
  "province": "江西省",
  "city": "萍乡市",
- "generatedAt": "2027-01-02T00:39:50.901Z",
+ "generatedAt": "2027-01-02T07:11:33.299Z",
  "total": 4,
  "bySource": [
   {
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:58:28.079Z",
+   "checkedAt": "2027-01-02T07:07:52.414Z",
    "lastSuccessAt": "2026-12-28T11:58:28.079Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 15
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -49,6 +49,21 @@
    "title": "“非遗新声・城市名片” 萍乡市文创设计比赛获奖名单公示",
    "url": "https://www.pxu.edu.cn/info/1029/102011.htm",
    "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:58:28.081Z",
+   "unit": "教务"
+  },
+  {
+   "id": "88154ce2c702453e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136010895",
+   "title": "关于2026年度拟申请撤销2个本科专业的公示",
+   "url": "https://www.pxu.edu.cn/info/1029/101411.htm",
+   "date": "2026-08-21",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -69,24 +84,7 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:58:28.081Z",
-   "unit": "教务",
-   "deadline": "2026-08-27"
-  },
-  {
-   "id": "88154ce2c702453e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4136010895",
-   "title": "关于2026年度拟申请撤销2个本科专业的公示",
-   "url": "https://www.pxu.edu.cn/info/1029/101411.htm",
-   "date": "2026-08-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:58:28.081Z",
-   "unit": "教务",
-   "deadline": "2026-08-27"
+   "unit": "教务"
   },
   {
    "id": "5df7b8be7a8c28ff",

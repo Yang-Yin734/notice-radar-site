@@ -3,7 +3,7 @@
  "name": "宜春学院",
  "province": "江西省",
  "city": "宜春市",
- "generatedAt": "2027-01-02T00:39:49.852Z",
+ "generatedAt": "2027-01-02T07:11:33.299Z",
  "total": 6,
  "bySource": [
   {
@@ -33,11 +33,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-29T04:54:16.962Z",
+   "checkedAt": "2027-01-02T07:07:15.359Z",
    "lastSuccessAt": "2026-12-29T04:54:16.962Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 6
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -54,8 +54,7 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-29T04:54:16.964Z",
-   "unit": "教务处",
-   "deadline": "2026-12-25"
+   "unit": "教务处"
   },
   {
    "id": "73a30b3b4716d123",

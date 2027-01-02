@@ -3,23 +3,23 @@
  "name": "华侨大学",
  "province": "福建省",
  "city": "泉州市",
- "generatedAt": "2027-01-02T00:39:40.374Z",
- "total": 22,
+ "generatedAt": "2027-01-02T07:11:33.299Z",
+ "total": 17,
  "bySource": [
   {
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
-   "count": 10
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 9
+   "count": 8
   },
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化工学院·通知公告",
-   "count": 3
+   "count": 2
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
   }
  ],
  "units": [
@@ -29,7 +29,7 @@
    "sources": [
     "文学院·通知公告"
    ],
-   "count": 10
+   "count": 8
   },
   {
    "id": "教务",
@@ -37,7 +37,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 9
+   "count": 7
   },
   {
    "id": "化工学院",
@@ -45,7 +45,7 @@
    "sources": [
     "化工学院·通知公告"
    ],
-   "count": 3
+   "count": 2
   },
   {
    "id": "建筑学院",
@@ -83,32 +83,32 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T05:11:30.074Z",
-   "lastSuccessAt": "2026-12-29T05:11:30.074Z",
+   "checkedAt": "2027-01-02T07:03:02.992Z",
+   "lastSuccessAt": "2027-01-02T07:03:02.992Z",
    "outcome": "ok",
    "status": 200,
    "items": 28
   },
   "arch-tzgg": {
    "name": "建筑学院·通知公告",
-   "checkedAt": "2026-12-29T05:11:24.617Z",
-   "lastSuccessAt": "2026-12-29T05:11:24.617Z",
+   "checkedAt": "2027-01-02T07:03:00.076Z",
+   "lastSuccessAt": "2027-01-02T07:03:00.076Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "literature-tzgg": {
    "name": "文学院·通知公告",
-   "checkedAt": "2026-12-29T05:11:24.617Z",
-   "lastSuccessAt": "2026-12-29T05:11:24.617Z",
+   "checkedAt": "2027-01-02T07:03:00.076Z",
+   "lastSuccessAt": "2027-01-02T07:03:00.076Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "chemeng-tzgg": {
    "name": "化工学院·通知公告",
-   "checkedAt": "2026-12-29T05:11:24.617Z",
-   "lastSuccessAt": "2026-12-29T05:11:24.617Z",
+   "checkedAt": "2027-01-02T07:03:00.076Z",
+   "lastSuccessAt": "2027-01-02T07:03:00.076Z",
    "outcome": "ok",
    "status": 200,
    "items": 7
@@ -127,39 +127,8 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-30T10:24:42.623Z",
+   "firstSeenAt": "2027-01-02T07:03:00.143Z",
    "unit": "文学院"
-  },
-  {
-   "id": "4135010385:4f3b26fac05ab37c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135010385",
-   "title": "关于开展2027年3月全国计算机等级考试报名工作的通知",
-   "url": "https://jwc.hqu.edu.cn/info/1209/34664.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-24",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-23T08:25:41.364Z",
-   "unit": "教务"
-  },
-  {
-   "id": "40a131499bc077a4",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4135010385",
-   "title": "关于做好2026—2027学年秋季学期本科教学期末考试有关工作的通知",
-   "url": "https://jwc.hqu.edu.cn/info/1209/34654.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-23T02:25:16.135Z",
-   "unit": "教务"
   },
   {
    "id": "e30c848c02fb4f70",
@@ -173,39 +142,8 @@
    "category": null,
    "alsoIn": [],
    "deadline": "2026-12-22",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-22T08:25:18.022Z",
-   "unit": "文学院"
-  },
-  {
-   "id": "dac44b7fed43ef16",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4135010385",
-   "title": "关于文学院2025-2026学年寒假学生返乡补助评审结果的公示",
-   "url": "https://wxy.hqu.edu.cn/info/1032/15631.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-23",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-21T10:24:06.489Z",
-   "unit": "文学院"
-  },
-  {
-   "id": "88f24f5c9e404af1",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学院·通知公告",
-   "school": "4135010385",
-   "title": "关于文学院2026年下半年拟推荐发展团员对象名单的公示",
-   "url": "https://wxy.hqu.edu.cn/info/1032/15621.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-21T02:23:39.973Z",
+   "firstSeenAt": "2026-12-29T05:11:24.656Z",
    "unit": "文学院"
   },
   {
@@ -220,7 +158,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-18T08:23:42.149Z",
+   "firstSeenAt": "2026-12-29T05:11:24.656Z",
    "unit": "化工学院"
   },
   {
@@ -235,7 +173,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "firstSeenAt": "2026-12-29T05:11:24.656Z",
    "unit": "化工学院"
   },
   {
@@ -265,7 +203,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "firstSeenAt": "2026-12-29T05:11:24.656Z",
    "unit": "文学院"
   },
   {
@@ -299,23 +237,8 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "firstSeenAt": "2026-12-29T05:11:24.656Z",
    "unit": "文学院"
-  },
-  {
-   "id": "b9476febb4f47f71",
-   "sourceId": "chemeng-tzgg",
-   "sourceName": "化工学院·通知公告",
-   "school": "4135010385",
-   "title": "关于做好化工学院2027届毕业生一次性求职补贴（第一批）申请审核和发放工作的通知",
-   "url": "https://hgxy.hqu.edu.cn/info/1162/18254.htm",
-   "date": "2026-11-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:57.924Z",
-   "unit": "化工学院"
   },
   {
    "id": "0f95e46d48b4767e",
@@ -329,7 +252,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "firstSeenAt": "2026-12-29T05:11:24.656Z",
    "unit": "文学院"
   },
   {
@@ -381,7 +304,7 @@
     }
    ],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "firstSeenAt": "2026-12-29T05:11:24.656Z",
    "unit": "文学院"
   },
   {
@@ -396,7 +319,7 @@
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "firstSeenAt": "2026-12-29T05:11:24.656Z",
    "unit": "文学院"
   },
   {
@@ -433,7 +356,7 @@
     }
    ],
    "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:04:57.924Z",
+   "firstSeenAt": "2026-12-29T05:11:24.656Z",
    "unit": "文学院"
   },
   {

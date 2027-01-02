@@ -3,33 +3,13 @@
  "name": "琼台师范学院",
  "province": "海南省",
  "city": "海口市",
- "generatedAt": "2027-01-02T00:41:09.227Z",
- "total": 38,
+ "generatedAt": "2027-01-02T07:11:33.299Z",
+ "total": 14,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 19
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 8
-  },
-  {
-   "sourceId": "education-tzgg",
-   "sourceName": "学前教育学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "count": 4
+   "count": 14
   }
  ],
  "units": [
@@ -39,43 +19,35 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 19
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 8
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 5
+   "count": 14
   },
   {
    "id": "管理学院",
    "name": "管理学院",
-   "sources": [
-    "管理学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "学前教育学院",
-   "name": "学前教育学院",
-   "sources": [
-    "学前教育学院·通知公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
   },
   {
    "id": "理学院",
    "name": "理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "学前教育学院",
+   "name": "学前教育学院",
    "sources": [],
    "count": 0
   }
@@ -170,81 +142,6 @@
  },
  "items": [
   {
-   "id": "4cdb84798fae1e54",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4146013811",
-   "title": "琼台师范学院“杏坛杯”教学名师评选结果公示 2026-12-23 15:43",
-   "url": "https://jwc.qtnu.edu.cn/info/1041/9261.htm",
-   "date": "2026-12-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-23T08:29:44.563Z",
-   "unit": "教务"
-  },
-  {
-   "id": "b130945cab61b08d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4146013811",
-   "title": "关于2026年下半年本科毕业生学士学位授予名单的公示 2026-12-22 18:10",
-   "url": "https://jwc.qtnu.edu.cn/info/1041/9251.htm",
-   "date": "2026-12-22",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-22T10:27:53.957Z",
-   "unit": "教务"
-  },
-  {
-   "id": "a61513b8855974e5",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4146013811",
-   "title": "2027年度海南省高等学校教育教学改革研究项目拟推荐申报名单公示 2026-12-21 14:51",
-   "url": "https://jwc.qtnu.edu.cn/info/1041/9241.htm",
-   "date": "2026-12-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-21T08:27:53.641Z",
-   "unit": "教务"
-  },
-  {
-   "id": "7189584693d05074",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4146013811",
-   "title": "琼台师范学院第七届教师教学创新大赛校级决赛获奖教师名单公示 2026-12-17 21:07",
-   "url": "https://jwc.qtnu.edu.cn/info/1041/9221.htm",
-   "date": "2026-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-17T14:27:14.872Z",
-   "unit": "教务"
-  },
-  {
-   "id": "9752ffec6de2ac4b",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4146013811",
-   "title": "关于做好2026年下半年全国大学英语四六级考试和英语应用能力A级考试的通知 2026-12-08 21:17",
-   "url": "https://waiyu.qtnu.edu.cn/info/1081/17862.htm",
-   "date": "2026-12-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "外国语学院"
-  },
-  {
    "id": "abb452a65aea1fbb",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -306,12 +203,12 @@
    "unit": "教务"
   },
   {
-   "id": "7eb804b2987a1496",
+   "id": "f66a360c35f778d4",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4146013811",
-   "title": "关于同意罗子钦同学转学的公示 2026-07-09 10:12",
-   "url": "https://jwc.qtnu.edu.cn/info/1041/9051.htm",
+   "title": "关于同意徐榕泽同学转学的公示 2026-07-09 10:14",
+   "url": "https://jwc.qtnu.edu.cn/info/1041/9061.htm",
    "date": "2026-07-09",
    "tag": null,
    "category": null,
@@ -321,12 +218,12 @@
    "unit": "教务"
   },
   {
-   "id": "f66a360c35f778d4",
+   "id": "7eb804b2987a1496",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4146013811",
-   "title": "关于同意徐榕泽同学转学的公示 2026-07-09 10:14",
-   "url": "https://jwc.qtnu.edu.cn/info/1041/9061.htm",
+   "title": "关于同意罗子钦同学转学的公示 2026-07-09 10:12",
+   "url": "https://jwc.qtnu.edu.cn/info/1041/9051.htm",
    "date": "2026-07-09",
    "tag": null,
    "category": null,
@@ -366,217 +263,6 @@
    "unit": "教务"
   },
   {
-   "id": "d8fdd034dade71ce",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4146013811",
-   "title": "关于做好2026年上半年全国大学英语四六级考试和英语应用能力A级考试的通知 2026-06-03 19:07",
-   "url": "https://waiyu.qtnu.edu.cn/info/1081/17432.htm",
-   "date": "2026-06-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "70b192db74b600dc",
-   "sourceId": "education-tzgg",
-   "sourceName": "学前教育学院·通知公告",
-   "school": "4146013811",
-   "title": "学前教育学院张晓玲老师获得第十四届海南省高校青年教师教学竞赛一等奖",
-   "url": "https://xueqian.qtnu.edu.cn/info/1071/18762.htm",
-   "date": "2026-05-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "学前教育学院"
-  },
-  {
-   "id": "44e8043a2d65c01e",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4146013811",
-   "title": "关于组织 2025-2026 学年“三字一画” 教师基本功考核报名的通知 2026-05-15 10:47",
-   "url": "https://waiyu.qtnu.edu.cn/info/1081/16182.htm",
-   "date": "2026-05-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "45e7b8e5117df809",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4146013811",
-   "title": "关于组织2025-2026学年第二学期课程重修报名工作的通知 2026-05-15 10:31",
-   "url": "https://waiyu.qtnu.edu.cn/info/1081/16122.htm",
-   "date": "2026-05-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "90ae51e3cd23fb82",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4146013811",
-   "title": "掌上琼台查询成绩单指南 2026-05-15 10:37",
-   "url": "https://waiyu.qtnu.edu.cn/info/1081/16142.htm",
-   "date": "2026-05-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "b62ec6b228682550",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4146013811",
-   "title": "关于组织开展2025-2026学年第二学期重修课程修读工作的通知 2026-05-15 10:43",
-   "url": "https://waiyu.qtnu.edu.cn/info/1081/16172.htm",
-   "date": "2026-05-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "c561be4835631a52",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4146013811",
-   "title": "关于做好2025-2026学年第二学期学生转专业工作的通知 2026-05-15 10:34",
-   "url": "https://waiyu.qtnu.edu.cn/info/1081/16132.htm",
-   "date": "2026-05-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "f4484d0f58190026",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4146013811",
-   "title": "海南省2026年上半年中小学教师资格考试（面试）报名及相关事项的公告 2026-05-15 10:27",
-   "url": "https://waiyu.qtnu.edu.cn/info/1081/16102.htm",
-   "date": "2026-05-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-04-22",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "952e8838840f5650",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4146013811",
-   "title": "关于结业生换发毕业证及补授学位的通知",
-   "url": "https://sheke.qtnu.edu.cn/info/1091/27331.htm",
-   "date": "2026-05-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "d082a98f22895c7f",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4146013811",
-   "title": "管理学院关于“2027届毕业生求职创业补贴”申请名单的公示",
-   "url": "https://lyglx.qtnu.edu.cn/info/1341/26511.htm",
-   "date": "2026-05-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "管理学院"
-  },
-  {
-   "id": "65964a0254509045",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4146013811",
-   "title": "关于公布2026年（第19届）中国大学生计算机设计大赛校级选拔赛获奖名单的通知",
-   "url": "https://sheke.qtnu.edu.cn/info/1091/27231.htm",
-   "date": "2026-04-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "00ab450ab7e39cd7",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4146013811",
-   "title": "关于做好2026届毕业生评优工作的通知",
-   "url": "https://sheke.qtnu.edu.cn/info/1091/27541.htm",
-   "date": "2026-04-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "85fb9a75bebbf9fb",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4146013811",
-   "title": "（琼台教务〔2026〕47号）关于组织学生参加2025—2026学年第二学期美术学院相关应用技术类专业技能竞赛的通知",
-   "url": "https://sheke.qtnu.edu.cn/info/1091/26531.htm",
-   "date": "2026-04-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "50ffa696a9183cab",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4146013811",
-   "title": "琼台师范学院2026年青年教师教学竞赛校级决赛获奖教师名单公示",
-   "url": "https://jwc.qtnu.edu.cn/info/1041/8901.htm",
-   "date": "2026-03-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "管理学院"
-  },
-  {
    "id": "ad01770376243a61",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -607,21 +293,6 @@
    "unit": "教务"
   },
   {
-   "id": "45f899f9404e1741",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4146013811",
-   "title": "琼台师范学院2025-2026学年第一学期转专业学生名单公示",
-   "url": "https://jwc.qtnu.edu.cn/info/1041/8821.htm",
-   "date": "2026-01-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "管理学院"
-  },
-  {
    "id": "d0adc624d53e1756",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -637,36 +308,6 @@
    "unit": "教务"
   },
   {
-   "id": "b1df570866f5e5db",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "4146013811",
-   "title": "关于2025年度毕业生就业创业工作考核评优获奖名单的公示",
-   "url": "https://sheke.qtnu.edu.cn/info/1091/27491.htm",
-   "date": "2026-01-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "e84448bb8ca31ec2",
-   "sourceId": "sem-tzgg",
-   "sourceName": "管理学院·通知公告",
-   "school": "4146013811",
-   "title": "严肃考风考纪涵养优良学风——致管理学院学子诚信考试告知书",
-   "url": "https://mp.weixin.qq.com/s/bbkZ-QsqTkGCRGGqE2ww3w",
-   "date": "2025-12-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "管理学院"
-  },
-  {
    "id": "051132c70a119c33",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -680,21 +321,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:40:05.116Z",
    "unit": "教务"
-  },
-  {
-   "id": "f6b4e8389225a3b7",
-   "sourceId": "education-tzgg",
-   "sourceName": "学前教育学院·通知公告",
-   "school": "4146013811",
-   "title": "2025年海南省幼儿园教师优秀论文拟获奖名单公示",
-   "url": "https://xueqian.qtnu.edu.cn/info/1071/14282.htm",
-   "date": "2025-12-03",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:59.832Z",
-   "unit": "学前教育学院"
   },
   {
    "id": "3240dcda39b2cf1c",
@@ -726,21 +352,6 @@
    "deadline": "2025-11-04",
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:40:05.116Z",
-   "unit": "教务"
-  },
-  {
-   "id": "17de9a2c590ad3ab",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4146013811",
-   "title": "关于2024级少数民族预科生综合成绩及排名结果的公示 2025-07-09 16:22",
-   "url": "https://jwc.qtnu.edu.cn/info/1041/7901.htm",
-   "date": "2025-07-09",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-15T05:09:07.595Z",
    "unit": "教务"
   }
  ]
